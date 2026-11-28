@@ -26,6 +26,7 @@ PAGES = [
     ("skill.html", "Skill"),
     ("ships.html", "Ships"),
     ("data.html", "Data"),
+    ("instrumentation.html", "Instrumentation"),
 ]
 
 CSS = """
@@ -493,6 +494,8 @@ def index_page(ships_count, rows_count):
  signature and its cell layout.</span></a>
  <a class="card" href="data.html"><b>Data</b><span>What 5,425 flights weigh, and what fits on
  GitHub.</span></a>
+ <a class="card" href="instrumentation.html"><b>Instrumentation</b><span>The three damage hooks and
+ the harness that reads them — the code that makes a loss attributable.</span></a>
 </div>
 
 <h2>What this is</h2>
@@ -564,6 +567,116 @@ def skill_page(src, out):
                  aside=aside)
 
 
+# --------------------------------------------------------------------------- instrumentation
+
+def instrumentation_page(out):
+    body = """
+<h2>Why the game needed hooks at all</h2>
+<p>The arena can already report that a ship lost 8,000 hull in nine seconds. It cannot report
+<em>what</em> did it: hull is the sum over every hit, and the sum is all the arena sees. So the damage
+path got three null-gated hooks and the harness subscribes to them.</p>
+<p>Nothing in normal play sets them, so every call site is <code>?.Invoke</code> on a null delegate:
+no allocation, no branch a player can notice, and vanilla combat unchanged.</p>
+
+<h2>Three hooks, four call sites</h2>
+<table><thead><tr><th>hook</th><th>fires in</th><th>what it carries</th></tr></thead><tbody>
+<tr><td><code>OnDamage</code></td>
+<td><code>ShipModule.DamageResistance</code> — once on the deflection path, once after the remainder
+is computed</td>
+<td>attacker, victim, victim module, the weapon and the projectile, raw / modified / absorbed /
+remainder, <code>hitShields</code>, <code>deflected</code>, <code>moduleExplosion</code>, and the
+module's health and shield power after</td></tr>
+<tr><td><code>OnProjectileSpawned</code></td>
+<td><code>Weapon.FireProjectile</code> and the beam path, after creation</td>
+<td>the weapon and the projectile — what lets a hit be traced back to a mount even after the
+projectile is gone</td></tr>
+<tr><td><code>OnModuleDestroyed</code></td>
+<td><code>ShipModule.Die</code>, guarded by <code>wasActive</code> so re-entrance does not
+double-count</td>
+<td>the module, the source, and <code>cleanupOnly</code></td></tr>
+</tbody></table>
+<p>One subtlety the hooks exposed: <code>HitsShields</code> had to be computed <em>before</em> the
+modifier block, because the deflection branch returns early and the event is emitted on both paths.</p>
+
+<h2>What the files contain</h2>
+<p>A pair writes a summary json, a hit csv and a sample csv. The summary is the headline; the two csv
+are the evidence.</p>
+<table><thead><tr><th>hits csv — one row per resolved damage tick</th>
+<th>samples csv — one row per simulated step</th></tr></thead><tbody><tr>
+<td class="sig">pair, time, attacker, weapon, <b>weaponTags</b>, victim, module, <b>moduleType</b>,
+<b>defense</b>, <b>damageType</b>, raw, modified, absorbed, remainder, modifier, deflected, hitShields,
+moduleExplosion, moduleHealthAfter, shieldPowerAfter, projectileId, projectileKind</td>
+<td class="sig">time, distance, and fifteen fields per ship: x, y, speed, healthPercent,
+shieldPercent, shieldPower, power, ordnance, aiState, combatState, desiredRange, maxSTL, maxFTL,
+inCombat, active</td>
+</tr></tbody></table>
+<p><code>defense</code> is the column the whole project rests on: it is what the shot met
+(<code>shield</code>, <code>armour</code>, <code>system</code>), so damage taken is attributable
+rather than merely totalled. <code>weaponTags</code> is what makes a family question answerable, and
+<code>damageType</code> is what the unit tests assert on.</p>
+
+<h2>Driving a run</h2>
+<p>Everything is environment, so a design can be tried without a rebuild.</p>
+<table><thead><tr><th>variable</th><th>what it sets</th></tr></thead><tbody>
+<tr><td><code>STARDRIVE_COMBAT_A</code> / <code>_B</code></td><td>the two designs (default
+<code>Ling mk1</code> / <code>Metving mk1-a</code>)</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_SECONDS</code></td><td>the cap, default 240</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_TAG</code></td><td>the prefix of every file the run writes</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_ARENA</code></td><td>the spec: one <code>attacker|defender|tag</code>
+line per flight</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_SPACING</code></td><td>distance between pairs, default 200,000</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_LITE</code></td><td><code>1</code> keeps the index only — no per-hit rows,
+no samples, no per-pair files</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_DATA</code></td><td>the output directory</td></tr>
+<tr><td><code>STARDRIVE_LOG_FILE</code></td><td>one log per process, so parallel instances stop
+truncating each other's <code>blackbox.log</code></td></tr>
+</tbody></table>
+
+<h2>What the harness had to work around</h2>
+<ul>
+<li><b>The spatial quadtree cannot be resized.</b> It is built from the universe radius once, and
+anything outside that box degenerates into a corner leaf, so the arena sizes the universe from its own
+spec before the universe is created: a square grid of pairs, radius covering the corners plus one
+spacing of slack.</li>
+<li><b>Start range is a measurement, not a default.</b> Pairs start 10,000 units apart hull-edge to
+hull-edge, which is the band long mounts live in, instead of the old maximum sensor range where two
+capitals spent 270 s of empty sky closing.</li>
+<li><b>Lite mode exists because the filesystem was the bottleneck.</b> A full pair writes about 390 KB;
+a few thousand fights makes that a disk problem rather than a simulation one.</li>
+<li><b>Isolation is asserted, not assumed.</b> The run fails if the nearest ships of two pairs are
+within 1.2× the widest start range, which is what proves the fights cannot see each other.</li>
+</ul>
+
+<h2>Download the changes</h2>
+<ul>
+<li><a href="instrumentation/telemetry-hooks.patch">telemetry-hooks.patch</a> — the committed hook
+commit <code>f02509bcf</code>: <code>CombatTelemetry.cs</code>, the two <code>Weapon.cs</code> call
+sites, the four <code>ShipModule.cs</code> ones, and the project-file entries.</li>
+<li><a href="instrumentation/harness.patch">harness.patch</a> — the test harness as it stands in the
+working tree: the arena, the two csv writers, lite mode and the per-process log. Not yet committed, so
+it is a diff against the last commit rather than a revision.</li>
+<li><a href="instrumentation/CombatTelemetry.cs">CombatTelemetry.cs</a> — the hook file on its own, 57
+lines, no dependencies beyond the game types.</li>
+</ul>
+<pre><code># regenerate both patches from the checkout
+cd /path/to/StarDrive
+git diff f02509bcf^ f02509bcf -- Ship_Game/Ships/CombatTelemetry.cs \
+    Ship_Game/Gameplay/Weapon.cs Ship_Game/Ships/ShipModule.cs \
+    StarDrive.csproj UnitTests/SDUnitTests.csproj \
+    &gt; instrumentation/telemetry-hooks.patch
+git diff -- UnitTests/Ships/CombatDataCollectionTests.cs Ship_Game/Utils/Log.cs \
+    &gt; instrumentation/harness.patch</code></pre>
+<p class="note">The hooks cost one null check per call site when nothing subscribes. A duel run
+flips them on by subscribing in the test; the game itself never does.</p>
+"""
+    return shell("Instrumentation", "instrumentation.html", body,
+                 lede="The code that turns a hull total into an attributable loss: three hooks on the "
+                      "damage path, and the harness that records what they hand it.",
+                 facts="<span>hooks: <b>3</b></span><span>csv: <b>22 + 32 columns</b></span>"
+                       "<span>cost when idle: <b>one null check</b></span>"
+                       "<span>commit: <b>f02509bcf</b></span>")
+
+
 # --------------------------------------------------------------------------- main
 
 def copy_scripts(src, out):
@@ -617,6 +730,7 @@ def main(argv=None):
     (out / "skill.html").write_text(skill_page(src, out), encoding="utf-8")
     (out / "ships.html").write_text(ships_page(src, out), encoding="utf-8")
     (out / "data.html").write_text(data_page(out), encoding="utf-8")
+    (out / "instrumentation.html").write_text(instrumentation_page(out), encoding="utf-8")
     n_tools, n_specs = copy_scripts(src, out)
     print("wrote index, state, skill, ships, data: %d designs, %d tools, %d specs, %d matrix rows"
           % (ships_count, n_tools, n_specs, rows))

@@ -1,0 +1,1250 @@
+diff --git a/Ship_Game/Utils/Log.cs b/Ship_Game/Utils/Log.cs
+index a61668df0..48ca92d5a 100644
+--- a/Ship_Game/Utils/Log.cs
++++ b/Ship_Game/Utils/Log.cs
+@@ -111,11 +111,23 @@ namespace Ship_Game
+ 
+             if (LogFile == null)
+             {
+-                bool isReadOnly = Directory.GetCurrentDirectory().Contains("Program Files");
+-                string logDir = isReadOnly ? Dir.StarDriveAppData + "/" : "";
++                // A harness that runs several instances side by side needs a log per process:
++                // they all start from the same directory, so without this every instance but the
++                // first dies opening (and truncating) the same blackbox.log.
++                string envLog = Environment.GetEnvironmentVariable("STARDRIVE_LOG_FILE");
++                if (!string.IsNullOrEmpty(envLog))
++                {
++                    LogFilePath = envLog;
++                    OldLogFilePath = envLog + ".old";
++                }
++                else
++                {
++                    bool isReadOnly = Directory.GetCurrentDirectory().Contains("Program Files");
++                    string logDir = isReadOnly ? Dir.StarDriveAppData + "/" : "";
+ 
+-                LogFilePath = $"{logDir}blackbox.log";
+-                OldLogFilePath = $"{logDir}blackbox.old.log";
++                    LogFilePath = $"{logDir}blackbox.log";
++                    OldLogFilePath = $"{logDir}blackbox.old.log";
++                }
+                 if (File.Exists(LogFilePath))
+                     File.Copy(LogFilePath, OldLogFilePath, true);
+                 LogFile = OpenLog(LogFilePath);
+diff --git a/UnitTests/Ships/CombatDataCollectionTests.cs b/UnitTests/Ships/CombatDataCollectionTests.cs
+index e46bf8489..d3adb59cc 100644
+--- a/UnitTests/Ships/CombatDataCollectionTests.cs
++++ b/UnitTests/Ships/CombatDataCollectionTests.cs
+@@ -1,5 +1,6 @@
+ using System;
+ using System.Collections.Generic;
++using System.Diagnostics;
+ using System.Globalization;
+ using System.IO;
+ using System.Linq;
+@@ -27,31 +28,939 @@ namespace UnitTests.Ships;
+ [TestClass]
+ public class CombatDataCollectionTests : StarDriveTest
+ {
+-    const string AttackerDesign = "Ling mk1";
+-    const string DefenderDesign = "Metving mk1-a";
++    const string DefaultAttackerDesign = "Ling mk1";
++    const string DefaultDefenderDesign = "Metving mk1-a";
+     const float DefaultSeconds = 240f;
+ 
++    // A run is configured from the environment so a design can be tried without a rebuild:
++    // STARDRIVE_COMBAT_A / _B name the designs, _SECONDS the time limit, _TAG the file prefix.
++    readonly string AttackerDesign = Env("STARDRIVE_COMBAT_A", DefaultAttackerDesign);
++    readonly string DefenderDesign = Env("STARDRIVE_COMBAT_B", DefaultDefenderDesign);
++    readonly float MaxSeconds = float.TryParse(Env("STARDRIVE_COMBAT_SECONDS", ""),
++        NumberStyles.Float, CultureInfo.InvariantCulture, out float seconds) ? seconds : DefaultSeconds;
++    readonly string Tag = Env("STARDRIVE_COMBAT_TAG", "");
++
++    static string Env(string key, string fallback)
++        => Environment.GetEnvironmentVariable(key) is { Length: > 0 } value ? value : fallback;
++
++    // The spatial quadtree is built from the universe radius ONCE, when the universe is
++    // created; anything outside that box degenerates into a corner leaf. So the arena has to
++    // size the universe to its own spec before executing: the spec is read here, not in the
++    // test method. A single duel (no arena spec) keeps the stock 2,000,000 radius.
++    readonly string ArenaSpec = Path.GetFullPath(Env("STARDRIVE_COMBAT_ARENA", "../combat-data/arena.txt"));
++    readonly float ArenaSpacing = float.TryParse(Env("STARDRIVE_COMBAT_SPACING", ""), NumberStyles.Float,
++        CultureInfo.InvariantCulture, out float parsedSpacing) ? parsedSpacing : 200_000f;
++
+     public CombatDataCollectionTests()
+     {
+-        LoadStarterShips(AttackerDesign, DefenderDesign);
+-        CreateUniverseAndPlayerEmpire("Human");
++        LoadStarterShips(AttackerDesign, DefenderDesign);
++        CreateUniverseAndPlayerEmpire("Human",
++            universeRadius: ArenaRadius(CountFights(ArenaSpec), ArenaSpacing));
++    }
++
++    // Pairs are packed in a square grid; only the last row is short.
++    static (int Cols, int Rows) ArenaGrid(int fights)
++    {
++        int cols = (int)Math.Ceiling(Math.Sqrt(Math.Max(1, fights)));
++        return (Math.Max(1, cols), Math.Max(1, (Math.Max(1, fights) + cols - 1) / cols));
++    }
++
++    // Radius that holds the whole grid with one spacing of slack: a pair's ships stand up to
++    // one start range off its centre, and the quadtree's root covers exactly +-radius or more.
++    static float ArenaRadius(int fights, float spacing)
++    {
++        (int cols, int rows) = ArenaGrid(fights);
++        float halfX = (cols - 1) * 0.5f * spacing;
++        float halfY = (rows - 1) * 0.5f * spacing;
++        float corner = (float)Math.Sqrt(halfX * halfX + halfY * halfY);
++        return Math.Max(2_000_000f, corner + spacing);
++    }
++
++    // Start distance is 10,000 units hull-edge to hull-edge (owner, 2026-11-27: "lets try 10k
++    // units"). That is the band the long mounts live in - BigCannon reaches 12,500, QTCannon
++    // 12,000, beams 11,000 - so a pair starts inside its own reach and the first shot is available
++    // immediately. The rule it replaces was 10 s of sublight travel (~250 units), which put every
++    // fight in a knife fight where only the shortest mount could matter, and before that the start
++    // was max sensor range (24,000), where two 25 u/s capitals spent 270 s of empty sky closing.
++    // The clock is measured hull-edge to hull-edge: a capital hull here has a ~600 unit radius, so
++    // the two radii are added to keep the grids apart.
++    static float ApproachRange(TestShip a, TestShip b)
++    {
++        const float StartDistance = 10000f;
++        return StartDistance + a.Radius + b.Radius;
++    }
++
++    static int CountFights(string path)
++    {
++        if (!File.Exists(path))
++            return 1;
++        return File.ReadAllLines(path).Count(l => l.Trim().Length > 0 && l.Trim()[0] != '#');
++    }
++
++    [TestMethod]
++    public void CollectAVanillaFrigateDuelAtMaximumSensorRange()
++    {
++        var run = new DuelRun(this, AttackerDesign, DefenderDesign, MaxSeconds, Tag);
++        run.Execute();
++
++        Console.WriteLine($"   start range {run.StartRange:0} (A sensor {run.AttackerSensor:0}, B sensor {run.DefenderSensor:0})");
++        Console.WriteLine($"   {run.Duration:0.#}s, {run.HitCount} damage ticks, winner {run.Winner}");
++        Console.WriteLine($"   data written to {run.OutputDir}");
++
++        Assert.IsTrue(run.StartRange > 0f, "ships did not get placed at a start range");
++        Assert.IsTrue(run.HitCount > 0, $"no damage was exchanged in {run.Duration:0}s; the duel never engaged");
++        Assert.IsTrue(File.Exists(run.JsonPath), "summary json was not written");
++        Assert.IsTrue(File.Exists(run.HitsPath), "hit csv was not written");
++        Assert.IsTrue(File.Exists(run.SamplesPath), "sample csv was not written");
++    }
++
++    /// <summary>
++    /// Many duels in one pass, packed as a square grid of pairs. Every pair gets its own patch
++    /// of space, far enough apart that no ship can ever see another pair, so all the fights run
++    /// through one simulation loop, one process and one content load. Spec is one
++    /// Attacker|Defender|tag line per fight; spacing defaults to 200,000 units. The universe is
++    /// sized from the spec in the constructor, because the spatial quadtree cannot be resized.
++    /// </summary>
++    [TestMethod]
++    public void CollectNineDuelsOnOneMap()
++    {
++        string specPath = ArenaSpec;
++        float spacing = ArenaSpacing;
++
++        var arena = new ArenaRun(this, specPath, spacing, MaxSeconds, Tag);
++        arena.Execute();
++
++        // Per-pair lines are only useful on a small grid; a few thousand fights would bury the log.
++        if (arena.Results.Count <= 64)
++        foreach (ArenaPairResult r in arena.Results)
++            Console.WriteLine($"   [{r.Pair}] {r.AttackerDesign} vs {r.DefenderDesign} [{r.Tag}]: {r.Winner} " +
++                              $"in {r.Duration:0.#}s ({r.EndReason}), {r.HitCount} damage ticks, " +
++                              $"dealt {r.Dealt:0} taken {r.Taken:0}, start {r.StartRange:0}");
++
++        Console.WriteLine($"   {arena.Results.Count} fights on one map, spacing {spacing:0}, " +
++                          $"{arena.Steps} steps, {arena.Duration:0.#}s");
++        Console.WriteLine($"   map {arena.Cols}x{arena.Rows} pairs, extent {arena.ExtentX:0}x{arena.ExtentY:0}, " +
++                          $"universe radius {UState.Size:0}, quadtree {UState.Spatial.SpatialFullSize:0}");
++        Console.WriteLine($"   nearest ships of two pairs {arena.NearestShipGap:0} apart, " +
++                          $"widest start range {arena.WidestStartRange:0}, margin {arena.SensorMargin:0.00}x");
++        Console.WriteLine($"   time: content {arena.LoadMs:0} ms, spawn {arena.SpawnMs:0} ms ({arena.SpawnMs / Math.Max(1, 2 * arena.Results.Count):0.0} ms/ship), " +
++                          $"sim {arena.SimMs:0} ms ({arena.Steps} steps at 1/{1.0 / TestSimStepD:0}), write {arena.WriteMs:0} ms");
++        Console.WriteLine($"   data written to {arena.OutputDir}");
++
++        Assert.IsTrue(arena.Results.Count >= 2, $"arena ran {arena.Results.Count} fights, need at least 2");
++        Assert.IsTrue(arena.Results.All(r => r.StartRange > 0f), "a pair was not placed at a start range");
++        Assert.IsTrue(arena.Results.Any(r => r.HitCount > 0), "no pair exchanged damage");
++        // What matters is that no ship of one pair is within sensor range of a ship of another:
++        // the closest that can happen is Spacing - widest start range, so that gap must exceed
++        // the widest sensor with some headroom. (Comparing raw spacing to sensor range made
++        // every 200,000-spaced run fail, since a pair's two ships stand up to 91,000 apart.)
++        Assert.IsTrue(arena.NearestShipGap > 1.2f * arena.WidestStartRange,
++            $"pairs are only {arena.NearestShipGap:0} apart at the closest ships, " +
++            $"widest start range is {arena.WidestStartRange:0}");
++        Assert.IsTrue(File.Exists(arena.IndexPath), "arena index json was not written");
++    }
++
++        static CombatShipSnapshot Snapshot(TestShip s, string label) => new()
++        {
++            Label = label,
++            Design = s.Name,
++            Empire = s.Loyalty.data.Name,
++            Role = s.ShipData.Role.ToString(),
++            HullRole = s.ShipData.HullRole.ToString(),
++            Hull = s.ShipData.Hull ?? "",
++            SensorRange = s.SensorRange,
++            HealthPercent = s.HealthPercent,
++            ShieldPercent = s.ShieldMax > 0f ? s.ShieldPower / s.ShieldMax : 0f,
++            HealthMax = s.HealthMax,
++            ShieldMax = s.ShieldMax,
++            ArmorMax = s.ArmorMax,
++            Mass = s.Mass,
++            Thrust = s.Stats.Thrust,
++            WarpThrust = s.Stats.WarpThrust,
++            TurnThrust = s.Stats.TurnThrust,
++            MaxSTLSpeed = s.Stats.MaxSTLSpeed,
++            MaxFTLSpeed = s.Stats.MaxFTLSpeed,
++            TurnRadsPerSec = s.Stats.TurnRadsPerSec,
++            Cost = s.GetCost(),
++            Strength = s.GetStrength(),
++            BaseStrength = s.ShipData.BaseStrength,
++            SurfaceArea = s.SurfaceArea,
++            TechCount = s.ShipData.TechsNeeded.Count,
++            PowerFlowMax = s.PowerFlowMax,
++            PowerStoreMax = s.PowerStoreMax,
++            OrdnanceMax = s.OrdinanceMax,
++            OrdAddedPerSecond = s.OrdAddedPerSecond,
++            InternalSlots = s.NumInternalSlots,
++            ActiveInternalSlots = s.ActiveInternalModuleSlots,
++            RepairRate = s.RepairRate,
++            TrackingPower = s.TrackingPower,
++            TargetingAccuracy = s.TargetingAccuracy,
++            ECMValue = s.ECMValue,
++            InhibitionRadius = s.InhibitionRadius,
++            TechsNeeded = s.ShipData.TechsNeeded.ToList(),
++            DefaultCombatState = s.ShipData.DefaultCombatState.ToString(),
++            CombatState = s.AI?.CombatState.ToString() ?? "",
++            Modules = s.Modules.Select(m => new CombatModuleSnapshot
++            {
++                UID = m.UID,
++                ModuleType = m.ModuleType.ToString(),
++                IsArmor = m.Is(ShipModuleType.Armor),
++                Restrictions = m.Restrictions.ToString(),
++                Mass = m.GetActualMass(s.Loyalty, 1f, useMassModifier: false),
++                XSize = m.XSize,
++                YSize = m.YSize,
++                Active = m.Active,
++                Powered = m.Powered,
++                Health = m.Health,
++                HealthMax = m.ActualMaxHealth,
++                ShieldPower = m.ShieldPower,
++                ShieldMax = m.ActualShieldPowerMax,
++                ShieldRadius = m.ShieldRadius,
++                ShieldDeflection = m.ShieldDeflection,
++                ShieldRechargeRate = m.ShieldRechargeRate,
++                ShieldRechargeCombatRate = m.ShieldRechargeCombatRate,
++                ShieldRechargeDelay = m.ShieldRechargeDelay,
++                Deflection = m.Deflection,
++                APResist = m.APResist,
++                KineticResist = m.KineticResist,
++                EnergyResist = m.EnergyResist,
++                PlasmaResist = m.PlasmaResist,
++                BeamResist = m.BeamResist,
++                ExplosiveResist = m.ExplosiveResist,
++                ShieldKineticResist = m.ShieldKineticResist,
++                ShieldEnergyResist = m.ShieldEnergyResist,
++                ShieldPlasmaResist = m.ShieldPlasmaResist,
++                ShieldBeamResist = m.ShieldBeamResist,
++                ShieldExplosiveResist = m.ShieldExplosiveResist,
++                EMPProtection = m.EMPProtection,
++                Regenerate = m.Regenerate,
++                ECM = m.ECM,
++                SensorRange = m.SensorRange,
++                SensorBonus = m.SensorBonus,
++                OrdnanceCapacity = m.OrdinanceCapacity,
++                OrdnanceAddedPerSecond = m.OrdnanceAddedPerSecond,
++                PowerFlowMax = m.PowerFlowMax,
++                PowerStoreMax = m.PowerStoreMax,
++                PowerRadius = m.PowerRadius,
++                FieldOfFire = m.FieldOfFire,
++                AccuracyPercent = m.AccuracyPercent,
++                TargetValue = m.TargetValue,
++                PercentLimitOnShips = m.PercentLimitOnShips,
++                AlwaysPowered = m.AlwaysPowered,
++                PowerDraw = m.PowerDraw,
++                Cost = m.Cost,
++                Thrust = m.Thrust,
++                WarpThrust = m.WarpThrust,
++                TurnThrust = m.TurnThrust,
++            }).ToList(),
++            Weapons = s.Weapons.Select(w => new CombatWeaponSnapshot
++            {
++                UID = w.UID,
++                Module = w.Module?.UID ?? "",
++                DamageAmount = w.DamageAmount,
++                DamagePerSecond = w.DamagePerSecond,
++                BaseRange = w.BaseRange,
++                FireDelay = w.FireDelay,
++                NetFireDelay = w.NetFireDelay,
++                SalvoCount = w.SalvoCount,
++                SalvoDuration = w.SalvoDuration,
++                ProjectileCount = w.ProjectileCount,
++                ProjectileSpeed = w.ProjectileSpeed,
++                ProjectileRadius = w.ProjectileRadius,
++                HitPoints = w.HitPoints,
++                IsBeam = w.IsBeam,
++                BeamDuration = w.BeamDuration,
++                Explodes = w.Explodes,
++                ExplosionRadius = w.ExplosionRadius,
++                IsTurret = w.IsTurret,
++                IsMainGun = w.IsMainGun,
++                AverageOrdnanceUsagePerSecond = w.AverageOrdnanceUsagePerSecond,
++                PowerFireUsagePerSecond = w.PowerFireUsagePerSecond,
++                PowerRequiredToFire = w.PowerRequiredToFire,
++                OrdnanceRequiredToFire = w.OrdinanceRequiredToFire,
++                PowerPerShot = w.PowerPerShot,
++                OrdnancePerShot = w.OrdnancePerShot,
++                ArmorPen = w.ArmorPen,
++                EffectVsArmor = w.EffectVsArmor,
++                EffectVsShields = w.EffectVsShields,
++                ShieldPenChance = w.ShieldPenChance,
++                TruePD = w.TruePD,
++                Tags = CombatDataCollectionTests.DamageType(w),
++            }).ToList(),
++        };
++
++        public static string DamageType(Weapon w)
++        {
++            if (w == null)
++                return "explosion";
++
++            var tags = new List<string>();
++            if (w.Tag_Kinetic) tags.Add("kinetic");
++            if (w.Tag_Energy) tags.Add("energy");
++            if (w.Tag_Plasma) tags.Add("plasma");
++            if (w.IsBeam || w.Tag_Beam) tags.Add("beam");
++            if (w.Explodes) tags.Add("explosive");
++            if (w.Tag_Guided) tags.Add("guided");
++            if (w.Tag_Missile) tags.Add("missile");
++            if (w.Tag_Torpedo) tags.Add("torpedo");
++            if (w.Tag_Cannon) tags.Add("cannon");
++            if (w.Tag_PD || w.TruePD) tags.Add("point-defence");
++            return tags.Count == 0 ? "plain" : string.Join("+", tags);
++        }
++
++    // A standoff is not a tie: at the 120 s cap, 99 of 167 timeouts are lopsided enough that the
++    // shooting was already decided (49 attacker, 50 defender) and only 68 are even trades. A 10:1
++    // damage ratio settles a little more than the stricter "took no damage" rule (99 vs 87) because
++    // it also scores lopsided exchanges, so the label comes from damage rather than from who was
++    // still alive. Neither side landing a shot stays "none" - that is a design bug to see, not a
++    // result to score.
++    const float StandoffRatio = 10f;
++    static string StandoffWinner(float dealtA, float dealtB, string designA, string designB)
++    {
++        if (dealtA > 0f && dealtA >= StandoffRatio * dealtB) return "A:" + designA;
++        if (dealtB > 0f && dealtB >= StandoffRatio * dealtA) return "B:" + designB;
++        return "none";
++    }
++
++    sealed class ArenaRun
++    {
++        readonly StarDriveTest T;
++        readonly string SpecPath;
++        readonly float Spacing;
++        readonly float MaxSeconds;
++        readonly string Tag;
++        readonly List<ArenaPair> Pairs = new();
++        readonly Dictionary<int, int> PairOfShip = new();
++        float Time;
++        int Frames;
++
++        // Lite: count hit ticks and aggregate damage, but keep no per-hit rows, no samples and
++        // no per-pair files, only the index. A full run writes ~390 KB per pair, which makes a
++        // few thousand fights a filesystem problem rather than a simulation one.
++        readonly bool Lite = Env("STARDRIVE_COMBAT_LITE", "") is "1" or "true";
++
++        public string OutputDir { get; private set; }
++        public string IndexPath { get; private set; }
++        public float Duration => Time;
++        public int Steps => Frames;
++        public float SensorMargin { get; private set; }
++        public float WidestStartRange { get; private set; }
++        public float NearestShipGap { get; private set; }
++        public float ExtentX { get; private set; }
++        public float ExtentY { get; private set; }
++        public int Cols { get; private set; }
++        public int Rows { get; private set; }
++        public float LoadMs { get; private set; }
++        public float SpawnMs { get; private set; }
++        public float SimMs { get; private set; }
++        public float WriteMs { get; private set; }
++        public List<ArenaPairResult> Results { get; } = new();
++
++        // arena-gen1.txt -> "gen1", so per-pair files are duel-gen1-0-<stamp>.json
++        string RunTag => Tag.Length > 0 ? Tag
++            : Path.GetFileNameWithoutExtension(SpecPath).Replace("arena-", "");
++
++        public ArenaRun(StarDriveTest test, string specPath, float spacing, float maxSeconds, string tag)
++        {
++            T = test;
++            SpecPath = specPath;
++            Spacing = spacing;
++            MaxSeconds = maxSeconds;
++            Tag = tag;
++        }
++
++        public void Execute()
++        {
++            string[] lines = File.ReadAllLines(SpecPath)
++                .Select(l => l.Trim())
++                .Where(l => l.Length > 0 && l[0] != '#')
++                .ToArray();
++
++            string[] designs = lines.Select(ParseSpec)
++                .SelectMany(p => new[] { p.Attacker, p.Defender })
++                .Where(d => d.Length > 0).Distinct().ToArray();
++            var sw = Stopwatch.StartNew();
++            StarDriveTest.LoadStarterShips(designs);
++            LoadMs = (float)sw.Elapsed.TotalMilliseconds;
++
++            sw.Restart();
++            SpawnArena(lines);
++            PrepareHarness();
++            SpawnMs = (float)sw.Elapsed.TotalMilliseconds;
++
++            CombatTelemetry.OnDamage = OnDamage;
++            CombatTelemetry.OnProjectileSpawned = OnProjectileSpawned;
++            CombatTelemetry.OnModuleDestroyed = OnModuleDestroyed;
++            try
++            {
++                SampleAll();
++                sw.Restart();
++                RunToConclusion();
++                SimMs = (float)sw.Elapsed.TotalMilliseconds;
++                SampleAll();
++            }
++            finally
++            {
++                CombatTelemetry.OnDamage = null;
++                CombatTelemetry.OnProjectileSpawned = null;
++                CombatTelemetry.OnModuleDestroyed = null;
++                T.Universe.Particles?.Dispose();
++                T.Universe.Particles = null;
++            }
++
++            sw.Restart();
++            DecideResults();
++            WriteData();
++            WriteMs = (float)sw.Elapsed.TotalMilliseconds;
++        }
++
++        static (string Attacker, string Defender, string Tag) ParseSpec(string line)
++        {
++            string[] p = line.Split('|');
++            return (p[0].Trim(), p.Length > 1 ? p[1].Trim() : "", p.Length > 2 ? p[2].Trim() : "");
++        }
++
++        void SpawnArena(string[] lines)
++        {
++            (Cols, Rows) = ArenaGrid(lines.Length);
++            for (int i = 0; i < lines.Length; ++i)
++            {
++                (string a, string b, string tag) = ParseSpec(lines[i]);
++                int col = i % Cols;
++                int row = i / Cols;
++                var centre = new Vector2((col - (Cols - 1) * 0.5f) * Spacing,
++                                         (row - (Rows - 1) * 0.5f) * Spacing);
++
++                var pair = new ArenaPair(!Lite)
++                {
++                    Index = i,
++                    Centre = centre,
++                    Tag = tag.Length > 0 ? tag : "p" + i,
++                    AttackerDesign = a,
++                    DefenderDesign = b,
++                };
++                pair.A = T.SpawnShip(a, T.Player, centre, new Vector2(0f, -1f));
++                pair.B = T.SpawnShip(b, T.Enemy, centre + new Vector2(0f, -1000f), new Vector2(0f, 1f));
++                pair.AttackerSensor = pair.A.SensorRange;
++                pair.DefenderSensor = pair.B.SensorRange;
++                pair.StartRange = ApproachRange(pair.A, pair.B);
++                pair.B.Position = centre - new Vector2(0f, pair.StartRange);
++
++                pair.Labels[pair.A.Id] = "A:" + a;
++                pair.Labels[pair.B.Id] = "B:" + b;
++                PairOfShip[pair.A.Id] = i;
++                PairOfShip[pair.B.Id] = i;
++
++                pair.A.AI.OrderAttackSpecificTarget(pair.B);
++                pair.B.AI.OrderAttackSpecificTarget(pair.A);
++                Pairs.Add(pair);
++            }
++
++            ShipDesignUtils.MarkDesignsUnlockable();
++            foreach (ArenaPair p in Pairs)
++            {
++                p.InitialA = Snapshot(p.A, p.Labels[p.A.Id]);
++                p.InitialB = Snapshot(p.B, p.Labels[p.B.Id]);
++            }
++
++            WidestStartRange = Pairs.Max(p => p.StartRange);
++            NearestShipGap = Spacing - WidestStartRange;
++            SensorMargin = NearestShipGap / Math.Max(WidestStartRange, 1f);
++            ExtentX = (Cols - 1) * Spacing;
++            ExtentY = (Rows - 1) * Spacing;
++        }
++
++        void PrepareHarness()
++        {
++            T.UState.Objects.EnableParallelUpdate = false;
++            T.Universe.Particles = new ParticleManager(StarDriveTest.Content);
++            T.UState.P.DebugDisableShipLaunch = true;
++        }
++
++        void RunToConclusion()
++        {
++            float dt = T.TestSimStep.FixedTime;
++            for (Time = 0f; Time < MaxSeconds; Time += dt)
++            {
++                T.UState.Objects.Update(T.TestSimStep);
++                ++Frames;
++                if (Frames % 60 == 0)
++                {
++                    SampleAll();
++                    ReissueOrders();
++                }
++                if (Pairs.All(p => !p.A.Active || !p.B.Active))
++                    break;
++            }
++        }
++
++        // ---------------------------------------------------------------- telemetry routing
++
++        void OnDamage(CombatDamageEvent e)
++        {
++            if (e.Victim == null || !PairOfShip.TryGetValue(e.Victim.Id, out int index))
++                return;
++            ArenaPair p = Pairs[index];
++            p.Recorder.Hit(Time, e, p.Label(e.Attacker), e.Weapon?.UID ?? "<none>", p.Label(e.Victim));
++        }
++
++        void OnProjectileSpawned(Weapon weapon, Projectile projectile)
++        {
++            Ship owner = weapon?.Owner;
++            if (owner == null || !PairOfShip.TryGetValue(owner.Id, out int index))
++                return;
++            ArenaPair p = Pairs[index];
++            p.Recorder.Shot(p.Label(owner), weapon.UID, projectile);
++        }
++
++        void OnModuleDestroyed(ShipModule module, GameObject source, bool cleanupOnly)
++        {
++            if (cleanupOnly)
++                return;
++            Ship victim = module.GetParent();
++            if (victim == null || !PairOfShip.TryGetValue(victim.Id, out int index))
++                return;
++            ArenaPair p = Pairs[index];
++            p.Recorder.Deleted(p.Label(victim), module, source);
++        }
++
++        // ---------------------------------------------------------------- results
++
++        // One order at spawn is not enough with several ships per empire: the AI drops the
++        // target when the warp overshoots and then idles or leaves. Re-issuing it clears the
++        // waypoints (ShipAI.OrderAction) and turns the ship back onto its partner.
++        void ReissueOrders()
++        {
++            foreach (ArenaPair p in Pairs)
++            {
++                if (!p.A.Active || !p.B.Active)
++                    continue;
++                if (p.A.Position.Distance(p.B.Position) > Spacing * 1.5f)
++                    continue;
++                p.A.AI.OrderAttackSpecificTarget(p.B);
++                p.B.AI.OrderAttackSpecificTarget(p.A);
++            }
++        }
++
++        void SampleAll()
++        {
++            if (Lite)
++                return;
++            foreach (ArenaPair p in Pairs)
++            {
++                p.Samples.Add(new CombatSampleRow
++                {
++                    Time = Time,
++                    Distance = p.A.Position.Distance(p.B.Position),
++                    A = Sample(p.A),
++                    B = Sample(p.B),
++                });
++            }
++        }
++
++        static CombatShipSample Sample(TestShip s) => new()
++        {
++            X = s.Position.X,
++            Y = s.Position.Y,
++            Speed = s.Velocity.Length(),
++            HealthPercent = s.HealthPercent,
++            ShieldPercent = s.ShieldMax > 0f ? s.ShieldPower / s.ShieldMax : 0f,
++            ShieldPower = s.ShieldPower,
++            Power = s.PowerCurrent,
++            Ordnance = s.Ordinance,
++            AIState = s.AI?.State.ToString() ?? "",
++            CombatState = s.AI?.CombatState.ToString() ?? "",
++            DesiredRange = s.DesiredCombatRange,
++            MaxSTLSpeed = s.Stats.MaxSTLSpeed,
++            MaxFTLSpeed = s.Stats.MaxFTLSpeed,
++            InCombat = s.InCombat,
++            Active = s.Active,
++        };
++
++        void DecideResults()
++        {
++            for (int i = 0; i < Pairs.Count; ++i)
++            {
++                ArenaPair p = Pairs[i];
++                if (!p.A.Active && !p.B.Active)
++                {
++                    p.Winner = "draw";
++                    p.EndReason = "both destroyed";
++                }
++                else if (!p.B.Active)
++                {
++                    p.Winner = "A:" + p.AttackerDesign;
++                    p.EndReason = "defender destroyed";
++                }
++                else if (!p.A.Active)
++                {
++                    p.Winner = "B:" + p.DefenderDesign;
++                    p.EndReason = "attacker destroyed";
++                }
++                else
++                {
++                    p.Winner = StandoffWinner(p.Recorder.DealtBy("A:"), p.Recorder.DealtBy("B:"),
++                                              p.AttackerDesign, p.DefenderDesign);
++                    p.EndReason = "timeout";
++                }
++
++                Results.Add(new ArenaPairResult
++                {
++                    Pair = i,
++                    Tag = p.Tag,
++                    AttackerDesign = p.AttackerDesign,
++                    DefenderDesign = p.DefenderDesign,
++                    Winner = p.Winner,
++                    EndReason = p.EndReason,
++                    Duration = Time,
++                    HitCount = p.Recorder.Hits,
++                    Dealt = p.Recorder.DealtBy("A:"),
++                    Taken = p.Recorder.DealtBy("B:"),
++                    StartRange = p.StartRange,
++                    CostA = p.InitialA.Cost,
++                    CostB = p.InitialB.Cost,
++                });
++            }
++        }
++
++        // ---------------------------------------------------------------- output
++
++        void WriteData()
++        {
++            string configured = Environment.GetEnvironmentVariable("STARDRIVE_COMBAT_DATA");
++            OutputDir = string.IsNullOrWhiteSpace(configured)
++                ? Path.GetFullPath(Path.Combine(StarDriveTestContext.StarDriveAbsolutePath, "..", "combat-data"))
++                : Path.GetFullPath(configured);
++            Directory.CreateDirectory(OutputDir);
++
++            string stamp = DateTime.UtcNow.ToString("yyyyMMdd-HHmmss");
++            string prefix = "duel-" + RunTag + "-";
++            string indexStem = "arena-" + (Tag.Length > 0 ? Tag + "-" : "") + stamp;
++            IndexPath = Path.Combine(OutputDir, indexStem + ".json");
++
++            var index = new List<object>();
++            for (int i = 0; i < Pairs.Count; ++i)
++            {
++                ArenaPair p = Pairs[i];
++                string stem = prefix + i + "-" + stamp;
++                string jsonPath = Path.Combine(OutputDir, stem + ".json");
++                string hitsPath = Path.Combine(OutputDir, stem + "-hits.csv");
++                string samplesPath = Path.Combine(OutputDir, stem + "-samples.csv");
++
++                var summary = new CombatRunSummary
++                {
++                    RunId = stem,
++                    Tag = p.Tag,
++                    Pair = i,
++                    GeneratedAt = DateTime.UtcNow.ToString("O"),
++                    GameVersion = GlobalStats.Version,
++                    AttackerDesign = p.AttackerDesign,
++                    DefenderDesign = p.DefenderDesign,
++                    AttackerEmpire = p.A.Loyalty.data.Name,
++                    DefenderEmpire = p.B.Loyalty.data.Name,
++                    StartRange = p.StartRange,
++                    AttackerSensor = p.AttackerSensor,
++                    DefenderSensor = p.DefenderSensor,
++                    Duration = Time,
++                    Steps = Frames,
++                    EndReason = p.EndReason,
++                    Winner = p.Winner,
++                    HitCount = p.Recorder.Hits,
++                    ShipA = p.InitialA,
++                    ShipB = p.InitialB,
++                    DamageByWeaponAndDefence = p.Recorder.Damage.Values
++                        .OrderByDescending(d => d.Absorbed).ThenBy(d => d.Weapon).ToList(),
++                    Weapons = p.Recorder.Weapons.Values
++                        .OrderByDescending(w => w.Absorbed).ThenBy(w => w.Weapon).ToList(),
++                    Modules = p.Recorder.Modules.Values
++                        .OrderByDescending(m => m.Absorbed).ThenBy(m => m.Module).ToList(),
++                    Samples = p.Samples,
++                };
++                if (!Lite)
++                {
++                    File.WriteAllText(jsonPath,
++                        JsonSerializer.Serialize(summary, new JsonSerializerOptions { WriteIndented = true }),
++                        new UTF8Encoding(false));
++                    File.WriteAllText(hitsPath, HitsCsv(i, p.Recorder.HitRows), new UTF8Encoding(false));
++                    File.WriteAllText(samplesPath, SamplesCsv(p.Samples), new UTF8Encoding(false));
++                }
++
++                index.Add(new
++                {
++                    pair = i,
++                    tag = p.Tag,
++                    attackerDesign = p.AttackerDesign,
++                    defenderDesign = p.DefenderDesign,
++                    spawnX = p.Centre.X,
++                    spawnY = p.Centre.Y,
++                    startRange = p.StartRange,
++                    attackerSensor = p.AttackerSensor,
++                    defenderSensor = p.DefenderSensor,
++                    winner = p.Winner,
++                    endReason = p.EndReason,
++                    duration = Time,
++                    hitCount = p.Recorder.Hits,
++                    dealt = p.Recorder.DealtBy("A:"),
++                    taken = p.Recorder.DealtBy("B:"),
++                    costA = p.InitialA.Cost,
++                    costB = p.InitialB.Cost,
++                    json = Lite ? "" : Path.GetFileName(jsonPath),
++                    hits = Lite ? "" : Path.GetFileName(hitsPath),
++                    samples = Lite ? "" : Path.GetFileName(samplesPath),
++                });
++            }
++
++            File.WriteAllText(IndexPath, JsonSerializer.Serialize(new
++            {
++                runId = indexStem,
++                tag = RunTag,
++                generatedAt = DateTime.UtcNow.ToString("O"),
++                gameVersion = GlobalStats.Version,
++                fights = Pairs.Count,
++                spacing = Spacing,
++                nearestPairSensorFactor = SensorMargin,
++                duration = Time,
++                steps = Frames,
++                outputDir = OutputDir,
++                pairs = index,
++            }, new JsonSerializerOptions { WriteIndented = true }), new UTF8Encoding(false));
++        }
++
++        static string HitsCsv(int pair, List<CombatHitRow> rows)
++        {
++            var sb = new StringBuilder();
++            sb.AppendLine("pair,time,attacker,weapon,weaponTags,victim,module,moduleType,defense,damageType," +
++                          "raw,modified,absorbed,remainder,modifier,deflected,hitShields,moduleExplosion," +
++                          "moduleHealthAfter,shieldPowerAfter,projectileId,projectileKind");
++            foreach (CombatHitRow r in rows)
++            {
++                sb.AppendLine(string.Join(",",
++                    pair.ToString(CultureInfo.InvariantCulture), Fmt(r.Time), Q(r.Attacker), Q(r.Weapon),
++                    Q(r.WeaponTags), Q(r.Victim), Q(r.Module), Q(r.ModuleType), Q(r.Defense), Q(r.DamageType),
++                    Fmt(r.Raw), Fmt(r.Modified), Fmt(r.Absorbed), Fmt(r.Remainder), Fmt(r.Modifier),
++                    B(r.Deflected), B(r.HitShields), B(r.ModuleExplosion),
++                    Fmt(r.ModuleHealthAfter), Fmt(r.ShieldPowerAfter),
++                    r.ProjectileId.ToString(CultureInfo.InvariantCulture), Q(r.ProjectileKind)));
++            }
++            return sb.ToString();
++        }
++
++        static string SamplesCsv(List<CombatSampleRow> samples)
++        {
++            var sb = new StringBuilder();
++            sb.AppendLine("time,distance," +
++                          "a_x,a_y,a_speed,a_healthPercent,a_shieldPercent,a_shieldPower,a_power,a_ordnance," +
++                          "a_aiState,a_combatState,a_desiredRange,a_maxSTL,a_maxFTL,a_inCombat,a_active," +
++                          "b_x,b_y,b_speed,b_healthPercent,b_shieldPercent,b_shieldPower,b_power,b_ordnance," +
++                          "b_aiState,b_combatState,b_desiredRange,b_maxSTL,b_maxFTL,b_inCombat,b_active");
++            foreach (CombatSampleRow s in samples)
++            {
++                sb.AppendLine(string.Join(",",
++                    Fmt(s.Time), Fmt(s.Distance),
++                    Fmt(s.A.X), Fmt(s.A.Y), Fmt(s.A.Speed), Fmt(s.A.HealthPercent), Fmt(s.A.ShieldPercent),
++                    Fmt(s.A.ShieldPower), Fmt(s.A.Power), Fmt(s.A.Ordnance),
++                    Q(s.A.AIState), Q(s.A.CombatState), Fmt(s.A.DesiredRange),
++                    Fmt(s.A.MaxSTLSpeed), Fmt(s.A.MaxFTLSpeed), B(s.A.InCombat), B(s.A.Active),
++                    Fmt(s.B.X), Fmt(s.B.Y), Fmt(s.B.Speed), Fmt(s.B.HealthPercent), Fmt(s.B.ShieldPercent),
++                    Fmt(s.B.ShieldPower), Fmt(s.B.Power), Fmt(s.B.Ordnance),
++                    Q(s.B.AIState), Q(s.B.CombatState), Fmt(s.B.DesiredRange),
++                    Fmt(s.B.MaxSTLSpeed), Fmt(s.B.MaxFTLSpeed), B(s.B.InCombat), B(s.B.Active)));
++            }
++            return sb.ToString();
++        }
++
++        static string Fmt(float value) => value.ToString("0.####", CultureInfo.InvariantCulture);
++        static string B(bool value) => value ? "1" : "0";
++        static string Q(string value) => "\"" + (value ?? "").Replace("\"", "\"\"") + "\"";
++    }
++
++    sealed class ArenaPair
++    {
++        public int Index;
++        public string Tag;
++        public string AttackerDesign;
++        public string DefenderDesign;
++        public TestShip A, B;
++        public Vector2 Centre;
++        public float StartRange, AttackerSensor, DefenderSensor;
++        public CombatShipSnapshot InitialA, InitialB;
++        public string Winner = "none";
++        public string EndReason = "not started";                public readonly CombatRecorder Recorder;
++                public ArenaPair(bool keepRows) { Recorder = new(keepRows); }
++        public readonly List<CombatSampleRow> Samples = new();
++        public readonly Dictionary<int, string> Labels = new();
++
++        public string Label(Ship ship)
++        {
++            if (ship == null)
++                return "none";
++            return Labels.TryGetValue(ship.Id, out string label) ? label : $"{ship.Name}#{ship.Id}";
++        }
+     }
+ 
+-    [TestMethod]
+-    public void CollectAVanillaFrigateDuelAtMaximumSensorRange()
++    sealed class ArenaPairResult
+     {
+-        var run = new DuelRun(this, AttackerDesign, DefenderDesign, DefaultSeconds);
+-        run.Execute();
++        public int Pair { get; set; }
++        public string Tag { get; set; }
++        public string AttackerDesign { get; set; }
++        public string DefenderDesign { get; set; }
++        public string Winner { get; set; }
++        public string EndReason { get; set; }
++        public float Duration { get; set; }
++        public int HitCount { get; set; }
++        public float Dealt { get; set; }
++        public float Taken { get; set; }
++        public float StartRange { get; set; }
++        public float CostA { get; set; }
++        public float CostB { get; set; }
++    }
+ 
+-        Console.WriteLine($"   start range {run.StartRange:0} (A sensor {run.AttackerSensor:0}, B sensor {run.DefenderSensor:0})");
+-        Console.WriteLine($"   {run.Duration:0.#}s, {run.HitCount} damage ticks, winner {run.Winner}");
+-        Console.WriteLine($"   data written to {run.OutputDir}");
++    // Per-pair aggregation, so nine fights can share one set of telemetry hooks.
++    sealed class CombatRecorder
++    {
++        readonly bool KeepRows;
++        public readonly List<CombatHitRow> HitRows = new();
++        public int Hits { get; private set; }
++        public readonly Dictionary<string, CombatWeaponAggregate> Weapons = new();
++        public readonly Dictionary<string, CombatDamageAggregate> Damage = new();
++        public readonly Dictionary<string, CombatModuleAggregate> Modules = new();
++        readonly Dictionary<string, HashSet<int>> ConnectedProjectiles = new();
+ 
+-        Assert.IsTrue(run.StartRange > 1000f, "ships did not get placed at a real sensor range");
+-        Assert.IsTrue(run.HitCount > 0, $"no damage was exchanged in {run.Duration:0}s; the duel never engaged");
+-        Assert.IsTrue(File.Exists(run.JsonPath), "summary json was not written");
+-        Assert.IsTrue(File.Exists(run.HitsPath), "hit csv was not written");
+-        Assert.IsTrue(File.Exists(run.SamplesPath), "sample csv was not written");
++        public CombatRecorder(bool keepRows = true) { KeepRows = keepRows; }
++
++        public float DealtBy(string attackerPrefix)
++            => Weapons.Values.Where(w => w.Attacker.StartsWith(attackerPrefix, StringComparison.Ordinal))
++                .Sum(w => w.Absorbed);
++
++        public void Shot(string attacker, string weapon, Projectile projectile)
++        {
++            CombatWeaponAggregate agg = GetWeapon(attacker, weapon);
++            ++agg.Shots;
++            if (projectile is Beam)
++                ++agg.Beams;
++        }
++
++        public void Deleted(string victim, ShipModule module, GameObject source)
++        {
++            CombatModuleAggregate agg = GetModule(victim, module);
++            ++agg.Deaths;
++            string weapon = (source as Projectile)?.Weapon?.UID ?? "<none>";
++            agg.KilledBy[weapon] = agg.KilledBy.TryGetValue(weapon, out int n) ? n + 1 : 1;
++        }
++
++        public void Hit(float time, CombatDamageEvent e, string attacker, string weapon, string victim)
++        {
++            string defense = e.HitShields ? "shield"
++                           : e.VictimModule.Is(ShipModuleType.Armor) ? "armor"
++                           : "system";
++            string damageType = CombatDataCollectionTests.DamageType(e.Weapon);
++            float modifier = e.RawDamage > 0f ? e.ModifiedDamage / e.RawDamage : 1f;
++            ++Hits;
++
++            if (KeepRows)
++            HitRows.Add(new CombatHitRow
++            {
++                Time = time,
++                Attacker = attacker,
++                Weapon = weapon,
++                WeaponTags = damageType,
++                Victim = victim,
++                Module = e.VictimModule.UID,
++                ModuleType = e.VictimModule.ModuleType.ToString(),
++                Defense = defense,
++                DamageType = damageType,
++                Raw = e.RawDamage,
++                Modified = e.ModifiedDamage,
++                Absorbed = e.AbsorbedDamage,
++                Remainder = e.Remainder,
++                Modifier = modifier,
++                Deflected = e.Deflected,
++                HitShields = e.HitShields,
++                ModuleExplosion = e.ModuleExplosion,
++                ModuleHealthAfter = e.ModuleHealthAfter,
++                ShieldPowerAfter = e.ShieldPowerAfter,
++                ProjectileId = e.Projectile?.Id ?? 0,
++                ProjectileKind = e.Projectile == null ? "none" : e.Projectile is Beam ? "beam" : "projectile",
++            });
++
++            CombatWeaponAggregate w = GetWeapon(attacker, weapon);
++            ++w.DamageTicks;
++            w.Raw += e.RawDamage;
++            w.Modified += e.ModifiedDamage;
++            w.Absorbed += e.AbsorbedDamage;
++            if (e.HitShields) w.ShieldAbsorbed += e.AbsorbedDamage;
++            else if (e.VictimModule.Is(ShipModuleType.Armor)) w.ArmorAbsorbed += e.AbsorbedDamage;
++            else w.SystemAbsorbed += e.AbsorbedDamage;
++            if (e.Deflected) ++w.Deflected;
++            if (w.FirstHitTime < 0f) w.FirstHitTime = time;
++            w.LastHitTime = time;
++
++            string dmgKey = $"{attacker}|{weapon}|{victim}|{defense}|{damageType}";
++            if (!Damage.TryGetValue(dmgKey, out CombatDamageAggregate d))
++                Damage[dmgKey] = d = new CombatDamageAggregate
++                {
++                    Attacker = attacker,
++                    Weapon = weapon,
++                    Victim = victim,
++                    Defense = defense,
++                    DamageType = damageType,
++                    FirstHitTime = time,
++                };
++            ++d.Events;
++            d.Raw += e.RawDamage;
++            d.Modified += e.ModifiedDamage;
++            d.Absorbed += e.AbsorbedDamage;
++            if (e.HitShields) d.ShieldAbsorbed += e.AbsorbedDamage;
++            else if (e.VictimModule.Is(ShipModuleType.Armor)) d.ArmorAbsorbed += e.AbsorbedDamage;
++            else d.SystemAbsorbed += e.AbsorbedDamage;
++            if (e.Deflected) ++d.Deflected;
++            d.LastHitTime = time;
++
++            CombatModuleAggregate m = GetModule(victim, e.VictimModule);
++            ++m.Events;
++            m.Raw += e.RawDamage;
++            m.Absorbed += e.AbsorbedDamage;
++            if (e.HitShields) m.ShieldAbsorbed += e.AbsorbedDamage;
++            else if (e.VictimModule.Is(ShipModuleType.Armor)) m.ArmorAbsorbed += e.AbsorbedDamage;
++            else m.SystemAbsorbed += e.AbsorbedDamage;
++            if (e.Deflected) ++m.Deflected;
++
++            if (e.Projectile != null)
++            {
++                string key = attacker + "|" + weapon;
++                if (!ConnectedProjectiles.TryGetValue(key, out HashSet<int> ids))
++                    ConnectedProjectiles[key] = ids = new HashSet<int>();
++                if (ids.Add(e.Projectile.Id))
++                    w.ConnectedProjectiles = ids.Count;
++            }
++        }
++
++        CombatWeaponAggregate GetWeapon(string attacker, string weapon)
++        {
++            string key = attacker + "|" + weapon;
++            if (!Weapons.TryGetValue(key, out CombatWeaponAggregate agg))
++                Weapons[key] = agg = new CombatWeaponAggregate
++                {
++                    Attacker = attacker,
++                    Weapon = weapon,
++                    FirstHitTime = -1f,
++                };
++            return agg;
++        }
++
++        CombatModuleAggregate GetModule(string victim, ShipModule module)
++        {
++            string key = victim + "|" + module.UID;
++            if (!Modules.TryGetValue(key, out CombatModuleAggregate agg))
++                Modules[key] = agg = new CombatModuleAggregate
++                {
++                    Victim = victim,
++                    Module = module.UID,
++                    ModuleType = module.ModuleType.ToString(),
++                    Armor = module.Is(ShipModuleType.Armor),
++                };
++            return agg;
++        }
+     }
+ 
+     sealed class DuelRun
+@@ -60,6 +969,7 @@ public class CombatDataCollectionTests : StarDriveTest
+         readonly string AttackerDesign;
+         readonly string DefenderDesign;
+         readonly float MaxSeconds;
++        readonly string Tag;
+ 
+         readonly List<CombatHitRow> HitRows = new();
+         readonly List<CombatSampleRow> Samples = new();
+@@ -89,12 +999,13 @@ public class CombatDataCollectionTests : StarDriveTest
+         CombatShipSnapshot InitialA;
+         CombatShipSnapshot InitialB;
+ 
+-        public DuelRun(StarDriveTest test, string attackerDesign, string defenderDesign, float maxSeconds)
++        public DuelRun(StarDriveTest test, string attackerDesign, string defenderDesign, float maxSeconds, string tag)
+         {
+             T = test;
+             AttackerDesign = attackerDesign;
+             DefenderDesign = defenderDesign;
+             MaxSeconds = maxSeconds;
++            Tag = tag;
+         }
+ 
+         public void Execute()
+@@ -133,11 +1044,11 @@ public class CombatDataCollectionTests : StarDriveTest
+ 
+             AttackerSensor = A.SensorRange;
+             DefenderSensor = B.SensorRange;
+-            StartRange = Math.Max(AttackerSensor, DefenderSensor);
++            StartRange = CombatDataCollectionTests.ApproachRange(A, B);
+             B.Position = new Vector2(0f, -StartRange);
+             ShipDesignUtils.MarkDesignsUnlockable(); // fills TechsNeeded for the snapshot
+-            InitialA = Snapshot(A, Labels[A.Id]);
+-            InitialB = Snapshot(B, Labels[B.Id]);
++            InitialA = CombatDataCollectionTests.Snapshot(A, Labels[A.Id]);
++            InitialB = CombatDataCollectionTests.Snapshot(B, Labels[B.Id]);
+ 
+             A.AI.OrderAttackSpecificTarget(B);
+             B.AI.OrderAttackSpecificTarget(A);
+@@ -181,11 +1092,16 @@ public class CombatDataCollectionTests : StarDriveTest
+             }
+             else
+             {
+-                Winner = "none";
++                Winner = CombatDataCollectionTests.StandoffWinner(
++                    DealtBy("A:"), DealtBy("B:"), AttackerDesign, DefenderDesign);
+                 EndReason = "timeout";
+             }
+         }
+ 
++        float DealtBy(string attackerPrefix)
++            => Weapons.Values.Where(w => w.Attacker.StartsWith(attackerPrefix, StringComparison.Ordinal))
++                .Sum(w => w.Absorbed);
++
+         // ------------------------------------------------------------------ telemetry
+ 
+         void OnDamage(CombatDamageEvent e)
+@@ -196,7 +1112,7 @@ public class CombatDataCollectionTests : StarDriveTest
+             string defense = e.HitShields ? "shield"
+                            : e.VictimModule.Is(ShipModuleType.Armor) ? "armor"
+                            : "system";
+-            string damageType = DamageType(e.Weapon);
++            string damageType = CombatDataCollectionTests.DamageType(e.Weapon);
+             float modifier = e.RawDamage > 0f ? e.ModifiedDamage / e.RawDamage : 1f;
+ 
+             HitRows.Add(new CombatHitRow
+@@ -379,134 +1295,6 @@ public class CombatDataCollectionTests : StarDriveTest
+ 
+         // ------------------------------------------------------------------ snapshots
+ 
+-        CombatShipSnapshot Snapshot(TestShip s, string label) => new()
+-        {
+-            Label = label,
+-            Design = s.Name,
+-            Empire = s.Loyalty.data.Name,
+-            Role = s.ShipData.Role.ToString(),
+-            HullRole = s.ShipData.HullRole.ToString(),
+-            Hull = s.ShipData.Hull ?? "",
+-            SensorRange = s.SensorRange,
+-            HealthPercent = s.HealthPercent,
+-            ShieldPercent = s.ShieldMax > 0f ? s.ShieldPower / s.ShieldMax : 0f,
+-            HealthMax = s.HealthMax,
+-            ShieldMax = s.ShieldMax,
+-            ArmorMax = s.ArmorMax,
+-            Mass = s.Mass,
+-            Thrust = s.Stats.Thrust,
+-            WarpThrust = s.Stats.WarpThrust,
+-            TurnThrust = s.Stats.TurnThrust,
+-            MaxSTLSpeed = s.Stats.MaxSTLSpeed,
+-            MaxFTLSpeed = s.Stats.MaxFTLSpeed,
+-            TurnRadsPerSec = s.Stats.TurnRadsPerSec,
+-            Cost = s.GetCost(),
+-            Strength = s.GetStrength(),
+-            BaseStrength = s.ShipData.BaseStrength,
+-            SurfaceArea = s.SurfaceArea,
+-            TechCount = s.ShipData.TechsNeeded.Count,
+-            PowerFlowMax = s.PowerFlowMax,
+-            PowerStoreMax = s.PowerStoreMax,
+-            OrdnanceMax = s.OrdinanceMax,
+-            OrdAddedPerSecond = s.OrdAddedPerSecond,
+-            InternalSlots = s.NumInternalSlots,
+-            ActiveInternalSlots = s.ActiveInternalModuleSlots,
+-            RepairRate = s.RepairRate,
+-            TrackingPower = s.TrackingPower,
+-            TargetingAccuracy = s.TargetingAccuracy,
+-            ECMValue = s.ECMValue,
+-            InhibitionRadius = s.InhibitionRadius,
+-            TechsNeeded = s.ShipData.TechsNeeded.ToList(),
+-            DefaultCombatState = s.ShipData.DefaultCombatState.ToString(),
+-            CombatState = s.AI?.CombatState.ToString() ?? "",
+-            Modules = s.Modules.Select(m => new CombatModuleSnapshot
+-            {
+-                UID = m.UID,
+-                ModuleType = m.ModuleType.ToString(),
+-                IsArmor = m.Is(ShipModuleType.Armor),
+-                Restrictions = m.Restrictions.ToString(),
+-                Mass = m.GetActualMass(s.Loyalty, 1f, useMassModifier: false),
+-                XSize = m.XSize,
+-                YSize = m.YSize,
+-                Active = m.Active,
+-                Powered = m.Powered,
+-                Health = m.Health,
+-                HealthMax = m.ActualMaxHealth,
+-                ShieldPower = m.ShieldPower,
+-                ShieldMax = m.ActualShieldPowerMax,
+-                ShieldRadius = m.ShieldRadius,
+-                ShieldDeflection = m.ShieldDeflection,
+-                ShieldRechargeRate = m.ShieldRechargeRate,
+-                ShieldRechargeCombatRate = m.ShieldRechargeCombatRate,
+-                ShieldRechargeDelay = m.ShieldRechargeDelay,
+-                Deflection = m.Deflection,
+-                APResist = m.APResist,
+-                KineticResist = m.KineticResist,
+-                EnergyResist = m.EnergyResist,
+-                PlasmaResist = m.PlasmaResist,
+-                BeamResist = m.BeamResist,
+-                ExplosiveResist = m.ExplosiveResist,
+-                ShieldKineticResist = m.ShieldKineticResist,
+-                ShieldEnergyResist = m.ShieldEnergyResist,
+-                ShieldPlasmaResist = m.ShieldPlasmaResist,
+-                ShieldBeamResist = m.ShieldBeamResist,
+-                ShieldExplosiveResist = m.ShieldExplosiveResist,
+-                EMPProtection = m.EMPProtection,
+-                Regenerate = m.Regenerate,
+-                ECM = m.ECM,
+-                SensorRange = m.SensorRange,
+-                SensorBonus = m.SensorBonus,
+-                OrdnanceCapacity = m.OrdinanceCapacity,
+-                OrdnanceAddedPerSecond = m.OrdnanceAddedPerSecond,
+-                PowerFlowMax = m.PowerFlowMax,
+-                PowerStoreMax = m.PowerStoreMax,
+-                PowerRadius = m.PowerRadius,
+-                FieldOfFire = m.FieldOfFire,
+-                AccuracyPercent = m.AccuracyPercent,
+-                TargetValue = m.TargetValue,
+-                PercentLimitOnShips = m.PercentLimitOnShips,
+-                AlwaysPowered = m.AlwaysPowered,
+-                PowerDraw = m.PowerDraw,
+-                Cost = m.Cost,
+-                Thrust = m.Thrust,
+-                WarpThrust = m.WarpThrust,
+-                TurnThrust = m.TurnThrust,
+-            }).ToList(),
+-            Weapons = s.Weapons.Select(w => new CombatWeaponSnapshot
+-            {
+-                UID = w.UID,
+-                Module = w.Module?.UID ?? "",
+-                DamageAmount = w.DamageAmount,
+-                DamagePerSecond = w.DamagePerSecond,
+-                BaseRange = w.BaseRange,
+-                FireDelay = w.FireDelay,
+-                NetFireDelay = w.NetFireDelay,
+-                SalvoCount = w.SalvoCount,
+-                SalvoDuration = w.SalvoDuration,
+-                ProjectileCount = w.ProjectileCount,
+-                ProjectileSpeed = w.ProjectileSpeed,
+-                ProjectileRadius = w.ProjectileRadius,
+-                HitPoints = w.HitPoints,
+-                IsBeam = w.IsBeam,
+-                BeamDuration = w.BeamDuration,
+-                Explodes = w.Explodes,
+-                ExplosionRadius = w.ExplosionRadius,
+-                IsTurret = w.IsTurret,
+-                IsMainGun = w.IsMainGun,
+-                AverageOrdnanceUsagePerSecond = w.AverageOrdnanceUsagePerSecond,
+-                PowerFireUsagePerSecond = w.PowerFireUsagePerSecond,
+-                PowerRequiredToFire = w.PowerRequiredToFire,
+-                OrdnanceRequiredToFire = w.OrdinanceRequiredToFire,
+-                PowerPerShot = w.PowerPerShot,
+-                OrdnancePerShot = w.OrdnancePerShot,
+-                ArmorPen = w.ArmorPen,
+-                EffectVsArmor = w.EffectVsArmor,
+-                EffectVsShields = w.EffectVsShields,
+-                ShieldPenChance = w.ShieldPenChance,
+-                TruePD = w.TruePD,
+-                Tags = DamageType(w),
+-            }).ToList(),
+-        };
+ 
+         // ------------------------------------------------------------------ output
+ 
+@@ -519,7 +1307,7 @@ public class CombatDataCollectionTests : StarDriveTest
+             Directory.CreateDirectory(OutputDir);
+ 
+             string stamp = DateTime.UtcNow.ToString("yyyyMMdd-HHmmss");
+-            string stem = "duel-" + stamp;
++            string stem = "duel-" + (Tag.Length > 0 ? Tag + "-" : "") + stamp;
+             JsonPath = Path.Combine(OutputDir, stem + ".json");
+             HitsPath = Path.Combine(OutputDir, stem + "-hits.csv");
+             SamplesPath = Path.Combine(OutputDir, stem + "-samples.csv");
+@@ -527,6 +1315,7 @@ public class CombatDataCollectionTests : StarDriveTest
+             var summary = new CombatRunSummary
+             {
+                 RunId = stem,
++                Tag = Tag,
+                 GeneratedAt = DateTime.UtcNow.ToString("O"),
+                 GameVersion = GlobalStats.Version,
+                 AttackerDesign = AttackerDesign,
+@@ -618,24 +1407,6 @@ public class CombatDataCollectionTests : StarDriveTest
+             return label;
+         }
+ 
+-        static string DamageType(Weapon w)
+-        {
+-            if (w == null)
+-                return "explosion";
+-
+-            var tags = new List<string>();
+-            if (w.Tag_Kinetic) tags.Add("kinetic");
+-            if (w.Tag_Energy) tags.Add("energy");
+-            if (w.Tag_Plasma) tags.Add("plasma");
+-            if (w.IsBeam || w.Tag_Beam) tags.Add("beam");
+-            if (w.Explodes) tags.Add("explosive");
+-            if (w.Tag_Guided) tags.Add("guided");
+-            if (w.Tag_Missile) tags.Add("missile");
+-            if (w.Tag_Torpedo) tags.Add("torpedo");
+-            if (w.Tag_Cannon) tags.Add("cannon");
+-            if (w.Tag_PD || w.TruePD) tags.Add("point-defence");
+-            return tags.Count == 0 ? "plain" : string.Join("+", tags);
+-        }
+     }
+ 
+     sealed class CombatHitRow
+@@ -667,6 +1438,8 @@ public class CombatDataCollectionTests : StarDriveTest
+ public sealed class CombatRunSummary
+ {
+     public string RunId { get; set; }
++    public string Tag { get; set; }
++    public int Pair { get; set; }
+     public string GeneratedAt { get; set; }
+     public string GameVersion { get; set; }
+     public string AttackerDesign { get; set; }

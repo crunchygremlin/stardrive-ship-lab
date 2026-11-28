@@ -28,8 +28,9 @@ Era 1 = **1,830 root-cumulative research**: only unlockable hulls and modules, n
 or fighters. Long-form record: `evolution/ARCHETYPES.md` (ship classes), `evolution/STANCES.md`
 (stance math and champions), `evolution/FINDINGS.md` (field generations), `nn/SCHEMA.md` (dataset
 shape). This file is the builder's copy; those are the evidence. One page with the current state and
-every champion's module signature: `combat-data/STATE.html`, published at
-`https://crunchygremlin.github.io/stardrive-ship-lab/`.
+every champion's module signature: `combat-data/STATE.html`, published as the site at
+`https://crunchygremlin.github.io/stardrive-ship-lab/` - `state.html` for that page, `skill.html` for
+this file, `ships.html` for every design and its cell layout.
 
 ## Progress to the net: **45 %** (2026-11-28)
 

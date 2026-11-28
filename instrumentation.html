@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Instrumentation &mdash; StarDrive ship lab</title><style>
+:root{--bg:#14171c;--panel:#1b1f26;--ink:#e6e8ea;--dim:#8b949e;--line:#2b313a;
+--gold:#ffd479;--link:#8ecbff;--ok:#8ad06a;--bad:#ff7a5c;--warn:#e0b34a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Georgia,serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+code{font:12.5px ui-monospace,monospace;color:#c9d1d9;background:#20252d;padding:0 3px;border-radius:3px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px;
+overflow:auto;font:12px/1.5 ui-monospace,monospace;color:#c9d1d9}
+pre code{background:none;padding:0}
+.bar{position:sticky;top:0;z-index:9;background:rgba(20,23,28,.94);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1240px;margin:0 auto;padding:10px 28px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;font:12px ui-monospace,monospace;padding:5px 12px;border:1px solid #3a424e;
+border-radius:999px;background:var(--panel);color:var(--ink)}
+.btn:hover{border-color:var(--link);text-decoration:none}
+.btn.on{border-color:#6b5a2b;background:#2a261b;color:var(--gold)}
+.head{max-width:1240px;margin:0 auto;padding:34px 28px 6px}
+h1{font-size:27px;margin:0 0 8px;line-height:1.25}
+p.lede{color:var(--dim);max-width:82ch;margin:0 0 12px}
+p{margin:0 0 10px}
+.shell{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;max-width:1240px;
+margin:0 auto;padding:8px 28px 70px;align-items:start}
+@media(max-width:920px){.shell{grid-template-columns:1fr;gap:26px}}
+main{min-width:0}
+h2{font-size:12.5px;margin:30px 0 10px;color:#c9d1d9;text-transform:uppercase;letter-spacing:1.2px;
+font-family:ui-monospace,monospace}
+h3{font-size:15px;margin:26px 0 8px}
+h4{font-size:13px;margin:20px 0 6px;color:#c9d1d9}
+ul,ol{margin:0 0 10px;padding-left:22px}li{margin:0 0 6px}
+table{border-collapse:collapse;width:100%;font:12.5px ui-monospace,monospace;margin:4px 0 12px}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:normal}
+td.n,.num{text-align:right;white-space:nowrap;color:var(--gold);font-variant-numeric:tabular-nums}
+.note,.sub,.kicker{color:var(--dim);font-size:13px}
+.facts{display:flex;gap:20px;flex-wrap:wrap;font:12px ui-monospace,monospace;color:#c9d1d9;
+background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:9px 13px;margin:14px 0 0}
+.facts b{color:var(--gold);font-weight:normal}
+aside{position:sticky;top:56px;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:4px 16px 14px;max-height:calc(100vh - 80px);overflow:auto;font-size:13px}
+@media(max-width:920px){aside{position:static;max-height:none}}
+aside h2{margin:14px 0 6px}
+aside a{display:block;padding:3px 0;border-bottom:1px solid #232a33;color:#c9d1d9}
+aside a:last-child{border-bottom:0}
+aside a.l3{padding-left:12px;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:10px 0 4px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;display:block}
+.card b{font-size:22px;display:block;margin-bottom:2px;color:var(--gold);font-weight:normal}
+.card span{color:var(--dim);font-size:12.5px;display:block;line-height:1.45}
+.card:hover{border-color:var(--link);text-decoration:none}
+.pbar{background:#232c3a;border-radius:4px;height:6px;margin-top:6px;overflow:hidden}
+.pbar i{display:block;height:100%;background:#4ea1ff}
+tr.mute td{opacity:.62}
+.good{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.sig{font:12px/1.5 ui-monospace,monospace;color:#b9c7d6}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font:12.5px ui-monospace,monospace;color:#c9d1d9}
+summary b{color:var(--ink);font-weight:normal}
+.legend{font:11.5px/1.6 ui-monospace,monospace;color:var(--dim)}
+.meta{font:12px ui-monospace,monospace;color:var(--dim);border-top:1px solid var(--line);
+margin-top:34px;padding-top:10px}
+blockquote{margin:0 0 12px;padding:2px 0 2px 14px;border-left:2px solid var(--line);color:var(--dim)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+</style></head><body><nav class="bar"><div class="in"><a class="btn" href="index.html">Index</a><a class="btn" href="state.html">State</a><a class="btn" href="skill.html">Skill</a><a class="btn" href="ships.html">Ships</a><a class="btn" href="data.html">Data</a><a class="btn on" href="instrumentation.html">Instrumentation</a><a class="btn" href="https://github.com/crunchygremlin/stardrive-ship-lab">Repository &nearr;</a></div></nav><div class="head"><h1>Instrumentation</h1><p class="lede">The code that turns a hull total into an attributable loss: three hooks on the damage path, and the harness that records what they hand it.</p><div class="facts"><span>hooks: <b>3</b></span><span>csv: <b>22 + 32 columns</b></span><span>cost when idle: <b>one null check</b></span><span>commit: <b>f02509bcf</b></span></div></div><div class="shell"><main>
+<h2>Why the game needed hooks at all</h2>
+<p>The arena can already report that a ship lost 8,000 hull in nine seconds. It cannot report
+<em>what</em> did it: hull is the sum over every hit, and the sum is all the arena sees. So the damage
+path got three null-gated hooks and the harness subscribes to them.</p>
+<p>Nothing in normal play sets them, so every call site is <code>?.Invoke</code> on a null delegate:
+no allocation, no branch a player can notice, and vanilla combat unchanged.</p>
+
+<h2>Three hooks, four call sites</h2>
+<table><thead><tr><th>hook</th><th>fires in</th><th>what it carries</th></tr></thead><tbody>
+<tr><td><code>OnDamage</code></td>
+<td><code>ShipModule.DamageResistance</code> — once on the deflection path, once after the remainder
+is computed</td>
+<td>attacker, victim, victim module, the weapon and the projectile, raw / modified / absorbed /
+remainder, <code>hitShields</code>, <code>deflected</code>, <code>moduleExplosion</code>, and the
+module's health and shield power after</td></tr>
+<tr><td><code>OnProjectileSpawned</code></td>
+<td><code>Weapon.FireProjectile</code> and the beam path, after creation</td>
+<td>the weapon and the projectile — what lets a hit be traced back to a mount even after the
+projectile is gone</td></tr>
+<tr><td><code>OnModuleDestroyed</code></td>
+<td><code>ShipModule.Die</code>, guarded by <code>wasActive</code> so re-entrance does not
+double-count</td>
+<td>the module, the source, and <code>cleanupOnly</code></td></tr>
+</tbody></table>
+<p>One subtlety the hooks exposed: <code>HitsShields</code> had to be computed <em>before</em> the
+modifier block, because the deflection branch returns early and the event is emitted on both paths.</p>
+
+<h2>What the files contain</h2>
+<p>A pair writes a summary json, a hit csv and a sample csv. The summary is the headline; the two csv
+are the evidence.</p>
+<table><thead><tr><th>hits csv — one row per resolved damage tick</th>
+<th>samples csv — one row per simulated step</th></tr></thead><tbody><tr>
+<td class="sig">pair, time, attacker, weapon, <b>weaponTags</b>, victim, module, <b>moduleType</b>,
+<b>defense</b>, <b>damageType</b>, raw, modified, absorbed, remainder, modifier, deflected, hitShields,
+moduleExplosion, moduleHealthAfter, shieldPowerAfter, projectileId, projectileKind</td>
+<td class="sig">time, distance, and fifteen fields per ship: x, y, speed, healthPercent,
+shieldPercent, shieldPower, power, ordnance, aiState, combatState, desiredRange, maxSTL, maxFTL,
+inCombat, active</td>
+</tr></tbody></table>
+<p><code>defense</code> is the column the whole project rests on: it is what the shot met
+(<code>shield</code>, <code>armour</code>, <code>system</code>), so damage taken is attributable
+rather than merely totalled. <code>weaponTags</code> is what makes a family question answerable, and
+<code>damageType</code> is what the unit tests assert on.</p>
+
+<h2>Driving a run</h2>
+<p>Everything is environment, so a design can be tried without a rebuild.</p>
+<table><thead><tr><th>variable</th><th>what it sets</th></tr></thead><tbody>
+<tr><td><code>STARDRIVE_COMBAT_A</code> / <code>_B</code></td><td>the two designs (default
+<code>Ling mk1</code> / <code>Metving mk1-a</code>)</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_SECONDS</code></td><td>the cap, default 240</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_TAG</code></td><td>the prefix of every file the run writes</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_ARENA</code></td><td>the spec: one <code>attacker|defender|tag</code>
+line per flight</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_SPACING</code></td><td>distance between pairs, default 200,000</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_LITE</code></td><td><code>1</code> keeps the index only — no per-hit rows,
+no samples, no per-pair files</td></tr>
+<tr><td><code>STARDRIVE_COMBAT_DATA</code></td><td>the output directory</td></tr>
+<tr><td><code>STARDRIVE_LOG_FILE</code></td><td>one log per process, so parallel instances stop
+truncating each other's <code>blackbox.log</code></td></tr>
+</tbody></table>
+
+<h2>What the harness had to work around</h2>
+<ul>
+<li><b>The spatial quadtree cannot be resized.</b> It is built from the universe radius once, and
+anything outside that box degenerates into a corner leaf, so the arena sizes the universe from its own
+spec before the universe is created: a square grid of pairs, radius covering the corners plus one
+spacing of slack.</li>
+<li><b>Start range is a measurement, not a default.</b> Pairs start 10,000 units apart hull-edge to
+hull-edge, which is the band long mounts live in, instead of the old maximum sensor range where two
+capitals spent 270 s of empty sky closing.</li>
+<li><b>Lite mode exists because the filesystem was the bottleneck.</b> A full pair writes about 390 KB;
+a few thousand fights makes that a disk problem rather than a simulation one.</li>
+<li><b>Isolation is asserted, not assumed.</b> The run fails if the nearest ships of two pairs are
+within 1.2× the widest start range, which is what proves the fights cannot see each other.</li>
+</ul>
+
+<h2>Download the changes</h2>
+<ul>
+<li><a href="instrumentation/telemetry-hooks.patch">telemetry-hooks.patch</a> — the committed hook
+commit <code>f02509bcf</code>: <code>CombatTelemetry.cs</code>, the two <code>Weapon.cs</code> call
+sites, the four <code>ShipModule.cs</code> ones, and the project-file entries.</li>
+<li><a href="instrumentation/harness.patch">harness.patch</a> — the test harness as it stands in the
+working tree: the arena, the two csv writers, lite mode and the per-process log. Not yet committed, so
+it is a diff against the last commit rather than a revision.</li>
+<li><a href="instrumentation/CombatTelemetry.cs">CombatTelemetry.cs</a> — the hook file on its own, 57
+lines, no dependencies beyond the game types.</li>
+</ul>
+<pre><code># regenerate both patches from the checkout
+cd /path/to/StarDrive
+git diff f02509bcf^ f02509bcf -- Ship_Game/Ships/CombatTelemetry.cs     Ship_Game/Gameplay/Weapon.cs Ship_Game/Ships/ShipModule.cs     StarDrive.csproj UnitTests/SDUnitTests.csproj     &gt; instrumentation/telemetry-hooks.patch
+git diff -- UnitTests/Ships/CombatDataCollectionTests.cs Ship_Game/Utils/Log.cs     &gt; instrumentation/harness.patch</code></pre>
+<p class="note">The hooks cost one null check per call site when nothing subscribes. A duel run
+flips them on by subscribing in the test; the game itself never does.</p>
+</main></div></body></html>
