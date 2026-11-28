@@ -1,0 +1,126 @@
+<!doctype html><html lang=en><head><meta charset=utf-8>
+<title>LLM ship construction — state and champions</title>
+<style>
+:root{color-scheme:dark}
+body{background:#0e1116;color:#dfe6ef;font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;margin:0;padding:28px;max-width:1280px}
+h1{font-size:20px;margin:0 0 4px} h2{font-size:15px;margin:30px 0 10px;color:#9fb3c8;text-transform:uppercase;letter-spacing:.08em}
+.sub{color:#8798ab;font-size:12px;margin-top:2px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.bar{background:#1b2230;border-radius:4px;height:6px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%}
+table{border-collapse:collapse;width:100%;margin-top:6px}
+th{text-align:left;font-weight:600;color:#8798ab;font-size:12px;border-bottom:1px solid #232c3a;padding:6px 8px}
+td{border-bottom:1px solid #1a222e;padding:8px;vertical-align:top}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.mute td{opacity:.62}
+.bad{color:#ff7a5c} .good{color:#4fd18b} .warn{color:#e0b34a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:10px}
+.card{background:#141a23;border:1px solid #1e2735;border-radius:10px;padding:14px}
+.card b{font-size:22px;display:block;margin-bottom:2px}
+ul{margin:6px 0 0 18px;padding:0} li{margin:5px 0}
+code{background:#1b2230;padding:1px 5px;border-radius:4px;font-size:12px}
+.sig{font-size:12px;color:#b9c7d6}
+</style></head><body>
+
+<h1>LLM ship construction — state and champions</h1>
+<div class=sub>era 1 · Terran, vanilla content · built 2026-11-28 · source: <span class=mono>skills/llm-ship-construction/SKILL.md</span> and the <span class=mono>.design</span> files themselves</div>
+
+<h2>current state</h2>
+<div class=grid>
+<div class=card><b>45 %</b><div class=sub>readiness for the net (§ progress table)</div><div class=bar><i style="width:45%;background:#4ea1ff"></i></div></div>
+<div class=card><b>35</b><div class=sub>matrix rows · 17 open · 18 measured or law</div></div>
+<div class=card><b>5,335</b><div class=sub>flights on disk, replayable</div></div>
+<div class=card><b>1,830</b><div class=sub>era-1 cap, root-cumulative research</div></div>
+<div class=card><b>9</b><div class=sub>measured era-1 builds, one stance each</div></div>
+<div class=card><b>1</b><div class=sub>imported human champion (<code>Talon Slayer mk1</code>)</div></div>
+</div>
+
+<table>
+<tr><th>component</th><th class=num>weight</th><th>now</th><th class=num>points</th></tr>
+<tr><td>replayable environment — arena, specs, caps, two seats</td><td class=num>15</td><td>5,335 flights on disk</td><td class=num>15</td></tr>
+<tr><td>telemetry and the loss contract — csv/json, median, censoring, seat floor</td><td class=num>10</td><td>done</td><td class=num>10</td></tr>
+<tr><td>design → vector, pool → action</td><td class=num>10</td><td>shape written, no exported set</td><td class=num>4</td></tr>
+<tr><td>labelled corpus — controlled pairs, both seats, n ≥ 3, six axes</td><td class=num>25</td><td class=warn>35 rows, 17 open, ~2 reps each</td><td class=num>7</td></tr>
+<tr><td>frozen strategy priors (§1–§10)</td><td class=num>15</td><td>six axes, two rung'd</td><td class=num>7</td></tr>
+<tr><td>training code</td><td class=num>15</td><td class=bad>none</td><td class=num>0</td></tr>
+<tr><td>evaluation against a human-challenging set</td><td class=num>10</td><td class=warn>1 imported design, no gauntlet score</td><td class=num>2</td></tr>
+<tr><td><b>total</b></td><td class=num>100</td><td></td><td class=num><b>45</b></td></tr>
+</table>
+
+<h2>champions, by module signature</h2>
+<div class=sub>L = damage taken / damage dealt, median over n; lower is better, 1.00 is break-even, and the seat floor is |ΔL| ≥ 0.11. Every champion is a <span class=mono>Terran/Heavy Gunboat</span> (6×18, 108 cells) except the imported one. Counts are modules × cells, read off the <span class=mono>.design</span> files.</div>
+<table>
+<tr><th>stance</th><th>design</th><th>module signature</th><th class=num>vs b2c5 (9,100 guns)</th><th class=num>vs b3c6 (18,000 missiles)</th></tr>
+<tr><td>BroadsideLeft</td><td><b>LLM Broadside LRM</b><div class=sub>standoff: the only build that out-trades the missile boat</div></td>
+<td class=sig>LRMmk1 6×(24c), Shield_1KW 4×(16c), FrigateEngine 1×(4c), Fusion Reactor 3×(12c), PowerConduit 19×(19c), SteelArmorSmall 32×(32c), Cockpit 1×(1c)</td>
+<td class=num><b class=good>0.92</b><div class=sub>0/2 won</div></td><td class=num>0.53<div class=sub>0/2</div></td></tr>
+<tr><td>BroadsideLeft</td><td><b>LLM Shield 5R</b><div class=sub>shielded gun broadside: best all-rounder</div></td>
+<td class=sig>ArmoredTurret 6×(24c), FrigateEngine 1×(4c), Fusion Reactor 5×(20c), Shield_1KW 5×(20c), PowerConduit 10×(10c), SteelArmorSmall 29×(29c), Cockpit 1×(1c)</td>
+<td class=num><b>0.76</b><div class=sub>1/2</div></td><td class=num><b>0.17</b><div class=sub>0/2</div></td></tr>
+<tr><td>BroadsideRight</td><td><b>LLM Shield 5R BR</b><div class=sub>the same ship, flank mirrored</div></td>
+<td class=sig>as Shield 5R</td>
+<td class=num>0.64<div class=sub>2/2</div></td><td class=num>not flown</td></tr>
+<tr><td>BroadsideLeft</td><td><b>LLM Armour R5</b><div class=sub>the armour endpoint the shields are compared to</div></td>
+<td class=sig>ArmoredTurret 6×(24c), FrigateEngine 1×(4c), Fusion Reactor 5×(20c), PowerConduit 11×(11c), SteelArmorSmall 48×(48c), Cockpit 1×(1c)</td>
+<td class=num>0.36<div class=sub>0/2</div></td><td class=num><b class=good>0.00</b><div class=sub>0/2</div></td></tr>
+<tr><td>OrbitLeft</td><td><b>LLM LRM Orbit</b><div class=sub>the orbit control for the standoff ship</div></td>
+<td class=sig>as Broadside LRM</td>
+<td class=num>0.45<div class=sub>0/2</div></td><td class=num>0.39<div class=sub>0/2</div></td></tr>
+<tr><td>OrbitLeft</td><td><b>LLM Shield 5R OL</b><div class=sub>the orbit control for the shielded ship</div></td>
+<td class=sig>as Shield 5R</td>
+<td class=num>0.35<div class=sub>0/2</div></td><td class=num>not flown</td></tr>
+<tr><td>AttackRuns</td><td><b>LLM Intcept PD</b><div class=sub>fast chaser: reaches 12 units and still dies</div></td>
+<td class=sig>CombatEngine_2x1 10×(20c), SteelArmorSmall 14×(28c), Fusion Reactor 2×(8c), Cockpit 1×(1c), PowerConduit 27×(27c), AF_Repeater 4×(16c), PlasmaThrower 2×(8c)</td>
+<td class=num><b class=good>0.03</b><div class=sub>0/2</div></td><td class=num><b class=good>0.00</b><div class=sub>0/2</div></td></tr>
+<tr><td>ShortRange</td><td><b>LLM Intcept PD SR</b><div class=sub>the same chaser with a stance that will not close</div></td>
+<td class=sig>as Intcept PD</td>
+<td class=num>0.03<div class=sub>0/2</div></td><td class=num>0.01<div class=sub>0/2</div></td></tr>
+<tr><td>AttackRuns</td><td><b>LLM Intcept Shield</b><div class=sub>chaser plus two shields: cost 97 stl, doubled damage taken</div></td>
+<td class=sig>PowerConduit 27×(27c), CombatEngine_2x1 10×(20c), SteelArmorSmall 10×(20c), AF_Repeater 4×(16c), Fusion Reactor 2×(8c), PlasmaThrower 2×(8c), Shield_1KW 2×(8c), Cockpit 1×(1c)</td>
+<td class=num>0.08<div class=sub>0/2</div></td><td class=num>0.18<div class=sub>0/2</div></td></tr>
+<tr class=mute><td>Artillery</td><td><b>Talon Slayer mk1</b><div class=sub>imported human champion, not built here — the G6 anchor</div></td>
+<td class=sig>Cordrazine/Metving 12×14, 69 cells: ArmoredMissile 6×(24c), NuclearReactorMed 3×(12c), PowerConduit 10×(10c), Crystal Armor Small 10×(10c), FrigateEngine 1×(4c), WarpEngine_2x2 1×(4c), OrdnanceLockerSmall 4×(4c), Cockpit 1×(1c)</td>
+<td class=num>—</td><td class=num>—</td></tr>
+</table>
+
+<h2>the test battery (baselines, not champions)</h2>
+<table>
+<tr><th>design</th><th>what it is</th><th>module signature</th></tr>
+<tr><td><b>b2c5</b></td><td class=sub>the era-1 mirror: 9,100 kinetic brawler, 312 production</td><td class=sig>ArmoredTurret 9×(36c), PowerConduit 16×(16c), SteelArmorSmall 16×(16c), Fusion Reactor 1×(4c), Engine 2×(2c), Cockpit 1×(1c) — 75 cells</td></tr>
+<tr><td><b>b3c6</b></td><td class=sub>the wall: 18,000 missiles, 726 production, era 1 cannot beat it</td><td class=sig>ArmoredMissile 9×(36c), PowerConduit 16×(16c), SteelArmorSmall 16×(16c), Fusion Reactor 1×(4c), Engine 2×(2c), Cockpit 1×(1c) — 75 cells</td></tr>
+<tr><td><b>TL Missile t810</b></td><td class=sub>era-1 missile baseline, 312 production</td><td class=sig>ArmoredTurret 9×(36c), PowerConduit 16×(16c), SteelArmorSmall 16×(16c), Fusion Reactor 1×(4c), Engine 2×(2c), Cockpit 1×(1c) — 75 cells</td></tr>
+<tr><td><b>LLM S Heavy / LLM S Lamp</b></td><td class=sub>the fire-gate pair (M30): 4× <code>LaserTurretHeavy</code> fired 0 shots in 6/6 flights; 9× <code>LaserTurret</code> in the same cells fired 42–44</td><td class=sig>Heavy: LaserTurretHeavy 4×(36c) · Lamp: LaserTurret 9×(36c); both with PowerConduit 29×(29c), SteelArmorSmall 20×(20c), Fusion Reactor 4×(16c), CombatEngine_2x1 3×(6c), Cockpit 1×(1c)</td></tr>
+</table>
+
+<h2>where the era line actually falls</h2>
+<div class=sub>Every number below is a <span class=mono>reach</span>: the cheapest root-cumulative research that unlocks the module or hull, read from <span class=mono>era-human.json</span> (Human, vanilla). Era 1 is a budget, not a wall — a design is legal when the union of its parts' reaches is ≤ 1,830.</div>
+<table>
+<tr><th>reach</th><th>what lands</th><th>reading</th></tr>
+<tr><td class=num>0</td><td class=sub><code>ArmoredTurret</code>, <code>Railgun</code>, <code>LaserTurret</code>, <code>LaserTurretHeavy</code>, <code>HeavyLaser</code>, <code>SteelArmorSmall</code>, Hunter, Shuttle — the Human free opening</td><td class=sub>a Human start is a gun start; seven weapons and 14 techs are already owned at cost 0</td></tr>
+<tr><td class=num>480</td><td class=sub>FrigateConstruction → Gunboat, Heavy Gunboat (70 and 94 cells)</td><td class=sub>every champion above is a Heavy Gunboat</td></tr>
+<tr><td class=num>1,680</td><td class=sub>Cruisers → <b>LightCruiser</b> (310 cells), Light Carrier</td><td class=sub class=warn>inside the 1,830 budget, and no design in the corpus uses it</td></tr>
+<tr><td class=num>1,830</td><td class=sub><code>DualMassDriver_2x5</code> — the last weapon before the gap</td><td class=sub>this is where the band was cut: a <b>weapon</b> seam, not a tree seam</td></tr>
+<tr><td class=num>1,850</td><td class=sub><code>MarineBarracks6x3</code>, <code>Sickbay</code></td><td class=sub>non-combat modules already past the line</td></tr>
+<tr><td class=num>2,150</td><td class=sub><b><code>Shield_10KW</code></b> (HeavyShields 1,500)</td><td class=sub class=warn>the first real combat module above 1,830, and only 320 past it</td></tr>
+<tr><td class=num>2,470 / 2,620</td><td class=sub><code>EnergyPDRapid</code>, <code>Phalanx PD</code> / <code>EnergyPDHeavy</code>, <code>FlakAA Cannon</code></td><td class=sub>the whole PD answer arrives 640–790 above the line</td></tr>
+<tr><td class=num>5,180</td><td class=sub>Battleships (780 cells)</td><td class=sub>the hull rung §10 records as a wall: cruisers lose 0/12 to it</td></tr>
+</table>
+
+<h2>open cells, in the order the matrix says</h2>
+<ul>
+<li><b>M10</b> — <code>LaserTurretHeavy</code> (4,500, 235 dps) as the chaser's gun. Highest-value probe in the matrix; the gun is already fitted and already silent (M30/M33).</li>
+<li><b>M21</b> — family is second-order to band. The goal depends on it: without a same-band cross-family pair, G1 is per family, not across families.</li>
+<li><b>M11, M18</b> — the chaser's death is defence, and the shield/armour <i>split</i> is the unflown curve. Both endpoints are measured.</li>
+<li><b>M19, M20</b> — plant covers simultaneous fire; magazine outlasts the fight. Both invalidate any exchange taken while the gun was starved or empty.</li>
+<li><b>M34</b> — <code>DisruptorTurret2x2</code> silent inside its own 6,000 range in 48 of 112 sides: the one real never-fire hunt.</li>
+<li><b>M9</b> — PD interception writes no row, so PD stays unmeasured and is never counted as a defence.</li>
+</ul>
+
+<h2>how a claim gets on this page</h2>
+<ul>
+<li>One knob at a time, both seats, n ≥ 3, and |ΔL| ≥ 0.11 — otherwise it is OPEN, not a champion.</li>
+<li>The claim quotes the exchange, never the win: the arena stops at the kill, so a ship that dies at 8.5 s reports an eight-second exchange.</li>
+<li>Anything not traceable to a <span class=mono>duel-*/arena-*</span> file on disk does not get promoted. The matrix carries the evidence; this page only restates it.</li>
+</ul>
+
+</body></html>
