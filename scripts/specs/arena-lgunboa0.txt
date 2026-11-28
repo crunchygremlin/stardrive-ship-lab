@@ -1,0 +1,72 @@
+FULL Gunboat beam plate Artillery|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat beam plate Artillery|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat beam plate Artillery|Talon Slayer mk1|lgunboa0
+FULL Gunboat beam plate AttackRuns|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat beam plate AttackRuns|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat beam plate AttackRuns|Talon Slayer mk1|lgunboa0
+FULL Gunboat beam plate ShortRange|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat beam plate ShortRange|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat beam plate ShortRange|Talon Slayer mk1|lgunboa0
+FULL Gunboat beam shield Artillery|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat beam shield Artillery|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat beam shield Artillery|Talon Slayer mk1|lgunboa0
+FULL Gunboat beam shield AttackRuns|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat beam shield AttackRuns|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat beam shield AttackRuns|Talon Slayer mk1|lgunboa0
+FULL Gunboat beam shield ShortRange|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat beam shield ShortRange|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat beam shield ShortRange|Talon Slayer mk1|lgunboa0
+FULL Gunboat energy plate Artillery|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat energy plate Artillery|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat energy plate Artillery|Talon Slayer mk1|lgunboa0
+FULL Gunboat energy plate AttackRuns|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat energy plate AttackRuns|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat energy plate AttackRuns|Talon Slayer mk1|lgunboa0
+FULL Gunboat energy plate ShortRange|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat energy plate ShortRange|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat energy plate ShortRange|Talon Slayer mk1|lgunboa0
+FULL Gunboat energy shield Artillery|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat energy shield Artillery|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat energy shield Artillery|Talon Slayer mk1|lgunboa0
+FULL Gunboat energy shield AttackRuns|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat energy shield AttackRuns|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat energy shield AttackRuns|Talon Slayer mk1|lgunboa0
+FULL Gunboat energy shield ShortRange|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat energy shield ShortRange|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat energy shield ShortRange|Talon Slayer mk1|lgunboa0
+FULL Gunboat guided plate Artillery|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat guided plate Artillery|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat guided plate Artillery|Talon Slayer mk1|lgunboa0
+FULL Gunboat guided plate AttackRuns|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat guided plate AttackRuns|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat guided plate AttackRuns|Talon Slayer mk1|lgunboa0
+FULL Gunboat guided plate ShortRange|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat guided plate ShortRange|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat guided plate ShortRange|Talon Slayer mk1|lgunboa0
+FULL Gunboat guided shield Artillery|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat guided shield Artillery|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat guided shield Artillery|Talon Slayer mk1|lgunboa0
+FULL Gunboat guided shield AttackRuns|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat guided shield AttackRuns|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat guided shield AttackRuns|Talon Slayer mk1|lgunboa0
+FULL Gunboat guided shield ShortRange|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat guided shield ShortRange|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat guided shield ShortRange|Talon Slayer mk1|lgunboa0
+FULL Gunboat kinetic plate Artillery|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat kinetic plate Artillery|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat kinetic plate Artillery|Talon Slayer mk1|lgunboa0
+FULL Gunboat kinetic plate AttackRuns|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat kinetic plate AttackRuns|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat kinetic plate AttackRuns|Talon Slayer mk1|lgunboa0
+FULL Gunboat kinetic plate ShortRange|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat kinetic plate ShortRange|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat kinetic plate ShortRange|Talon Slayer mk1|lgunboa0
+FULL Gunboat kinetic shield Artillery|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat kinetic shield Artillery|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat kinetic shield Artillery|Talon Slayer mk1|lgunboa0
+FULL Gunboat kinetic shield AttackRuns|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat kinetic shield AttackRuns|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat kinetic shield AttackRuns|Talon Slayer mk1|lgunboa0
+FULL Gunboat kinetic shield ShortRange|FULL Gunboat guided plate ShortRange|lgunboa0
+FULL Gunboat kinetic shield ShortRange|FULL Gunboat guided shield ShortRange|lgunboa0
+FULL Gunboat kinetic shield ShortRange|Talon Slayer mk1|lgunboa0

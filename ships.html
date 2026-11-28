@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ships \u2014 StarDrive ship lab</title><style>
+:root{--bg:#14171c;--panel:#1b1f26;--ink:#e6e8ea;--dim:#8b949e;--line:#2b313a;
+--gold:#ffd479;--link:#8ecbff;--ok:#8ad06a;--bad:#ff7a5c;--warn:#e0b34a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Georgia,serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+code{font:12.5px ui-monospace,monospace;color:#c9d1d9;background:#20252d;padding:0 3px;border-radius:3px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px;
+overflow:auto;font:12px/1.5 ui-monospace,monospace;color:#c9d1d9}
+pre code{background:none;padding:0}
+.bar{position:sticky;top:0;z-index:9;background:rgba(20,23,28,.94);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1240px;margin:0 auto;padding:10px 28px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;font:12px ui-monospace,monospace;padding:5px 12px;border:1px solid #3a424e;
+border-radius:999px;background:var(--panel);color:var(--ink)}
+.btn:hover{border-color:var(--link);text-decoration:none}
+.btn.on{border-color:#6b5a2b;background:#2a261b;color:var(--gold)}
+.head{max-width:1240px;margin:0 auto;padding:34px 28px 6px}
+h1{font-size:27px;margin:0 0 8px;line-height:1.25}
+p.lede{color:var(--dim);max-width:82ch;margin:0 0 12px}
+p{margin:0 0 10px}
+.shell{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;max-width:1240px;
+margin:0 auto;padding:8px 28px 70px;align-items:start}
+@media(max-width:920px){.shell{grid-template-columns:1fr;gap:26px}}
+main{min-width:0}
+h2{font-size:12.5px;margin:30px 0 10px;color:#c9d1d9;text-transform:uppercase;letter-spacing:1.2px;
+font-family:ui-monospace,monospace}
+h3{font-size:15px;margin:26px 0 8px}
+h4{font-size:13px;margin:20px 0 6px;color:#c9d1d9}
+ul,ol{margin:0 0 10px;padding-left:22px}li{margin:0 0 6px}
+table{border-collapse:collapse;width:100%;font:12.5px ui-monospace,monospace;margin:4px 0 12px}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:normal}
+td.n,.num{text-align:right;white-space:nowrap;color:var(--gold);font-variant-numeric:tabular-nums}
+.note,.sub,.kicker{color:var(--dim);font-size:13px}
+.facts{display:flex;gap:20px;flex-wrap:wrap;font:12px ui-monospace,monospace;color:#c9d1d9;
+background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:9px 13px;margin:14px 0 0}
+.facts b{color:var(--gold);font-weight:normal}
+aside{position:sticky;top:56px;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:4px 16px 14px;max-height:calc(100vh - 80px);overflow:auto;font-size:13px}
+@media(max-width:920px){aside{position:static;max-height:none}}
+aside h2{margin:14px 0 6px}
+aside a{display:block;padding:3px 0;border-bottom:1px solid #232a33;color:#c9d1d9}
+aside a:last-child{border-bottom:0}
+aside a.l3{padding-left:12px;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:10px 0 4px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;display:block}
+.card b{font-size:22px;display:block;margin-bottom:2px;color:var(--gold);font-weight:normal}
+.card span{color:var(--dim);font-size:12.5px;display:block;line-height:1.45}
+.card:hover{border-color:var(--link);text-decoration:none}
+.pbar{background:#232c3a;border-radius:4px;height:6px;margin-top:6px;overflow:hidden}
+.pbar i{display:block;height:100%;background:#4ea1ff}
+tr.mute td{opacity:.62}
+.good{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.sig{font:12px/1.5 ui-monospace,monospace;color:#b9c7d6}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font:12.5px ui-monospace,monospace;color:#c9d1d9}
+summary b{color:var(--ink);font-weight:normal}
+.legend{font:11.5px/1.6 ui-monospace,monospace;color:var(--dim)}
+.meta{font:12px ui-monospace,monospace;color:var(--dim);border-top:1px solid var(--line);
+margin-top:34px;padding-top:10px}
+blockquote{margin:0 0 12px;padding:2px 0 2px 14px;border-left:2px solid var(--line);color:var(--dim)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+</style></head><body><nav class="bar"><div class="in"><a class="btn" href="index.html">Index</a><a class="btn" href="state.html">State</a><a class="btn" href="skill.html">Skill</a><a class="btn on" href="ships.html">Ships</a><a class="btn" href="data.html">Data</a><a class="btn" href="https://github.com/crunchygremlin/stardrive-ship-lab">Repository &nearr;</a></div></nav><div class="head"><h1>Ships</h1><p class="lede">Thirty-eight hand-authored era-1 hulls, with the one thing that matters: what is bolted on, and how many cells it costs. The champion subset is on the state page; this is the whole workshop.</p><div class="facts"><span>designs: <b>38</b></span><span>hull: <b>Heavy Gunboat 6&times;18</b></span><span>era: <b>1,830</b></span><span>authored: <b>hand, no script</b></span></div></div><div class="shell"><main><h2>The 38 hand-built designs</h2><p class="note">Every one is a <code>.design</code> authored by hand, not generated. The signature is modules &times; cells, read from the placement lines; the hull column is the hull family, so <code>Heavy Gunboat</code> is 6&times;18 and 94 usable cells.</p><table><thead><tr><th>design</th><th>hull</th><th>stance</th><th>cells</th><th>module signature</th></tr></thead><tbody><tr><td><a href="ships/LLM%20Aegis%20BS.design">LLM Aegis BS</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 36&times;36c &middot; <code>ArmoredTurret</code> 5&times;20c &middot; <code>PowerConduit</code> 19&times;19c &middot; <code>Shield_1KW</code> 4&times;16c &middot; <code>Fusion Reactor</code> 3&times;12c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Aegis%20OL.design">LLM Aegis OL</a></td><td class="sub">Heavy Gunboat</td><td class="sub">OrbitLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 36&times;36c &middot; <code>ArmoredTurret</code> 5&times;20c &middot; <code>PowerConduit</code> 19&times;19c &middot; <code>Shield_1KW</code> 4&times;16c &middot; <code>Fusion Reactor</code> 3&times;12c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Arm%20Pla.design">LLM Arm Pla</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>PlaSteelArmorSmall</code> 29&times;29c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>Fusion Reactor</code> 5&times;20c &middot; <code>Shield_1KW</code> 5&times;20c &middot; <code>PowerConduit</code> 10&times;10c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Armour%2048.design">LLM Armour 48</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 48&times;48c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Armour%20R5.design">LLM Armour R5</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 48&times;48c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>Fusion Reactor</code> 5&times;20c &middot; <code>PowerConduit</code> 11&times;11c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Beam%20Band.design">LLM Beam Band</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>LaserTurretHeavy</code> 6&times;54c &middot; <code>Fusion Reactor</code> 6&times;24c &middot; <code>SteelArmorSmall</code> 12&times;12c &middot; <code>CombatEngine_2x1</code> 5&times;10c &middot; <code>PowerConduit</code> 7&times;7c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Broadside%20LRM.design">LLM Broadside LRM</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 32&times;32c &middot; <code>LRMmk1</code> 6&times;24c &middot; <code>PowerConduit</code> 19&times;19c &middot; <code>Shield_1KW</code> 4&times;16c &middot; <code>Fusion Reactor</code> 3&times;12c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20G%20Heavy%20S1.design">LLM G Heavy S1</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>LaserTurretHeavy</code> 4&times;36c &middot; <code>Fusion Reactor</code> 6&times;24c &middot; <code>PowerConduit</code> 21&times;21c &middot; <code>SteelArmorSmall</code> 18&times;18c &middot; <code>FrigateEngine</code> 2&times;8c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20G%20Heavy%20S2.design">LLM G Heavy S2</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>LaserTurretHeavy</code> 4&times;36c &middot; <code>Fusion Reactor</code> 6&times;24c &middot; <code>PowerConduit</code> 21&times;21c &middot; <code>SteelArmorSmall</code> 18&times;18c &middot; <code>CombatEngine_2x1</code> 2&times;4c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20G%20Lamp%20S1.design">LLM G Lamp S1</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>LaserTurret</code> 9&times;36c &middot; <code>Fusion Reactor</code> 6&times;24c &middot; <code>PowerConduit</code> 21&times;21c &middot; <code>SteelArmorSmall</code> 18&times;18c &middot; <code>FrigateEngine</code> 2&times;8c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20G%20Lamp%20S2.design">LLM G Lamp S2</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>LaserTurret</code> 9&times;36c &middot; <code>Fusion Reactor</code> 6&times;24c &middot; <code>PowerConduit</code> 21&times;21c &middot; <code>SteelArmorSmall</code> 18&times;18c &middot; <code>CombatEngine_2x1</code> 2&times;4c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20HalfShield%20Broad.design">LLM HalfShield Broad</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 32&times;32c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>Shield_1KW</code> 4&times;16c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Intcept%20Laser.design">LLM Intcept Laser</a></td><td class="sub">Heavy Gunboat</td><td class="sub">AttackRuns</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 14&times;28c &middot; <code>PowerConduit</code> 27&times;27c &middot; <code>CombatEngine_2x1</code> 10&times;20c &middot; <code>LaserTurret</code> 4&times;16c &middot; <code>Fusion Reactor</code> 3&times;12c &middot; <code>VulcanCannon</code> 4&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Intcept%20NoPD.design">LLM Intcept NoPD</a></td><td class="sub">Heavy Gunboat</td><td class="sub">AttackRuns</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 22&times;44c &middot; <code>PowerConduit</code> 27&times;27c &middot; <code>CombatEngine_2x1</code> 10&times;20c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>PlasmaThrower</code> 2&times;8c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Intcept%20PD%20SR.design">LLM Intcept PD SR</a></td><td class="sub">Heavy Gunboat</td><td class="sub">ShortRange</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 14&times;28c &middot; <code>PowerConduit</code> 27&times;27c &middot; <code>CombatEngine_2x1</code> 10&times;20c &middot; <code>AF_Repeater</code> 4&times;16c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>PlasmaThrower</code> 2&times;8c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Intcept%20PD.design">LLM Intcept PD</a></td><td class="sub">Heavy Gunboat</td><td class="sub">AttackRuns</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 14&times;28c &middot; <code>PowerConduit</code> 27&times;27c &middot; <code>CombatEngine_2x1</code> 10&times;20c &middot; <code>AF_Repeater</code> 4&times;16c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>PlasmaThrower</code> 2&times;8c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Intcept%20Shield.design">LLM Intcept Shield</a></td><td class="sub">Heavy Gunboat</td><td class="sub">AttackRuns</td><td class="num">108 / 6,18</td><td class="sig"><code>PowerConduit</code> 27&times;27c &middot; <code>CombatEngine_2x1</code> 10&times;20c &middot; <code>SteelArmorSmall</code> 10&times;20c &middot; <code>AF_Repeater</code> 4&times;16c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>PlasmaThrower</code> 2&times;8c &middot; <code>Shield_1KW</code> 2&times;8c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Intcept%20Vulcan.design">LLM Intcept Vulcan</a></td><td class="sub">Heavy Gunboat</td><td class="sub">AttackRuns</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 14&times;28c &middot; <code>PowerConduit</code> 27&times;27c &middot; <code>CombatEngine_2x1</code> 10&times;20c &middot; <code>AF_Repeater</code> 4&times;16c &middot; <code>Fusion Reactor</code> 3&times;12c &middot; <code>VulcanCannon</code> 4&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20LRM%20Orbit.design">LLM LRM Orbit</a></td><td class="sub">Heavy Gunboat</td><td class="sub">OrbitLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 32&times;32c &middot; <code>LRMmk1</code> 6&times;24c &middot; <code>PowerConduit</code> 19&times;19c &middot; <code>Shield_1KW</code> 4&times;16c &middot; <code>Fusion Reactor</code> 3&times;12c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20PD%20Escort.design">LLM PD Escort</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 36&times;36c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 19&times;19c &middot; <code>AF_Repeater</code> 4&times;16c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20PDTEST.design">LLM PDTEST</a></td><td class="sub">Heavy Gunboat</td><td class="sub">AttackRuns</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 14&times;28c &middot; <code>PowerConduit</code> 27&times;27c &middot; <code>CombatEngine_2x1</code> 10&times;20c &middot; <code>Fusion Reactor</code> 3&times;12c &middot; <code>VulcanCannon</code> 12&times;12c &middot; <code>LaserCannon</code> 8&times;8c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Plain%20Escort.design">LLM Plain Escort</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 52&times;52c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 19&times;19c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20S%20Fusion.design">LLM S Fusion</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>FusionTurret2x2</code> 9&times;36c &middot; <code>PowerConduit</code> 29&times;29c &middot; <code>SteelArmorSmall</code> 20&times;20c &middot; <code>Fusion Reactor</code> 4&times;16c &middot; <code>CombatEngine_2x1</code> 3&times;6c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20S%20Heavy%20BS.design">LLM S Heavy BS</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>LaserTurretHeavy</code> 4&times;36c &middot; <code>PowerConduit</code> 29&times;29c &middot; <code>SteelArmorSmall</code> 20&times;20c &middot; <code>Fusion Reactor</code> 4&times;16c &middot; <code>CombatEngine_2x1</code> 3&times;6c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20S%20Heavy%20F.design">LLM S Heavy F</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">105 / 6,18</td><td class="sig"><code>FusionTurret3x3</code> 4&times;36c &middot; <code>Fusion Reactor</code> 6&times;24c &middot; <code>PowerConduit</code> 18&times;18c &middot; <code>SteelArmorSmall</code> 16&times;16c &middot; <code>CombatEngine_2x1</code> 5&times;10c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20S%20Heavy%20P.design">LLM S Heavy P</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">105 / 6,18</td><td class="sig"><code>LaserTurretHeavy</code> 4&times;36c &middot; <code>Fusion Reactor</code> 6&times;24c &middot; <code>PowerConduit</code> 18&times;18c &middot; <code>SteelArmorSmall</code> 16&times;16c &middot; <code>CombatEngine_2x1</code> 5&times;10c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20S%20Heavy.design">LLM S Heavy</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>LaserTurretHeavy</code> 4&times;36c &middot; <code>PowerConduit</code> 29&times;29c &middot; <code>SteelArmorSmall</code> 20&times;20c &middot; <code>Fusion Reactor</code> 4&times;16c &middot; <code>CombatEngine_2x1</code> 3&times;6c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20S%20Lamp.design">LLM S Lamp</a></td><td class="sub">Heavy Gunboat</td><td class="sub">Artillery</td><td class="num">108 / 6,18</td><td class="sig"><code>LaserTurret</code> 9&times;36c &middot; <code>PowerConduit</code> 29&times;29c &middot; <code>SteelArmorSmall</code> 20&times;20c &middot; <code>Fusion Reactor</code> 4&times;16c &middot; <code>CombatEngine_2x1</code> 3&times;6c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Shield%205.design">LLM Shield 5</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 28&times;28c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>Shield_1KW</code> 5&times;20c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Shield%205R%20BR.design">LLM Shield 5R BR</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideRight</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 29&times;29c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>Fusion Reactor</code> 5&times;20c &middot; <code>Shield_1KW</code> 5&times;20c &middot; <code>PowerConduit</code> 10&times;10c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Shield%205R%20OL.design">LLM Shield 5R OL</a></td><td class="sub">Heavy Gunboat</td><td class="sub">OrbitLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 29&times;29c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>Fusion Reactor</code> 5&times;20c &middot; <code>Shield_1KW</code> 5&times;20c &middot; <code>PowerConduit</code> 10&times;10c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Shield%205R.design">LLM Shield 5R</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 29&times;29c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>Fusion Reactor</code> 5&times;20c &middot; <code>Shield_1KW</code> 5&times;20c &middot; <code>PowerConduit</code> 10&times;10c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Shield%208.design">LLM Shield 8</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>Shield_1KW</code> 8&times;32c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>SteelArmorSmall</code> 16&times;16c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Shield%20Broad.design">LLM Shield Broad</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>Shield_1KW</code> 10&times;40c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>SteelArmorSmall</code> 8&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Siphon%20Ctrl.design">LLM Siphon Ctrl</a></td><td class="sub">Heavy Gunboat</td><td class="sub">ShortRange</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 40&times;52c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>LaserTurret</code> 3&times;12c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>Shield_1KW</code> 2&times;8c &middot; <code>CombatEngine_2x1</code> 2&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Siphon.design">LLM Siphon</a></td><td class="sub">Heavy Gunboat</td><td class="sub">ShortRange</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 36&times;36c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>SiphonBeamTurret2x2</code> 4&times;16c &middot; <code>LaserTurret</code> 3&times;12c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>Shield_1KW</code> 2&times;8c &middot; <code>CombatEngine_2x1</code> 2&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Spread%20Broad.design">LLM Spread Broad</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 48&times;48c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr><tr><td><a href="ships/LLM%20Wall%20Arty.design">LLM Wall Arty</a></td><td class="sub">Heavy Gunboat</td><td class="sub">BroadsideLeft</td><td class="num">108 / 6,18</td><td class="sig"><code>SteelArmorSmall</code> 48&times;48c &middot; <code>ArmoredTurret</code> 6&times;24c &middot; <code>PowerConduit</code> 23&times;23c &middot; <code>Fusion Reactor</code> 2&times;8c &middot; <code>FrigateEngine</code> 1&times;4c &middot; <code>Cockpit</code> 1&times;1c</td></tr></tbody></table><h2>Layouts</h2><p class=note>One cell per character, the left edge is the bow; the letter key is under each grid.</p><details><summary><b>LLM Aegis BS</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>662200
+662200
+664566
+665500
+665500
+665566
+663300
+663300
+663366
+663300
+663300
+113311
+115511
+115511
+115511
+665500
+665500
+665566</pre><p class="legend"><b>0</b> ArmoredTurret &nbsp; <b>1</b> Shield_1KW &nbsp; <b>2</b> FrigateEngine &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> Cockpit &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Aegis OL</b> &middot; Heavy Gunboat &middot; OrbitLeft &middot; 108 cells</summary><pre>662200
+662200
+664566
+665500
+665500
+665566
+663300
+663300
+663366
+663300
+663300
+113311
+115511
+115511
+115511
+665500
+665500
+665566</pre><p class="legend"><b>0</b> ArmoredTurret &nbsp; <b>1</b> Shield_1KW &nbsp; <b>2</b> FrigateEngine &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> Cockpit &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Arm Pla</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>661100
+661100
+443366
+443300
+443300
+443366
+662600
+665500
+443366
+443300
+665500
+665566
+443300
+443300
+443366
+443300
+665500
+665566</pre><p class="legend"><b>0</b> ArmoredTurret &nbsp; <b>1</b> FrigateEngine &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> Shield_1KW &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> PlaSteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>PlaSteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Armour 48</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>551100
+551100
+554455
+554400
+554400
+554455
+552400
+554400
+553355
+553300
+554400
+554455
+553300
+553300
+554455
+554400
+554400
+554455</pre><p class="legend"><b>0</b> ArmoredTurret &nbsp; <b>1</b> FrigateEngine &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Armour R5</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>551100
+551100
+553355
+553300
+553300
+553355
+552400
+554400
+553355
+553300
+554400
+554455
+553300
+553300
+553355
+553300
+554400
+554455</pre><p class="legend"><b>0</b> ArmoredTurret &nbsp; <b>1</b> FrigateEngine &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Beam Band</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>000000
+000000
+000000
+115115
+115115
+333333
+000000
+000000
+000000
+115115
+115115
+332433
+000000
+000000
+000000
+115115
+115115
+444444</pre><p class="legend"><b>0</b> LaserTurretHeavy &nbsp; <b>1</b> Fusion Reactor &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> CombatEngine_2x1 &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall</p><p class="legend"><code>LaserTurretHeavy</code> <code>Fusion Reactor</code> <code>Cockpit</code> <code>CombatEngine_2x1</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM Broadside LRM</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>662200
+662200
+113566
+115500
+115500
+115566
+665500
+665500
+114466
+114400
+664400
+664466
+114400
+114400
+665566
+665500
+665500
+665566</pre><p class="legend"><b>0</b> LRMmk1 &nbsp; <b>1</b> Shield_1KW &nbsp; <b>2</b> FrigateEngine &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> Fusion Reactor &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>LRMmk1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM G Heavy S1</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+334444
+334444
+444444
+114444
+513311
+113311</pre><p class="legend"><b>0</b> LaserTurretHeavy &nbsp; <b>1</b> PowerConduit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> FrigateEngine &nbsp; <b>4</b> SteelArmorSmall &nbsp; <b>5</b> Cockpit</p><p class="legend"><code>LaserTurretHeavy</code> <code>Fusion Reactor</code> <code>FrigateEngine</code> <code>Cockpit</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM G Heavy S2</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+333333
+333333
+333333
+111111
+415566
+665511</pre><p class="legend"><b>0</b> LaserTurretHeavy &nbsp; <b>1</b> PowerConduit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> SteelArmorSmall &nbsp; <b>4</b> Cockpit &nbsp; <b>5</b> FrigateEngine &nbsp; <b>6</b> CombatEngine_2x1</p><p class="legend"><code>LaserTurretHeavy</code> <code>Fusion Reactor</code> <code>FrigateEngine</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM G Lamp S1</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>001100
+001100
+001100
+001100
+001100
+001100
+001100
+001100
+001122
+001122
+333333
+333333
+333333
+333333
+224422
+224422
+445122
+442222</pre><p class="legend"><b>0</b> LaserTurret &nbsp; <b>1</b> PowerConduit &nbsp; <b>2</b> SteelArmorSmall &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> FrigateEngine &nbsp; <b>5</b> Cockpit</p><p class="legend"><code>LaserTurret</code> <code>Fusion Reactor</code> <code>FrigateEngine</code> <code>Cockpit</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM G Lamp S2</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>001100
+001100
+001100
+001100
+001100
+001100
+001100
+001100
+001122
+001122
+333333
+333333
+333333
+333333
+445544
+225522
+216222
+222222</pre><p class="legend"><b>0</b> LaserTurret &nbsp; <b>1</b> PowerConduit &nbsp; <b>2</b> SteelArmorSmall &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> CombatEngine_2x1 &nbsp; <b>5</b> FrigateEngine &nbsp; <b>6</b> Cockpit</p><p class="legend"><code>LaserTurret</code> <code>Fusion Reactor</code> <code>FrigateEngine</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM HalfShield Broad</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>550033
+550033
+554455
+334455
+334455
+664455
+661433
+664433
+662255
+332255
+334455
+664455
+662233
+662233
+664455
+334455
+334455
+554455</pre><p class="legend"><b>0</b> FrigateEngine &nbsp; <b>1</b> Cockpit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> ArmoredTurret &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall &nbsp; <b>6</b> Shield_1KW</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Intcept Laser</b> &middot; Heavy Gunboat &middot; AttackRuns &middot; 108 cells</summary><pre>002255
+002255
+004455
+004455
+002222
+002222
+004466
+004466
+003455
+004455
+114455
+114455
+114411
+114411
+114411
+114411
+114411
+114411</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> SteelArmorSmall &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> LaserTurret &nbsp; <b>6</b> VulcanCannon</p><p class="legend"><code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>AF_Repeater</code> <code>PlasmaThrower</code> <code>PowerConduit</code> <code>Shield_1KW</code> <code>VulcanCannon</code> <code>LaserTurret</code></p></details><details><summary><b>LLM Intcept NoPD</b> &middot; Heavy Gunboat &middot; AttackRuns &middot; 108 cells</summary><pre>002211
+002211
+004411
+004411
+002255
+002255
+004455
+004455
+003411
+004411
+114411
+114411
+114411
+114411
+114411
+114411
+114411
+114411</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> SteelArmorSmall &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> PlasmaThrower</p><p class="legend"><code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>AF_Repeater</code> <code>PlasmaThrower</code> <code>PowerConduit</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Intcept PD SR</b> &middot; Heavy Gunboat &middot; ShortRange &middot; 108 cells</summary><pre>002255
+002255
+004455
+004455
+002266
+002266
+004466
+004466
+003455
+004455
+114455
+114455
+114411
+114411
+114411
+114411
+114411
+114411</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> SteelArmorSmall &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> AF_Repeater &nbsp; <b>6</b> PlasmaThrower</p><p class="legend"><code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>AF_Repeater</code> <code>PlasmaThrower</code> <code>PowerConduit</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Intcept PD</b> &middot; Heavy Gunboat &middot; AttackRuns &middot; 108 cells</summary><pre>002255
+002255
+004455
+004455
+002266
+002266
+004466
+004466
+003455
+004455
+114455
+114455
+114411
+114411
+114411
+114411
+114411
+114411</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> SteelArmorSmall &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> AF_Repeater &nbsp; <b>6</b> PlasmaThrower</p><p class="legend"><code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>AF_Repeater</code> <code>PlasmaThrower</code> <code>PowerConduit</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Intcept Shield</b> &middot; Heavy Gunboat &middot; AttackRuns &middot; 108 cells</summary><pre>002255
+002255
+004455
+004455
+002266
+002266
+004466
+004466
+003455
+004455
+114455
+114455
+114477
+114477
+114477
+114477
+114411
+114411</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> SteelArmorSmall &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> AF_Repeater &nbsp; <b>6</b> PlasmaThrower &nbsp; <b>7</b> Shield_1KW</p><p class="legend"><code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>AF_Repeater</code> <code>PlasmaThrower</code> <code>PowerConduit</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Intcept Vulcan</b> &middot; Heavy Gunboat &middot; AttackRuns &middot; 108 cells</summary><pre>002255
+002255
+004455
+004455
+002222
+002222
+004466
+004466
+003455
+004455
+114455
+114455
+114411
+114411
+114411
+114411
+114411
+114411</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> SteelArmorSmall &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> AF_Repeater &nbsp; <b>6</b> VulcanCannon</p><p class="legend"><code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>AF_Repeater</code> <code>PlasmaThrower</code> <code>PowerConduit</code> <code>Shield_1KW</code> <code>VulcanCannon</code></p></details><details><summary><b>LLM LRM Orbit</b> &middot; Heavy Gunboat &middot; OrbitLeft &middot; 108 cells</summary><pre>662200
+662200
+113566
+115500
+115500
+115566
+665500
+665500
+114466
+114400
+664400
+664466
+114400
+114400
+665566
+665500
+665500
+665566</pre><p class="legend"><b>0</b> LRMmk1 &nbsp; <b>1</b> Shield_1KW &nbsp; <b>2</b> FrigateEngine &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> Fusion Reactor &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>LRMmk1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM PD Escort</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>001100
+001100
+223322
+223322
+445544
+445544
+445544
+445544
+226522
+225522
+225522
+225522
+003300
+003300
+005500
+005500
+000000
+000000</pre><p class="legend"><b>0</b> SteelArmorSmall &nbsp; <b>1</b> FrigateEngine &nbsp; <b>2</b> ArmoredTurret &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> AF_Repeater &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> Cockpit</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>AF_Repeater</code> <code>Cockpit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM PDTEST</b> &middot; Heavy Gunboat &middot; AttackRuns &middot; 108 cells</summary><pre>002256
+002265
+004456
+004465
+002222
+002222
+004455
+004455
+003456
+004465
+114456
+114465
+114411
+114411
+114411
+114411
+114411
+114411</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> SteelArmorSmall &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> Cockpit &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> VulcanCannon &nbsp; <b>6</b> LaserCannon</p><p class="legend"><code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>AF_Repeater</code> <code>PlasmaThrower</code> <code>PowerConduit</code> <code>Shield_1KW</code> <code>VulcanCannon</code> <code>LaserCannon</code></p></details><details><summary><b>LLM Plain Escort</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>001100
+001100
+223322
+223322
+004400
+004400
+004400
+004400
+225422
+224422
+224422
+224422
+003300
+003300
+004400
+004400
+000000
+000000</pre><p class="legend"><b>0</b> SteelArmorSmall &nbsp; <b>1</b> FrigateEngine &nbsp; <b>2</b> ArmoredTurret &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> Cockpit</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM S Fusion</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>001100
+001100
+001100
+001100
+001100
+001100
+001100
+001100
+001122
+001122
+331133
+331133
+331133
+331133
+444444
+122222
+522222
+222222</pre><p class="legend"><b>0</b> FusionTurret2x2 &nbsp; <b>1</b> PowerConduit &nbsp; <b>2</b> SteelArmorSmall &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> CombatEngine_2x1 &nbsp; <b>5</b> Cockpit</p><p class="legend"><code>FusionTurret2x2</code> <code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM S Heavy BS</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000133
+000133
+000133
+000133
+413133
+333133
+555555
+113333
+111111
+111111</pre><p class="legend"><b>0</b> LaserTurretHeavy &nbsp; <b>1</b> PowerConduit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> SteelArmorSmall &nbsp; <b>4</b> Cockpit &nbsp; <b>5</b> CombatEngine_2x1</p><p class="legend"><code>LaserTurretHeavy</code> <code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM S Heavy F</b> &middot; Heavy Gunboat &middot; Artillery &middot; 105 cells</summary><pre>000000
+000000
+000000
+112112
+112112
+333333
+000000
+000000
+000000
+112112
+112112
+334 33
+55  55
+555555
+555555
+112112
+112112
+222222</pre><p class="legend"><b>0</b> FusionTurret3x3 &nbsp; <b>1</b> Fusion Reactor &nbsp; <b>2</b> PowerConduit &nbsp; <b>3</b> CombatEngine_2x1 &nbsp; <b>4</b> Cockpit &nbsp; <b>5</b> SteelArmorSmall</p><p class="legend"><code>FusionTurret3x3</code> <code>Fusion Reactor</code> <code>Cockpit</code> <code>CombatEngine_2x1</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM S Heavy P</b> &middot; Heavy Gunboat &middot; Artillery &middot; 105 cells</summary><pre>000000
+000000
+000000
+112112
+112112
+333333
+000000
+000000
+000000
+112112
+112112
+334 33
+55  55
+555555
+555555
+112112
+112112
+222222</pre><p class="legend"><b>0</b> LaserTurretHeavy &nbsp; <b>1</b> Fusion Reactor &nbsp; <b>2</b> PowerConduit &nbsp; <b>3</b> CombatEngine_2x1 &nbsp; <b>4</b> Cockpit &nbsp; <b>5</b> SteelArmorSmall</p><p class="legend"><code>LaserTurretHeavy</code> <code>Fusion Reactor</code> <code>Cockpit</code> <code>CombatEngine_2x1</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM S Heavy</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>000122
+000122
+000122
+000122
+000122
+000122
+000122
+000122
+000133
+000133
+000133
+000133
+413133
+333133
+555555
+113333
+111111
+111111</pre><p class="legend"><b>0</b> LaserTurretHeavy &nbsp; <b>1</b> PowerConduit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> SteelArmorSmall &nbsp; <b>4</b> Cockpit &nbsp; <b>5</b> CombatEngine_2x1</p><p class="legend"><code>LaserTurretHeavy</code> <code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM S Lamp</b> &middot; Heavy Gunboat &middot; Artillery &middot; 108 cells</summary><pre>001100
+001100
+001100
+001100
+001100
+001100
+001100
+001100
+001122
+001122
+331133
+331133
+331133
+331133
+444444
+122222
+522222
+222222</pre><p class="legend"><b>0</b> LaserTurret &nbsp; <b>1</b> PowerConduit &nbsp; <b>2</b> SteelArmorSmall &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> CombatEngine_2x1 &nbsp; <b>5</b> Cockpit</p><p class="legend"><code>LaserTurret</code> <code>Fusion Reactor</code> <code>CombatEngine_2x1</code> <code>CombatEngine_2x1</code> <code>Cockpit</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM Shield 5</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>550033
+550033
+554466
+334466
+334455
+664455
+661433
+664433
+662255
+332255
+334455
+664455
+662233
+662233
+664455
+334455
+334455
+554455</pre><p class="legend"><b>0</b> FrigateEngine &nbsp; <b>1</b> Cockpit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> ArmoredTurret &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall &nbsp; <b>6</b> Shield_1KW</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Shield 5R BR</b> &middot; Heavy Gunboat &middot; BroadsideRight &middot; 108 cells</summary><pre>661100
+661100
+443366
+443300
+443300
+443366
+662600
+665500
+443366
+443300
+665500
+665566
+443300
+443300
+443366
+443300
+665500
+665566</pre><p class="legend"><b>0</b> ArmoredTurret &nbsp; <b>1</b> FrigateEngine &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> Shield_1KW &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Shield 5R OL</b> &middot; Heavy Gunboat &middot; OrbitLeft &middot; 108 cells</summary><pre>661100
+661100
+443366
+443300
+443300
+443366
+662600
+665500
+443366
+443300
+665500
+665566
+443300
+443300
+443366
+443300
+665500
+665566</pre><p class="legend"><b>0</b> ArmoredTurret &nbsp; <b>1</b> FrigateEngine &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> Shield_1KW &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Shield 5R</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>661100
+661100
+443366
+443300
+443300
+443366
+662600
+665500
+443366
+443300
+665500
+665566
+443300
+443300
+443366
+443300
+665500
+665566</pre><p class="legend"><b>0</b> ArmoredTurret &nbsp; <b>1</b> FrigateEngine &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> Fusion Reactor &nbsp; <b>4</b> Shield_1KW &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Shield 8</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>550033
+550033
+554466
+334466
+334466
+664466
+661433
+664433
+662266
+332266
+334466
+664466
+662233
+662233
+664455
+334455
+334455
+554455</pre><p class="legend"><b>0</b> FrigateEngine &nbsp; <b>1</b> Cockpit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> ArmoredTurret &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall &nbsp; <b>6</b> Shield_1KW</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Shield Broad</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>550033
+550033
+554466
+334466
+334466
+664466
+661433
+664433
+662266
+332266
+334466
+664466
+662233
+662233
+664466
+334466
+334466
+554466</pre><p class="legend"><b>0</b> FrigateEngine &nbsp; <b>1</b> Cockpit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> ArmoredTurret &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall &nbsp; <b>6</b> Shield_1KW</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code> <code>Shield_1KW</code></p></details><details><summary><b>LLM Siphon Ctrl</b> &middot; Heavy Gunboat &middot; ShortRange &middot; 108 cells</summary><pre>660066
+660066
+665533
+665533
+661166
+661144
+665544
+665566
+662533
+665533
+665566
+665544
+661144
+661166
+665533
+665533
+665566
+665566</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> Fusion Reactor &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> LaserTurret &nbsp; <b>4</b> Shield_1KW &nbsp; <b>5</b> PowerConduit &nbsp; <b>6</b> SteelArmorSmall</p><p class="legend"><code>CombatEngine_2x1</code> <code>Fusion Reactor</code> <code>Cockpit</code> <code>LaserTurret</code> <code>Shield_1KW</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM Siphon</b> &middot; Heavy Gunboat &middot; ShortRange &middot; 108 cells</summary><pre>770077
+770077
+336644
+336644
+771177
+771155
+336655
+336677
+772644
+776644
+336677
+336655
+771155
+771177
+336644
+336644
+776677
+776677</pre><p class="legend"><b>0</b> CombatEngine_2x1 &nbsp; <b>1</b> Fusion Reactor &nbsp; <b>2</b> Cockpit &nbsp; <b>3</b> SiphonBeamTurret2x2 &nbsp; <b>4</b> LaserTurret &nbsp; <b>5</b> Shield_1KW &nbsp; <b>6</b> PowerConduit &nbsp; <b>7</b> SteelArmorSmall</p><p class="legend"><code>CombatEngine_2x1</code> <code>Fusion Reactor</code> <code>Cockpit</code> <code>SiphonBeamTurret2x2</code> <code>LaserTurret</code> <code>Shield_1KW</code> <code>PowerConduit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM Spread Broad</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>550033
+550033
+554455
+334455
+334455
+554455
+551433
+554433
+552255
+332255
+334455
+554455
+552233
+552233
+554455
+334455
+334455
+554455</pre><p class="legend"><b>0</b> FrigateEngine &nbsp; <b>1</b> Cockpit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> ArmoredTurret &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code></p></details><details><summary><b>LLM Wall Arty</b> &middot; Heavy Gunboat &middot; BroadsideLeft &middot; 108 cells</summary><pre>550033
+550033
+554455
+554433
+554433
+554455
+551433
+554433
+552255
+552233
+554433
+554455
+552233
+552233
+554455
+554433
+554433
+554455</pre><p class="legend"><b>0</b> FrigateEngine &nbsp; <b>1</b> Cockpit &nbsp; <b>2</b> Fusion Reactor &nbsp; <b>3</b> ArmoredTurret &nbsp; <b>4</b> PowerConduit &nbsp; <b>5</b> SteelArmorSmall</p><p class="legend"><code>Fusion Reactor</code> <code>FrigateEngine</code> <code>PowerConduit</code> <code>ArmoredTurret</code> <code>Cockpit</code> <code>SteelArmorSmall</code></p></details></main></div></body></html>

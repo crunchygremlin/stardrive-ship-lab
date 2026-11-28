@@ -1,0 +1,12 @@
+SC3 Mix AllLong Arty|b3c6|sc3
+SC3 Mix AllLong Arty|b2c5|sc3
+SC3 Mix AllLong Arty|TL Missile t810|sc3
+SC3 Mix AllLong Arty|SC Stance HoldPosition|sc3
+SC3 Mix FiveFour Arty|b3c6|sc3
+SC3 Mix FiveFour Arty|b2c5|sc3
+SC3 Mix FiveFour Arty|TL Missile t810|sc3
+SC3 Mix FiveFour Arty|SC Stance HoldPosition|sc3
+SC3 Mix FiveFour Short|b3c6|sc3
+SC3 Mix FiveFour Short|b2c5|sc3
+SC3 Mix FiveFour Short|TL Missile t810|sc3
+SC3 Mix FiveFour Short|SC Stance HoldPosition|sc3

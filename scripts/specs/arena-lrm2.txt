@@ -1,0 +1,3 @@
+LLM Broadside LRM|b2c5|lrmg
+LLM Broadside LRM|b3c6|lrmg
+LLM Broadside LRM|SC Stance HoldPosition|lrmg

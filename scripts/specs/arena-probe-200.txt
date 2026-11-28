@@ -1,0 +1,200 @@
+FULL Hunter kinetic shield AttackRuns|FULL Hunter beam shield Artillery|full
+FULL Dreadnought guided shield AttackRuns|FULL Gunboat beam plate ShortRange|full
+FULL Light Carrier kinetic shield ShortRange|FULL LightCruiser beam shield Artillery|full
+FULL Battleship beam shield ShortRange|FULL Dreadnought kinetic shield ShortRange|full
+FULL Battleship guided shield Artillery|FULL Light Carrier kinetic shield Artillery|full
+FULL Dreadnought kinetic shield AttackRuns|FULL Heavy Gunboat guided shield ShortRange|full
+FULL Hunter guided plate ShortRange|FULL Light Carrier beam shield ShortRange|full
+FULL Battleship guided plate ShortRange|FULL Dreadnought energy shield AttackRuns|full
+FULL LightCruiser beam shield ShortRange|FULL Gunboat kinetic shield ShortRange|full
+FULL Gunboat guided plate Artillery|FULL Gunboat guided plate AttackRuns|full
+FULL Battleship energy shield AttackRuns|FULL Light Carrier energy shield ShortRange|full
+FULL Dreadnought kinetic plate AttackRuns|FULL LightCruiser guided shield ShortRange|full
+FULL Light Carrier beam shield Artillery|FULL Battleship guided shield AttackRuns|full
+FULL Light Carrier energy shield AttackRuns|FULL Dreadnought guided shield AttackRuns|full
+FULL Battleship guided shield ShortRange|FULL LightCruiser beam plate ShortRange|full
+FULL Heavy Gunboat kinetic shield ShortRange|FULL Heavy Gunboat guided shield ShortRange|full
+FULL Dreadnought kinetic shield Artillery|FULL Heavy Gunboat energy plate AttackRuns|full
+FULL Light Carrier beam plate Artillery|FULL Dreadnought guided shield Artillery|full
+FULL Battleship guided plate ShortRange|FULL Heavy Gunboat guided shield Artillery|full
+FULL Dreadnought beam plate AttackRuns|FULL LightCruiser kinetic plate Artillery|full
+FULL Gunboat guided shield Artillery|FULL Battleship beam plate AttackRuns|full
+FULL Battleship guided plate Artillery|FULL Gunboat guided shield AttackRuns|full
+FULL Light Carrier kinetic shield Artillery|FULL Heavy Gunboat beam shield AttackRuns|full
+FULL Battleship beam shield ShortRange|FULL Heavy Gunboat guided shield AttackRuns|full
+FULL Gunboat guided shield ShortRange|FULL Gunboat guided plate AttackRuns|full
+FULL Battleship beam plate AttackRuns|FULL Hunter energy shield ShortRange|full
+FULL Dreadnought beam shield AttackRuns|FULL Light Carrier beam shield Artillery|full
+FULL Heavy Gunboat guided plate ShortRange|FULL LightCruiser energy shield Artillery|full
+FULL Light Carrier energy shield AttackRuns|FULL Hunter kinetic plate Artillery|full
+FULL Dreadnought guided shield ShortRange|FULL Gunboat kinetic plate Artillery|full
+FULL Dreadnought beam plate ShortRange|FULL LightCruiser guided plate AttackRuns|full
+FULL Hunter kinetic plate ShortRange|FULL Light Carrier guided shield Artillery|full
+FULL Gunboat energy plate AttackRuns|FULL Light Carrier kinetic shield Artillery|full
+FULL Dreadnought energy plate AttackRuns|FULL Gunboat beam plate ShortRange|full
+FULL Gunboat energy shield Artillery|FULL LightCruiser guided plate AttackRuns|full
+FULL Hunter guided plate AttackRuns|FULL LightCruiser energy shield ShortRange|full
+FULL Dreadnought energy plate ShortRange|FULL Hunter kinetic shield ShortRange|full
+FULL Battleship guided plate Artillery|FULL Hunter guided shield AttackRuns|full
+FULL Battleship guided plate ShortRange|FULL Hunter guided shield AttackRuns|full
+FULL Gunboat beam shield Artillery|FULL Hunter beam shield ShortRange|full
+FULL LightCruiser energy shield AttackRuns|FULL Light Carrier guided shield ShortRange|full
+FULL LightCruiser guided shield Artillery|FULL LightCruiser energy shield AttackRuns|full
+FULL Light Carrier beam plate AttackRuns|FULL Dreadnought beam shield Artillery|full
+FULL Hunter kinetic plate AttackRuns|FULL Hunter energy shield ShortRange|full
+FULL LightCruiser kinetic plate AttackRuns|FULL Dreadnought kinetic shield Artillery|full
+FULL Light Carrier guided shield Artillery|FULL Dreadnought guided shield ShortRange|full
+FULL Hunter beam shield AttackRuns|FULL Heavy Gunboat beam plate AttackRuns|full
+FULL Heavy Gunboat guided shield Artillery|FULL Battleship guided plate ShortRange|full
+FULL Heavy Gunboat kinetic shield AttackRuns|FULL LightCruiser guided shield Artillery|full
+FULL Gunboat energy plate AttackRuns|FULL Heavy Gunboat kinetic plate Artillery|full
+FULL Heavy Gunboat kinetic shield Artillery|FULL Hunter energy shield Artillery|full
+FULL Dreadnought kinetic plate Artillery|FULL Hunter guided shield ShortRange|full
+FULL Heavy Gunboat guided shield Artillery|FULL Dreadnought guided plate Artillery|full
+FULL LightCruiser guided plate AttackRuns|FULL LightCruiser kinetic shield ShortRange|full
+FULL LightCruiser energy shield AttackRuns|FULL Heavy Gunboat kinetic plate Artillery|full
+FULL Hunter energy shield AttackRuns|FULL Light Carrier guided plate AttackRuns|full
+FULL Light Carrier guided plate AttackRuns|FULL LightCruiser energy plate AttackRuns|full
+FULL Heavy Gunboat guided plate ShortRange|FULL Gunboat guided plate ShortRange|full
+FULL Battleship guided shield Artillery|FULL LightCruiser guided plate AttackRuns|full
+FULL Dreadnought beam plate Artillery|FULL Battleship energy shield AttackRuns|full
+FULL LightCruiser beam shield Artillery|FULL Light Carrier kinetic plate ShortRange|full
+FULL Light Carrier energy shield AttackRuns|FULL Dreadnought guided plate AttackRuns|full
+FULL Gunboat kinetic shield ShortRange|FULL Light Carrier beam plate ShortRange|full
+FULL Hunter energy shield AttackRuns|FULL Gunboat beam shield Artillery|full
+FULL Dreadnought guided shield AttackRuns|FULL Light Carrier kinetic plate ShortRange|full
+FULL LightCruiser energy shield ShortRange|FULL Heavy Gunboat beam plate ShortRange|full
+FULL Light Carrier beam plate ShortRange|FULL Gunboat beam shield AttackRuns|full
+FULL Battleship beam plate ShortRange|FULL Gunboat kinetic shield Artillery|full
+FULL Dreadnought kinetic plate ShortRange|FULL Gunboat beam plate AttackRuns|full
+FULL Hunter kinetic plate AttackRuns|FULL Heavy Gunboat energy shield AttackRuns|full
+FULL Hunter energy shield Artillery|FULL Light Carrier energy shield AttackRuns|full
+FULL Hunter beam plate Artillery|FULL LightCruiser beam plate Artillery|full
+FULL LightCruiser energy shield AttackRuns|FULL LightCruiser beam plate ShortRange|full
+FULL Light Carrier guided shield AttackRuns|FULL Dreadnought beam plate Artillery|full
+FULL Battleship guided shield ShortRange|FULL Hunter kinetic shield ShortRange|full
+FULL Dreadnought kinetic shield AttackRuns|FULL Gunboat beam shield AttackRuns|full
+FULL Heavy Gunboat beam plate ShortRange|FULL Light Carrier kinetic shield AttackRuns|full
+FULL LightCruiser kinetic shield Artillery|FULL Light Carrier guided plate AttackRuns|full
+FULL Battleship guided plate AttackRuns|FULL Gunboat guided plate AttackRuns|full
+FULL Battleship guided plate Artillery|FULL Battleship energy plate Artillery|full
+FULL Hunter kinetic plate Artillery|FULL Dreadnought energy shield ShortRange|full
+FULL Light Carrier guided plate Artillery|FULL LightCruiser energy plate AttackRuns|full
+FULL Heavy Gunboat beam shield AttackRuns|FULL Gunboat energy shield Artillery|full
+FULL Light Carrier kinetic plate Artillery|FULL Battleship guided plate Artillery|full
+FULL Hunter beam plate ShortRange|FULL LightCruiser beam plate AttackRuns|full
+FULL Battleship energy plate Artillery|FULL Battleship beam plate AttackRuns|full
+FULL LightCruiser kinetic plate ShortRange|FULL LightCruiser beam shield ShortRange|full
+FULL Hunter beam shield ShortRange|FULL Hunter kinetic shield ShortRange|full
+FULL Gunboat kinetic shield Artillery|FULL Light Carrier energy plate Artillery|full
+FULL Dreadnought beam plate ShortRange|FULL Light Carrier energy plate AttackRuns|full
+FULL LightCruiser energy shield Artillery|FULL LightCruiser guided shield Artillery|full
+FULL Battleship guided plate ShortRange|FULL Heavy Gunboat beam plate Artillery|full
+FULL Gunboat guided plate AttackRuns|FULL Heavy Gunboat beam plate Artillery|full
+FULL Heavy Gunboat guided plate ShortRange|FULL Dreadnought beam shield ShortRange|full
+FULL Dreadnought beam shield Artillery|FULL Hunter energy plate ShortRange|full
+FULL Heavy Gunboat kinetic shield AttackRuns|FULL Light Carrier kinetic shield Artillery|full
+FULL Light Carrier kinetic shield Artillery|FULL LightCruiser energy shield Artillery|full
+FULL Light Carrier kinetic plate AttackRuns|FULL Light Carrier kinetic shield Artillery|full
+FULL LightCruiser energy shield AttackRuns|FULL LightCruiser kinetic plate AttackRuns|full
+FULL Dreadnought kinetic plate Artillery|FULL Gunboat kinetic plate AttackRuns|full
+FULL Gunboat kinetic shield Artillery|FULL Dreadnought beam plate AttackRuns|full
+FULL Light Carrier guided shield ShortRange|FULL Battleship kinetic shield ShortRange|full
+FULL Light Carrier energy plate ShortRange|FULL Battleship beam shield ShortRange|full
+FULL Heavy Gunboat beam shield ShortRange|FULL Dreadnought beam plate Artillery|full
+FULL Dreadnought guided plate ShortRange|FULL LightCruiser guided shield ShortRange|full
+FULL Light Carrier beam shield ShortRange|FULL Dreadnought kinetic plate AttackRuns|full
+FULL Heavy Gunboat beam shield ShortRange|FULL Gunboat guided plate AttackRuns|full
+FULL Light Carrier energy shield Artillery|FULL Gunboat beam shield ShortRange|full
+FULL Hunter beam shield Artillery|FULL Hunter energy shield ShortRange|full
+FULL Hunter guided shield AttackRuns|FULL Heavy Gunboat kinetic plate Artillery|full
+FULL Heavy Gunboat kinetic plate ShortRange|FULL Heavy Gunboat kinetic shield ShortRange|full
+FULL Dreadnought guided shield AttackRuns|FULL Gunboat beam shield Artillery|full
+FULL Dreadnought kinetic plate AttackRuns|FULL Battleship energy plate AttackRuns|full
+FULL Gunboat energy plate Artillery|FULL Gunboat kinetic shield AttackRuns|full
+FULL Dreadnought guided shield AttackRuns|FULL Heavy Gunboat beam plate ShortRange|full
+FULL Heavy Gunboat kinetic plate ShortRange|FULL Light Carrier guided plate ShortRange|full
+FULL Heavy Gunboat kinetic plate Artillery|FULL Dreadnought guided plate ShortRange|full
+FULL Battleship kinetic shield ShortRange|FULL Light Carrier beam plate ShortRange|full
+FULL LightCruiser energy plate AttackRuns|FULL Dreadnought guided plate ShortRange|full
+FULL Gunboat energy shield ShortRange|FULL Dreadnought beam shield AttackRuns|full
+FULL Heavy Gunboat energy shield Artillery|FULL Heavy Gunboat energy shield ShortRange|full
+FULL Heavy Gunboat beam shield Artillery|FULL Heavy Gunboat beam plate Artillery|full
+FULL Battleship kinetic plate Artillery|FULL Gunboat kinetic plate ShortRange|full
+FULL Dreadnought guided shield ShortRange|FULL Light Carrier kinetic shield ShortRange|full
+FULL Light Carrier energy shield AttackRuns|FULL Heavy Gunboat beam shield ShortRange|full
+FULL LightCruiser guided shield AttackRuns|FULL Light Carrier guided plate ShortRange|full
+FULL Hunter guided plate Artillery|FULL LightCruiser energy shield AttackRuns|full
+FULL Hunter kinetic shield Artillery|FULL Battleship kinetic shield Artillery|full
+FULL Dreadnought beam shield ShortRange|FULL Gunboat guided plate Artillery|full
+FULL LightCruiser beam shield AttackRuns|FULL Light Carrier guided plate Artillery|full
+FULL Battleship beam shield Artillery|FULL LightCruiser beam shield ShortRange|full
+FULL Light Carrier guided shield AttackRuns|FULL Gunboat beam plate ShortRange|full
+FULL Light Carrier kinetic shield ShortRange|FULL Dreadnought energy plate ShortRange|full
+FULL Light Carrier kinetic shield Artillery|FULL LightCruiser guided plate Artillery|full
+FULL Light Carrier kinetic shield AttackRuns|FULL Dreadnought guided plate ShortRange|full
+FULL Light Carrier kinetic shield ShortRange|FULL Light Carrier kinetic plate AttackRuns|full
+FULL Dreadnought energy plate AttackRuns|FULL Heavy Gunboat beam plate Artillery|full
+FULL LightCruiser energy plate Artillery|FULL Dreadnought kinetic shield Artillery|full
+FULL Light Carrier kinetic shield AttackRuns|FULL Hunter guided shield AttackRuns|full
+FULL Battleship guided plate Artillery|FULL Heavy Gunboat guided plate Artillery|full
+FULL Gunboat energy shield AttackRuns|FULL Light Carrier guided shield ShortRange|full
+FULL Battleship guided shield ShortRange|FULL Dreadnought kinetic plate ShortRange|full
+FULL Gunboat beam shield AttackRuns|FULL Heavy Gunboat guided plate Artillery|full
+FULL Light Carrier guided plate ShortRange|FULL Gunboat energy plate Artillery|full
+FULL Gunboat kinetic plate AttackRuns|FULL LightCruiser beam shield Artillery|full
+FULL Dreadnought energy shield Artillery|FULL Heavy Gunboat beam plate AttackRuns|full
+FULL Hunter energy shield Artillery|FULL Light Carrier energy plate Artillery|full
+FULL Battleship beam shield Artillery|FULL Heavy Gunboat beam plate Artillery|full
+FULL Dreadnought energy plate AttackRuns|FULL Battleship guided shield AttackRuns|full
+FULL Battleship kinetic plate ShortRange|FULL Battleship beam plate Artillery|full
+FULL Dreadnought guided shield AttackRuns|FULL Heavy Gunboat energy shield Artillery|full
+FULL Dreadnought energy plate Artillery|FULL Light Carrier guided shield AttackRuns|full
+FULL Hunter guided plate ShortRange|FULL Dreadnought kinetic plate Artillery|full
+FULL Battleship energy plate AttackRuns|FULL Battleship kinetic plate ShortRange|full
+FULL Battleship guided shield Artillery|FULL Battleship beam plate ShortRange|full
+FULL Gunboat beam shield AttackRuns|FULL Dreadnought guided shield AttackRuns|full
+FULL Hunter guided shield Artillery|FULL Battleship guided plate Artillery|full
+FULL Dreadnought guided shield Artillery|FULL Hunter energy shield AttackRuns|full
+FULL Heavy Gunboat energy plate Artillery|FULL Dreadnought energy plate AttackRuns|full
+FULL Hunter beam plate Artillery|FULL Battleship energy shield Artillery|full
+FULL Hunter guided plate ShortRange|FULL Gunboat energy plate ShortRange|full
+FULL LightCruiser kinetic shield Artillery|FULL Light Carrier guided shield AttackRuns|full
+FULL Dreadnought beam plate AttackRuns|FULL Heavy Gunboat guided shield AttackRuns|full
+FULL Dreadnought beam plate ShortRange|FULL Dreadnought energy shield AttackRuns|full
+FULL LightCruiser energy shield ShortRange|FULL Dreadnought beam plate Artillery|full
+FULL LightCruiser kinetic plate AttackRuns|FULL Gunboat kinetic plate Artillery|full
+FULL LightCruiser energy plate ShortRange|FULL Light Carrier beam shield Artillery|full
+FULL LightCruiser energy plate Artillery|FULL LightCruiser kinetic shield AttackRuns|full
+FULL Hunter kinetic plate Artillery|FULL LightCruiser energy plate AttackRuns|full
+FULL Dreadnought kinetic plate AttackRuns|FULL LightCruiser beam shield AttackRuns|full
+FULL Dreadnought guided shield ShortRange|FULL Dreadnought beam shield Artillery|full
+FULL Dreadnought energy plate AttackRuns|FULL Battleship beam plate Artillery|full
+FULL Hunter energy shield AttackRuns|FULL Heavy Gunboat guided shield Artillery|full
+FULL Heavy Gunboat energy shield AttackRuns|FULL Battleship guided plate Artillery|full
+FULL LightCruiser energy plate ShortRange|FULL Dreadnought guided plate Artillery|full
+FULL Gunboat kinetic plate AttackRuns|FULL Hunter guided plate Artillery|full
+FULL LightCruiser guided plate ShortRange|FULL Battleship beam shield Artillery|full
+FULL Battleship energy plate Artillery|FULL Dreadnought guided plate ShortRange|full
+FULL Gunboat beam shield Artillery|FULL Heavy Gunboat kinetic plate ShortRange|full
+FULL LightCruiser guided shield ShortRange|FULL Light Carrier guided plate AttackRuns|full
+FULL Hunter beam shield AttackRuns|FULL Heavy Gunboat guided shield AttackRuns|full
+FULL Dreadnought guided shield Artillery|FULL Battleship kinetic shield Artillery|full
+FULL Battleship energy plate AttackRuns|FULL Heavy Gunboat energy shield Artillery|full
+FULL LightCruiser guided shield ShortRange|FULL Light Carrier beam plate Artillery|full
+FULL Heavy Gunboat guided shield ShortRange|FULL Hunter kinetic plate AttackRuns|full
+FULL Dreadnought kinetic shield Artillery|FULL Hunter kinetic plate ShortRange|full
+FULL Heavy Gunboat energy shield ShortRange|FULL LightCruiser guided plate Artillery|full
+FULL LightCruiser guided plate ShortRange|FULL Light Carrier kinetic shield Artillery|full
+FULL Hunter guided plate Artillery|FULL Battleship guided plate AttackRuns|full
+FULL Gunboat kinetic shield Artillery|FULL Heavy Gunboat kinetic plate AttackRuns|full
+FULL Hunter beam shield ShortRange|FULL Hunter beam shield Artillery|full
+FULL Gunboat guided shield ShortRange|FULL LightCruiser beam plate AttackRuns|full
+FULL LightCruiser guided shield AttackRuns|FULL Dreadnought energy shield Artillery|full
+FULL LightCruiser beam plate Artillery|FULL Light Carrier beam shield Artillery|full
+FULL Hunter energy plate Artillery|FULL Heavy Gunboat energy shield Artillery|full
+FULL Gunboat guided shield Artillery|FULL Battleship kinetic shield ShortRange|full
+FULL Gunboat beam plate Artillery|FULL Dreadnought guided plate AttackRuns|full
+FULL Heavy Gunboat kinetic shield ShortRange|FULL Dreadnought kinetic plate Artillery|full
+FULL Light Carrier kinetic shield AttackRuns|FULL Light Carrier beam plate Artillery|full
+FULL Gunboat guided shield AttackRuns|FULL Dreadnought energy plate ShortRange|full

@@ -1,0 +1,9 @@
+AI LHEAVYGG3 V0|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v0
+AI LHEAVYGG3 V1|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v1
+AI LHEAVYGG3 V2|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v2
+AI LHEAVYGG3 V3|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v3
+AI LHEAVYGG3 V4|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v4
+AI LHEAVYGG3 V5|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v5
+AI LHEAVYGG3 V6|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v6
+AI LHEAVYGG3 V7|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v7
+AI LHEAVYGG3 V8|FULL Heavy Gunboat guided shield ShortRange|lheavygg3-v8

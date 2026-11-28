@@ -1,0 +1,8 @@
+LLM Aegis BS|b2c5|flank
+LLM Aegis OL|b2c5|flank
+LLM Aegis BS|b3c6|flank
+LLM Aegis OL|b3c6|flank
+LLM Shield 5R|b2c5|flank
+LLM Shield 5R BR|b2c5|flank
+LLM Shield 5R OL|b2c5|flank
+LLM Shield 5R|b3c6|flank

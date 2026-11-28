@@ -1,0 +1,9 @@
+AI LGUNBOAG3 V0|FULL Gunboat guided plate ShortRange|lgunboag3-v0
+AI LGUNBOAG3 V1|FULL Gunboat guided plate ShortRange|lgunboag3-v1
+AI LGUNBOAG3 V2|FULL Gunboat guided plate ShortRange|lgunboag3-v2
+AI LGUNBOAG3 V3|FULL Gunboat guided plate ShortRange|lgunboag3-v3
+AI LGUNBOAG3 V4|FULL Gunboat guided plate ShortRange|lgunboag3-v4
+AI LGUNBOAG3 V5|FULL Gunboat guided plate ShortRange|lgunboag3-v5
+AI LGUNBOAG3 V6|FULL Gunboat guided plate ShortRange|lgunboag3-v6
+AI LGUNBOAG3 V7|FULL Gunboat guided plate ShortRange|lgunboag3-v7
+AI LGUNBOAG3 V8|FULL Gunboat guided plate ShortRange|lgunboag3-v8

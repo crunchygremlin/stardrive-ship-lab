@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Data \u2014 StarDrive ship lab</title><style>
+:root{--bg:#14171c;--panel:#1b1f26;--ink:#e6e8ea;--dim:#8b949e;--line:#2b313a;
+--gold:#ffd479;--link:#8ecbff;--ok:#8ad06a;--bad:#ff7a5c;--warn:#e0b34a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Georgia,serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+code{font:12.5px ui-monospace,monospace;color:#c9d1d9;background:#20252d;padding:0 3px;border-radius:3px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px;
+overflow:auto;font:12px/1.5 ui-monospace,monospace;color:#c9d1d9}
+pre code{background:none;padding:0}
+.bar{position:sticky;top:0;z-index:9;background:rgba(20,23,28,.94);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1240px;margin:0 auto;padding:10px 28px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;font:12px ui-monospace,monospace;padding:5px 12px;border:1px solid #3a424e;
+border-radius:999px;background:var(--panel);color:var(--ink)}
+.btn:hover{border-color:var(--link);text-decoration:none}
+.btn.on{border-color:#6b5a2b;background:#2a261b;color:var(--gold)}
+.head{max-width:1240px;margin:0 auto;padding:34px 28px 6px}
+h1{font-size:27px;margin:0 0 8px;line-height:1.25}
+p.lede{color:var(--dim);max-width:82ch;margin:0 0 12px}
+p{margin:0 0 10px}
+.shell{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;max-width:1240px;
+margin:0 auto;padding:8px 28px 70px;align-items:start}
+@media(max-width:920px){.shell{grid-template-columns:1fr;gap:26px}}
+main{min-width:0}
+h2{font-size:12.5px;margin:30px 0 10px;color:#c9d1d9;text-transform:uppercase;letter-spacing:1.2px;
+font-family:ui-monospace,monospace}
+h3{font-size:15px;margin:26px 0 8px}
+h4{font-size:13px;margin:20px 0 6px;color:#c9d1d9}
+ul,ol{margin:0 0 10px;padding-left:22px}li{margin:0 0 6px}
+table{border-collapse:collapse;width:100%;font:12.5px ui-monospace,monospace;margin:4px 0 12px}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:normal}
+td.n,.num{text-align:right;white-space:nowrap;color:var(--gold);font-variant-numeric:tabular-nums}
+.note,.sub,.kicker{color:var(--dim);font-size:13px}
+.facts{display:flex;gap:20px;flex-wrap:wrap;font:12px ui-monospace,monospace;color:#c9d1d9;
+background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:9px 13px;margin:14px 0 0}
+.facts b{color:var(--gold);font-weight:normal}
+aside{position:sticky;top:56px;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:4px 16px 14px;max-height:calc(100vh - 80px);overflow:auto;font-size:13px}
+@media(max-width:920px){aside{position:static;max-height:none}}
+aside h2{margin:14px 0 6px}
+aside a{display:block;padding:3px 0;border-bottom:1px solid #232a33;color:#c9d1d9}
+aside a:last-child{border-bottom:0}
+aside a.l3{padding-left:12px;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:10px 0 4px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;display:block}
+.card b{font-size:22px;display:block;margin-bottom:2px;color:var(--gold);font-weight:normal}
+.card span{color:var(--dim);font-size:12.5px;display:block;line-height:1.45}
+.card:hover{border-color:var(--link);text-decoration:none}
+.pbar{background:#232c3a;border-radius:4px;height:6px;margin-top:6px;overflow:hidden}
+.pbar i{display:block;height:100%;background:#4ea1ff}
+tr.mute td{opacity:.62}
+.good{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.sig{font:12px/1.5 ui-monospace,monospace;color:#b9c7d6}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font:12.5px ui-monospace,monospace;color:#c9d1d9}
+summary b{color:var(--ink);font-weight:normal}
+.legend{font:11.5px/1.6 ui-monospace,monospace;color:var(--dim)}
+.meta{font:12px ui-monospace,monospace;color:var(--dim);border-top:1px solid var(--line);
+margin-top:34px;padding-top:10px}
+blockquote{margin:0 0 12px;padding:2px 0 2px 14px;border-left:2px solid var(--line);color:var(--dim)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+</style></head><body><nav class="bar"><div class="in"><a class="btn" href="index.html">Index</a><a class="btn" href="state.html">State</a><a class="btn" href="skill.html">Skill</a><a class="btn" href="ships.html">Ships</a><a class="btn on" href="data.html">Data</a><a class="btn" href="https://github.com/crunchygremlin/stardrive-ship-lab">Repository &nearr;</a></div></nav><div class="head"><h1>Data</h1><p class="lede">What a flight costs on disk, what a net can be trained on, and where each piece is kept — measured, with the GitHub ceilings beside it.</p></div><div class="shell"><main>
+<h2>What is measured, and what is kept</h2>
+<p>The flights are the evidence: every claim on the state page names a <code>duel-*</code> or
+<code>arena-*</code> file, and all of them are replayable because the arena takes a spec, not a
+recording. That is why the corpus stays local and only its shape is published here.</p>
+<table><thead><tr><th>form</th><th>size</th><th>files</th><th>what it is</th></tr></thead>
+<tbody><tr><td>duel json</td><td class="num">1.2 GB</td><td class="num">5,425</td><td class="sub">one file per flight, full telemetry</td></tr><tr><td>hits csv</td><td class="num">312 MB</td><td class="num">5,425</td><td class="sub">one row per hit: attacker, weapon, defence, raw</td></tr><tr><td>samples csv</td><td class="num">78 MB</td><td class="num">5,425</td><td class="sub">one row per tick: time, distance, hull, shield</td></tr><tr><td>text logs and specs</td><td class="num">60 MB</td><td class="num">—</td><td class="sub">the arena spec and its stdout per run</td></tr><tr><td>arena summary json</td><td class="num">3.6 MB</td><td class="num">52</td><td class="sub">per-run totals, the replayable index</td></tr><tr><td>designs</td><td class="num">2.6 MB</td><td class="num">590</td><td class="sub">38 of them are this workshop's</td></tr><tr><td>distilled edge table</td><td class="num">212 KB</td><td class="num">5,425</td><td class="sub">40 B per flight — what a net actually trains on</td></tr></tbody></table>
+<p class="note">Measured 2026-11-28. The full telemetry is 1.2 GB; packed with <code>zstd -1</code> it is
+about 18 MB, so a public copy belongs on the Releases tab, not in commits.</p>
+
+<h2>How much of it GitHub will take</h2>
+<table><thead><tr><th>place</th><th>limit</th></tr></thead><tbody><tr><td>a file in a normal commit</td><td class="sub">50 MiB warns, 100 MiB is blocked</td></tr><tr><td>a repository</td><td class="sub">under 1 GB ideal, under 5 GB strongly recommended, 10 GB of .git is the guidance</td></tr><tr><td>one push</td><td class="sub">2 GB</td></tr><tr><td>Git LFS, free</td><td class="sub">10 GiB stored and 10 GiB downloaded a month, 2 GB per file</td></tr><tr><td>a release asset</td><td class="sub">2 GiB per file, no total and no bandwidth cap</td></tr><tr><td>a Pages site</td><td class="sub">1 GB published, 100 GB of traffic a month, soft</td></tr></tbody></table>
+<p class="note">So: the designs, the specs, the scripts and a distilled edge table (212 KB) all fit in a
+repository with three orders of magnitude to spare. The json and the csv do not belong in git — every
+run adds another 200 MB that git keeps forever.</p>
+
+<h2>Flying one</h2>
+<p>A spec is one line per flight, <code>design|opponent|tag</code>; the file name is the log name. Both
+seats are flown; a cell is a result at n &ge; 3 with |&Delta;L| &ge; 0.11.</p>
+<pre><code># gate 1, no flight: does it load, and what does the shipyard say?
+NOBUILD=1 bash scripts/run.sh check spec.txt
+
+# gate 3, the experiment: three flights a seat, 60 s cap
+NOBUILD=1 STARDRIVE_COMBAT_SECONDS=60 bash scripts/run.sh arena spec.txt</code></pre>
+<p>The runner is <code>TestRunner.dll</code> from <code>UnitTests</code> in the game repository, under
+Wine on Linux; <code>scripts/run.sh</code> is the wrapper this site ships.</p>
+
+<h2>The scripts</h2>
+<p><code>scripts/tools/</code> holds the design and analysis toolkit — <code>mkdesign.py</code>,
+<code>signature.py</code>, <code>analyze.py</code>, <code>grid.py</code>, <code>field.py</code>,
+<code>erapool.py</code>, <code>nnshape.py</code> and the rest. The skill forbids using them to answer a
+question during a hand-built run; they exist to check a reading, not to invent a ship.</p>
+<p><code>scripts/specs/</code> is the experimental record: the arena specification for every run.</p>
+
+<h2>How to read a result</h2>
+<p>L is damage taken / damage dealt, summed over the attacker's weapons only, median over the flights.
+Lower is better, 1.00 is break-even, and the two seats differ by about 0.11, which is the floor.</p>
+<p class="note">The arena stops at the kill, so a ship that dies at 8.5 s reports an eight-second
+exchange. That is a fact about the measurement, not about the ship, and the page says so wherever it
+matters.</p>
+</main></div></body></html>

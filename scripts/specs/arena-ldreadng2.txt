@@ -1,0 +1,9 @@
+AI LDREADNG2 V0|FULL Dreadnought guided shield ShortRange|ldreadng2-v0
+AI LDREADNG2 V1|FULL Dreadnought guided shield ShortRange|ldreadng2-v1
+AI LDREADNG2 V2|FULL Dreadnought guided shield ShortRange|ldreadng2-v2
+AI LDREADNG2 V3|FULL Dreadnought guided shield ShortRange|ldreadng2-v3
+AI LDREADNG2 V4|FULL Dreadnought guided shield ShortRange|ldreadng2-v4
+AI LDREADNG2 V5|FULL Dreadnought guided shield ShortRange|ldreadng2-v5
+AI LDREADNG2 V6|FULL Dreadnought guided shield ShortRange|ldreadng2-v6
+AI LDREADNG2 V7|FULL Dreadnought guided shield ShortRange|ldreadng2-v7
+AI LDREADNG2 V8|FULL Dreadnought guided shield ShortRange|ldreadng2-v8

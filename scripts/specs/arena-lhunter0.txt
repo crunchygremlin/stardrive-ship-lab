@@ -1,0 +1,72 @@
+FULL Hunter beam plate Artillery|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter beam plate Artillery|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter beam plate Artillery|Talon Slayer mk1|lhunter0
+FULL Hunter beam plate AttackRuns|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter beam plate AttackRuns|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter beam plate AttackRuns|Talon Slayer mk1|lhunter0
+FULL Hunter beam plate ShortRange|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter beam plate ShortRange|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter beam plate ShortRange|Talon Slayer mk1|lhunter0
+FULL Hunter beam shield Artillery|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter beam shield Artillery|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter beam shield Artillery|Talon Slayer mk1|lhunter0
+FULL Hunter beam shield AttackRuns|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter beam shield AttackRuns|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter beam shield AttackRuns|Talon Slayer mk1|lhunter0
+FULL Hunter beam shield ShortRange|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter beam shield ShortRange|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter beam shield ShortRange|Talon Slayer mk1|lhunter0
+FULL Hunter energy plate Artillery|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter energy plate Artillery|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter energy plate Artillery|Talon Slayer mk1|lhunter0
+FULL Hunter energy plate AttackRuns|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter energy plate AttackRuns|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter energy plate AttackRuns|Talon Slayer mk1|lhunter0
+FULL Hunter energy plate ShortRange|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter energy plate ShortRange|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter energy plate ShortRange|Talon Slayer mk1|lhunter0
+FULL Hunter energy shield Artillery|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter energy shield Artillery|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter energy shield Artillery|Talon Slayer mk1|lhunter0
+FULL Hunter energy shield AttackRuns|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter energy shield AttackRuns|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter energy shield AttackRuns|Talon Slayer mk1|lhunter0
+FULL Hunter energy shield ShortRange|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter energy shield ShortRange|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter energy shield ShortRange|Talon Slayer mk1|lhunter0
+FULL Hunter guided plate Artillery|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter guided plate Artillery|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter guided plate Artillery|Talon Slayer mk1|lhunter0
+FULL Hunter guided plate AttackRuns|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter guided plate AttackRuns|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter guided plate AttackRuns|Talon Slayer mk1|lhunter0
+FULL Hunter guided plate ShortRange|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter guided plate ShortRange|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter guided plate ShortRange|Talon Slayer mk1|lhunter0
+FULL Hunter guided shield Artillery|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter guided shield Artillery|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter guided shield Artillery|Talon Slayer mk1|lhunter0
+FULL Hunter guided shield AttackRuns|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter guided shield AttackRuns|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter guided shield AttackRuns|Talon Slayer mk1|lhunter0
+FULL Hunter guided shield ShortRange|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter guided shield ShortRange|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter guided shield ShortRange|Talon Slayer mk1|lhunter0
+FULL Hunter kinetic plate Artillery|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter kinetic plate Artillery|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter kinetic plate Artillery|Talon Slayer mk1|lhunter0
+FULL Hunter kinetic plate AttackRuns|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter kinetic plate AttackRuns|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter kinetic plate AttackRuns|Talon Slayer mk1|lhunter0
+FULL Hunter kinetic plate ShortRange|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter kinetic plate ShortRange|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter kinetic plate ShortRange|Talon Slayer mk1|lhunter0
+FULL Hunter kinetic shield Artillery|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter kinetic shield Artillery|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter kinetic shield Artillery|Talon Slayer mk1|lhunter0
+FULL Hunter kinetic shield AttackRuns|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter kinetic shield AttackRuns|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter kinetic shield AttackRuns|Talon Slayer mk1|lhunter0
+FULL Hunter kinetic shield ShortRange|FULL Hunter guided plate ShortRange|lhunter0
+FULL Hunter kinetic shield ShortRange|FULL Hunter guided shield ShortRange|lhunter0
+FULL Hunter kinetic shield ShortRange|Talon Slayer mk1|lhunter0

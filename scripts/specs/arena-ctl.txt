@@ -1,0 +1,4 @@
+LLM Armour R5|b2c5|ctl
+LLM Armour R5|b3c6|ctl
+LLM LRM Orbit|b2c5|lrmol
+LLM LRM Orbit|b3c6|lrmol

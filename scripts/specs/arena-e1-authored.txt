@@ -1,0 +1,42 @@
+E1 Gunboat brawl|E1 Gunboat kiter|e1a
+E1 Gunboat brawl|E1 Gunboat shield brawl|e1a
+E1 Gunboat brawl|E1 HvyGB brawl|e1a
+E1 Gunboat brawl|E1 HvyGB artillery|e1a
+E1 Gunboat brawl|E1 HvyGB plasma brawl|e1a
+E1 Gunboat brawl|E1 HvyGB troop barge|e1a
+E1 Gunboat kiter|E1 Gunboat brawl|e1a
+E1 Gunboat kiter|E1 Gunboat shield brawl|e1a
+E1 Gunboat kiter|E1 HvyGB brawl|e1a
+E1 Gunboat kiter|E1 HvyGB artillery|e1a
+E1 Gunboat kiter|E1 HvyGB plasma brawl|e1a
+E1 Gunboat kiter|E1 HvyGB troop barge|e1a
+E1 Gunboat shield brawl|E1 Gunboat brawl|e1a
+E1 Gunboat shield brawl|E1 Gunboat kiter|e1a
+E1 Gunboat shield brawl|E1 HvyGB brawl|e1a
+E1 Gunboat shield brawl|E1 HvyGB artillery|e1a
+E1 Gunboat shield brawl|E1 HvyGB plasma brawl|e1a
+E1 Gunboat shield brawl|E1 HvyGB troop barge|e1a
+E1 HvyGB brawl|E1 Gunboat brawl|e1a
+E1 HvyGB brawl|E1 Gunboat kiter|e1a
+E1 HvyGB brawl|E1 Gunboat shield brawl|e1a
+E1 HvyGB brawl|E1 HvyGB artillery|e1a
+E1 HvyGB brawl|E1 HvyGB plasma brawl|e1a
+E1 HvyGB brawl|E1 HvyGB troop barge|e1a
+E1 HvyGB artillery|E1 Gunboat brawl|e1a
+E1 HvyGB artillery|E1 Gunboat kiter|e1a
+E1 HvyGB artillery|E1 Gunboat shield brawl|e1a
+E1 HvyGB artillery|E1 HvyGB brawl|e1a
+E1 HvyGB artillery|E1 HvyGB plasma brawl|e1a
+E1 HvyGB artillery|E1 HvyGB troop barge|e1a
+E1 HvyGB plasma brawl|E1 Gunboat brawl|e1a
+E1 HvyGB plasma brawl|E1 Gunboat kiter|e1a
+E1 HvyGB plasma brawl|E1 Gunboat shield brawl|e1a
+E1 HvyGB plasma brawl|E1 HvyGB brawl|e1a
+E1 HvyGB plasma brawl|E1 HvyGB artillery|e1a
+E1 HvyGB plasma brawl|E1 HvyGB troop barge|e1a
+E1 HvyGB troop barge|E1 Gunboat brawl|e1a
+E1 HvyGB troop barge|E1 Gunboat kiter|e1a
+E1 HvyGB troop barge|E1 Gunboat shield brawl|e1a
+E1 HvyGB troop barge|E1 HvyGB brawl|e1a
+E1 HvyGB troop barge|E1 HvyGB artillery|e1a
+E1 HvyGB troop barge|E1 HvyGB plasma brawl|e1a

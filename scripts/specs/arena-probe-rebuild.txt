@@ -1,0 +1,4 @@
+FULL Battleship kinetic plate ShortRange|FULL LightCruiser kinetic plate ShortRange|full
+FULL Battleship kinetic plate ShortRange|FULL LightCruiser guided shield Artillery|full
+FULL Battleship kinetic plate ShortRange|FULL LightCruiser beam plate AttackRuns|full
+FULL Battleship kinetic plate ShortRange|FULL LightCruiser energy shield ShortRange|full

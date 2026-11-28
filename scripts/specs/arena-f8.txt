@@ -1,0 +1,12 @@
+E1 Hunter energy plate|E1 Gunboat kinetic plate|f8-1
+E1 Hunter energy plate|E1 Gunboat kinetic plate|f8-2
+E1 Hunter energy plate|E1 LightCruiser kinetic plate|f8-3
+E1 Hunter energy plate|E1 LightCruiser kinetic plate|f8-4
+E1 Hunter beam plate|E1 Gunboat kinetic plate|f8-5
+E1 Hunter beam plate|E1 Gunboat kinetic plate|f8-6
+E1 Hunter beam plate|E1 LightCruiser kinetic plate|f8-7
+E1 Hunter beam plate|E1 LightCruiser kinetic plate|f8-8
+E1 Hunter guided shield|E1 Gunboat kinetic plate|f8-9
+E1 Hunter guided shield|E1 Gunboat kinetic plate|f8-10
+E1 Hunter guided shield|E1 LightCruiser kinetic plate|f8-11
+E1 Hunter guided shield|E1 LightCruiser kinetic plate|f8-12

@@ -1,0 +1,12 @@
+E1 Hunter kinetic plate|E1 Gunboat kinetic plate|f7-1
+E1 Hunter kinetic plate|E1 Gunboat kinetic plate|f7-2
+E1 Hunter kinetic plate|E1 LightCruiser kinetic plate|f7-3
+E1 Hunter kinetic plate|E1 LightCruiser kinetic plate|f7-4
+E1 Hunter guided plate|E1 Gunboat kinetic plate|f7-5
+E1 Hunter guided plate|E1 Gunboat kinetic plate|f7-6
+E1 Hunter guided plate|E1 LightCruiser kinetic plate|f7-7
+E1 Hunter guided plate|E1 LightCruiser kinetic plate|f7-8
+E1 Gunboat kinetic plate|E1 Gunboat kinetic plate|f7-9
+E1 Gunboat kinetic plate|E1 Gunboat kinetic plate|f7-10
+E1 Gunboat kinetic plate|E1 LightCruiser kinetic plate|f7-11
+E1 Gunboat kinetic plate|E1 LightCruiser kinetic plate|f7-12

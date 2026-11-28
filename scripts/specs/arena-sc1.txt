@@ -1,0 +1,29 @@
+SC Plasma Arty|SC Stance HoldPosition|sc1
+SC Plasma Arty|b3c6|sc1
+SC Plasma Arty|b2c5|sc1
+SC Plasma Runs|SC Stance HoldPosition|sc1
+SC Plasma Runs|b3c6|sc1
+SC Plasma Runs|b2c5|sc1
+SC Plasma Short|SC Stance HoldPosition|sc1
+SC Plasma Short|b3c6|sc1
+SC Plasma Short|b2c5|sc1
+SC Stance Artillery|SC Stance HoldPosition|sc1
+SC Stance Artillery|b3c6|sc1
+SC Stance Artillery|b2c5|sc1
+SC Stance AttackRuns|SC Stance HoldPosition|sc1
+SC Stance AttackRuns|b3c6|sc1
+SC Stance AttackRuns|b2c5|sc1
+SC Stance BroadsideLeft|SC Stance HoldPosition|sc1
+SC Stance BroadsideLeft|b3c6|sc1
+SC Stance BroadsideLeft|b2c5|sc1
+SC Stance GuardMode|SC Stance HoldPosition|sc1
+SC Stance GuardMode|b3c6|sc1
+SC Stance GuardMode|b2c5|sc1
+SC Stance HoldPosition|b3c6|sc1
+SC Stance HoldPosition|b2c5|sc1
+SC Stance OrbitLeft|SC Stance HoldPosition|sc1
+SC Stance OrbitLeft|b3c6|sc1
+SC Stance OrbitLeft|b2c5|sc1
+SC Stance ShortRange|SC Stance HoldPosition|sc1
+SC Stance ShortRange|b3c6|sc1
+SC Stance ShortRange|b2c5|sc1

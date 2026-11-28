@@ -1,0 +1,36 @@
+Talon Slayer mk1-e1|E2 Hunter kinetic plate|f2-1
+Talon Slayer mk1-e1|E2 Hunter kinetic plate|f2-2
+Talon Slayer mk1-e1|E2 Hunter kinetic plate|f2-3
+Talon Slayer mk1-e1|E2 Gunboat kinetic shield|f2-4
+Talon Slayer mk1-e1|E2 Gunboat kinetic shield|f2-5
+Talon Slayer mk1-e1|E2 Gunboat kinetic shield|f2-6
+Talon Slayer mk1-e1|E2 LightCruiser kinetic plate|f2-7
+Talon Slayer mk1-e1|E2 LightCruiser kinetic plate|f2-8
+Talon Slayer mk1-e1|E2 LightCruiser kinetic plate|f2-9
+Talon Slayer mk1-e1|E2 Battleship kinetic shield|f2-10
+Talon Slayer mk1-e1|E2 Battleship kinetic shield|f2-11
+Talon Slayer mk1-e1|E2 Battleship kinetic shield|f2-12
+Talon Slayer mk1-e1|E2 Hunter guided plate|f2-13
+Talon Slayer mk1-e1|E2 Hunter guided plate|f2-14
+Talon Slayer mk1-e1|E2 Hunter guided plate|f2-15
+Talon Slayer mk1-e1|E2 Gunboat guided shield|f2-16
+Talon Slayer mk1-e1|E2 Gunboat guided shield|f2-17
+Talon Slayer mk1-e1|E2 Gunboat guided shield|f2-18
+E2 Gunboat kinetic plate|E2 Hunter kinetic plate|f2-19
+E2 Gunboat kinetic plate|E2 Hunter kinetic plate|f2-20
+E2 Gunboat kinetic plate|E2 Hunter kinetic plate|f2-21
+E2 Gunboat kinetic plate|E2 Gunboat kinetic shield|f2-22
+E2 Gunboat kinetic plate|E2 Gunboat kinetic shield|f2-23
+E2 Gunboat kinetic plate|E2 Gunboat kinetic shield|f2-24
+E2 Gunboat kinetic plate|E2 LightCruiser kinetic plate|f2-25
+E2 Gunboat kinetic plate|E2 LightCruiser kinetic plate|f2-26
+E2 Gunboat kinetic plate|E2 LightCruiser kinetic plate|f2-27
+E2 Gunboat kinetic plate|E2 Battleship kinetic shield|f2-28
+E2 Gunboat kinetic plate|E2 Battleship kinetic shield|f2-29
+E2 Gunboat kinetic plate|E2 Battleship kinetic shield|f2-30
+E2 Gunboat kinetic plate|E2 Hunter guided plate|f2-31
+E2 Gunboat kinetic plate|E2 Hunter guided plate|f2-32
+E2 Gunboat kinetic plate|E2 Hunter guided plate|f2-33
+E2 Gunboat kinetic plate|E2 Gunboat guided shield|f2-34
+E2 Gunboat kinetic plate|E2 Gunboat guided shield|f2-35
+E2 Gunboat kinetic plate|E2 Gunboat guided shield|f2-36

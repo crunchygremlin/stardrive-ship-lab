@@ -1,0 +1,32 @@
+SC2 Alpha|b3c6|sc2
+SC2 Alpha|b2c5|sc2
+SC2 Alpha|TL Missile t810|sc2
+SC2 Alpha|SC Stance HoldPosition|sc2
+SC2 Mix AllLong Arty|b3c6|sc2
+SC2 Mix AllLong Arty|b2c5|sc2
+SC2 Mix AllLong Arty|TL Missile t810|sc2
+SC2 Mix AllLong Arty|SC Stance HoldPosition|sc2
+SC2 Tank|b3c6|sc2
+SC2 Tank|b2c5|sc2
+SC2 Tank|TL Missile t810|sc2
+SC2 Tank|SC Stance HoldPosition|sc2
+SC2 Ton1|b3c6|sc2
+SC2 Ton1|b2c5|sc2
+SC2 Ton1|TL Missile t810|sc2
+SC2 Ton1|SC Stance HoldPosition|sc2
+SC2 Ton2|b3c6|sc2
+SC2 Ton2|b2c5|sc2
+SC2 Ton2|TL Missile t810|sc2
+SC2 Ton2|SC Stance HoldPosition|sc2
+SC2 Ton4|b3c6|sc2
+SC2 Ton4|b2c5|sc2
+SC2 Ton4|TL Missile t810|sc2
+SC2 Ton4|SC Stance HoldPosition|sc2
+SC2 Ton6|b3c6|sc2
+SC2 Ton6|b2c5|sc2
+SC2 Ton6|TL Missile t810|sc2
+SC2 Ton6|SC Stance HoldPosition|sc2
+SC2 Ton9|b3c6|sc2
+SC2 Ton9|b2c5|sc2
+SC2 Ton9|TL Missile t810|sc2
+SC2 Ton9|SC Stance HoldPosition|sc2

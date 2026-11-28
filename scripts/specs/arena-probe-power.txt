@@ -1,0 +1,200 @@
+AI EVHUNTER V0|FULL Battleship kinetic plate ShortRange|full
+AI LLIGHTCG2 V7|FULL Battleship kinetic plate ShortRange|full
+AI LHUNTERG2 V5|FULL Battleship kinetic plate Artillery|full
+AI LHEAVYGG2 V3|FULL Battleship kinetic plate AttackRuns|full
+AI LGUNBOAG1 V1|FULL Battleship kinetic shield ShortRange|full
+AI LBATTLEG1 V8|FULL Battleship kinetic shield Artillery|full
+AI LLIGHTCG3 V7|FULL Battleship kinetic shield Artillery|full
+AI LHUNTERG3 V5|FULL Battleship kinetic shield AttackRuns|full
+AI LHEAVYGG3 V3|FULL Battleship energy plate ShortRange|full
+AI LGUNBOAG2 V1|FULL Battleship energy plate Artillery|full
+AI LBATTLEG2 V8|FULL Battleship energy plate AttackRuns|full
+AI LLIGHTCG4 V7|FULL Battleship energy plate AttackRuns|full
+AI LHUNTERG4 V5|FULL Battleship energy shield ShortRange|full
+AI LHEAVYGG4 V3|FULL Battleship energy shield Artillery|full
+AI LGUNBOAG3 V1|FULL Battleship energy shield AttackRuns|full
+AI LBATTLEG3 V8|FULL Battleship beam plate ShortRange|full
+AI LLIGHTCG5 V7|FULL Battleship beam plate ShortRange|full
+AI LHUNTERG5 V5|FULL Battleship beam plate Artillery|full
+AI LHEAVYGG5 V3|FULL Battleship beam plate AttackRuns|full
+AI LGUNBOAG4 V1|FULL Battleship beam shield ShortRange|full
+AI LBATTLEG4 V8|FULL Battleship beam shield Artillery|full
+AI LLIGHTCG6 V7|FULL Battleship beam shield Artillery|full
+AI LLIGHTCG1 V5|FULL Battleship beam shield AttackRuns|full
+AI LHUNTERG1 V3|FULL Battleship guided plate ShortRange|full
+AI LHEAVYGG1 V1|FULL Battleship guided plate Artillery|full
+AI LDREADNG1 V8|FULL Battleship guided plate AttackRuns|full
+AI LLIGHTCG7 V7|FULL Battleship guided plate AttackRuns|full
+AI LLIGHTCG2 V5|FULL Battleship guided shield ShortRange|full
+AI LHUNTERG2 V3|FULL Battleship guided shield Artillery|full
+AI LHEAVYGG2 V1|FULL Battleship guided shield AttackRuns|full
+AI LDREADNG2 V8|FULL Dreadnought kinetic plate ShortRange|full
+AI LBATTLEG1 V6|FULL Dreadnought kinetic plate Artillery|full
+AI LLIGHTCG3 V5|FULL Dreadnought kinetic plate Artillery|full
+AI LHUNTERG3 V3|FULL Dreadnought kinetic plate AttackRuns|full
+AI LHEAVYGG3 V1|FULL Dreadnought kinetic shield ShortRange|full
+AI LGUNBOAG1 V8|FULL Dreadnought kinetic shield Artillery|full
+AI LBATTLEG2 V6|FULL Dreadnought kinetic shield AttackRuns|full
+AI LLIGHTCG4 V5|FULL Dreadnought kinetic shield AttackRuns|full
+AI LHUNTERG4 V3|FULL Dreadnought energy plate ShortRange|full
+AI LHEAVYGG4 V1|FULL Dreadnought energy plate Artillery|full
+AI LGUNBOAG2 V8|FULL Dreadnought energy plate AttackRuns|full
+AI LBATTLEG3 V6|FULL Dreadnought energy shield ShortRange|full
+AI LLIGHTCG5 V5|FULL Dreadnought energy shield ShortRange|full
+AI LHUNTERG5 V3|FULL Dreadnought energy shield Artillery|full
+AI LHEAVYGG5 V1|FULL Dreadnought energy shield AttackRuns|full
+AI LGUNBOAG3 V8|FULL Dreadnought beam plate ShortRange|full
+AI LBATTLEG4 V6|FULL Dreadnought beam plate Artillery|full
+AI LLIGHTCG6 V5|FULL Dreadnought beam plate Artillery|full
+AI LLIGHTCG1 V3|FULL Dreadnought beam plate AttackRuns|full
+AI LHUNTERG1 V1|FULL Dreadnought beam shield ShortRange|full
+AI LGUNBOAG4 V8|FULL Dreadnought beam shield Artillery|full
+AI LDREADNG1 V6|FULL Dreadnought beam shield AttackRuns|full
+AI LLIGHTCG7 V5|FULL Dreadnought beam shield AttackRuns|full
+AI LLIGHTCG2 V3|FULL Dreadnought guided plate ShortRange|full
+AI LHUNTERG2 V1|FULL Dreadnought guided plate Artillery|full
+AI LHEAVYGG1 V8|FULL Dreadnought guided plate AttackRuns|full
+AI LDREADNG2 V6|FULL Dreadnought guided shield ShortRange|full
+AI LBATTLEG1 V4|FULL Dreadnought guided shield Artillery|full
+AI LLIGHTCG3 V3|FULL Dreadnought guided shield Artillery|full
+AI LHUNTERG3 V1|FULL Dreadnought guided shield AttackRuns|full
+AI LHEAVYGG2 V8|FULL Gunboat kinetic plate ShortRange|full
+AI LGUNBOAG1 V6|FULL Gunboat kinetic plate Artillery|full
+AI LBATTLEG2 V4|FULL Gunboat kinetic plate AttackRuns|full
+AI LLIGHTCG4 V3|FULL Gunboat kinetic plate AttackRuns|full
+AI LHUNTERG4 V1|FULL Gunboat kinetic shield ShortRange|full
+AI LHEAVYGG3 V8|FULL Gunboat kinetic shield Artillery|full
+AI LGUNBOAG2 V6|FULL Gunboat kinetic shield AttackRuns|full
+AI LBATTLEG3 V4|FULL Gunboat energy plate ShortRange|full
+AI LLIGHTCG5 V3|FULL Gunboat energy plate ShortRange|full
+AI LHUNTERG5 V1|FULL Gunboat energy plate Artillery|full
+AI LHEAVYGG4 V8|FULL Gunboat energy plate AttackRuns|full
+AI LGUNBOAG3 V6|FULL Gunboat energy shield ShortRange|full
+AI LBATTLEG4 V4|FULL Gunboat energy shield Artillery|full
+AI LLIGHTCG6 V3|FULL Gunboat energy shield Artillery|full
+AI LLIGHTCG1 V1|FULL Gunboat energy shield AttackRuns|full
+AI LHEAVYGG5 V8|FULL Gunboat beam plate ShortRange|full
+AI LGUNBOAG4 V6|FULL Gunboat beam plate Artillery|full
+AI LDREADNG1 V4|FULL Gunboat beam plate AttackRuns|full
+AI LLIGHTCG7 V3|FULL Gunboat beam plate AttackRuns|full
+AI LLIGHTCG2 V1|FULL Gunboat beam shield ShortRange|full
+AI LHUNTERG1 V8|FULL Gunboat beam shield Artillery|full
+AI LHEAVYGG1 V6|FULL Gunboat beam shield AttackRuns|full
+AI LDREADNG2 V4|FULL Gunboat guided plate ShortRange|full
+AI LBATTLEG1 V2|FULL Gunboat guided plate Artillery|full
+AI LLIGHTCG3 V1|FULL Gunboat guided plate Artillery|full
+AI LHUNTERG2 V8|FULL Gunboat guided plate AttackRuns|full
+AI LHEAVYGG2 V6|FULL Gunboat guided shield ShortRange|full
+AI LGUNBOAG1 V4|FULL Gunboat guided shield Artillery|full
+AI LBATTLEG2 V2|FULL Gunboat guided shield AttackRuns|full
+AI LLIGHTCG4 V1|FULL Gunboat guided shield AttackRuns|full
+AI LHUNTERG3 V8|FULL Heavy Gunboat kinetic plate ShortRange|full
+AI LHEAVYGG3 V6|FULL Heavy Gunboat kinetic plate Artillery|full
+AI LGUNBOAG2 V4|FULL Heavy Gunboat kinetic plate AttackRuns|full
+AI LBATTLEG3 V2|FULL Heavy Gunboat kinetic shield ShortRange|full
+AI LLIGHTCG5 V1|FULL Heavy Gunboat kinetic shield ShortRange|full
+AI LHUNTERG4 V8|FULL Heavy Gunboat kinetic shield Artillery|full
+AI LHEAVYGG4 V6|FULL Heavy Gunboat kinetic shield AttackRuns|full
+AI LGUNBOAG3 V4|FULL Heavy Gunboat energy plate ShortRange|full
+AI LBATTLEG4 V2|FULL Heavy Gunboat energy plate Artillery|full
+AI LLIGHTCG6 V1|FULL Heavy Gunboat energy plate Artillery|full
+AI LHUNTERG5 V8|FULL Heavy Gunboat energy plate AttackRuns|full
+AI LHEAVYGG5 V6|FULL Heavy Gunboat energy shield ShortRange|full
+AI LGUNBOAG4 V4|FULL Heavy Gunboat energy shield Artillery|full
+AI LDREADNG1 V2|FULL Heavy Gunboat energy shield AttackRuns|full
+AI LLIGHTCG7 V1|FULL Heavy Gunboat energy shield AttackRuns|full
+AI LLIGHTCG1 V8|FULL Heavy Gunboat beam plate ShortRange|full
+AI LHUNTERG1 V6|FULL Heavy Gunboat beam plate Artillery|full
+AI LHEAVYGG1 V4|FULL Heavy Gunboat beam plate AttackRuns|full
+AI LDREADNG2 V2|FULL Heavy Gunboat beam shield ShortRange|full
+AI LBATTLEG1 V0|FULL Heavy Gunboat beam shield Artillery|full
+AI LLIGHTCG2 V8|FULL Heavy Gunboat beam shield Artillery|full
+AI LHUNTERG2 V6|FULL Heavy Gunboat beam shield AttackRuns|full
+AI LHEAVYGG2 V4|FULL Heavy Gunboat guided plate ShortRange|full
+AI LGUNBOAG1 V2|FULL Heavy Gunboat guided plate Artillery|full
+AI LBATTLEG2 V0|FULL Heavy Gunboat guided plate AttackRuns|full
+AI LLIGHTCG3 V8|FULL Heavy Gunboat guided plate AttackRuns|full
+AI LHUNTERG3 V6|FULL Heavy Gunboat guided shield ShortRange|full
+AI LHEAVYGG3 V4|FULL Heavy Gunboat guided shield Artillery|full
+AI LGUNBOAG2 V2|FULL Heavy Gunboat guided shield AttackRuns|full
+AI LBATTLEG3 V0|FULL Hunter kinetic plate ShortRange|full
+AI LLIGHTCG4 V8|FULL Hunter kinetic plate ShortRange|full
+AI LHUNTERG4 V6|FULL Hunter kinetic plate Artillery|full
+AI LHEAVYGG4 V4|FULL Hunter kinetic plate AttackRuns|full
+AI LGUNBOAG3 V2|FULL Hunter kinetic shield ShortRange|full
+AI LBATTLEG4 V0|FULL Hunter kinetic shield Artillery|full
+AI LLIGHTCG5 V8|FULL Hunter kinetic shield Artillery|full
+AI LHUNTERG5 V6|FULL Hunter kinetic shield AttackRuns|full
+AI LHEAVYGG5 V4|FULL Hunter energy plate ShortRange|full
+AI LGUNBOAG4 V2|FULL Hunter energy plate Artillery|full
+AI LDREADNG1 V0|FULL Hunter energy plate AttackRuns|full
+AI LLIGHTCG6 V8|FULL Hunter energy plate AttackRuns|full
+AI LLIGHTCG1 V6|FULL Hunter energy shield ShortRange|full
+AI LHUNTERG1 V4|FULL Hunter energy shield Artillery|full
+AI LHEAVYGG1 V2|FULL Hunter energy shield AttackRuns|full
+AI LDREADNG2 V0|FULL Hunter beam plate ShortRange|full
+AI LLIGHTCG7 V8|FULL Hunter beam plate ShortRange|full
+AI LLIGHTCG2 V6|FULL Hunter beam plate Artillery|full
+AI LHUNTERG2 V4|FULL Hunter beam plate AttackRuns|full
+AI LHEAVYGG2 V2|FULL Hunter beam shield ShortRange|full
+AI LGUNBOAG1 V0|FULL Hunter beam shield Artillery|full
+AI LBATTLEG1 V7|FULL Hunter beam shield AttackRuns|full
+AI LLIGHTCG3 V6|FULL Hunter beam shield AttackRuns|full
+AI LHUNTERG3 V4|FULL Light Carrier kinetic plate ShortRange|full
+AI LHEAVYGG3 V2|FULL Light Carrier kinetic plate Artillery|full
+AI LGUNBOAG2 V0|FULL Light Carrier kinetic plate AttackRuns|full
+AI LBATTLEG2 V7|FULL Light Carrier kinetic shield ShortRange|full
+AI LLIGHTCG4 V6|FULL Light Carrier kinetic shield ShortRange|full
+AI LHUNTERG4 V4|FULL Light Carrier kinetic shield Artillery|full
+AI LHEAVYGG4 V2|FULL Light Carrier kinetic shield AttackRuns|full
+AI LGUNBOAG3 V0|FULL Light Carrier energy plate ShortRange|full
+AI LBATTLEG3 V7|FULL Light Carrier energy plate Artillery|full
+AI LLIGHTCG5 V6|FULL Light Carrier energy plate Artillery|full
+AI LHUNTERG5 V4|FULL Light Carrier energy plate AttackRuns|full
+AI LHEAVYGG5 V2|FULL Light Carrier energy shield ShortRange|full
+AI LGUNBOAG4 V0|FULL Light Carrier energy shield Artillery|full
+AI LBATTLEG4 V7|FULL Light Carrier energy shield AttackRuns|full
+AI LLIGHTCG6 V6|FULL Light Carrier energy shield AttackRuns|full
+AI LLIGHTCG1 V4|FULL Light Carrier beam plate ShortRange|full
+AI LHUNTERG1 V2|FULL Light Carrier beam plate Artillery|full
+AI LHEAVYGG1 V0|FULL Light Carrier beam plate AttackRuns|full
+AI LDREADNG1 V7|FULL Light Carrier beam shield ShortRange|full
+AI LLIGHTCG7 V6|FULL Light Carrier beam shield ShortRange|full
+AI LLIGHTCG2 V4|FULL Light Carrier beam shield Artillery|full
+AI LHUNTERG2 V2|FULL Light Carrier beam shield AttackRuns|full
+AI LHEAVYGG2 V0|FULL Light Carrier guided plate ShortRange|full
+AI LDREADNG2 V7|FULL Light Carrier guided plate Artillery|full
+AI LBATTLEG1 V5|FULL Light Carrier guided plate AttackRuns|full
+AI LLIGHTCG3 V4|FULL Light Carrier guided plate AttackRuns|full
+AI LHUNTERG3 V2|FULL Light Carrier guided shield ShortRange|full
+AI LHEAVYGG3 V0|FULL Light Carrier guided shield Artillery|full
+AI LGUNBOAG1 V7|FULL Light Carrier guided shield AttackRuns|full
+AI LBATTLEG2 V5|FULL LightCruiser kinetic plate ShortRange|full
+AI LLIGHTCG4 V4|FULL LightCruiser kinetic plate ShortRange|full
+AI LHUNTERG4 V2|FULL LightCruiser kinetic plate Artillery|full
+AI LHEAVYGG4 V0|FULL LightCruiser kinetic plate AttackRuns|full
+AI LGUNBOAG2 V7|FULL LightCruiser kinetic shield ShortRange|full
+AI LBATTLEG3 V5|FULL LightCruiser kinetic shield Artillery|full
+AI LLIGHTCG5 V4|FULL LightCruiser kinetic shield Artillery|full
+AI LHUNTERG5 V2|FULL LightCruiser kinetic shield AttackRuns|full
+AI LHEAVYGG5 V0|FULL LightCruiser energy plate ShortRange|full
+AI LGUNBOAG3 V7|FULL LightCruiser energy plate Artillery|full
+AI LBATTLEG4 V5|FULL LightCruiser energy plate AttackRuns|full
+AI LLIGHTCG6 V4|FULL LightCruiser energy plate AttackRuns|full
+AI LLIGHTCG1 V2|FULL LightCruiser energy shield ShortRange|full
+AI LHUNTERG1 V0|FULL LightCruiser energy shield Artillery|full
+AI LGUNBOAG4 V7|FULL LightCruiser energy shield AttackRuns|full
+AI LDREADNG1 V5|FULL LightCruiser beam plate ShortRange|full
+AI LLIGHTCG7 V4|FULL LightCruiser beam plate ShortRange|full
+AI LLIGHTCG2 V2|FULL LightCruiser beam plate Artillery|full
+AI LHUNTERG2 V0|FULL LightCruiser beam plate AttackRuns|full
+AI LHEAVYGG1 V7|FULL LightCruiser beam shield ShortRange|full
+AI LDREADNG2 V5|FULL LightCruiser beam shield Artillery|full
+AI LBATTLEG1 V3|FULL LightCruiser beam shield AttackRuns|full
+AI LLIGHTCG3 V2|FULL LightCruiser beam shield AttackRuns|full
+AI LHUNTERG3 V0|FULL LightCruiser guided plate ShortRange|full
+AI LHEAVYGG2 V7|FULL LightCruiser guided plate Artillery|full
+AI LGUNBOAG1 V5|FULL LightCruiser guided plate AttackRuns|full
+AI LBATTLEG2 V3|FULL LightCruiser guided shield ShortRange|full
+AI LLIGHTCG4 V2|FULL LightCruiser guided shield ShortRange|full
+AI LHUNTERG4 V0|FULL LightCruiser guided shield Artillery|full

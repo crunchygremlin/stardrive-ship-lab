@@ -1,0 +1,220 @@
+b3c6|H1 Gunboat shield brawl|tl1
+b3c6|b2c5|tl1
+b3c6|H1 Gunboat brawl|tl1
+b3c6|H1 Gunboat fast artillery|tl1
+b3c6|TL Kinetic t100|tl1
+b3c6|TL Kinetic t360|tl1
+b3c6|TL Missile t100|tl1
+b3c6|TL Missile t360|tl1
+b3c6|TL Missile t810|tl1
+b3c6|TL Shielded t1840|tl1
+H1 Gunboat shield brawl|b3c6|tl1
+H1 Gunboat shield brawl|b2c5|tl1
+H1 Gunboat shield brawl|H1 Gunboat brawl|tl1
+H1 Gunboat shield brawl|H1 Gunboat fast artillery|tl1
+H1 Gunboat shield brawl|TL Kinetic t100|tl1
+H1 Gunboat shield brawl|TL Kinetic t360|tl1
+H1 Gunboat shield brawl|TL Missile t100|tl1
+H1 Gunboat shield brawl|TL Missile t360|tl1
+H1 Gunboat shield brawl|TL Missile t810|tl1
+H1 Gunboat shield brawl|TL Shielded t1840|tl1
+b2c5|b3c6|tl1
+b2c5|H1 Gunboat shield brawl|tl1
+b2c5|H1 Gunboat brawl|tl1
+b2c5|H1 Gunboat fast artillery|tl1
+b2c5|TL Kinetic t100|tl1
+b2c5|TL Kinetic t360|tl1
+b2c5|TL Missile t100|tl1
+b2c5|TL Missile t360|tl1
+b2c5|TL Missile t810|tl1
+b2c5|TL Shielded t1840|tl1
+H1 Gunboat brawl|b3c6|tl1
+H1 Gunboat brawl|H1 Gunboat shield brawl|tl1
+H1 Gunboat brawl|b2c5|tl1
+H1 Gunboat brawl|H1 Gunboat fast artillery|tl1
+H1 Gunboat brawl|TL Kinetic t100|tl1
+H1 Gunboat brawl|TL Kinetic t360|tl1
+H1 Gunboat brawl|TL Missile t100|tl1
+H1 Gunboat brawl|TL Missile t360|tl1
+H1 Gunboat brawl|TL Missile t810|tl1
+H1 Gunboat brawl|TL Shielded t1840|tl1
+H1 Gunboat fast artillery|b3c6|tl1
+H1 Gunboat fast artillery|H1 Gunboat shield brawl|tl1
+H1 Gunboat fast artillery|b2c5|tl1
+H1 Gunboat fast artillery|H1 Gunboat brawl|tl1
+H1 Gunboat fast artillery|TL Kinetic t100|tl1
+H1 Gunboat fast artillery|TL Kinetic t360|tl1
+H1 Gunboat fast artillery|TL Missile t100|tl1
+H1 Gunboat fast artillery|TL Missile t360|tl1
+H1 Gunboat fast artillery|TL Missile t810|tl1
+H1 Gunboat fast artillery|TL Shielded t1840|tl1
+TL Kinetic t100|b3c6|tl1
+TL Kinetic t100|H1 Gunboat shield brawl|tl1
+TL Kinetic t100|b2c5|tl1
+TL Kinetic t100|H1 Gunboat brawl|tl1
+TL Kinetic t100|H1 Gunboat fast artillery|tl1
+TL Kinetic t100|TL Kinetic t360|tl1
+TL Kinetic t100|TL Missile t100|tl1
+TL Kinetic t100|TL Missile t360|tl1
+TL Kinetic t100|TL Missile t810|tl1
+TL Kinetic t100|TL Shielded t1840|tl1
+TL Kinetic t360|b3c6|tl1
+TL Kinetic t360|H1 Gunboat shield brawl|tl1
+TL Kinetic t360|b2c5|tl1
+TL Kinetic t360|H1 Gunboat brawl|tl1
+TL Kinetic t360|H1 Gunboat fast artillery|tl1
+TL Kinetic t360|TL Kinetic t100|tl1
+TL Kinetic t360|TL Missile t100|tl1
+TL Kinetic t360|TL Missile t360|tl1
+TL Kinetic t360|TL Missile t810|tl1
+TL Kinetic t360|TL Shielded t1840|tl1
+TL Missile t100|b3c6|tl1
+TL Missile t100|H1 Gunboat shield brawl|tl1
+TL Missile t100|b2c5|tl1
+TL Missile t100|H1 Gunboat brawl|tl1
+TL Missile t100|H1 Gunboat fast artillery|tl1
+TL Missile t100|TL Kinetic t100|tl1
+TL Missile t100|TL Kinetic t360|tl1
+TL Missile t100|TL Missile t360|tl1
+TL Missile t100|TL Missile t810|tl1
+TL Missile t100|TL Shielded t1840|tl1
+TL Missile t360|b3c6|tl1
+TL Missile t360|H1 Gunboat shield brawl|tl1
+TL Missile t360|b2c5|tl1
+TL Missile t360|H1 Gunboat brawl|tl1
+TL Missile t360|H1 Gunboat fast artillery|tl1
+TL Missile t360|TL Kinetic t100|tl1
+TL Missile t360|TL Kinetic t360|tl1
+TL Missile t360|TL Missile t100|tl1
+TL Missile t360|TL Missile t810|tl1
+TL Missile t360|TL Shielded t1840|tl1
+TL Missile t810|b3c6|tl1
+TL Missile t810|H1 Gunboat shield brawl|tl1
+TL Missile t810|b2c5|tl1
+TL Missile t810|H1 Gunboat brawl|tl1
+TL Missile t810|H1 Gunboat fast artillery|tl1
+TL Missile t810|TL Kinetic t100|tl1
+TL Missile t810|TL Kinetic t360|tl1
+TL Missile t810|TL Missile t100|tl1
+TL Missile t810|TL Missile t360|tl1
+TL Missile t810|TL Shielded t1840|tl1
+TL Shielded t1840|b3c6|tl1
+TL Shielded t1840|H1 Gunboat shield brawl|tl1
+TL Shielded t1840|b2c5|tl1
+TL Shielded t1840|H1 Gunboat brawl|tl1
+TL Shielded t1840|H1 Gunboat fast artillery|tl1
+TL Shielded t1840|TL Kinetic t100|tl1
+TL Shielded t1840|TL Kinetic t360|tl1
+TL Shielded t1840|TL Missile t100|tl1
+TL Shielded t1840|TL Missile t360|tl1
+TL Shielded t1840|TL Missile t810|tl1
+b3c6|H1 Gunboat shield brawl|tl1
+b3c6|b2c5|tl1
+b3c6|H1 Gunboat brawl|tl1
+b3c6|H1 Gunboat fast artillery|tl1
+b3c6|TL Kinetic t100|tl1
+b3c6|TL Kinetic t360|tl1
+b3c6|TL Missile t100|tl1
+b3c6|TL Missile t360|tl1
+b3c6|TL Missile t810|tl1
+b3c6|TL Shielded t1840|tl1
+H1 Gunboat shield brawl|b3c6|tl1
+H1 Gunboat shield brawl|b2c5|tl1
+H1 Gunboat shield brawl|H1 Gunboat brawl|tl1
+H1 Gunboat shield brawl|H1 Gunboat fast artillery|tl1
+H1 Gunboat shield brawl|TL Kinetic t100|tl1
+H1 Gunboat shield brawl|TL Kinetic t360|tl1
+H1 Gunboat shield brawl|TL Missile t100|tl1
+H1 Gunboat shield brawl|TL Missile t360|tl1
+H1 Gunboat shield brawl|TL Missile t810|tl1
+H1 Gunboat shield brawl|TL Shielded t1840|tl1
+b2c5|b3c6|tl1
+b2c5|H1 Gunboat shield brawl|tl1
+b2c5|H1 Gunboat brawl|tl1
+b2c5|H1 Gunboat fast artillery|tl1
+b2c5|TL Kinetic t100|tl1
+b2c5|TL Kinetic t360|tl1
+b2c5|TL Missile t100|tl1
+b2c5|TL Missile t360|tl1
+b2c5|TL Missile t810|tl1
+b2c5|TL Shielded t1840|tl1
+H1 Gunboat brawl|b3c6|tl1
+H1 Gunboat brawl|H1 Gunboat shield brawl|tl1
+H1 Gunboat brawl|b2c5|tl1
+H1 Gunboat brawl|H1 Gunboat fast artillery|tl1
+H1 Gunboat brawl|TL Kinetic t100|tl1
+H1 Gunboat brawl|TL Kinetic t360|tl1
+H1 Gunboat brawl|TL Missile t100|tl1
+H1 Gunboat brawl|TL Missile t360|tl1
+H1 Gunboat brawl|TL Missile t810|tl1
+H1 Gunboat brawl|TL Shielded t1840|tl1
+H1 Gunboat fast artillery|b3c6|tl1
+H1 Gunboat fast artillery|H1 Gunboat shield brawl|tl1
+H1 Gunboat fast artillery|b2c5|tl1
+H1 Gunboat fast artillery|H1 Gunboat brawl|tl1
+H1 Gunboat fast artillery|TL Kinetic t100|tl1
+H1 Gunboat fast artillery|TL Kinetic t360|tl1
+H1 Gunboat fast artillery|TL Missile t100|tl1
+H1 Gunboat fast artillery|TL Missile t360|tl1
+H1 Gunboat fast artillery|TL Missile t810|tl1
+H1 Gunboat fast artillery|TL Shielded t1840|tl1
+TL Kinetic t100|b3c6|tl1
+TL Kinetic t100|H1 Gunboat shield brawl|tl1
+TL Kinetic t100|b2c5|tl1
+TL Kinetic t100|H1 Gunboat brawl|tl1
+TL Kinetic t100|H1 Gunboat fast artillery|tl1
+TL Kinetic t100|TL Kinetic t360|tl1
+TL Kinetic t100|TL Missile t100|tl1
+TL Kinetic t100|TL Missile t360|tl1
+TL Kinetic t100|TL Missile t810|tl1
+TL Kinetic t100|TL Shielded t1840|tl1
+TL Kinetic t360|b3c6|tl1
+TL Kinetic t360|H1 Gunboat shield brawl|tl1
+TL Kinetic t360|b2c5|tl1
+TL Kinetic t360|H1 Gunboat brawl|tl1
+TL Kinetic t360|H1 Gunboat fast artillery|tl1
+TL Kinetic t360|TL Kinetic t100|tl1
+TL Kinetic t360|TL Missile t100|tl1
+TL Kinetic t360|TL Missile t360|tl1
+TL Kinetic t360|TL Missile t810|tl1
+TL Kinetic t360|TL Shielded t1840|tl1
+TL Missile t100|b3c6|tl1
+TL Missile t100|H1 Gunboat shield brawl|tl1
+TL Missile t100|b2c5|tl1
+TL Missile t100|H1 Gunboat brawl|tl1
+TL Missile t100|H1 Gunboat fast artillery|tl1
+TL Missile t100|TL Kinetic t100|tl1
+TL Missile t100|TL Kinetic t360|tl1
+TL Missile t100|TL Missile t360|tl1
+TL Missile t100|TL Missile t810|tl1
+TL Missile t100|TL Shielded t1840|tl1
+TL Missile t360|b3c6|tl1
+TL Missile t360|H1 Gunboat shield brawl|tl1
+TL Missile t360|b2c5|tl1
+TL Missile t360|H1 Gunboat brawl|tl1
+TL Missile t360|H1 Gunboat fast artillery|tl1
+TL Missile t360|TL Kinetic t100|tl1
+TL Missile t360|TL Kinetic t360|tl1
+TL Missile t360|TL Missile t100|tl1
+TL Missile t360|TL Missile t810|tl1
+TL Missile t360|TL Shielded t1840|tl1
+TL Missile t810|b3c6|tl1
+TL Missile t810|H1 Gunboat shield brawl|tl1
+TL Missile t810|b2c5|tl1
+TL Missile t810|H1 Gunboat brawl|tl1
+TL Missile t810|H1 Gunboat fast artillery|tl1
+TL Missile t810|TL Kinetic t100|tl1
+TL Missile t810|TL Kinetic t360|tl1
+TL Missile t810|TL Missile t100|tl1
+TL Missile t810|TL Missile t360|tl1
+TL Missile t810|TL Shielded t1840|tl1
+TL Shielded t1840|b3c6|tl1
+TL Shielded t1840|H1 Gunboat shield brawl|tl1
+TL Shielded t1840|b2c5|tl1
+TL Shielded t1840|H1 Gunboat brawl|tl1
+TL Shielded t1840|H1 Gunboat fast artillery|tl1
+TL Shielded t1840|TL Kinetic t100|tl1
+TL Shielded t1840|TL Kinetic t360|tl1
+TL Shielded t1840|TL Missile t100|tl1
+TL Shielded t1840|TL Missile t360|tl1
+TL Shielded t1840|TL Missile t810|tl1

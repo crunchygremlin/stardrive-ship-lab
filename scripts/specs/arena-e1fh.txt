@@ -1,0 +1,9 @@
+E1 r4c1|Talon mk1-a|e1fh-1
+E1 r4c1|Talon mk1-a|e1fh-2
+E1 r4c1|Talon mk1-a|e1fh-3
+E1 r4c2|Talon mk1-a|e1fh-4
+E1 r4c2|Talon mk1-a|e1fh-5
+E1 r4c2|Talon mk1-a|e1fh-6
+E1 r4c3|Talon mk1-a|e1fh-7
+E1 r4c3|Talon mk1-a|e1fh-8
+E1 r4c3|Talon mk1-a|e1fh-9

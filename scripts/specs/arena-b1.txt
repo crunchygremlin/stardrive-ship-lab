@@ -1,0 +1,156 @@
+H1 Gunboat brawl|H1 Gunboat fast artillery|b1
+H1 Gunboat brawl|H1 Gunboat kinetic artillery|b1
+H1 Gunboat brawl|H1 Gunboat shield brawl|b1
+H1 Gunboat brawl|H1 HvyGB brawl|b1
+H1 Gunboat brawl|H1 HvyGB kinetic artillery|b1
+H1 Gunboat brawl|b1c0|b1
+H1 Gunboat brawl|b1c1|b1
+H1 Gunboat brawl|b1c2|b1
+H1 Gunboat brawl|b1c3|b1
+H1 Gunboat brawl|b1c5|b1
+H1 Gunboat brawl|b1c6|b1
+H1 Gunboat brawl|b1c7|b1
+H1 Gunboat fast artillery|H1 Gunboat brawl|b1
+H1 Gunboat fast artillery|H1 Gunboat kinetic artillery|b1
+H1 Gunboat fast artillery|H1 Gunboat shield brawl|b1
+H1 Gunboat fast artillery|H1 HvyGB brawl|b1
+H1 Gunboat fast artillery|H1 HvyGB kinetic artillery|b1
+H1 Gunboat fast artillery|b1c0|b1
+H1 Gunboat fast artillery|b1c1|b1
+H1 Gunboat fast artillery|b1c2|b1
+H1 Gunboat fast artillery|b1c3|b1
+H1 Gunboat fast artillery|b1c5|b1
+H1 Gunboat fast artillery|b1c6|b1
+H1 Gunboat fast artillery|b1c7|b1
+H1 Gunboat kinetic artillery|H1 Gunboat brawl|b1
+H1 Gunboat kinetic artillery|H1 Gunboat fast artillery|b1
+H1 Gunboat kinetic artillery|H1 Gunboat shield brawl|b1
+H1 Gunboat kinetic artillery|H1 HvyGB brawl|b1
+H1 Gunboat kinetic artillery|H1 HvyGB kinetic artillery|b1
+H1 Gunboat kinetic artillery|b1c0|b1
+H1 Gunboat kinetic artillery|b1c1|b1
+H1 Gunboat kinetic artillery|b1c2|b1
+H1 Gunboat kinetic artillery|b1c3|b1
+H1 Gunboat kinetic artillery|b1c5|b1
+H1 Gunboat kinetic artillery|b1c6|b1
+H1 Gunboat kinetic artillery|b1c7|b1
+H1 Gunboat shield brawl|H1 Gunboat brawl|b1
+H1 Gunboat shield brawl|H1 Gunboat fast artillery|b1
+H1 Gunboat shield brawl|H1 Gunboat kinetic artillery|b1
+H1 Gunboat shield brawl|H1 HvyGB brawl|b1
+H1 Gunboat shield brawl|H1 HvyGB kinetic artillery|b1
+H1 Gunboat shield brawl|b1c0|b1
+H1 Gunboat shield brawl|b1c1|b1
+H1 Gunboat shield brawl|b1c2|b1
+H1 Gunboat shield brawl|b1c3|b1
+H1 Gunboat shield brawl|b1c5|b1
+H1 Gunboat shield brawl|b1c6|b1
+H1 Gunboat shield brawl|b1c7|b1
+H1 HvyGB brawl|H1 Gunboat brawl|b1
+H1 HvyGB brawl|H1 Gunboat fast artillery|b1
+H1 HvyGB brawl|H1 Gunboat kinetic artillery|b1
+H1 HvyGB brawl|H1 Gunboat shield brawl|b1
+H1 HvyGB brawl|H1 HvyGB kinetic artillery|b1
+H1 HvyGB brawl|b1c0|b1
+H1 HvyGB brawl|b1c1|b1
+H1 HvyGB brawl|b1c2|b1
+H1 HvyGB brawl|b1c3|b1
+H1 HvyGB brawl|b1c5|b1
+H1 HvyGB brawl|b1c6|b1
+H1 HvyGB brawl|b1c7|b1
+H1 HvyGB kinetic artillery|H1 Gunboat brawl|b1
+H1 HvyGB kinetic artillery|H1 Gunboat fast artillery|b1
+H1 HvyGB kinetic artillery|H1 Gunboat kinetic artillery|b1
+H1 HvyGB kinetic artillery|H1 Gunboat shield brawl|b1
+H1 HvyGB kinetic artillery|H1 HvyGB brawl|b1
+H1 HvyGB kinetic artillery|b1c0|b1
+H1 HvyGB kinetic artillery|b1c1|b1
+H1 HvyGB kinetic artillery|b1c2|b1
+H1 HvyGB kinetic artillery|b1c3|b1
+H1 HvyGB kinetic artillery|b1c5|b1
+H1 HvyGB kinetic artillery|b1c6|b1
+H1 HvyGB kinetic artillery|b1c7|b1
+b1c0|H1 Gunboat brawl|b1
+b1c0|H1 Gunboat fast artillery|b1
+b1c0|H1 Gunboat kinetic artillery|b1
+b1c0|H1 Gunboat shield brawl|b1
+b1c0|H1 HvyGB brawl|b1
+b1c0|H1 HvyGB kinetic artillery|b1
+b1c0|b1c1|b1
+b1c0|b1c2|b1
+b1c0|b1c3|b1
+b1c0|b1c5|b1
+b1c0|b1c6|b1
+b1c0|b1c7|b1
+b1c1|H1 Gunboat brawl|b1
+b1c1|H1 Gunboat fast artillery|b1
+b1c1|H1 Gunboat kinetic artillery|b1
+b1c1|H1 Gunboat shield brawl|b1
+b1c1|H1 HvyGB brawl|b1
+b1c1|H1 HvyGB kinetic artillery|b1
+b1c1|b1c0|b1
+b1c1|b1c2|b1
+b1c1|b1c3|b1
+b1c1|b1c5|b1
+b1c1|b1c6|b1
+b1c1|b1c7|b1
+b1c2|H1 Gunboat brawl|b1
+b1c2|H1 Gunboat fast artillery|b1
+b1c2|H1 Gunboat kinetic artillery|b1
+b1c2|H1 Gunboat shield brawl|b1
+b1c2|H1 HvyGB brawl|b1
+b1c2|H1 HvyGB kinetic artillery|b1
+b1c2|b1c0|b1
+b1c2|b1c1|b1
+b1c2|b1c3|b1
+b1c2|b1c5|b1
+b1c2|b1c6|b1
+b1c2|b1c7|b1
+b1c3|H1 Gunboat brawl|b1
+b1c3|H1 Gunboat fast artillery|b1
+b1c3|H1 Gunboat kinetic artillery|b1
+b1c3|H1 Gunboat shield brawl|b1
+b1c3|H1 HvyGB brawl|b1
+b1c3|H1 HvyGB kinetic artillery|b1
+b1c3|b1c0|b1
+b1c3|b1c1|b1
+b1c3|b1c2|b1
+b1c3|b1c5|b1
+b1c3|b1c6|b1
+b1c3|b1c7|b1
+b1c5|H1 Gunboat brawl|b1
+b1c5|H1 Gunboat fast artillery|b1
+b1c5|H1 Gunboat kinetic artillery|b1
+b1c5|H1 Gunboat shield brawl|b1
+b1c5|H1 HvyGB brawl|b1
+b1c5|H1 HvyGB kinetic artillery|b1
+b1c5|b1c0|b1
+b1c5|b1c1|b1
+b1c5|b1c2|b1
+b1c5|b1c3|b1
+b1c5|b1c6|b1
+b1c5|b1c7|b1
+b1c6|H1 Gunboat brawl|b1
+b1c6|H1 Gunboat fast artillery|b1
+b1c6|H1 Gunboat kinetic artillery|b1
+b1c6|H1 Gunboat shield brawl|b1
+b1c6|H1 HvyGB brawl|b1
+b1c6|H1 HvyGB kinetic artillery|b1
+b1c6|b1c0|b1
+b1c6|b1c1|b1
+b1c6|b1c2|b1
+b1c6|b1c3|b1
+b1c6|b1c5|b1
+b1c6|b1c7|b1
+b1c7|H1 Gunboat brawl|b1
+b1c7|H1 Gunboat fast artillery|b1
+b1c7|H1 Gunboat kinetic artillery|b1
+b1c7|H1 Gunboat shield brawl|b1
+b1c7|H1 HvyGB brawl|b1
+b1c7|H1 HvyGB kinetic artillery|b1
+b1c7|b1c0|b1
+b1c7|b1c1|b1
+b1c7|b1c2|b1
+b1c7|b1c3|b1
+b1c7|b1c5|b1
+b1c7|b1c6|b1

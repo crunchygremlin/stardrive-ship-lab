@@ -1,0 +1,9 @@
+AI LBATTLEG1 V0|Talon Slayer mk1|lbattleg1-v0
+AI LBATTLEG1 V1|Talon Slayer mk1|lbattleg1-v1
+AI LBATTLEG1 V2|Talon Slayer mk1|lbattleg1-v2
+AI LBATTLEG1 V3|Talon Slayer mk1|lbattleg1-v3
+AI LBATTLEG1 V4|Talon Slayer mk1|lbattleg1-v4
+AI LBATTLEG1 V5|Talon Slayer mk1|lbattleg1-v5
+AI LBATTLEG1 V6|Talon Slayer mk1|lbattleg1-v6
+AI LBATTLEG1 V7|Talon Slayer mk1|lbattleg1-v7
+AI LBATTLEG1 V8|Talon Slayer mk1|lbattleg1-v8

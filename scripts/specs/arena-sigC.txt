@@ -1,0 +1,6 @@
+E1 LightCruiser guided plate|E1 Hunter beam plate|sigC-1
+E1 LightCruiser guided plate|E1 Hunter beam plate|sigC-2
+E1 LightCruiser guided plate|E1 Hunter beam plate|sigC-3
+E1 LightCruiser guided plate|E1 Gunboat guided plate|sigC-4
+E1 LightCruiser guided plate|E1 Gunboat guided plate|sigC-5
+E1 LightCruiser guided plate|E1 Gunboat guided plate|sigC-6

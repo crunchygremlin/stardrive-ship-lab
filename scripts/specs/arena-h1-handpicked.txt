@@ -1,0 +1,90 @@
+H1 Gunboat brawl|H1 Gunboat shield brawl|h1
+H1 Gunboat brawl|H1 HvyGB brawl|h1
+H1 Gunboat brawl|H1 Gunboat artillery|h1
+H1 Gunboat brawl|H1 HvyGB artillery|h1
+H1 Gunboat brawl|H1 Gunboat kinetic artillery|h1
+H1 Gunboat brawl|H1 Gunboat attack runs|h1
+H1 Gunboat brawl|H1 HvyGB attack runs|h1
+H1 Gunboat brawl|H1 HvyGB kinetic artillery|h1
+H1 Gunboat brawl|H1 Gunboat fast artillery|h1
+H1 Gunboat shield brawl|H1 Gunboat brawl|h1
+H1 Gunboat shield brawl|H1 HvyGB brawl|h1
+H1 Gunboat shield brawl|H1 Gunboat artillery|h1
+H1 Gunboat shield brawl|H1 HvyGB artillery|h1
+H1 Gunboat shield brawl|H1 Gunboat kinetic artillery|h1
+H1 Gunboat shield brawl|H1 Gunboat attack runs|h1
+H1 Gunboat shield brawl|H1 HvyGB attack runs|h1
+H1 Gunboat shield brawl|H1 HvyGB kinetic artillery|h1
+H1 Gunboat shield brawl|H1 Gunboat fast artillery|h1
+H1 HvyGB brawl|H1 Gunboat brawl|h1
+H1 HvyGB brawl|H1 Gunboat shield brawl|h1
+H1 HvyGB brawl|H1 Gunboat artillery|h1
+H1 HvyGB brawl|H1 HvyGB artillery|h1
+H1 HvyGB brawl|H1 Gunboat kinetic artillery|h1
+H1 HvyGB brawl|H1 Gunboat attack runs|h1
+H1 HvyGB brawl|H1 HvyGB attack runs|h1
+H1 HvyGB brawl|H1 HvyGB kinetic artillery|h1
+H1 HvyGB brawl|H1 Gunboat fast artillery|h1
+H1 Gunboat artillery|H1 Gunboat brawl|h1
+H1 Gunboat artillery|H1 Gunboat shield brawl|h1
+H1 Gunboat artillery|H1 HvyGB brawl|h1
+H1 Gunboat artillery|H1 HvyGB artillery|h1
+H1 Gunboat artillery|H1 Gunboat kinetic artillery|h1
+H1 Gunboat artillery|H1 Gunboat attack runs|h1
+H1 Gunboat artillery|H1 HvyGB attack runs|h1
+H1 Gunboat artillery|H1 HvyGB kinetic artillery|h1
+H1 Gunboat artillery|H1 Gunboat fast artillery|h1
+H1 HvyGB artillery|H1 Gunboat brawl|h1
+H1 HvyGB artillery|H1 Gunboat shield brawl|h1
+H1 HvyGB artillery|H1 HvyGB brawl|h1
+H1 HvyGB artillery|H1 Gunboat artillery|h1
+H1 HvyGB artillery|H1 Gunboat kinetic artillery|h1
+H1 HvyGB artillery|H1 Gunboat attack runs|h1
+H1 HvyGB artillery|H1 HvyGB attack runs|h1
+H1 HvyGB artillery|H1 HvyGB kinetic artillery|h1
+H1 HvyGB artillery|H1 Gunboat fast artillery|h1
+H1 Gunboat kinetic artillery|H1 Gunboat brawl|h1
+H1 Gunboat kinetic artillery|H1 Gunboat shield brawl|h1
+H1 Gunboat kinetic artillery|H1 HvyGB brawl|h1
+H1 Gunboat kinetic artillery|H1 Gunboat artillery|h1
+H1 Gunboat kinetic artillery|H1 HvyGB artillery|h1
+H1 Gunboat kinetic artillery|H1 Gunboat attack runs|h1
+H1 Gunboat kinetic artillery|H1 HvyGB attack runs|h1
+H1 Gunboat kinetic artillery|H1 HvyGB kinetic artillery|h1
+H1 Gunboat kinetic artillery|H1 Gunboat fast artillery|h1
+H1 Gunboat attack runs|H1 Gunboat brawl|h1
+H1 Gunboat attack runs|H1 Gunboat shield brawl|h1
+H1 Gunboat attack runs|H1 HvyGB brawl|h1
+H1 Gunboat attack runs|H1 Gunboat artillery|h1
+H1 Gunboat attack runs|H1 HvyGB artillery|h1
+H1 Gunboat attack runs|H1 Gunboat kinetic artillery|h1
+H1 Gunboat attack runs|H1 HvyGB attack runs|h1
+H1 Gunboat attack runs|H1 HvyGB kinetic artillery|h1
+H1 Gunboat attack runs|H1 Gunboat fast artillery|h1
+H1 HvyGB attack runs|H1 Gunboat brawl|h1
+H1 HvyGB attack runs|H1 Gunboat shield brawl|h1
+H1 HvyGB attack runs|H1 HvyGB brawl|h1
+H1 HvyGB attack runs|H1 Gunboat artillery|h1
+H1 HvyGB attack runs|H1 HvyGB artillery|h1
+H1 HvyGB attack runs|H1 Gunboat kinetic artillery|h1
+H1 HvyGB attack runs|H1 Gunboat attack runs|h1
+H1 HvyGB attack runs|H1 HvyGB kinetic artillery|h1
+H1 HvyGB attack runs|H1 Gunboat fast artillery|h1
+H1 HvyGB kinetic artillery|H1 Gunboat brawl|h1
+H1 HvyGB kinetic artillery|H1 Gunboat shield brawl|h1
+H1 HvyGB kinetic artillery|H1 HvyGB brawl|h1
+H1 HvyGB kinetic artillery|H1 Gunboat artillery|h1
+H1 HvyGB kinetic artillery|H1 HvyGB artillery|h1
+H1 HvyGB kinetic artillery|H1 Gunboat kinetic artillery|h1
+H1 HvyGB kinetic artillery|H1 Gunboat attack runs|h1
+H1 HvyGB kinetic artillery|H1 HvyGB attack runs|h1
+H1 HvyGB kinetic artillery|H1 Gunboat fast artillery|h1
+H1 Gunboat fast artillery|H1 Gunboat brawl|h1
+H1 Gunboat fast artillery|H1 Gunboat shield brawl|h1
+H1 Gunboat fast artillery|H1 HvyGB brawl|h1
+H1 Gunboat fast artillery|H1 Gunboat artillery|h1
+H1 Gunboat fast artillery|H1 HvyGB artillery|h1
+H1 Gunboat fast artillery|H1 Gunboat kinetic artillery|h1
+H1 Gunboat fast artillery|H1 Gunboat attack runs|h1
+H1 Gunboat fast artillery|H1 HvyGB attack runs|h1
+H1 Gunboat fast artillery|H1 HvyGB kinetic artillery|h1

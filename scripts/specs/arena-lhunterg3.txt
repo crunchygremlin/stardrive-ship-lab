@@ -1,0 +1,9 @@
+AI LHUNTERG3 V0|FULL Hunter guided plate ShortRange|lhunterg3-v0
+AI LHUNTERG3 V1|FULL Hunter guided plate ShortRange|lhunterg3-v1
+AI LHUNTERG3 V2|FULL Hunter guided plate ShortRange|lhunterg3-v2
+AI LHUNTERG3 V3|FULL Hunter guided plate ShortRange|lhunterg3-v3
+AI LHUNTERG3 V4|FULL Hunter guided plate ShortRange|lhunterg3-v4
+AI LHUNTERG3 V5|FULL Hunter guided plate ShortRange|lhunterg3-v5
+AI LHUNTERG3 V6|FULL Hunter guided plate ShortRange|lhunterg3-v6
+AI LHUNTERG3 V7|FULL Hunter guided plate ShortRange|lhunterg3-v7
+AI LHUNTERG3 V8|FULL Hunter guided plate ShortRange|lhunterg3-v8
