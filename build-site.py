@@ -282,7 +282,7 @@ def shell(title, active, body, lede="", facts="", aside=""):
         body, '<aside>%s</aside>' % aside if aside else "")
     return ("<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            "<title>%s \\u2014 StarDrive ship lab</title><style>%s</style></head><body>"
+            "<title>%s &mdash; StarDrive ship lab</title><style>%s</style></head><body>"
             '<nav class="bar"><div class="in">%s</div></nav>%s</body></html>\n'
             % (esc(title), CSS, nav, inner))
 
