@@ -559,7 +559,8 @@ def skill_page(src, out):
                  lede="The construction procedure itself: the knobs and the instrument that reads each "
                       "one, the ten tech clusters, the frozen steps, and the learning matrix below them.",
                  facts="<span>sections: <b>&sect;0&ndash;&sect;11</b></span><span>matrix: <b>%d rows</b></span>"
-                       "<span>era: <b>1,830</b></span><span>updated: <b>every run</b></span>" % rows,
+                       "<span>era: <b>1,830</b></span><span>updated: <b>every run</b></span>"
+                       '<span>raw: <b><a href="skill/SKILL.md">SKILL.md</a></b></span>' % rows,
                  aside=aside)
 
 
