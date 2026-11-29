@@ -90,9 +90,10 @@ with many shallow branches can be at the same chain and still cost far more than
 <tr><td>attacker</td><td>LLM Kestrel CV10</td><td>1,930 <span class="dim">(Cruisers)</span></td><td>8,110</td><td class="ok">free knob, same cost</td></tr>
 <tr><td>attacker</td><td>LLM Kestrel CV5</td><td>4,410 <span class="dim">(CompositeArmor)</span></td><td>14,150</td><td class="bad">2.3&times; / 1.8&times;</td></tr>
 <tr><td>attacker</td><td>LLM Kestrel CV2, CV4</td><td>4,410</td><td>16,400</td><td class="bad">2.3&times; / 2.0&times;</td></tr>
-<tr><td>defender</td><td>Light Carrier mk1-a</td><td>1,930</td><td>8,300</td><td class="dim">the line</td></tr>
-<tr><td>defender</td><td>Light Carrier mk2-a / mk2-b / mk2-c</td><td>1,930</td><td>9,520 / 10,520 / 10,110</td><td class="dim">same chain, more breadth</td></tr>
-<tr><td>defender</td><td>Light Carrier mk2-d</td><td class="warn">2,550</td><td>11,610</td><td class="warn">one step over</td></tr>
+<tr><td>defender</td><td>Light Carrier mk1-a <span class="dim">+ Rocket Scout</span></td><td>1,930</td><td>8,350 <span class="dim">(8,300 + 50)</span></td><td class="dim">the line</td></tr>
+<tr><td>defender</td><td>Light Carrier mk2-a / mk2-b <span class="dim">+ Rocket Scout</span></td><td>1,930</td><td>9,570 / 10,570</td><td class="dim">same chain, more breadth</td></tr>
+<tr><td>defender</td><td>Light Carrier mk2-c <span class="dim">+ Rocket Scout</span></td><td>1,930</td><td>10,110 <span class="dim">(wing adds 0)</span></td><td class="dim">already owns it</td></tr>
+<tr><td>defender</td><td>Light Carrier mk2-d <span class="dim">+ Rocket Scout</span></td><td class="warn">2,550</td><td class="warn">11,610 <span class="dim">(wing adds 0)</span></td><td class="warn">one step over</td></tr>
 <tr><td>defender</td><td>HeavyCarrier mk3</td><td class="bad">4,610</td><td>19,690</td><td class="bad">out of bracket</td></tr>
 <tr><td>defender</td><td>Sparta-Class carrier</td><td class="bad">5,430</td><td>29,090</td><td class="bad">out of bracket</td></tr>
 <tr><td>wing</td><td>Rocket Scout</td><td>430</td><td>530</td><td class="dim">stock</td></tr>
@@ -119,16 +120,25 @@ never the reason we won or lost &mdash; but it does decide whether a win is admi
 needs 1,930 chain (<code>StarshipConstruction</code> 50 + <code>Corvettes</code> 200 +
 <code>FrigateConstruction</code> 480 + <code>Cruisers</code> 1,200), so the floor is 1,930.</p>
 <div class="card">
-<h3>The allocation rule</h3>
+<h3>The allocation rule (revised 29 Nov)</h3>
 <ul>
-<li><strong>Carrier clusters first</strong> &mdash; shell, power, engines, ordnance, wing. That is the hull, its plants,
-its drives, its hangar and its missile lockers.</li>
-<li><strong>Defence &le; 15 % of the carrier cluster's cost</strong>, and <strong>one offensive cluster &le; 15 %</strong>.
-Both caps are computed per design against its own carrier spend, not against the tier.</li>
-<li><strong>Excess carrier allowance can go to other clusters</strong> (my choice), and the total still has to fit the
-tier. At the 100 % tier that slack is 4,320, which is how CV12 pays 1,760 of defence on a 7,290 carrier.</li>
-<li>If nothing legal wins, the 15 % offensive cap is lifted and any cluster may be bought &mdash; the ship stays a
-carrier. That has not been reached yet.</li>
+<li><strong>The only design constraint is that it must be a carrier</strong> &mdash; carrier role, live bays. The
+defensive and one-offensive-cluster caps are <strong>gone</strong>; nothing is rationed per cluster any more.</li>
+<li><strong>The budget is one number: the full research cost of everything the design brings.</strong> Carrier tech,
+the wing's fighter tech and their shared closure all count against the same tier, and the tier is the opponent's
+own full research. A wing is not free just because it is small.</li>
+<li><strong>Any gun in the pool may be bought</strong>, in any cluster, as long as the total fits. Clusters are still
+the preferred way to account for a spend &mdash; the wing's fighter tech now sits inside the wing cluster &mdash; but
+they no longer cap it.</li>
+<li><strong>The target's hangar is not a fixed fighter, but its wing is part of its research bill.</strong> All
+five opponents mount <code>DynamicLaunch</code> on every bay &mdash; 8 bays on <code>mk1-a</code>,
+<code>mk2-a</code>, <code>mk2-b</code>; 10 on <code>mk2-c</code>, <code>mk2-d</code>. <code>DynamicLaunch</code>
+picks the highest <code>BaseStrength</code> design the empire can build that fits and that the bay permits
+(<code>CarrierBays.cs:745-767</code>), which on the stock tree is <code>Rocket Scout</code> at 175.9 against
+<code>Vulcan Scout</code> at 151.6 &mdash; not the <code>Vulcan Scout</code> the arena pins. Its 530 full research
+adds <strong>50</strong> to <code>mk1-a</code>, <code>mk2-a</code> and <code>mk2-b</code> (whose sets miss one small
+tech) and <strong>0</strong> to <code>mk2-c/d</code>, so the 100 % tier stays 11,610. Our own wing's tech is counted
+the same way: <code>FA1</code> adds 50, taking CV13 to <strong>9,920</strong>.</li>
 </ul>
 </div>
 <table>
@@ -136,10 +146,33 @@ carrier. That has not been reached yet.</li>
 <tr><td>probe</td><td>CV11 &mdash; plate &rarr; CompositeAlloys (2,200 &rarr; 5,400 hp/cell)</td><td class="bad">11,810</td><td>7,290</td><td class="bad">4,360 <span class="dim">(60 %)</span></td><td>160</td><td class="bad">over by 200</td><td>7 / 13 / 0</td></tr>
 <tr class="best"><td>100 %</td><td>CV12 &mdash; plate &rarr; Ceramic Armor (2,200 &rarr; 3,250 hp/cell)</td><td class="ok">9,210</td><td>7,290</td><td class="warn">1,760 <span class="dim">(24 %)</span></td><td class="ok">160 <span class="dim">(2.2 %)</span></td><td class="ok">11,610</td><td class="warn">5 / 15 / 0</td></tr>
 <tr><td>100 %</td><td>CV13 &mdash; 2 &times; Flak &rarr; 2 &times; LRMmk1 (same 2&times;2 cells, 120&deg; arc)</td><td class="ok">9,870</td><td>8,110</td><td class="ok">1,760 <span class="dim">(22 %)</span></td><td class="ok">0 <span class="dim">(0 %)</span></td><td class="ok">11,610</td><td class="warn">5 / 15 / 0</td></tr>
+<tr><td>100 %</td><td>CV13 with <code>FA1</code> plated wing (wing tech inside the total)</td><td class="ok">9,920</td><td>8,110</td><td class="ok">1,760</td><td class="ok">0</td><td class="ok">11,610</td><td class="warn">5 / 15 / 0</td></tr>
 </table>
 <p class="dim">W/D/L is <code>Winner</code> decoded from the harness: a timeout only awards a win at a 10:1 damage
-ratio, otherwise the winner is <code>none</code> and the flight is a draw. Defence percent is against the design's own
-carrier spend; CV12's 1,760 is paid from excess carrier allowance, CV11's 4,360 is not legal at any tier.</p>
+ratio, otherwise the winner is <code>none</code> and the flight is a draw. The percentages in the 100 % rows are the
+old per-cluster caps, kept for the record; under the revised rule they no longer bind, and CV11 fails only because
+11,810 is over the tier. CV13 plus the <code>FA1</code> wing costs 9,920 (the wing adds 50), which leaves
+<strong>1,690 of slack</strong> at the 100 % tier.</p>
+<div class="card">
+<h3>What the revised budget actually buys</h3>
+<ul>
+<li><strong>LRMmk3 is not a budget casualty, it is a chain casualty.</strong> A bare <code>LightCarrier</code> with
+four bays, reactors, drives, lockers and one <code>LRMmk3</code> &mdash; no armour, no torpedoes &mdash; is
+<strong>15,360</strong>. The <code>QuadMissileTurret</code> chain alone is 10,980 (<code>QuadMissileTurret</code>
+5,500 + <code>DualMissileTurret</code> 2,000 + <code>MissileTurret</code> 820 + <code>Cruisers</code> 1,200). No
+allocation rule can fit it under 11,610.</li>
+<li><strong><code>LRMmk2</code> is the one gun the new rule unlocks.</strong> 3&times;3, 342 dps at 13 km against
+<code>LRMmk1</code>'s 120, and its gate (<code>DualMissileTurret</code>, 2,000) is the only new research. On the
+current design that is 11,920 &mdash; still 310 over. Dropping <code>Ceramic Armor Small</code> for
+<code>PlaSteelArmorSmall</code> in <strong>both</strong> the carrier and the wing (the wing is what keeps
+<code>CeramicArmor</code> on the bill) takes the pair to <strong>8,820</strong>, so two <code>LRMmk2</code> arrive at
+<strong>10,820</strong> with 790 spare.</li>
+<li><strong>The price is hull, and the reads say hull is spare.</strong> Ceramic is 3,250 hp a cell against plate's
+2,200 &mdash; roughly 95 k of the 344 k armour pool &mdash; but CV13 finishes at 59&ndash;89 % hull, so the trade
+is buying damage with a resource the flights say is not binding. It is the first legal expression of the
+revised rule: any gun, any cluster, one total.</li>
+</ul>
+</div>
 <h3>CV12, per opponent (two flights per seat, 300 s)</h3>
 <table>
 <tr><th>opponent</th><th>W / D / L</th><th>dealt</th><th>taken</th><th>our hull</th><th>their hull</th><th>our ordnance left</th></tr>
