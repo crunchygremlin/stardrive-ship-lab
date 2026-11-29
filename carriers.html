@@ -43,7 +43,8 @@ ul{margin:0 0 10px;padding-left:20px}li{margin:0 0 5px}
 <main>
 <h1>Carrier campaign — the Kestrel line</h1>
 <p class="lede">Knob-by-knob tuning of <code>LLM Kestrel</code> on the <code>Terran/LightCarrier</code> hull and its
-hangar wing, against the stock carriers. Every number below is from an arena flight (300 s, both seats, wing pinned
+hangar wing, against the stock carriers. <span class="dim">Updated 29 Nov 2026: CV9 flown, and the two stock
+light carriers we had not measured (<code>mk2-a</code>, <code>mk2-d</code>) put through the same gate.</span> Every number below is from an arena flight (300 s, both seats, wing pinned
 on both sides) or from Gate 1 / the tech closure. <strong>Status: CV7 (2 &times; Flak on the CV6 chassis) is the best
 ship on both tech readings &mdash; 1,930 chain / 8,110 total research against the opponent's 1,930 / 8,300 &mdash; and it
 beats <code>Light Carrier mk1-a</code> and <code>mk2-d</code>. The eleven-opponent bracket is the honest scoreboard:
@@ -61,12 +62,13 @@ carrier is above our tech reach.</strong></p>
 <tr><td>LLM Kestrel CV8</td><td>+2 more Flak (4 total)</td><td>4,070</td><td>84.6</td><td>1,084</td><td>132</td><td>17</td><td class="ok">1,930</td><td class="ok">8,110</td><td class="ok">1.42&ndash;4.67, 1/4</td><td class="bad">0.46&ndash;0.81, 0/4</td></tr>
 <tr><td>LLM Kestrel CV9</td><td>24 plate cells &rarr; lockers (vs CV7)</td><td>4,014</td><td>85.7</td><td>1,778</td><td>231</td><td>15</td><td class="ok">1,930</td><td class="ok">8,110</td><td class="dim">&mdash;</td><td class="bad">0.42&ndash;0.46, 0/2</td></tr>
 <tr><td class="dim">Light Carrier mk1-a (opponent)</td><td class="dim">stock</td><td class="dim">3,028</td><td class="dim">105.9</td><td class="dim">1,210</td><td class="dim">636</td><td class="dim">13</td><td class="dim">1,930</td><td class="dim">8,300</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
-<tr><td class="dim">Light Carrier mk2-a (opponent)</td><td class="dim">stock</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">1,930</td><td class="dim">9,520</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
-<tr><td class="dim">Light Carrier mk2-d (opponent)</td><td class="dim">stock</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="warn">2,550</td><td class="dim">11,610</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
+<tr><td class="dim">Light Carrier mk2-a (opponent)</td><td class="dim">stock</td><td class="dim">3,186</td><td class="dim">100.7</td><td class="dim">1,168</td><td class="dim">999</td><td class="dim">6</td><td class="dim">1,930</td><td class="dim">9,520</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
+<tr><td class="dim">Light Carrier mk2-d (opponent)</td><td class="dim">stock</td><td class="dim">3,657</td><td class="dim">87.7</td><td class="dim">754</td><td class="bad">&minus;471</td><td class="dim">4</td><td class="warn">2,550</td><td class="dim">11,610</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
 </table>
 <p class="dim">Ratio = damage dealt / damage taken over the flight; kills are <code>Winner=A</code> with
-<code>EndReason=defender destroyed</code>. Mass/stl/ordnance are the <code>check</code> line, so all rows are the same
-measurement. <strong>Tech chain</strong> is the deepest single prerequisite path (the campaign's constraint);
+<code>EndReason=defender destroyed</code>. Mass/stl/ordnance/ammo are the <code>check</code> line on <em>both</em> sides,
+so every row is the same measurement &mdash; ours and the stock hulls'. A negative ammo time means the hull has
+fewer rounds than one load of its own guns; <code>mk2-d</code> is the only opponent with that defect. <strong>Tech chain</strong> is the deepest single prerequisite path (the campaign's constraint);
 <strong>full research</strong> is the union of every module's closure, i.e. everything the ship requires, paid
 once.</p>
 
@@ -79,6 +81,7 @@ with many shallow branches can be at the same chain and still cost far more than
 <tr><td>attacker</td><td>LLM Kestrel CV6</td><td>1,930 <span class="dim">(Cruisers)</span></td><td>7,950</td><td class="ok">&le; mk1-a on both</td></tr>
 <tr class="best"><td>attacker</td><td>LLM Kestrel CV7</td><td>1,930 <span class="dim">(Cruisers)</span></td><td>8,110</td><td class="ok">&le; mk1-a on both</td></tr>
 <tr><td>attacker</td><td>LLM Kestrel CV8</td><td>1,930 <span class="dim">(Cruisers)</span></td><td>8,110</td><td class="ok">&le; mk1-a on both</td></tr>
+<tr><td>attacker</td><td>LLM Kestrel CV9</td><td>1,930 <span class="dim">(Cruisers)</span></td><td>8,110</td><td class="ok">free knob, same cost</td></tr>
 <tr><td>attacker</td><td>LLM Kestrel CV5</td><td>4,410 <span class="dim">(CompositeArmor)</span></td><td>14,150</td><td class="bad">2.3&times; / 1.8&times;</td></tr>
 <tr><td>attacker</td><td>LLM Kestrel CV2, CV4</td><td>4,410</td><td>16,400</td><td class="bad">2.3&times; / 2.0&times;</td></tr>
 <tr><td>defender</td><td>Light Carrier mk1-a</td><td>1,930</td><td>8,300</td><td class="dim">the line</td></tr>
@@ -124,6 +127,16 @@ never the reason we won or lost &mdash; but it does decide whether a win is admi
 parts we have not researched, and our magazine (1,084&ndash;1,416 ordnance) never reaches their 7,000+ production
 before the clock. Reading: everything inside 1,930 / &le;8.3k is winnable or near-even; everything above is not
 admissible, so it should not be tuned against.</p>
+<div class="card">
+<h3>Why <code>mk2-d</code> falls and <code>mk2-a/b/c</code> do not</h3>
+<p><code>mk2-d</code> is the only light carrier CV7 actually beats (2.35, kill + draw), and the gate says why:
+4 weapons, 754 ordnance, <strong>ammo time &minus;471 s</strong> &mdash; it carries less than one full load for its own
+guns &mdash; and it still raises <code>CantTargetFighters</code> Minor, the same issue our 2 &times; Flak cleared.
+It pays 2,550 chain and 11,610 research for that, one whole step above our line and above its own
+<code>mk2-b/c</code> siblings. <code>mk2-a</code> is the opposite: 6 weapons and 999 s of fire on the same 1,930 chain.
+That is the campaign in one row &mdash; the hull that spends more tech is the one we can beat, and the hull that
+spends its research on magazine depth is the one that draws us.</p>
+</div>
 
 <h2>Wing: four designs on CV7, two repeats each</h2>
 <table>
