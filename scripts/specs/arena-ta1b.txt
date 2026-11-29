@@ -1,0 +1,50 @@
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a1|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b1|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap1|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb1|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a2|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b2|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap2|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb2|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a3|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b3|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap3|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb3|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a4|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b4|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap4|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb4|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a5|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b5|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap5|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb5|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a6|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b6|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap6|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb6|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a7|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b7|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap7|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb7|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a8|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b8|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap8|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb8|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a9|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b9|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap9|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb9|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk4-a|ta1b-m4a10|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel TA1|ta1b-m4b10|LLM Kestrel FA1
+LLM Kestrel TA1|Apollo mk1-b|ta1b-ap10|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel TA1|ta1b-apb10|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk3-d|ta1b-m3a1|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel TA1|ta1b-m3b1|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk3-d|ta1b-m3a2|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel TA1|ta1b-m3b2|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk3-d|ta1b-m3a3|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel TA1|ta1b-m3b3|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk3-d|ta1b-m3a4|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel TA1|ta1b-m3b4|LLM Kestrel FA1
+LLM Kestrel TA1|Blockade buster mk3-d|ta1b-m3a5|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel TA1|ta1b-m3b5|LLM Kestrel FA1

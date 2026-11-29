@@ -1,0 +1,17 @@
+# Point-defence step: CV7 (2 x Flak on 4 locker cells) and CV8 (4 x Flak), four wings, both opponents.
+LLM Kestrel CV7|Light Carrier mk1-a|k4-cv7-mk1-rocket|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk1-a|k4-cv7-mk1-vulcan|Vulcan Scout
+LLM Kestrel CV7|Light Carrier mk1-a|k4-cv7-mk1-duo|LLM Wasp Duo
+LLM Kestrel CV7|Light Carrier mk1-a|k4-cv7-mk1-inter|LLM Wasp Interceptor
+LLM Kestrel CV7|Light Carrier mk2-a|k4-cv7-mk2-rocket|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-a|k4-cv7-mk2-vulcan|Vulcan Scout
+LLM Kestrel CV7|Light Carrier mk2-a|k4-cv7-mk2-duo|LLM Wasp Duo
+LLM Kestrel CV7|Light Carrier mk2-a|k4-cv7-mk2-inter|LLM Wasp Interceptor
+LLM Kestrel CV8|Light Carrier mk1-a|k4-cv8-mk1-rocket|Rocket Scout
+LLM Kestrel CV8|Light Carrier mk1-a|k4-cv8-mk1-vulcan|Vulcan Scout
+LLM Kestrel CV8|Light Carrier mk1-a|k4-cv8-mk1-duo|LLM Wasp Duo
+LLM Kestrel CV8|Light Carrier mk1-a|k4-cv8-mk1-inter|LLM Wasp Interceptor
+LLM Kestrel CV8|Light Carrier mk2-a|k4-cv8-mk2-rocket|Rocket Scout
+LLM Kestrel CV8|Light Carrier mk2-a|k4-cv8-mk2-vulcan|Vulcan Scout
+LLM Kestrel CV8|Light Carrier mk2-a|k4-cv8-mk2-duo|LLM Wasp Duo
+LLM Kestrel CV8|Light Carrier mk2-a|k4-cv8-mk2-inter|LLM Wasp Interceptor

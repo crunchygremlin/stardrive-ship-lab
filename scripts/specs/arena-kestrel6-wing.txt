@@ -1,0 +1,16 @@
+LLM Kestrel CV7|Light Carrier mk1-a|k6w-scout-mk1-a-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk1-a|k6w-scout-mk1-a-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-a|k6w-scout-mk2-a-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-a|k6w-scout-mk2-a-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk1-a|k6w-scout-mk1-a-r1|Vulcan Scout
+LLM Kestrel CV7|Light Carrier mk1-a|k6w-scout-mk1-a-r2|Vulcan Scout
+LLM Kestrel CV7|Light Carrier mk2-a|k6w-scout-mk2-a-r1|Vulcan Scout
+LLM Kestrel CV7|Light Carrier mk2-a|k6w-scout-mk2-a-r2|Vulcan Scout
+LLM Kestrel CV7|Light Carrier mk1-a|k6w-duo-mk1-a-r1|LLM Wasp Duo
+LLM Kestrel CV7|Light Carrier mk1-a|k6w-duo-mk1-a-r2|LLM Wasp Duo
+LLM Kestrel CV7|Light Carrier mk2-a|k6w-duo-mk2-a-r1|LLM Wasp Duo
+LLM Kestrel CV7|Light Carrier mk2-a|k6w-duo-mk2-a-r2|LLM Wasp Duo
+LLM Kestrel CV7|Light Carrier mk1-a|k6w-talon-mk1-a-r1|LLM Kestrel Talon
+LLM Kestrel CV7|Light Carrier mk1-a|k6w-talon-mk1-a-r2|LLM Kestrel Talon
+LLM Kestrel CV7|Light Carrier mk2-a|k6w-talon-mk2-a-r1|LLM Kestrel Talon
+LLM Kestrel CV7|Light Carrier mk2-a|k6w-talon-mk2-a-r2|LLM Kestrel Talon

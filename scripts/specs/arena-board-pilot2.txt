@@ -1,0 +1,2 @@
+Heavy Dropship mk2-b|Light Carrier mk1-a|p1|
+Light Carrier mk1-a|Heavy Dropship mk2-b|p2|

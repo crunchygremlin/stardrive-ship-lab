@@ -306,9 +306,14 @@ def parse_design(path):
             i += 1
             if key.strip() == "Modules":
                 for _ in range(int(value)):
+                    while i < len(lines) and (not lines[i].strip() or lines[i].lstrip().startswith("#")):
+                        i += 1
                     if i >= len(lines):
                         break
                     parts = lines[i].split(";")
+                    if len(parts) < 2:
+                        i += 1
+                        continue
                     xy = parts[0].split(",")
                     uid = int(parts[1])
                     w = h = 1

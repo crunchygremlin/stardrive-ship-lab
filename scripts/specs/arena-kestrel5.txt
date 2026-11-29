@@ -1,0 +1,44 @@
+LLM Kestrel CV2|Light Carrier mk1-a|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk1-a|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|Light Carrier mk1-a|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|Light Carrier mk1-a|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk2-a|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-a|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|Light Carrier mk2-a|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|Light Carrier mk2-a|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk2-b|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-b|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|Light Carrier mk2-b|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|Light Carrier mk2-b|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk2-c|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-c|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|Light Carrier mk2-c|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|Light Carrier mk2-c|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk2-d|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-d|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|Light Carrier mk2-d|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|Light Carrier mk2-d|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk1-a|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk1-a|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|HeavyCarrier mk1-a|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|HeavyCarrier mk1-a|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk2-a|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk2-a|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|HeavyCarrier mk2-a|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|HeavyCarrier mk2-a|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk2-b|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk2-b|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|HeavyCarrier mk2-b|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|HeavyCarrier mk2-b|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk2-c|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk2-c|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|HeavyCarrier mk2-c|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|HeavyCarrier mk2-c|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk3|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk3|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|HeavyCarrier mk3|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|HeavyCarrier mk3|k5-hb|LLM Hammer Bomber
+LLM Kestrel CV2|Sparta-Class carrier|k5-w1|LLM Wasp Interceptor
+LLM Kestrel CV2|Sparta-Class carrier|k5-w1s|LLM Wasp Short
+LLM Kestrel CV2|Sparta-Class carrier|k5-w2|LLM Wasp Duo
+LLM Kestrel CV2|Sparta-Class carrier|k5-hb|LLM Hammer Bomber

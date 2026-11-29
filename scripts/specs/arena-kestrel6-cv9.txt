@@ -1,0 +1,8 @@
+LLM Kestrel CV9|Light Carrier mk2-a|k9-cv9-mk2a-r1|Rocket Scout
+LLM Kestrel CV9|Light Carrier mk2-a|k9-cv9-mk2a-r2|Rocket Scout
+LLM Kestrel CV9|Light Carrier mk2-b|k9-cv9-mk2b-r1|Rocket Scout
+LLM Kestrel CV9|Light Carrier mk2-b|k9-cv9-mk2b-r2|Rocket Scout
+LLM Kestrel CV9|Light Carrier mk2-c|k9-cv9-mk2c-r1|Rocket Scout
+LLM Kestrel CV9|Light Carrier mk2-c|k9-cv9-mk2c-r2|Rocket Scout
+LLM Kestrel CV9|Light Carrier mk2-d|k9-cv9-mk2d-r1|Rocket Scout
+LLM Kestrel CV9|Light Carrier mk2-d|k9-cv9-mk2d-r2|Rocket Scout

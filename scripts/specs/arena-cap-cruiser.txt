@@ -1,0 +1,20 @@
+LLM Kestrel CV17|Blockade buster mk4-a|cap-mk4a-a1|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel CV17|cap-mk4a-b1|LLM Kestrel FA1
+LLM Kestrel CV17|Blockade buster mk4-a|cap-mk4a-a2|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel CV17|cap-mk4a-b2|LLM Kestrel FA1
+LLM Kestrel CV17|Blockade buster mk4-a|cap-mk4a-a3|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel CV17|cap-mk4a-b3|LLM Kestrel FA1
+LLM Kestrel CV17|Blockade buster mk4-a|cap-mk4a-a4|LLM Kestrel FA1
+Blockade buster mk4-a|LLM Kestrel CV17|cap-mk4a-b4|LLM Kestrel FA1
+LLM Kestrel CV17|Blockade buster mk3-d|cap-mk3d-a1|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel CV17|cap-mk3d-b1|LLM Kestrel FA1
+LLM Kestrel CV17|Blockade buster mk3-d|cap-mk3d-a2|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel CV17|cap-mk3d-b2|LLM Kestrel FA1
+LLM Kestrel CV17|Blockade buster mk3-d|cap-mk3d-a3|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel CV17|cap-mk3d-b3|LLM Kestrel FA1
+LLM Kestrel CV17|Apollo mk1-b|cap-apollo-a1|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel CV17|cap-apollo-b1|LLM Kestrel FA1
+LLM Kestrel CV17|Apollo mk1-b|cap-apollo-a2|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel CV17|cap-apollo-b2|LLM Kestrel FA1
+LLM Kestrel CV17|Apollo mk1-b|cap-apollo-a3|LLM Kestrel FA1
+Apollo mk1-b|LLM Kestrel CV17|cap-apollo-b3|LLM Kestrel FA1

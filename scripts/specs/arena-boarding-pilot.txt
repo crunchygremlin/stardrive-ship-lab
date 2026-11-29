@@ -1,0 +1,7 @@
+# Boarding pilot: a troop-bay hull trying to take a hull by assault shuttle.
+# Needs: an active troop bay, troops aboard at spawn (barracks TroopsSupplied), a live
+# hostile target in reach, and the target's troops + mechanical defence beaten to 0.
+Heavy Dropship mk2|Ling mk1|dropship-vs-ling
+Heavy Dropship mk2|Vulcan Scout|dropship-vs-vulcan
+Heavy Dropship mk2|Terran Small Station mk1-a|dropship-vs-smallstation
+Ling mk1|Heavy Dropship mk2|ling-vs-dropship

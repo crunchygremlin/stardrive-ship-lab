@@ -1,0 +1,6 @@
+# Station pilot: can a station design fly in the arena at all?
+# Station as A, station as B, station vs station, and a small station.
+Terran Patrol Station mk2|Ling mk1|pat2-vs-ling
+Ling mk1|Terran Small Patrol Station 1|ling-vs-smallpat
+Terran Small Patrol Station 1|Metving mk1-a|smallpat-vs-metving
+Terran Patrol Station mk2|Terran Patrol Station mk2|pat-vs-pat

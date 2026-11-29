@@ -1,6 +1,6 @@
 ---
 name: llm-ship-construction
-description: Build StarDrive era-1 fighting ships by hand - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run.
+description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run.
 ---
 
 # LLM ship construction (StarDrive, no script)
@@ -24,8 +24,11 @@ This file is a learning procedure, used in this order:
 
 Nothing enters §1–§10 except through the matrix. Nothing leaves the matrix without a loss.
 
-Era 1 = **1,830 root-cumulative research**: only unlockable hulls and modules, no freighters, stations
-or fighters. Long-form record: `evolution/ARCHETYPES.md` (ship classes), `evolution/STANCES.md`
+**No era cap.** Build from any hull and module the installed tree exposes - no freighters, stations or
+fighters, which are not duel hulls. Record each part's `reach` (root-cumulative research,
+`era-human.json`) beside the design so a capped run can be rebuilt, but reach never refuses a part:
+1,830 is the name of band 1 of the Human ladder, not a build constraint. Cap a run only when an era run
+is asked for, and then as its own named experiment with the cap written beside it. Long-form record: `evolution/ARCHETYPES.md` (ship classes), `evolution/STANCES.md`
 (stance math and champions), `evolution/FINDINGS.md` (field generations), `nn/SCHEMA.md` (dataset
 shape). This file is the builder's copy; those are the evidence. One page with the current state and
 every champion's module signature: `combat-data/STATE.html`, published as the site at
@@ -43,7 +46,7 @@ without, a labelled corpus and training code. Recompute it at the end of every r
 | replayable environment - arena, specs, caps, two seats, 5,335 flights on disk | 15 | done | 15 |
 | telemetry and the loss contract - csv/json, median, censoring, seat floor | 10 | done | 10 |
 | design -> vector, pool -> action (`nn/SCHEMA.md`, `tools/nnshape.py`) | 10 | shape written, no exported set | 4 |
-| labelled corpus - controlled pairs, both seats, n >= 3, all six axes | 25 | 35 rows, 17 open, ~2 reps each | 7 |
+| labelled corpus - controlled pairs, both seats, n >= 3, all six axes | 25 | 38 rows, 15 open, ~2 reps each | 7 |
 | frozen strategy priors (§1–§10) | 15 | six axes, two of them rung'd | 7 |
 | training code | 15 | none | 0 |
 | evaluation against a human-challenging set | 10 | 1 imported design, no gauntlet score | 2 |
@@ -62,7 +65,7 @@ each ship loads, fires, and trades or survives.
 
 ```
 family: kinetic          # kinetic | energy | ballistic | missile | plasma
-budget: 1830             # root-cumulative research, or "era 1"
+budget: none             # no era cap; a reach cap only for a requested era run
 hulls:  gunboat, lightcruiser
 roles:  brawler, standoff, chaser, escort
 seed:   b2c5             # the ship the line has to beat
@@ -70,7 +73,7 @@ seed:   b2c5             # the ship the line has to beat
 
 If the tree cannot reach a role, say so and build the nearest role it can - never fake one.
 
-**Sign-off (all six, on era 1, then again on a mod tech tree):**
+**Sign-off (all six, uncapped; a capped follow-up is its own run):**
 
 | # | criterion | how it is checked |
 |---|---|---|
@@ -78,24 +81,25 @@ If the tree cannot reach a role, say so and build the nearest role it can - neve
 | G2 | **builds clean** - completion 100 %, no Critical, no `NEVER-IN-RANGE` | Gate 1 output pasted into the report (§9.1) |
 | G3 | **fires** - every weapon the yard counts has hit rows; no `LowWeaponPowerTime`, no `LowOrdnance` | Gate 2 flight plus the hits csv (§9.4) |
 | G4 | **trades** - median `L <= 0.90` against the family-matched baseline, n >= 3, both seats | the report's LOSS line (§9.3, §9.5) |
-| G5 | **survives** - nothing killed under 10 s by the era-1 mirror (`b2c5`) | last tick in the samples csv |
+| G5 | **survives** - nothing killed under 10 s by the mirror (`b2c5`, 9,100) | last tick in the samples csv |
 | G6 | **human-challenging** - takes at least one flight of three, both seats, off the imported champion set | `champions/`, one flight per design |
 
-**Where it stands (2026-11-28).** Energy is the only family with measured ship-killing guns
-(`LaserTurret` 87 dps, `LaserTurretHeavy` 235 dps untested as a build). Kinetic owns the range rung and
-the mirror (`ArmoredTurret` 9,100) but no build above it has been flown, so 810 research still
-converges to one ship. Ballistic is one `AF_Repeater` test (4,600, 125 dps). Missiles are one working
+**Where it stands (2026-11-28).** Energy has measured ship-killing guns, but its big turret is a bad buy per cell (M10: 235 dps in 9
+cells loses to 125 dps in 4). Kinetic owns the range rung and the mirror (`ArmoredTurret` 9,100): the
+walk flew six rungs and the best of them is 0.22. Ballistic's `AF_Repeater` (4,600, 125 dps) is the
+M10 winner. Missiles are one working
 line (`LLM Broadside LRM`, 0.92 vs the missile boat) and one failing magazine (`ordMax 72` = 22 s).
 Plasma is measured only as a failure. So G1–G3 are reachable now for energy and kinetic, G4 is
 reachable, and **G6 is not testable yet**: `champions/` holds one imported design (`Talon Slayer mk1`,
 a six-missile Cordrazine frigate) and one design is not a set. Get 3–5 human-made ships before
 claiming that criterion.
 
-**The mod test, after sign-off.** The same six criteria on a tree that is not era 1. What must not
-change: the laws (§1, §5, §6 - those are code, not content) and the procedure (§9). What changes is the
-module map - re-read `catalog.txt`, re-derive the range rungs and the damage ladder, and expect
-`era 1 = 1,830` to be a different number. **No mod is installed** (the only tree under `game/Mods/` is
-`ExampleMod`), so this phase has not started.
+**Era and mod runs are requested, not assumed.** A run at a reach cap - the 1,830 band, a later era, a
+mod tree - is a named experiment of its own: re-read `catalog.txt`, re-derive the range rungs and the
+damage ladder for that cap, and write the cap beside every design in it. What must not change is the
+laws (§1, §5, §6 - those are code, not content) and the procedure (§9). Do not cap a run by default:
+the uncapped flight is the measurement, and the capped one is a re-run of it. **No mod is installed**
+(the only tree under `game/Mods/` is `ExampleMod`).
 
 ## 0. The report, and where the logs are
 
@@ -140,6 +144,7 @@ Output directory — everything below is written here, nothing is written by the
 | `combat-data/duel-<spec>-<n>-<stamp>-hits.csv` | every damage tick: `pair,time,attacker,weapon,weaponTags,victim,module,moduleType,defense,damageType,raw,modified,absorbed,remainder,modifier,deflected,hitShields,moduleExplosion,moduleHealthAfter,shieldPowerAfter,projectileId,projectileKind` |
 | `combat-data/duel-<spec>-<n>-<stamp>-samples.csv` | per-tick position and range — the only file that answers "what distance did it actually fight at" |
 | `combat-data/log-<tag>.txt` | the harness PASS/FAIL per flight, used by `tools/shard.py stitch` |
+| `blackbox.log` (`STARDRIVE_LOG_FILE`) | engine log, not harness: one `SHIPDIED` line per ship lost (hull %, last weapon, source, position) and one `MODULEDIED` line per module lost (cell, footprint, type, HP, `explosive`, `critical`, weapon, hull % at that instant). `arena.sh` otherwise writes it to `/tmp/blackbox-$$.log` |
 | `game/Content/ShipDesigns/Prototypes/*.design` | the designs. The design file is the truth, not the spec |
 | `combat-data/catalog.txt` | module stats: mass, cost, power, cells, thrust |
 
@@ -175,6 +180,10 @@ reproduced; a probe that moves two dials at once is measured against nothing.
 | 13 | enemy systems | `EMPTurret2x2` (`EMPDamage` > `EmpTolerance`) | module shutdown; armour only, never through shields (`ShipModule.cs:963`) | M25 |
 | 14 | enemy position | tractor / repulsion beams | samples `distance` over time | M26 |
 | 15 | interception | PD modules | missile rows that stop landing - currently invisible, M9 | M9 |
+| 16 | wing (hangar ship) | hangar slot `hangarShipUID`; `STARDRIVE_COMBAT_WING` or the 4th spec field | json `Carriers[].Hangars[].Launched[]` damage/hits | §7b |
+| 17 | carrier sensor range | `Sensor1x2` / `Sensor2x2` count | json `AttackerSensor`; launch radius = sensor radius | §7b |
+| 18 | station stance | `DefaultCombatState` in the `.design` (station hull has 0 thrust) | json `DefaultCombatState`/`CombatState`; samples `combatState`, `desiredRange` | §7c |
+| 19 | troop bay + barracks | `TroopAssaultBay` count; barracks `TroopsSupplied` | snapshot `TroopBays`/`TroopCount`/`MechanicalBoardingDefense`; json `TroopLandings`, `Boardings` | §7c |
 
 Two rules the table encodes:
 
@@ -189,7 +198,7 @@ denying the enemy rather than damaging him, and 11 is the only one with a measur
 
 ## Tech clusters - what to research for which knob
 
-The tree is **135 nodes** inside the 1,830 band, and 65 of them carry no ship module at all -
+The tree is **135 nodes**, and 65 of them carry no ship module at all -
 Aeroponics, MiningSpeed, Biospheres, ColonyModule, the freighters. A duel is built out of the **70**
 that do. Those 70 sort into **ten labelled clusters - nine you can research and one you can only find** -
 and the label is not a damage family:
@@ -223,8 +232,9 @@ Gone in order of what the table says:
 * **defence is the survival path (entry 210).** M6 and M18 say the split between shields and armour moves
   the exchange more than the total does, so this is the cluster where cells are cheapest per point of
   survival - and where the chaser dies today (8.3-8.5 s).
-* **drain is a support row, not a champion row.** Nine nodes, entirely legal inside 1,830, and the one
-  measured member (siphon, M22) is a negative. Its cells belong on a hull that already wins without them.
+* **drain is a support row, not a champion row.** Nine nodes, all of them already in the tree, and the one
+  measured member (siphon, M22) is a negative that cannot reach boarding defence at all (M50). Its cells
+  belong on a hull that already wins without them.
 * **pd is the dearest combat entry (520) and the only cluster with no instrument.** `PickShipTarget`
   returns on `TruePD` and interceptions write no row (M1, M2, M9), so nothing in this cluster can be
   scored until the log grows. Do not buy it to answer a question.
@@ -236,35 +246,35 @@ Gone in order of what the table says:
 
 ### The walk: the frontier is modules and hulls, not bands
 
-Era 1 is a **budget**, and 1,830 is where the Human ladder cuts band 1 - a cut made on **weapons**
-(`MassDriver_dual` 1,830, then 640 points with no new gun). It is not a cut in the tree. Every module
-and hull lands at its own `reach` (root-cumulative research, `era-human.json`), and the ones that
-matter at the edge are:
+The frontier is the module map, not a band. Every module and hull lands at its own `reach`
+(root-cumulative research, `era-human.json`); that number reconstructs a run, it does not gate one.
+1,830 is where the Human ladder happens to cut band 1 - a cut made on **weapons** (`MassDriver_dual`
+1,830, then 640 points with no new gun) - and the table below keeps each rung's reach so a capped run
+can be rebuilt. Nothing here refuses a part:
 
 | reach | what lands | state |
 |---|---|---|
 | 0 | `NuclearReactorSmall`/`Med`, `BasicFuelCell`, `Engine` 1x1, `Cockpit`, `PowerConduit`, `SteelArmorSmall`, `ArmoredTurret`, `LaserTurret`, `LaserTurretHeavy`, `Railgun` - the Human free opening | in use |
 | 480 | Gunboat 70 cells, Heavy Gunboat 94 cells (`FrigateConstruction`) | in use |
-| **1,680** | **LightCruiser 310 cells, Light Carrier 420** (`Cruisers` 1,200) | **never flown** |
-| 1,830 | `DualMassDriver_2x5` - the last gun inside the cap | unbuilt |
-| 2,150 | `Shield_10KW` (`HeavyShields` 1,500) | above the cap by 320 |
-| 2,470 / 2,620 | `EnergyPDRapid`, `Phalanx PD` / `EnergyPDHeavy`, `FlakAA Cannon` | above the cap |
+| **1,680** | **LightCruiser 310 cells, Light Carrier 420** (`Cruisers` 1,200) | **flown, `LLM KIN R6 Cruiser` L 0.65** |
+| 1,830 | `DualMassDriver_2x5` - the last gun before the 640-point gap | flown, R5 L 0.22 |
+| 2,150 | `Shield_10KW` (`HeavyShields` 1,500) | unbuilt, 320 past the band edge |
+| 2,470 / 2,620 | `EnergyPDRapid`, `Phalanx PD` / `EnergyPDHeavy`, `FlakAA Cannon` | unbuilt |
 
 Two builds follow, and neither needs a new dial:
 
-* **The LightCruiser is legal at 1,830 and has never been flown.** `Cruisers` reaches at 1,680 and
-every part it needs is reach 0, so hull + free reactor + free `ArmoredTurret` + free armour fits with
-150 points spare; only `FrigateEngine` (360) and `Fusion Reactor` (450) do not. It is 310 cells
-against the Heavy Gunboat's 94 - a hull rung *inside* the era, not above it. Fly it before buying
-anything over the cap.
-* **The first rung above the cap is 320 away, not 640.** `Shield_10KW` at 2,150 is nearer than the
-first PD gun at 2,470, and every measured champion's defence is `Shield_1KW`, so the shield upgrade is
-a substitution inside the defence cluster - one dial, one instrument (§4.2), which is what a cell needs.
+* **A bigger hull changes the power problem before it changes the fight.** 310 cells against the Heavy
+  Gunboat's 94 puts the plant block off the gun line, so the conduit run is part of the design (M37);
+  the cruiser rung then flew 0.65 against the frigate's 0.22 because its gun is 2,800 shorter, not
+  because the hull was wasted.
+* **Buy the dial, not the number.** `Shield_10KW` at 2,150 is nearer than the first PD gun at 2,470, and
+  every measured champion's defence is `Shield_1KW`, so the shield upgrade is a substitution inside the
+  defence cluster - one dial, one instrument (§4.2), which is what a cell needs.
 
 Counted from `reach`: 113 of 168 non-secret modules sit at or below 1,830, the same 113 `nn/SCHEMA.md`
-records for band 1. The walk is ordered by that number, cheapest first: build at each module and hull
-that turns a dial an instrument already reads, write the reach beside the design, and treat a band as a
-name for where the guns ran out, not an edge of the tree (M35).
+records for band 1. That is a census, not a gate - the other 55 are flyable today and the nearest are
+cheap (2,150 shields, 2,470 PD). Build at each module and hull that turns a dial an instrument already
+reads, write the reach beside the design, and cap a run only when it is asked for (M35).
 
 ### How a knob becomes a flight
 
@@ -272,13 +282,14 @@ The cluster table is a purchase order; the knobs are the work. Every flight in t
 kinds, and they run in this order:
 
 1. **Screen - one knob, two builds.** Read the scoreboard first: `L`, dealt, taken, and the time the last
-   hit landed. Whichever of the four is wrong names the knob in the table above, the cluster table says
+   hit landed - then read the flights behind it at 9.2b, because the scoreboard says which number is
+   wrong but not which dial moves it. The named mechanism points at the knob in the table above, the cluster table says
    which research owns it, and the pair is two builds that differ in that one dial and nothing else: same
    hull, same stance, same defence, same cell count, cells swapped 1:1. That is a **cell**, worth n >= 3
    both seats. A build that moves two dials is not a screen, it is a guess with a log attached.
 2. **Saturate - the same knob, the next node up.** Stay inside the cluster while the next node can still
    move the reading. That is the stopping rule the cluster table buys: when the best node in a cluster has
-   been flown and no other node at that band turns the same dial, the knob is done for era 1 and the cell
+   been flown and no other node at that band turns the same dial, the knob is done and the cell
    closes. Beam has nine nodes; after `LaserTurretHeavy` (235 dps at 4,500) there is nothing left at that
    band to buy, so the beam rung is finished rather than merely measured.
 3. **Compose - two knobs, four builds.** Knobs are not additive: store x gun cost (M23), shields x facing
@@ -304,7 +315,7 @@ Cheapest checks first; all four are refused or ignored rather than flagged polit
 2. **A Critical issue** — `LowWeaponPowerTime` (a gun that cannot fire), `LowOrdnance` (no ammo),
    `LowWarpTime` (too heavy for its engines), `OneTimeFireEfficiency`.
 3. **`NEVER-IN-RANGE`** — it cannot cross into its own shortest weapon range inside a 60 s flight from
-   a 10,300-unit start. A 4,500-range ship needs speed you do not have in era 1.
+   a 10,300-unit start. A 4,500-range ship needs speed a frigate does not have by default (M10).
 4. **A malformed file** — `Modules=N` must equal the exact count of placement lines under it, or the
    game cannot find the design at all: `SPAWN-FAILED|Failed to find ship template`.
 
@@ -351,8 +362,8 @@ gun that fits.
 | rung | gun | research | production | result |
 |---|---|---|---|---|
 | brawler | `ArmoredTurret` 9,100 | 810 | 288 | loses to anything longer |
-| alpha | `LRMmk1` 13,000 | 810 (era 1) | 309 | beats the brawler without taking a hit |
-| standoff | `ArmoredMissile` 18,000 | 2,410 (above era 1) | 726 | 40-0, exchange 3.89 |
+| alpha | `LRMmk1` 13,000 | 810 | 309 | beats the brawler without taking a hit |
+| standoff | `ArmoredMissile` 18,000 | 2,410 | 726 | 40-0, exchange 3.89 |
 
 Spend extra **production** before extra research: at fixed tech, +100 production bought **+0.5
 exchange**; 710 extra research above the weapon node bought **+0.02**. 810 is the weapon node — the
@@ -385,13 +396,21 @@ A gun that cannot pay for its shot is indistinguishable from a gun that misses.
 | plasma | `PlasmaThrower` | 1,000 | — | 1,320 | 7 mass | damage/cell champion; only reaches its band inside an attack run |
 | band laser | `LaserTurret` | 4,000 | 350 / 4 s | 87 | 2x2 | hits ships, cannot intercept |
 | band laser | `HeavyLaserCannon` → `HeavyLaser` | 4,500 | 383 / 6.5 s | 59 | 1x3 | hits ships, cannot intercept |
-| band laser | `LaserTurretHeavy` → `DualHeavyLaser` | 4,500 | 470 / 2 s | **235** | 3x3 | best damage in the band, untested as a build (M10) |
+| band laser | `LaserTurretHeavy` → `DualHeavyLaser` | 4,500 | 470 / 2 s | **235** | 3x3 | most damage per gun, but a worse buy per cell than the 2x2 `AF_Repeater` (M10) |
 | band cannon | `AF_Repeater` | 4,600 | 25 / 0.2 s | 125 | 2x2 | power-hungry; 876 hits / 21,900 raw measured |
 | brawler | `ArmoredTurret` | 9,100 | — | 185 | 2x2 | 25 mass, 6 power |
 | standoff | `LRMmk1` | 13,000 | — | — | — | 6 launchers = 0.92 vs the missile boat |
 
 The Tier-0 answer under 810 research is one design: `ArmoredTurret` x9 on a Heavy Gunboat plus armour
 and a reactor, production ~288. Every cheap rung converges to it.
+
+**Kinetic is a ladder, not a rung (M36).** At equal hull and cells, median L against the 9,100 brawler falls
+with the gun: `Railgun1x3` 7,700/64 dps **0.08**, `AdvancedKineticTurret` 6,600/124 **0.20**, `MassDriver2x4`
+9,100/220 **0.68**, `MagneticTurret_3x3` 8,000/375 **2.88**, `DualMassDriver_2x5` 10,500/328 **2.88** with
+5 of 6 flights won. The one rung that goes backwards is the only one whose gun is shorter than the
+baseline's; the only build in the line that out-trades the mirror is the gun at the 1,830 band edge. Every
+kinetic gun carries its own magazine (5-12 rounds) where `ArmoredTurret` carries 50 - budget `OrdnanceLockerSmall`
+(22 each, reach 0) to 60 s of fire or the guns go silent at 5-14 s (M36).
 
 ## 4. Damage avoidance: don't be hit, then don't care
 
@@ -455,7 +474,7 @@ A **one-flank** wall only protects when that flank faces the enemy, and the ship
 ### 4.4 Speed is avoidance you can only spend once
 
 `MaxSTLSpeed = total thrust / mass`, exact to two decimals in the validator (448,000 / 446 = 1,004.48;
-61,200 / 4,805 = 12.74). **There is no afterburner module in era 1** — the only afterburner files in
+61,200 / 4,805 = 12.74). **There is no afterburner module in the tree** — the only afterburner files in
 `Content` are audio.
 
 | engine | thrust | mass | cells | draw | thrust/mass | thrust/cell |
@@ -530,6 +549,653 @@ y=14..17 conduit spine + armour
   fires.
 * **Armour is filler, not plating.** `SteelArmorSmall` 1x1 is what takes the ship from 60 % to 100 %.
 
+## 7b. Carriers: two hulls in one flight, and the wing is a knob
+
+A carrier is not a gunboat with a hangar bolted on; the game reads it differently in three places, and
+each one is a knob.
+
+**Role.** `RoleName.carrier` is inferred from the modules: 10 % of the ship's space in hangar modules
+(`RoleData.cs:187`). That inference is what switches the range maths below, so a hull with one token
+bay still counts as a carrier.
+
+**Its own guns stop deciding the fight.** `UpdateWeaponRanges` (`Ship.cs:1108-1115`): for a primary
+carrier (`HasActiveHangars` and role carrier/support/orbital, or no weapons at all —
+`CarrierBays.cs:45`) the 7,500 `DefaultHangarRange` is injected into the range set, so
+`WeaponsMaxRange = max(7500, gunMax)` and `WeaponsMinRange = max(7500, gunMin)`. A carrier with 3,200
+guns therefore aims `Artillery` at 6,750 — outside its own guns and inside its wing's reach. **Do not
+fit long guns to "fix" a carrier; fit the wing.**
+
+**The launch radius is the sensor range.** `IsInHangarLaunchRange` (`CarrierBays.cs:784-790`) uses
+`Owner.SensorRange` when the carrier is primary and the stance is neither `ShortRange` nor
+`AttackRuns`; otherwise it uses `WeaponsMaxRange`:
+
+| stance | wing launches at |
+|---|---|
+| `HoldPosition`, `Artillery`, `GuardMode` | **sensor range** |
+| `ShortRange`, `AttackRuns` | weapon max range (the 7,500 floor) |
+
+So sensor range *is* a carrier's attack range, and it is the second knob here: same bays, same wing,
+6,000 vs 14,000 sensors are different ships. The corpus writes it per flight (`AttackerSensor`,
+`DefenderSensor`), and `startRange` is `10,000 + radii`, so a carrier with a short sensor must close
+before it launches anything. Stance is a third lever for the same range: `ShortRange` and `AttackRuns`
+put the wing back on the 7,500 floor.
+
+**The wing is a knob, not a property of the carrier.** The design slot carries a `hangarShipUID`:
+
+* `DynamicLaunch` / `DynamicInterceptor` / `DynamicAntiShip` — the bay chooses at launch time, and
+  `DynamicLaunch` takes **the strongest design whose role the bay permits and whose size fits
+  `MaximumHangarShipSize`** (`CarrierBays.cs:742`). For `Raider Bay` that is frigate, corvette or
+  fighter up to size 106, so a dynamic carrier scrambles your best frigate. None of that is a design
+  decision, which is why arena flights historically ran with launching disabled.
+* **A ship name** — a Static bay, fixed until refit (the 1.4b behaviour). Two catches: the name is only
+  honoured while `empire.CanBuildShip(name)` passes (`CarrierBays.cs:720`), and `SetHangarLaunch`
+  (`ShipModule.cs:596`) **forces every Static bay back to DynamicLaunch for any non-player empire**. The
+  harness works around the second by re-pinning after spawn (`HangarShipUID` +
+  `SetDynamicHangarFromShip()`), which is why a wing can be flown on the AI side too.
+
+Flying a wing:
+
+| what | how |
+|---|---|
+| one wing for the whole spec | `STARDRIVE_COMBAT_WING="Rocket Scout"` |
+| a different wing per flight | 4th spec field: `Carrier\|Opponent\|tag\|Fighter` |
+| read it back | json `Carriers[] → Hangars[] { Module } → Launched[] { Design, Launches, DamageDealt, DamageTaken }` |
+
+Launched ships are labelled `A:<design>`, so their damage is already inside the pair totals; the
+`Carriers` block is what lets you split the carrier's own guns from its wing. With no wing configured
+the old hull-only behaviour is unchanged: no launches, empty `Carriers`.
+
+**The design file's `hangarShipUID` is not the arena's wing.** The arena spawns both hulls and then
+re-pins the wing, so a bay whose `.design` names a fighter still comes up as the **side default**
+(player side `TEST_Vulcan Scout`, enemy side `Vulcan Scout`) unless the spec or environment sets the
+wing. Pin it with the 4th field or `STARDRIVE_COMBAT_WING` and confirm the name in
+`Carriers[].Hangars[].Launched[].Design` before reading any wing number - the carrier's `Mass` will
+already have moved with the design's hangar craft even when the launched design is the default, which
+is exactly how a wing change can look applied and not be.
+
+**Evaluate the wing before you adjust it.** The wing has its own knob set - airframe (guns, armour,
+stance, cells), per-bay `hangarShipUID`, bay count, sensor range - and the carrier totals cannot say
+which of them is wrong. Read the per-launch damage dealt, damage taken and hit counts against the
+enemy wing's first (§9.2b read 6), then turn one wing knob. A wing that is already winning its
+exchange is not the knob, whatever the carrier's ratio says.
+
+**When the tier is the opponent's own research, the wing is a ladder rung - and the ladder moves
+the opponent, not us.** Never make a round winnable by lowering our ceiling: hold the tier and make
+the *enemy* better. The loop that follows from that:
+
+* **Freeze the target's wing while we are not winning.** `DynamicLaunch` already picks the
+  strongest design the target can build, so leaving it alone costs nothing.
+* **On a won round, promote the target's fighter** (kills must outnumber draws + losses). Price the
+  promotion per opponent: the enemy's bill is the union closure of its carrier plus the promoted
+  fighter, so a fighter whose branch the target already owns is free and one with a new branch is
+  not.
+* **On a lost round, raise our fighter tech to the tier first**, then the carrier. Draws change
+  neither side.
+* **The pin is symmetric**, so a target-only promotion is not expressible yet: the spec's 4th field
+  and `STARDRIVE_COMBAT_WING` both reach `PinHangars` for *both* sides
+  (`CombatDataCollectionTests.cs:528`), and with no pin the arena disables launching rather than
+  letting `DynamicLaunch` choose. A promotion therefore upgrades our wing too, unless a per-side
+  field is added first.
+
+**Designing the fighter.** The wing pays the same cell economy as any hull, plus four constraints the
+carrier imposes:
+
+* `Role=fighter` (or `bomber`), and that role must be in the bay's `PermittedHangarRoles`.
+* Size within `MaximumHangarShipSize` (106 on `Raider Bay`; tighter bays are tighter).
+* No warp needed, and often harmful: the fighter fights where it launches.
+* `IsCarrierOnly=true` is **optional**. It only keeps the empire from building the design
+  (`ShipDesign_Stats.cs:262`); use it when the hull would be a bad standalone ship, not because a
+  carrier needs it.
+
+Human content ships exactly **two** fighter-role designs (`Rocket Scout`, `Vulcan Scout`), so a carrier
+corpus flown today can only compare those two wings. Any third wing has to be designed first, which is
+what these constraints are for.
+
+**What a carrier flight answers, and what it does not.** It scores the wing (launches, damage dealt and
+taken, whether the carrier survived), the carrier's own guns, and the sensor/stance/launch interaction.
+Troop bays still launch the race's fixed `Assault Shuttle` and are attributed the same way, so a flight
+can also score a boarding attempt (`Boardings`, `TroopLandings`); it cannot score planetary assault,
+because the arena has no planets.
+
+**Measured: a designed carrier against the stock set (2026-11-29).** `LLM Kestrel CV` - LightCarrier
+hull, 275 modules over all 420 cells, 4 `Raider Bay`, 7 `ArmoredTurret` + 1 `ArmoredMissile`, 2
+`Shield_10KW`, one `Sensor1x2` (70 k launch radius = launch on tick one), 930 flow - and two evolutions
+were flown against **all 28 stock Human carriers**, four wings each, 112 flights a generation
+(`combat-data/arena-kestrel{,2,3}.txt`; `/mnt/fire/sdrun-kestrel{,2,3}`):
+
+| gen | the one knob | W-L-D | dealt | taken | ratio |
+|---|---|---|---|---|---|
+| v1 | baseline | 0-7-105 | 9.30 M | 16.62 M | 0.56 |
+| v2 | 12 armour columns -> 12 x 1x3 `MicroTorpedo` (2x2 turrets kept) | 0-2-110 | **13.68 M** | 16.93 M | **0.81** |
+| v3 | 4 -> 6 `Raider Bay` (two turrets traded) | 0-0-112 | 9.14 M | 16.71 M | 0.55 |
+
+* **Carrier against carrier is attrition.** 110 of 112 v2 flights ended on the clock with both hulls
+alive: dealt is 120-220 k a flight against 0.9-1.2 M hulls. Win/loss is nearly empty here - read the
+dealt/taken ratio, not W-L.
+* **The damage knob is the flank battery.** 12 x 1x3 `MicroTorpedo` (3 power, 100 dps, 14,000) in cells
+that had been 1x1 armour: +47 % dealt and 5 fewer losses. The same cells with `IonCannon1x3` fail Gate 1
+(demand 2,438 against 1,240 flow, 51 % coverage, `LowWeaponPowerTime` Critical) because those 12 guns
+ask for 1,620 power between them.
+* **Bay count saturates.** Four bays already fill the sortie queue: six bays cut launches 2,496 -> 2,295
+and dealt 13.68 -> 9.14 M over the same 90 s. The 30 s hangar timer, not bay count, gates a flight.
+
+Wings on the same hull against the same 28 opponents, damage per launch (v2): `Rocket Scout` 1,764,
+`LLM Hammer Bomber` 1,771, `Vulcan Scout` 973, `LLM Wasp Interceptor` 840. The designed bomber is level
+with the stock rocket wing; the designed interceptor loses to the stock two-gun `Vulcan Scout` on more
+guns, so a third wing is not automatically a gain.
+
+**Measured: the same carrier over 5 minutes, wings only (2026-11-29).** `LLM Kestrel CV2` held fixed,
+four `Terran/Shuttle` wings as the only knob, the **ten stock carriers inside its own cost bracket**
+(2,927 - 3,511 against the Kestrel's 3,153) plus `Sparta-Class carrier` (7,679) as the bracket edge,
+**300 s** a flight instead of 90 s, 44 flights (`combat-data/arena-kestrel5.txt`,
+`/mnt/fire/sdrun-kestrel5`, report `combat-data/kestrel5-report.md`):
+
+| wing | W-L-D | ratio | our ships a flight | our wing share of dealt | their wing dealt |
+|---|---|---|---|---|---|
+| 2 guns + 3 lockers (`LLM Wasp Duo`) | 0-0-11 | **0.56** | 6.9 | 3 % | 0.19 M |
+| 3 guns + 1 locker (`LLM Wasp Interceptor`) | 0-0-11 | 0.52 | 6.6 | 4 % | 0.36 M |
+| same, `ShortRange` (`LLM Wasp Short`) | 0-0-11 | 0.45 | 7.1 | 3 % | 1.14 M |
+| 5 x `RocketLauncher` (`LLM Hammer Bomber`) | 0-0-11 | 0.40 | 8.1 | 10 % | 1.43 M |
+
+* **The magazine is the clock.** The Kestrel carries 490 ordnance and empties it at a median of 48 - 50 s;
+  the stock light carriers carry 1,210 and finish a 300 s flight with 770 - 900 unspent. The Kestrel's guns
+  land their last hit at 69 - 167 s, the stock carrier's at 290 - 291 s. The same fight that reads 0.81 at
+  90 s reads 0.52 at 300 s, because at 90 s the magazine nearly covers the flight. `LowOrdnance` Minor on
+  Gate 1 is this, priced at two thirds of a 5-minute flight with no gun firing.
+* **A bay's sortie size outranks the bay count.** Four `Raider Bay` put 4 - 11 ships up a 300 s flight
+  (1.0 - 2.8 a bay); one stock `FighterBay` puts 9 - 42 (mean 24.5), same 30 s timer, same pinned wing. Bay
+  count (M45) and bay throughput (M48) are two different dials and only the second one is in the numbers.
+* **Pinned on both sides, the wing is a defensive knob.** Our wing is 3 - 10 % of what we deal because we
+  get ~7 ships airborne; the identical design on the stock bay is 5 - 31 % of what we take, and it is the
+  gap between the best and worst arm (0.19 M against 1.43 M). The 3,100-range cannon wings keep the enemy
+  wing quiet; the 12,000-range rocket wing arms it.
+* **300 s still kills nothing** - 44 of 44 flights ended on the clock with both hulls alive (M43), and the
+  bracket edge is a cliff: every light carrier is 0.35 - 1.03, `Sparta` at 2.4x the cost is 0.07 - 0.20.
+
+**Measured: the ladder at 10 minutes (2026-11-29).** CV13/CV15/CV16 against the five stock light
+carriers, 20 flights a round, wing pinned on both sides, `SECONDS_LIMIT=600`
+(`/mnt/fire/sdrun-kestrel29`-`32`):
+
+| ship | wing | W-D-L | dry | our end hull |
+|---|---|---|---|---|
+| CV13 | FA1P | 4-10-6 | 5 of 20 | 0.58 |
+| CV15 | FA1P | 2-7-11 | 8 of 20 | 0.49 |
+| CV16 | FA1P | 10-5-5 | 0 of 20 | 0.65 |
+| CV16 | FA1 | 12-2-6 | 0 of 20 | 0.68 |
+
+* **A 300 s cap hides losses.** CV16 against FA1P is 26-24-0 over 50 flights at 300 s and 26-5-19 over the
+  same 50 at 600 s: the extra five minutes does not change the fight, it lets the kill land. Score rounds at
+  600 s, and treat W-L as meaningful there (above ~5 minutes kills outnumber draws).
+* **Kills are critical-module kills.** `SHIPDIED` lines in `game/blackbox.log` show hulls of 24-72 % at death,
+  so the loss that ends at 24 % hull is a real death, not a stalemate; `ShipA.Modules` in the json is spawn
+  data and carries no damage, so module loss has to come from the log.
+* **`AwaitingOrders` in `Samples` is a 20 ms phase artefact.** `SampleAll()` runs before `ReissueOrders()` in
+  the arena loop, and the AI log shows `AwaitingOrders` -> `AttackTarget` within 20 ms, every second. A ship
+  is not parked because the samples say so. The real park is a dry magazine: CV15 runs dry at 90-120 s, then
+  100 % of snapshots read awaiting (1 % before), its guns go silent for the rest of the flight, and nothing
+  re-arms it - only the slow trickle, too slow to load a shot.
+* **Seat beats design.** A is always the player empire, B always the enemy, and the same CV16 went 10-14 in A
+  and 16-5 in B (FA1P, 50 flights). The ladder budgets one carrier against five, so compare designs
+  seat-matched, never on the round total alone.
+
+**Where the carrier line stands, and how to resume it.** This corpus is the current state of the line:
+carrier `LLM Kestrel CV2` (3,153, `LightCarrier` hull, 490 ordnance, 4 `Raider Bay`, `Artillery`), the
+wing as the only knob, 300 s a flight, the ten stock light carriers (2,927 - 3,511) as the bracket and
+`Sparta-Class carrier` (7,679) as its edge. Best arm 0.56 (`LLM Wasp Duo`), no kills in 44 of 44. The open
+cell is the **magazine** (knob 10, ordnance depth): 490 empties at a median of 48 - 50 s while the stock
+1,210 never empties, so one ordnance-depth change on the same carrier, re-flown against the same eleven
+opponents at 300 s, is the next measurement - and `Sparta` stays in it as the control that separates "a
+bracket jump" from "a wing problem". Second in line is M46: fly the two cannon wings against stock
+`Vulcan Scout` and `Rocket Scout` at 300 s to close the confound the Duo/Interceptor pair half-resolved.
+
+To rebuild the run from scratch: Gate 1 the carrier and every wing (`cd UnitTests/bin/Debug/_runner &&
+NOBUILD=1 bash run.sh check <spec>`, bare design names, Prototypes only), write `carrier|opponent|tag|wing`
+lines, then `ROOT=/mnt/fire/sdrun-kestrel5 SECONDS_LIMIT=300 bash combat-data/tools/fly-chunks.sh <spec>
+12 4`. Keep chunks at 12 flights: 44 flights at 18,002 steps is 22.7 s wall on four installs, and sim cost
+scales with the step count, so a 28-flight chunk at 300 s is 3.3x the 90 s chunk. The spec and the report
+(`combat-data/arena-kestrel5.txt`, `combat-data/kestrel5-report.md`) live under `combat-data/`, which is
+gitignored - only this skill file is versioned, so the numbers above are the durable copy. Read
+`Carriers[] -> Hangars[] -> Launched[]` split by side (the harness pins the wing on **both** carriers, so
+the same design flies for the enemy), and score the ratio, not W-L.
+
+## 7c. Stations and boarding: the two jobs a manoeuvring hull cannot do
+
+### Stations are ordinary designs with zero thrust
+
+`Role=station` in a normal `.design` on a station hull (`Terran/Terran_Station` 50×48,
+`Terran_Station_Small` 28×28). Everything is a normal cell decision — armour, shields, guns, sensors,
+bays — except propulsion: a station's engines read `Disabled` from spawn, `Thrust` and both speed
+stats are **0**, and it cannot warp. Measured on `Terran Patrol Station mk2`: cost 7,018,
+3.39 M HP, 94 k shields, sensor 48,000, 51 mounts at 9,303 dps, speed 0.
+
+Consequences for design and for measurement:
+
+* The station never picks its range. The start distance is the whole fight, and the weapons that can
+  bear from a standing start are the only ones that matter. `DefaultCombatState` in the design file
+  (`Artillery` on the patrol/line stations, `AttackRuns` on the small ones) is the only steering it has.
+* Its guns still need arcs. A fixed mount on the wrong face of a 50×48 hull contributes nothing, which
+  is the opposite of a ship that can turn its nose.
+* HD/armour economy works differently: there is no speed to buy and no retreat, so the trade is
+  "survive the first pass" against "kill before the pass ends".
+* Hangar stations launch like carriers (`Raider Bay` on Patrol mk1/mk2, `Fighter Bay` on Small Patrol 1)
+  and launch on the first tick — no approach needed.
+
+Flown as a 93-flight corpus (`combat-data/arena-stations.txt`, 10 stations × 8 opponents plus defender
+slots, station-vs-station and two wings): station-as-A **58 W / 4 L / 25 D** over 87 flights, and
+station-as-B won 3 of its 6 flights. All **7** station-vs-station flights timed out — two fixed
+emplacements with 930 dps and 3.4 M HP cannot finish each other in 45 s. The wing flights show the same
+pattern as carriers: `Rocket Scout` 13–17 k wing damage on Patrol mk1, `Vulcan Scout` 0–8 k, while the
+station's own 9.3 k dps decided the flight either way.
+
+### Boarding and capture: what it actually takes
+
+The chain is short and every link is a hard gate (`AssaultShipCombat.cs`, `CarrierBays.cs`,
+`ShipModule.cs:1210`, `Ship_Troop.cs`, `Troop.cs`, `LoyaltyChanges.cs`):
+
+1. **A troop bay.** `IsTroopBay` modules only (`TroopAssaultBay`, 2×3, `HangarTimerConstant` 30, one
+   shuttle per bay). Fighter/supply/mining bays never board.
+2. **Troops aboard at spawn.** Barracks modules carry `TroopsSupplied` (`MarineBarracks6x3` = 6) and
+   `TroopCapacity`; troops are created in `Ship_Initialize` (`SpawnTroopsForNewShip`) and filled from the
+   empire's unlocked troops. A `Space Marine` is Strength 10, `BoardingStrength` 45.
+3. **A live, boardable target.** Hostile, `CanBeBoardedBy` (salvage platforms are pirate-only), and no
+   NAP/peace/alliance (`Empire.MayNotBoard`), inside `DesiredCombatRange * 2`, and `SecondsAlive >= 2`.
+   The AI only commits when committed strength beats **half** the target's `BoardingDefenseTotal`
+   (`AssaultShipCombat.AssaultTargetShip`).
+4. **Launch.** `ShipModule.LaunchBoardingParty` spawns the empire's `Assault Shuttle` design and moves
+   one troop onto it; the shuttle escorts the carrier, then `ShipAI.DoBoardShip` flies it to
+   `target.Radius + 300` and lands. Troops leaving the carrier lower its own boarding defence.
+5. **The fight.** A landed troop becomes `HostileTroops` on the target. Each turn the boarders roll
+   `BoardingStrength` per Strength point, strip `CurrentMechanicalBoardingDefense` (Bridge 30, CIC 50,
+   cockpit modules; damaged by these rolls and by troop-damage effects), then damage defending troops.
+6. **Capture.** When `OurTroops.Count == 0 && CurrentMechanicalBoardingDefense <= 0 && HostileTroops > 0`,
+   `LoyaltyChangeFromBoarding` queues the switch; next update clears orders, removes the hull from its
+   pool and fleet, logs a kill for both empires and hands it to the boarder. A treaty signed mid-board
+   sends the boarders home instead (`SendBoardersHome`).
+
+So a boarding hull's real requirements are **troop bays × barracks × shuttle survivability**. It has to
+cross the range, the shuttles have to survive PD, and the troops have to out-roll the mechanical defence
+before the target kills the parent. That is why it is rare: it is the only win condition that needs three
+independent things to go right.
+
+Measured (`combat-data/arena-boarding-pilot.txt`, 60 s): a `Heavy Dropship mk2` (18 troops, 6 bays,
+mechanical defence 30) boarded and took a `Ling mk1` (0 troops, mechanical defence 20) twice — capture at
+**18 s** in one flight and **37 s** in the mirror — after hostile troops landed at 8.2 s and 10.5 s. It
+did **not** take a `Vulcan Scout` (no shuttle survived to land) or a small station (took 150 k damage
+while its shuttles failed to land). Boarding works, and it is decisive when the target has no troops.
+
+**Measured: a carrier that boards takes the ship, not the round (2026-11-29).** `LLM Kestrel CV17` = CV16
+minus 8 `MicroTorpedo` and 6 `OrdnanceLocker`, plus 4 `TroopAssaultBay` (2x3) and 6 `MarineBarracks2x2`
+(2x2, hull caps at 6 marines). Gates clean, 1,532 rounds. 20 fights against the five stock light carriers at
+`SECONDS_LIMIT=600`: **0 W / 19 D / 1 L**, with **19 enemy carriers taken** - at least one capture in 19
+of 20 fights, two in four of them; the enemy took one of our `FA1` fighters in four fights in return.
+
+`Boardings[]` spells the capture out: `{Side: B, Design: Light Carrier mk1-a, From: <their empire>, To:
+<ours>, At: 20.0}`. The hull changes hands twenty seconds in - one Space Marine (`BoardingStrength` 45)
+against `BoardingDefenseTotal` 30 - so `Boardings` counts captures, not attempts.
+
+* **The carrier's own tactic never issues the boarding order.** Every gate in
+  `AssaultShipCombat.AssaultTargetShip` was printed live and passes: `HasActiveTroopBays`,
+  `NumTroopsInShipAndInSpace` 6, `AnyAssaultOpsAvailable` true, target 10.8 km inside
+  `DesiredCombatRange*2` 32.4 km, in-space strength 40 > defence/2 15, `AllowBoardShip` true, no friendly
+  treaty, `CanBeBoardedBy` true, `RoleName.carrier`. The shuttles still sat in `Escort` for 600 s, because
+  the tactic returns one line earlier on `!Owner.Loyalty.IsFaction && Target.ShipData.Role <= RoleName.drone`
+  and in `Ship_Game/Ships/RoleName.cs` the order runs `troopShip, support, bomber, carrier, fighter, scout,
+  gunboat, drone, corvette, ...`: every carrier, bomber, fighter, scout, gunboat and troop ship is on the
+  wrong side of that cut, so a non-faction empire only boards corvettes and up. Against a stock `Neutron Mk1`
+  (role `cruiser`) the same CV17 boards and captures in 5 of 6 fights at 39-68 s **with no harness hook at
+  all** (`combat-data/arena-board-role.txt`), which is the proof that the role gate is the whole story. Ordered
+  directly (`shuttle.AI.OrderTroopToBoardShip(target)`) they board at once, so an absent `Boardings[]`
+  measures the missing order, not the design. Env-gated hook: `STARDRIVE_COMBAT_BOARD=1` in
+  `DriveBoarding()` (`CombatDataCollectionTests.cs`) scrambles the bays, calls `TryAssaultShipCombat()`,
+  then orders each shuttle itself; `=2` also dumps every gate to `board-diag.txt` in the game folder.
+* **Six marines cannot clear five carriers, and the bays are paid for out of the guns.** One marine per
+  ship, six aboard, refit waves adding one or two: at most two captures a fight, four enemies keep flying,
+  the clock runs out on a draw, and the torpedoes that used to kill them are gone. Boarding has to be the
+  last blow on a fleet already stripped, not the whole plan.
+
+**Measured: boarding a cruiser at our own tech needs EMP and a minute of survival (2026-11-29).** CV17 is
+**10,970** research (CV16 9,870, `FA1` 1,960), so it was flown against three stock cruisers at that level:
+`Blockade buster mk3-d` 10,080, `Apollo mk1-b` 10,580, `Blockade buster mk4-a` 11,230. Unaided, **0 captures
+in 20 and 13 losses**: those cruisers carry `MechanicalBoardingDefense` **50**, against the **30** of the
+`Neutron Mk1` that CV17 took 5 of 6 earlier, and the dice never beat 50. `LLM Kestrel CV19` = CV17 with both
+`LRMmk1` (2x2) replaced by `EMPTurret2x2` and the `ArmoredMissile` by `AdvancedCellMed` - an EMP shot draws
+**800** and CV17's store was **400**, so the turrets gated `OneTimeFireEfficiency|Critical` until the cell
+went in - captures **`mk3-d` 2 of 6, at 55 s and 80 s**, and 0 of 6 against `Apollo` (2 troops aboard) and 0
+of 8 against `mk4-a` (which kills CV19 every time). The rule is in `Ship_Troop.cs`: attackers roll
+`Strength` x `BoardingStrength`, mechanical defence rolls 50 % per point (**20 % when EMPed**, `EMPBDisabled`),
+and the defence damages landed troops first, so a capture needs EMP, no defending troops, and 60-90 s of
+survival. Swap routes: `combat-data/arena-cap-cruiser.txt` (unaided), `arena-cap19.txt` (EMP), runs
+`sdrun-capcru` and `sdrun-cap19`.
+
+**Measured: practising on the one cruiser that falls stops at ~43 % (2026-11-29).** Best build `CV20` =
+CV19 with the 2 `OrdnanceLocker` (2x2) swapped for `MarineBarracks2x2` - **8 marines, 4 bays, FA1 wing, 2
+EMP turrets, 11,100 research** - took `mk3-d` **13 of 30** fights, captures at 30-80 s. Nothing else moved it:
+
+* **Bays are not the limit.** CV20 (4 bays) landed 79 troops in 10 fights, CV21 (8 bays, wing traded away)
+only 68 for 4 captures in 10. Landing *simultaneity* sounds like the lever and is not; bays reload at
+`HangarTimerConstant` 30 and the shuttle pool is what runs dry.
+* **EMP is not the lever either.** CV24 = CV20 with `LRMmk1` back in the EMP slots took **5 of 10**, and the
+target's `Samples` show no stun gap - `EmpCannon` fires and connects (2-26 shots per fight) but a cruiser's
+EMP tolerance absorbs it. EMP only helps if it actually sets `EMPDisabled`, which drops the defence roll to
+20 %.
+* **Troop count is capped by cells, not by intent.** The `LightCarrier` hull is 20x36 and the design uses
+418 of the cells that accept modules; **two free cells remain**, and no 2x3 or 2x2 block of armour filler
+accepts a `TroopAssaultBay` or `MarineBarracks2x2` (`mkdesign.fits`), so 8 marines is the ceiling. A player
+Space Marine is 10 Strength at 45 dice and the empire's troop is fixed, so the attack pool cannot be
+upgraded from the design side.
+* **The failures are pool exhaustion, not time.** Every miss was a 600 s timeout with our hull at 0.61-0.63
+and their defence still up: all 8 marines were dead, so nothing could strip the defence and nothing could
+land. `RepairMechanicalBoardingDefense` only runs `if (!InCombat)`, so defence never comes back during the
+fight - the race is purely "strip 50 before the pool dies", which the dice win ~40 % of the time.
+
+Specs `arena-cap2021.txt`, `arena-cap24.txt`, `arena-cap20.txt`; runs `sdrun-cap2021`, `sdrun-cap24`,
+`sdrun-cap20`. Do not reopen this as a consistency question without a bigger troop pool or a working stun.
+
+**Boarding defence is a pool of control points, and 50 is a wall of about six marines (2026-11-29).** What
+boarding has to strip is not armour, troops or power: it is `CurrentMechanicalBoardingDefense`, summed in
+`ShipStats.cs:103` from **`Active` and `Powered` command modules only** - `Bridge` 30 (2x2), `Cockpit` 10
+(1x1), `CIC` 50 (4x4), floored at **1** for a hull with no command module (`Ship_Initialize.cs:787`). Two
+consequences decide the design:
+
+* **It cannot be switched off from outside.** `Powered` is the conduit graph (`Ship_PowerCalc.cs` 203-220),
+  recomputed at spawn and on `OnModuleDeath`, not `PowerCurrent`; draining the enemy's power store leaves
+  every point of defence rolling. Only destroying the module removes its points, and
+  `RepairMechanicalBoardingDefense` is gated `if (!InCombat)` (`Ship_Repair.cs:98`), so inside a fight the
+  pool only goes down. It is a one-way race, and that is what makes extra boarders add up.
+* **Each point must be beaten separately.** Every landed troop rolls `Strength` dice at `BoardingStrength` %
+  per boarding round; each success takes 1 point off the pool, and points past 0 kill defending troops
+  (`Ship_Troop.cs` 408-430). A player `Space Marine` is 10 x 45 % = **4.5 points a round**. The defence
+  rolls `50 - attacker level` % per remaining point (**20 % when `EMPDisabled`**), each success taking 1
+  `Strength` off a landed troop. Against a pool of 20 or more a landed marine dies in its first defence
+  round (0.5 x 20 = its whole 10 `Strength`), so its contribution is the one attack it got in first - the
+  pool, not the clock, decides a boarding.
+
+**Measured: the wall sits at six marines per 50 defence (2026-11-29).** `CV26` flew `mk3-d` (defence **50**)
+20 times, both seats, landing 4-8 troops a fight. In the player seat, which lands `Space Marine`s, **every
+fight that landed 6 or more captured (5 of 5) and every fight that landed 5 or fewer did not (0 of 5)**; the
+enemy seat lands `Owlwok Infantry` (7 Strength) and sits at 4 of 10 with overlapping landings. The working
+rule is **~8 defence points per marine you want to stop**:
+
+| command fit | cells | defence | marines it holds |
+|---|---|---|---|
+| none (floor) | 0 | 1 | 0 - the first marine through takes the ship |
+| `Cockpit` | 1 | 10 | 1, and only across two rounds |
+| `Bridge` | 4 (2x2) | 30 | 3-4 |
+| `Bridge` + 2 `Cockpit` (`mk3-d`, `mk4-a`) | 6 | 50 | **5-6 - measured** |
+| `CIC` | 16 (4x4) | 50 | same 5-6, in one module |
+| `CIC` + `Bridge` | 20 | 80 | 9-10 |
+
+**How many boarding ships, then.** The pool is cumulative and never repairs, so boarders add their landings
+rather than compete. One Kestrel (4 bays, 8 `MarineBarracks2x2`) lands 4-8 troops, mean 6.0 over 600 s; at 8
+defence points a marine that is one 50-defence cruiser per ~1.3 ships:
+
+| target | defence | ships, arithmetic |
+|---|---|---|
+| `Apollo mk1-b` | 30 + 2 defending troops | 2 |
+| `Blockade buster mk3-d`, `mk4-a` | 50 | 2 |
+| any `CIC` fit | 80 | 3 |
+
+That table is arithmetic, not a flight: the arena spawns one hull a side, so 2-v-1 is not flyable today. The
+practical cap is that the target also shoots the boarder (`mk4-a` kills CV19 in every flight, so the second
+ship has to survive the approach, not merely land).
+
+**Siphon does not help boarding, and the code says why (2026-11-29).** `LLM Kestrel CV26` = CV20 with the two
+`EMPTurret2x2` replaced by `SiphonBeamTurret2x2` in the same 2x2 cells - one knob, research **10,400**
+against 11,100, gate clean (completion 99, coverage 195 %, 6 weapons) - took `mk3-d` **9 of 20** (5 in the A
+seat, 4 in B) against CV20's 13 of 30: the same rate, for 700 fewer points. It has no path to the defence
+pool. `CauseSiphonDamage` is called only from `CauseSpecialBeamDamageToShield` (`ShipModule.cs:1085`), the
+beam's `DamageAmount` is **0**, and its `PowerDamage` is unset, so a `SiphonBeam` does no module damage,
+drains no power store and only moves shield power into ours; the defence pool is `Powered` wiring, not the
+store. `IonBeamTurret2x2` (`PowerDamage`) is the one drain that touches the store, and it silences guns, not
+boarding. `SiphonBeamTurret2x2` also costs **400/s** of *our* power per turret
+(`BeamPowerCostPerSecond`), which is the only thing it changes. Spec `arena-cap26.txt`, run `sdrun-v26`.
+
+**A boarder's own defence is its marines, not its cockpit (2026-11-29).** `CurrentMechanicalBoardingDefense`
+is only half of it: `TroopCombatDefenseTurn` also rolls every **troop still aboard** at its
+`BoardingStrength` per point of `Strength` (`Ship_Troop.cs` 393-396), so a hull's real defence is
+`mechanical + TroopBoardingDefense`. Both numbers are in the arena JSON at spawn - the `CV26` run measures
+them:
+
+| ship | mechanical | troops aboard | troop defence | total |
+|---|---|---|---|---|
+| `LLM Kestrel CV26`, player seat | 10 (one `Cockpit`) | 8 `Space Marine` (10) | 80 | **90** |
+| same hull, Cordrazine seat | 10 | 8 `Owlwok Infantry` (7) | 56 | 66 |
+| `Blockade buster mk3-d` | 50 (`Bridge` + 2 `Cockpit`) | 0 | 0 | 50 |
+
+So "a `Cockpit` is one marine" is true of an **empty** Kestrel, not of the hull as flown: 8 troops at 45 %
+roll about **36** successes in the first defence round, which deletes a single landed marine before it takes
+anything. The boarding carrier's real exposure is the reverse side of its job - every marine it launches at
+`HangarTimerConstant` 30 is 10 points of its own defence that has left the building, so a hull that has emptied
+its bays is back to `Cockpit` 10 and one marine from capture. In the 20 `CV26` flights no Kestrel was ever
+taken (all 9 `Boardings[]` records are `mk3-d`), so the empty-hull case is arithmetic, not measured. Design
+consequence: a boarding ship cannot also be its own garrison unless it keeps a marine home, and a second
+barracks' worth of troops is defence before it is offence.
+
+**EMP is a rate race against a 550-point tolerance, not a shield problem (2026-11-29).** Both gates are in
+code:
+
+* **Shields are per module, not a ship-wide pool.** `HitsShields` is an instance test - `ShieldsAreActive =>
+  Active && ShieldPower > 1f` on the plate being hit (`ShipModule.cs:254`, `:832`) - so EMP lands on any plate
+  whose own shield power is 0 or 1 even while six other shield modules are up, and a shot that meets a live
+  plate's shield does **no EMP at all** (`:966`). The tooltip says it plainly: "useful for disabling enemy
+  ships, provided their shields are down" (`GameText.yaml` 4583). `ShieldPenChance` is rolled per projectile
+  (`Weapon.cs:688`) and is the only way through: `EmpCannon` **45 %**, `DualEmpCannon` 55 %, `EmpTorpedo` **0**.
+  So "tear the shields down first" is not a precondition for EMP on a bare plate - it doubles the output on
+  the plates that are actually shielded. Beams have no `EmpDamage` path at all.
+* **Tolerance and recovery are flat numbers, not percentages.** `EmpTolerance = SurfaceArea +
+  BonusEMPProtection` (`Ship.cs:418`), `EMPDisabled = EMPDamage > EmpTolerance` (`:538`), and `EMPDamage`
+  decays **60/s** on high alert, 1200/s otherwise (`:421-423`; `OnHighAlert` is 10 s, refreshed every combat
+  tick). The protection is carried by the same modules that give boarding defence - `Cockpit` 20, `Bridge`
+  200, `CIC` 400 (`ShipStats.cs:92` sums them) - so tolerance = hull area + command protection:
+
+| target | `SurfaceArea` | EMP protection | **tolerance** | combat shield regen |
+|---|---|---|---|---|
+| `Blockade buster mk3-d` | 310 | 240 (Bridge 200 + 2 Cockpit) | **550** | 160/s |
+| `Blockade buster mk4-a` | 310 | 240 | **550** | 155/s |
+| `Apollo mk1-b` | 420 | 200 (Bridge) | **620** | 90/s |
+| our `LLM Kestrel` | 420 | 20 (Cockpit) | **440** | 0 - no shield module is actually placed |
+| any `CIC` fit | 310 | 400 | **710** | - |
+
+* **A stun is a rate race, and two 2x2 turrets cannot enter it.** `EmpCannon` is 100 EMP a shot every 4 s =
+  **25 EMP/s** a mount, `DualEmpCannon` 250 / 4 s = 62.5, `EmpTorpedo` 4,500 in one hit. Against **60/s** of
+  recovery what counts is `25N - 60`:
+
+| EMP fit | EMP/s | net | time to 550 |
+|---|---|---|---|
+| 1 x `EMPTurret2x2` | 25 | -35 | never |
+| 2 x `EMPTurret2x2` | 50 | **-10** | **never** |
+| 3 x `EMPTurret2x2` | 75 | 15 | 37 s |
+| 4 x `EMPTurret2x2` | 100 | 40 | 14 s |
+| 5 x `EMPTurret2x2` | 125 | 65 | 8.5 s |
+| 2 x `EMPTurret3x3` | 125 | 65 | 8.5 s |
+| 1 x `EMPTorpedo` | 4,500 a hit | - | instant, and holds (4,500 - 550) / 60 = **66 s** |
+
+  Those times assume every shot lands on a plate whose own shield is flat; with shields up only the
+  penetrating share counts (3 x 2x2 is really 33.75/s) and none of them gets there. That is why CV24's
+  two-turret EMP fit moved nothing (5/10 against CV20's 13/30) with shots connecting 2-26 a fight: **two
+  turrets are below the floor by design, not by luck.**
+* **A stun is total, so it is worth chasing with the right count.** `EMPDisabled` stops `Weapons[i].Update`
+  (`Ship_Update.cs:1196`), the whole AI update (`UniverseObjectManager.cs:546`), engines
+  (`ShipEngines.cs:65`), regeneration (`Ship_Repair.cs:94`), and drops the boarding defence roll to **20 %**
+  (`Ship_Troop.cs:388`). A stunned cruiser neither shoots the shuttles nor rolls half its defence.
+* **Siphon is 221 shield/s a turret, and only on shielded plates.** A beam ticks at 60 Hz (`Beam.cs:279`,
+  `damageModifier = FixedTime * 60`) for `BeamDuration` 2 s every `NetFireDelay` 6.5 s, so `SiphonBeam`'s 12
+  is **1,440 a volley = 221.5/s**; `CauseSiphonDamage` runs only in the `damagingShields` branch, per module,
+  and the drained power goes to our `PowerCurrent` (we have no shield to feed). `mk3-d` is 25,100 across 7
+  bubbles (5 x 4,300 + 2 x 1,800) at **160/s** regen, so `25N - 160`:
+
+| siphons | net shield/s | time to flat |
+|---|---|---|
+| 1 | 61 | 411 s |
+| 2 (CV26) | 283 | 89 s |
+| 4 | 726 | 35 s |
+| 6 | 1,169 | 21 s |
+
+* **75/25 is the losing ratio, and the wrong way round.** 23 % EMP on an eight-mount fit is two 2x2 turrets
+  = 50 EMP/s, under the 60/s floor: it can never stun, no matter what the siphons do. The EMP share has to be
+  at least **3 of 8 mounts (37.5 %)** to stun at all and **4 of 8 (50 %)** to stun inside a boarding window
+  (14 s). The workable split at this hull is **3 EMP + 5 siphon**: 37 s to 550, and 21-27 s for five siphons
+  to flatten 160/s of regen over 25,100, so the stun lands around 35-45 s and then holds while the marines
+  land. Cells: 8 x 2x2 = 32 against the 2 mounts CV20 carries - it costs both `FighterBay`s (24 cells) and
+  the `MicroTorpedo` row, i.e. the FA1 wing. Power: 5 siphons at 123/s average plus 3 EMP at 200/s is
+  **1,215/s against `PowerFlowMax` 1,240**, so it flies only on the siphon refund or another cell of reactor.
+* **`EmpCannon`'s `SiphonDamage` 1200 is dead data.** `CauseSiphonDamage` takes a `Beam`
+  (`ShipModule.cs:1085`) and is called only from `CauseSpecialBeamDamageToShield`, so a projectile's
+  `SiphonDamage` is never applied. CV20's EMP slots siphoned nothing; CV26 against CV20 was EMP alone against
+  siphon alone, which is why the two rows agreeing means both are the same nothing.
+* Worth a flight rather than a fit: `EMPTorpedo` is **4,500 EMP a hit**, eight times `mk3-d`'s tolerance, in a
+  2x5 module - but 4,200 range, speed 400, 15 ordnance a shot and interceptable. One tube stuns where five
+  cannons cannot.
+
+**A stun cuts the boarding load from six marines to four, not to one (2026-11-29).** `mechanicalDefenseChance`
+is the only term EMP touches (`Ship_Troop.cs:388`): 50 becomes 20, so the pool deals 0.2 damage a point a
+round instead of 0.5. Model that faithfully - 10-`Strength` marines, `BoardingStrength` 45, pool 50, level 0,
+5 s rounds (`TurnTimer`), 40,000 trials an entry - and the 50 % column must reproduce the measured wall before
+the 20 % column is worth anything. It does: 4 marines 32 %, 5 marines 98 %, and 6 or more certain, against the
+arena's measured "6 landings capture, 5 or fewer never".
+
+| marines landed together | no EMP (50 %) | **EMPed (20 %)** | capture time, EMPed |
+|---|---|---|---|
+| 1 | 0 % | **0 %** | - (dies in round 2, having taken 5 of 50) |
+| 2 | 0 % | 0.1 % | - |
+| 3 | 0 % | **67 %** | 6 rounds = 30 s |
+| 4 | 32 % | **99.9 %** | 4 rounds = 20 s |
+| 5 | 98 % | 100 % | 3 rounds = 15 s |
+| 6 | 100 % | 100 % | 2 rounds = 10 s |
+
+Against other pools at 20 %: 30 defence falls to 2 marines (88 %) and 3 certain; an 80-defence `CIC` fit still
+needs 5 (85 %) or 6 (certain). So:
+
+* **One trooper is not a boarding party at any defence.** Its 4.5 attack a round takes 5 points off a 50 pool
+  before the defence round deletes it - 10 % of the wall for 100 % of one marine.
+* **Four is the number to build for**, because 4 `TroopAssaultBay`s put 4 in the air at once and 99.9 % at
+  pool 50 means the stun, not the dice, decides. Three works but is a coin-flip-and-a-bit at 67 %.
+* **The stun has to outlast the boarding:** 20-30 s for 3-4 marines. One `EMPTorpedo` hit (<= 66 s of
+  `EMPDisabled`) covers it; cannons have to keep firing, because the 60/s decay lifts the stun the moment they
+  stop.
+* **This is what makes the EMP fit worth its cells:** the load drops from 6-8 marines to 4, so a stun build
+  can trade `MarineBarracks2x2` cells for EMP mounts and still board more reliably than CV20 ever did. The
+  model does not credit the other half of a stun either - a disabled target stops firing at the shuttles
+  (`Ship_Update.cs:1196`), so the real odds are at least these.
+
+**Benchmark: the best vanilla cruiser the budget allows wins nothing (2026-11-29).** `Blockade buster mk4-a`
+is the most expensive stock Terran cruiser inside the allowance - `Terran/LightCruiser`, **11,230** of the
+11,610 points, gate completion 100, 10 weapons, 310 slots, 2,199 mass, `stl` 185, `gunRange` 13,000, and only
+`ordMax` **528** (`ammoTime` 121 s). Against the five stock light carriers, 20 fights at `SECONDS_LIMIT=600`
+and both seats: **0 W / 17 D / 3 L**, our hull 0.57 against theirs 0.80, and it **ran dry in 18 of 20 at a
+median of 230 s** (`combat-data/arena-bcruiser.txt`, `sdrun-bc4`). It outranges nothing - the carriers reach
+18 km - but it closes anyway and the magazine, not the hull, ends the fight. Any custom hull at this budget
+has to beat that row to be worth the design time, and the row says the same thing CV13 and CV15 said: rounds
+in the locker decide these fights.
+
+**Measured: removing the fighter bays turns the hull into a four-star boarder (2026-11-29).** `LLM Kestrel
+TA1` = CV20 with all four `FighterBay` (48 cells) out and eight more `MarineBarracks2x2` plus 16 armour in:
+**16 marines, 4 `TroopAssaultBay`**, role `troopShip` (so the 7,500 hangar floor is gone), completion 99,
+1,240 flow / 760 demand, gate clean apart from CV20's inherited `SlowWarp`. Against the same three cruisers
+at 600 s, both seats: `Blockade buster mk3-d` **40 of 40** (CV20 13/30), `mk4-a` **29 of 30** (CV19 0/8),
+`Apollo mk1-b` **0 of 30**. Captures at 50-120 s, one 327 s outlier; median 9-16 landings a fight.
+
+* **Troop count is the lever, not bays.** Swapping four barracks back for two more bays (6 bays, 12 marines)
+dropped `mk3-d` to **16 of 20**, and that 12-marine fit landed 23 troops on `Apollo` and still took nothing.
+The 16-marine fit wins because a 4-6 marine wave lands at once.
+* **Apollo is the wall this hull cannot climb.** Its 2 defending troops add 20 Strength to a 30-point
+mechanical pool - 50 points, about 27 defence successes a round - so a 4-marine wave dies before it strips
+anything; and the 6-bay fit that did land 10+ troops lost the parent instead (our hull at 32 % and out of
+combat by 100 s). Eight simultaneous marines would clear it on paper (36 attack a round against 27), but
+shuttle losses in the approach keep the real wave below that.
+* **The two `EMPTurret2x2` in this fit never fire.** `EmpCannon` is 5,500 range against an `Artillery` hold
+of 12,600, and two turrets are 50 EMP/s against the 60/s decay anyway, so the stun half of the ship is still
+dead. `EmpTorpedo` has no ship module in the tree - weapon data only - so there is no instant stun to fit.
+
+**Measured: what the corpus carries, and what TA1 does to it (2026-11-29).** A scan of all 1,315
+non-prototype `.design` files (1,965 with prototypes) sums each hull's boarding package from `TroopsSupplied`
+and `MechanicalBoardingDefense` (`Cockpit` 10, `Bridge` 30, `CIC` 50, `MeteorPart` 100; every ship floors at
+1): **749 carry no troops, 566 carry at least one (43 %)**, of those 261 carry 1-2, 76 carry 3-5, 141 carry 6-8,
+59 carry 9-12, 27 carry 13-20 and two carry 48. Apollo's package is 2 troops x 10 + 30 = **50 points, which 574 designs
+(44 %) exceed**; 307 exceed 100 and 37 exceed 200. The break-even wave is `troops + mech/10` marines, so Apollo
+needs 5, a 6-troop carrier 9, and `Quark Troopship` (20 troops + 50) 25 - past the 16 this hull holds.
+
+Ten opponents, 10 flights each, both seats, 600 s (`combat-data/arena-ta1-survey.txt`, `/mnt/fire/sdrun-ta5`):
+
+| opponent | package | captured | landed | our hull | their hull |
+|---|---|---|---|---|---|
+| `Venom mk1` (Opteris frigate) | 0 + 10 | **10 / 10** | 10 | 1.00 | 1.00 |
+| `Dodaving mk2-a` (Cordrazine battleship) | 2 + 30 | 1 / 10 | 8 | 0.54 | 1.00 |
+| `Apollo mk1-b` | 2 + 30 | 0 / 10 | 10 | 0.35 | 1.00 |
+| `DeathScythe mk2` (Draylok support) | 0 + 10 | 0 / 10 | **0** | 0.86 | 0.71 |
+| `Crimson Night mk2-d` (Draylok bomber) | 6 + 30 | 0 / 10 | 0 | 0.50 | 1.00 |
+| `Quark Troopship Mk1` | 20 + 50 | 0 / 10 | 0 | 0.68 | 1.00 |
+| `RazorLeaf mk3-d` (Pollops carrier) | 0 + 30 | 0 / 10 | 0 | 0.29 | 1.00 |
+| `Ralyeh Salvage Ship Mk3` | 0 + 50 | 0 / 10 | 0 | 0.53 | 1.00 |
+| `Opteris Station mk2-a` | 8 + 120 | 0 / 10 | 0 | 0.27 | 1.00 |
+| `Yamamoto Colider mk2` (Kulrathi capital) | 18 + 110 | 0 / 10 | 0 | 0.34 | 1.00 |
+
+* **The wall is delivery, not defence.** `DeathScythe mk2` carries the weakest package in the set - no troops,
+10 mechanical - and TA1 landed **zero** troops on it in 10 flights while both hulls finished at 76-81 %. The
+enemy holds `AttackRuns` at 2,700 and orbits through knife range; TA1 holds `Artillery` at 12,600 and backs
+off, so the assault shuttles never dock. A soft target that moves is boarded no more often than a hard one.
+* **Capture happens only where the target cannot shoot back.** 10 of the 11 captures in 100 flights are
+`Venom` (median 42 s); the same 50-point package as Apollo took 1 of 10 on `Dodaving` and 0 of 10 on Apollo,
+so hull shape and approach matter as much as the dice.
+* **TA1 is not a warship.** 65 of 100 flights ended with our hull destroyed (Apollo, Yamamoto and the station
+10 of 10 each) and no flight ever destroyed an enemy hull; median hull left was 0.27-0.68 against every armed
+opponent.
+* **A fleeing target is uncapturable:** 5 of 10 `RazorLeaf` flights ended with it at warp.
+* **Nothing boarded us** - 0 `Boardings` rows against our design in 100 flights, so the 16 marines are a
+garrison, not a shield.
+
+**Measured: the flak turret is a range anchor, not a damage source (2026-11-29).** Three arms, four
+opponents x 20 flights each, both seats, 600 s (`combat-data/arena-ta1-flak.txt`, `/mnt/fire/sdrun-ta1flak`):
+`LLM Kestrel TA1` (Artillery, baseline), `LLM Kestrel TA1 SR` (stance `ShortRange`, EMP kept) and
+`LLM Kestrel TA1 Flak SR` (same stance, the two `EMPTurret2x2` swapped for two `FlakTurret` in the same
+2x2 cells - one knob).
+
+| arm | stance | park | captures / 80 | landings | median L | flak shots |
+|---|---|---|---|---|---|---|
+| `TA1` | Artillery | 12,600 | 20 (Venom only) | 56 | 4.32 | 0 |
+| `TA1 SR` | ShortRange | **12,600** | 20 (Venom only) | 59 | 1.13 | 0 |
+| `TA1 Flak SR` | ShortRange | **4,050** | **30 (Venom 20, Apollo 10)** | 114 | 1.34 | 4,321 |
+
+* **The mechanism is `WeaponsMinRange`, and it only counts damage-dealing guns.** `UpdateWeaponRanges`
+  (`Ship.cs:1103-1126`) builds its range array from `ActiveWeapons` = `DamageAmount > 0.1 && !TruePD
+  && Ordinance >= OrdnancePerShot`, then `CalcDesiredDesiredCombatRange` returns `WeaponsMinRange * 0.9f`
+  for `ShortRange` (`Ship.cs:1149`). TA1's `ArmoredTurret` is in `ModuleUIDs` but **has no grid line** (0
+  placed), so before the swap the only counted gun is the four `MicroTorpedo` at 14,000: min = max =
+  14,000 and `ShortRange` parks at 12,600, identical to `Artillery`. `EmpCannon` is 0 damage, so two EMP
+  turrets can never anchor a stance - a `ShortRange` fit without a real short gun is `Artillery` with a
+different label.
+* **Adding `FlakTurret` (191 damage, 4,500) drops the park to 4,050** and the ship arrives: closest
+  approach median 450 units in both SR arms, but only the flak arm lands (5-6 landings, capture at 19 s).
+  `Apollo mk1-b` - 0/40 for every earlier TA1 fit - is taken **10 of 20**, all 10 in the player seat
+  (0 in the Cordrazine seat, whose troop is weaker); both EMP arms are 0/20. `DeathScythe mk2` and
+  `Ralyeh` stay at 0 in all three arms, so the flak did not touch the shuttle-attrition wall.
+* **What it does not buy: the exchange.** Median L is 1.34 for flak against 1.13 for the same hull
+  without it (Artillery 4.32). The flak's 812 k absorbed over 80 flights is real (§9.4: 191 per hit at
+  4,500) but it is a 2,500-4,500 band gun; a brawler still wants `ArmoredTurret` (185 dps in the same 4
+  cells for 700 mass against flak's 91 dps for 24). Its 2,400 hp and 6 cost are the other half of the
+  trade.
+* **The 3x3 `FlakTurret3x3` is not a live option at all.** Its `<UnlockedMod>` block is **commented out**
+  in `Technology/Ballistics/KineticWeapons.xml`, so no empire can research it (the earlier rare-tech
+  census read the commented lines as an unlock - corrected here), and the LightCarrier hull has **zero**
+  free 3x3 blocks of `O`/`IO` cells once TA1 is packed. `DualFlak` is also `Tag_Intercept=false` (not PD)
+  and its 16-unit `ExplosionRadius` only just reaches the lateral-splash branch (`>= 16f`,
+  `Ship_ModuleGrid.cs:630`, `LateralSplashFraction` 0.5).
+
+### Reading it back
+
+| what | hook | arena json |
+|---|---|---|
+| a hull taken by boarding | `CombatTelemetry.OnShipBoarded(ship, from, to)` | `Boardings[] { Side, Design, From, To, At }`, index `captures` |
+| a troop landed on a hull | `CombatTelemetry.OnTroopLanded(troop, ship, null)` | `TroopLandings[] { Hull, HullSide, Hostile, Troop, Strength, At }`, index `troopLandings` / `hostileLandings` |
+| a troop landed on a planet | `CombatTelemetry.OnTroopLanded(troop, null, planet)` | n/a in the arena (no planets) |
+| a colony taken by invasion | `CombatTelemetry.OnPlanetCaptured(planet, from, to)` | n/a in the arena |
+
+The landing hook fires only when a troop moves between hulls or lands from one — the spawn load and a
+re-landing on its own hull are not landings. `Hostile` in the row is the one flag to filter on: `true` is
+a boarding landing, `false` is a friendly rebase or a recovered shuttle. The spawn snapshot also carries
+`TroopCount`, `TroopCapacity`, `MechanicalBoardingDefense`, `TroopBoardingDefense` and `TroopBays`, so a
+flight can be read without guessing what the hull brought.
+
 ## 8. Side branches - take them for a reason
 
 * **Shields** convert production into **time**, not kills: 0.33–0.53 exchange, and the one design that
@@ -545,7 +1211,8 @@ y=14..17 conduit spine + armour
 ## 9. The testing procedure
 
 Three gates, cheapest first. A design may not skip a gate and a claim may not skip a
-replicate.
+replicate. And a knob may not be turned until the previous run has been read at flight level
+(9.2b): the scoreboard says *that* it lost, never *why*.
 
 ```
 # 1. does it even load, and what does the shipyard say?
@@ -613,6 +1280,79 @@ A clean gate is not a firing gun. `LLM S Heavy` passed gate 1 with four `LaserTu
 
 Settled across the whole corpus instead: the fire check is a **range** check first (M33). 0 of 543 flight-sides that never closed inside their own `BaseRange` fired, against 10,202 of 10,254 that did - so a silent gun is innocent until the fight is inside its range, and print the closest approach beside every shot count. The one node that stays silent *inside* range is `DisruptorTurret2x2` (M34), which is where the real never-fire hunt belongs.
 
+### 9.2b Read the flights before you turn a knob (the mechanism rule)
+
+**No new design until the failing flights have a named mechanism and a number.** `L`, dealt/taken
+and W/L are compatible with a dozen different knobs, so a knob chosen from the ratio is a guess
+with a log attached. The Kestrel carrier is the worked example: the aggregate said "CV7 beats
+mk1-a 3.3, loses to mk2-a 0.64", which on its own could be hull, armour, range, guns or tech.
+The flight-level read said our 12 `MicroTorpedo` mounts were dead at t=132 s with **344 of 1,250
+ordnance unspent** and the ship sitting in `Awaiting orders` while the enemy fired to t=290 s -
+that is an uptime/protection knob, not a damage knob. Every build flown from the ratio before
+that read (`CV10`, the locker consolidation) fed a gun line that was already dead.
+
+Required reads, per flight, out of `duel-*.json` (not the arena index row):
+
+1. **Geometry first.** Distance at t=0, t=20 and the last sample. If it is the same number all
+   flight, the stance is parked: only weapons whose `Range` exceeds it are in the fight, and
+   turrets/flak below it are cargo. Read each side's `Range` from `game/Content/Weapons/**` and
+   each mount's `FieldOfFire` / `OrdinanceCapacity` from `game/Content/ShipModules/**`.
+2. **Uptime per weapon.** `Shots`, `Absorbed`, `FirstHitTime`, `LastHitTime`. A weapon whose last
+   hit is far before the fight ends has stopped, and there are only three reasons: out of ordnance,
+   mounts destroyed, or out of range.
+3. **Who stopped shooting first, and with what left.** `Samples[].A.Ordnance` / `B.Ordnance` at the
+   last shot and at the end. Guns alive + ordnance left + `Awaiting orders` = the gun line died;
+   ordnance near 0 = the magazine died. Those two point at different knobs.
+4. **What killed the mounts.** `Modules[]` filtered by `Victim`, showing `Module`, `Deaths` and
+   `Raw`. Locker/`Storage` deaths are ammo loss as well as hp, so they count twice.
+5. **The enemy's real battery.** `DamageAmount`, `Range`, `FireDelay`, `OrdinanceRequiredToFire`
+   from its weapon xml; delivered damage per shot = `Absorbed / Shots`, per mount = `Shots / mounts`.
+   That is the number the knob has to beat, and it is usually not the one the strength score shows.
+6. **The wing, when the hull has bays.** `Carriers[] -> Hangars[] -> Launched[]` gives `Launches`,
+   `DamageDealt`, `DamageTaken`, `HitsDealt` per launched design, per side. Divide by launches:
+   damage dealt and taken **per launch** and the taken/dealt ratio are the wing's own scoreboard, and
+   they are invisible in the pair totals because launched ships are labelled `A:<design>`. Compare
+   our per-launch number with the enemy wing's in the same flight. `Launches = 0` (or an empty
+   `Carriers`) is a finding too: the bays never opened, which points at sensor range and stance, not
+   at the fighter. A wing that out-damages the other side's wing is a candidate explanation for a win
+   even when the carrier's own battery is unchanged - check this before crediting a hull knob.
+
+```
+# one line per flight: what fired, when it stopped, what was left, what died on our side
+# ROOT = the run root you just flew. Do not glob all of /mnt/fire/sdrun-*: it reads every
+# run ever flown and takes minutes. DESIGN is optional, to keep one build in the listing.
+ROOT=/mnt/fire/sdrun-<run> python3 - <<'EOF'
+import json,glob,os
+for f in sorted(glob.glob(os.environ['ROOT']+'/inst*/combat-data/duel-*.json')):
+    d=json.load(open(f)); a=d['AttackerDesign']; b=d['DefenderDesign']
+    want=os.environ.get('DESIGN')
+    if want and want not in a+b: continue
+    our=[(w['Weapon'],w['Shots'],round(w['Absorbed']/1e3),round(w['LastHitTime'],1))
+         for w in d['Weapons'] if w['Attacker'][0]=='A']
+    # victim is the SIDE, so launched fighters' mounts appear here too: print names, not a sum
+    dead={m['Module']:m['Deaths'] for m in d['Modules']
+          if m['Victim'][0]=='A' and m['ModuleType'] in ('Turret','MissileLauncher') and m['Deaths']}
+    s=d['Samples']
+    print(f"{a} vs {b} {d['EndReason']:18s} {s[-1]['Time']:5.0f}s dist={s[-1]['Distance']:6.0f} "
+          f"ord_end={s[-1]['A'].get('Ordnance')} dead={dead} {our}")
+EOF
+```
+
+| mechanism the read shows | knob family it points at | knob it does *not* justify |
+|---|---|---|
+| last hit early, ordnance 0, mounts alive | store (lockers) or fewer/larger mounts: the burst is too short | more dps |
+| mounts destroyed with ordnance unspent, `Awaiting orders` | protection: armour, facing, spread, duplicates of the mount | store |
+| 0 shots, never inside own `BaseRange` | geometry: speed, stance, range band | guns |
+| many shots, low `Absorbed` per shot | their defence or the wrong damage type (shield vs armour) | rate of fire |
+| we stop at ~170 s and they fire to ~290 s | their magazine/uptime is longer than ours: buy a longer burst or kill their tubes | hull hp |
+| our wing deals less per launch than theirs, or dies faster than it kills | wing airframe: `hangarShipUID` / 4th spec field - guns, armour, stance, cell count (§7b) | carrier hull or its main battery |
+| wing `Launches = 0`, or launches start late | launch geometry: sensor range and stance (the 7,500 floor), then bay count | fighter dps |
+| bays fill but `Launched[].Launches` is capped by the 30 s hangar timer | launch cadence: bay count is saturated, spend the cells on the carrier | wing gun count |
+
+The rule is not "analyse more". It is: write the mechanism down in one sentence with the two
+numbers that prove it (here: *12/12 torpedo mounts dead by t=132 s, 344 ordnance left*), then
+name the knob from the table. If the sentence needs "probably", the read was not done.
+
 ### 9.3 Gate 3 - the ablation pair (this is the actual experiment)
 
 One flight tells you the ship works. Only a pair tells you *why*.
@@ -629,6 +1369,9 @@ NOBUILD=1 STARDRIVE_COMBAT_SECONDS=60 bash run.sh arena /tmp/m10-lh.txt
 ```
 
 ### 9.4 Reading the flight
+
+The module stream is the damage map, and it costs one grep: `grep MODULEDIED blackbox.log` gives one line per module lost at the grid cell it held, so the lane a volley opened shows up as geometry rather than as a hull percentage. Ship names contain spaces and some module UIDs do too (`Fusion Reactor`), so split on the ` type=` marker rather than on whitespace.
+
 
 | question | file | how |
 |---|---|---|
@@ -670,9 +1413,9 @@ fight here ends early anyway because something dies.
 | ship | what it tests |
 |---|---|
 | `SC Stance HoldPosition` | a stationary 4-gun target: does the design hit at all |
-| `b2c5` | the 9,100-range kinetic brawler, 312 production: the era-1 mirror |
-| `TL Missile t810` | era-1 missiles, 312 production |
-| `b3c6` | 18,000-range standoff, 726 production: the wall. Era 1 cannot beat it — expect 0 damage |
+| `b2c5` | the 9,100-range kinetic brawler, 312 production: the mirror |
+| `TL Missile t810` | missiles, 312 production, reach 810 |
+| `b3c6` | 18,000-range standoff, 726 production: the wall. A frigate cannot beat it — expect 0 damage |
 
 If a new design cannot beat `b2c5`, it is not a brawler. If it deals 0 to `b3c6`, that is normal.
 
@@ -706,12 +1449,12 @@ The standoff LRM broadside is the only design that out-trades the missile boat (
 broadside is the best all-rounder (0.76 / 0.17); orbit and chasers lose everywhere. Survival is 0 in
 almost every cell — these fights are won on exchange, not on living.
 
-## 10. Hull ladder: one era of technology is one hull class
+## 10. Hull ladder: one tech band is one hull class
 
 Hull tech costs, with the root-cumulative **reach** that actually decides legality: Hunter 0
 (`Corvettes` 200, free for Humans), Gunboat and Heavy Gunboat 480 (`FrigateConstruction`, reach 480),
-LightCruiser 1,200 (`Cruisers`, reach **1,680** - inside era 1), Battleship 3,500 (`Battleships`,
-reach 5,180), Dreadnought (`Titans`, reach 11,680). Each rung is a wall a smaller hull cannot build around: era-1 and era-2 **frigates lose 0/9
+LightCruiser 1,200 (`Cruisers`, reach **1,680**), Battleship 3,500 (`Battleships`,
+reach 5,180), Dreadnought (`Titans`, reach 11,680). Each rung is a wall a smaller hull cannot build around: **frigates lose 0/9
 against light cruisers**, dead in 11 s; **light cruisers lose 0/12 against battleships**, dead in 15 s
 while taking 54,525–88,516. Do not spend a build on the smaller hull and hope.
 
@@ -848,8 +1591,8 @@ family-agnostic instead of a pile of laser ships with the labels changed.
 | M6 | MEASURED | shields beat equal-cell armour in a gun duel | 5 `Shield_1KW` + 5 reactors vs 48 armour | 0.65 vs 0.46; 0.37 vs 0.15 | 2+2 | frozen → §4.2 |
 | M7 | MEASURED | one wall on the held flank beats a symmetric wall | `LLM Shield 5R` vs `LLM Shield 5R BR` | 0.76 vs 0.14 | 2 | frozen → §4.3 |
 | M8 | MEASURED | broadside holds range better than orbit at every band | `LLM Broadside LRM` vs `LLM LRM Orbit` | 0.92 vs 0.39; 0.53 vs 0.45 | 2 each | frozen → §4.3 |
-| M9 | OPEN | PD actually kills incoming missiles | ±PD on one hull vs `TL Missile t810`; count `ArmoredMissile` launches vs hits in the hits csv | unknown — interceptions write no row | 0 usable | open. Blocker: no interception log. Needs a missile-row count, not a PD-row count |
-| M10 | OPEN | `LaserTurretHeavy` (4,500, 235 dps) is the chaser's gun | 4 `LaserTurretHeavy` on the intcep hull vs `b2c5`, vs an `AF_Repeater` twin | 87 dps `LaserTurret` measured 350 dmg in 8.5 s | 0 | open. Highest-value probe in the matrix |
+| M9 | MEASURED | PD **does** kill incoming missiles, and it is now counted: `CombatTelemetry.OnMissileIntercepted` fires where a PD round drops a missile, the arena writes `-pd.csv` (pair,time,pdShip,pdWeapon,missileVictim,missileWeapon,damage) and every pair reports `pdKills` with per-weapon `missileKills` | `LLM PD Probe` (36 x `VulcanCannon` on the LightCruiser) vs `b3c6` (`ArmoredMissile`), both seats, n=3 | **34 intercepts of 81 missile shots (42 %)** in 6 flights; PD dealt 0 ship damage (M1 restated) and the probe still died at 18.2-24.4 s | 6 | measured, and the exchange still loses: the next cell is a PD fit, not a read. `TL Missile t810` presents no missile - it fires `ArmoredTurret` - so its 4 flights are a 0-intercept control, and `LLM Intcept PD` carries no PD module despite the name |
+| M10 | MEASURED | `LaserTurretHeavy` is **not** the chaser's gun - at equal gun cells the 2x2 `AF_Repeater` out-trades it, and neither reaches the 9,100 brawler. dps per cell beats barrel size at this band: 235 dps in 9 cells = 26 per cell against 125 in 4 = 31 per cell | `LLM M10 Heavy` (4 x 3x3 = 36 cells, 4,500) vs `LLM M10 Repeater` (9 x 2x2 = 36 cells, 4,600), same LightCruiser skeleton, 7 plants, both seats, n=3; each also vs `b2c5` | head-to-head median L 1.25 heavy vs 0.80 repeater over 6 flights, no kill in any of them (censored at the 60 s cap); vs `b2c5` heavy 7.32 (0 of 6 won) and repeater 2.68 (5 of 6 won) | 18 | closed as a **negative**. The recorded probe was unbuildable as written: four 3x3 turrets on the 6x18 Heavy Gunboat span the full width, wall the hull into slabs, and no plant can reach the slabs across the wall (M37). Gate 1 on both arms: weapons=4 and weapons=9, zero unpowered, power 165 % / 114 % |
 | M11 | OPEN | the chaser dies because of defence, not guns: armour vs shields on the speed hull | `LLM Intcept NoPD` (0.23) ± 2 `Shield_1KW` (`LLM Intcept Shield`, 0.08) | 0.23 vs 0.08 | 4 | open. Shields cost 97 `stl` and doubled damage taken — but n is 2, so this is a signal |
 | M12 | OPEN | a 4,500-range offensive gun in the battery stalls `AttackRuns` short of its own plasma | aim 3,060 vs 900 on the same hull; closest 5,705 vs 788 | dealt 0–8,111 | 10 | open. Confounded with the PD fit — re-run the ablation with stance held |
 | M13 | OPEN | plasma works at 1,000 if the stance is `ShortRange` and nothing longer is aboard | plasma-only hull, `ShortRange`, vs `b2c5` | closest 788 | 2 | open |
@@ -859,13 +1602,13 @@ family-agnostic instead of a pile of laser ships with the labels changed.
 | M17 | OPEN | speed is a budget, not a stat: at constant total cells, 8 cells of thrust beat 8 cells of armour on the intcep hull | `LLM Intcept NoPD` (20 `CombatEngine_2x1`) vs the same hull at 16 engines + 8 `SteelArmorSmall`; read closest approach and last tick | 0.23, dead 8.5 s | 2 | open. `stl = Σthrust/mass` is closed-form (§4.4); whether the cells pay is not |
 | M18 | OPEN | the shield/armour **split** decides the exchange, not the total defence cells | `LLM Shield 5R` (20 `Shield_1KW` + 29 armour) vs a twin at 10 shields + 33 armour, same hull, guns, reactors, stance, vs `b2c5` | endpoints 0.76 vs 0.36 (§4.2) | 2+2 | open. Both endpoints are measured; the middle of the curve is the build question |
 | M19 | OPEN | the plant must cover simultaneous fire, and `LowWeaponPowerTime` is dps the matrix has never counted | `LLM Shield 5R` at 20 `Fusion Reactor` vs 18 + 8 armour cells; read `LowWeaponPowerTime` and dealt on both | — | 0 | open. §3.2 has every per-shot number; no flight has ever read the stall back |
-| M20 | OPEN | ordnance depth, not launcher count, caps a missile line at ~22 s | same six `LRMmk1`, +2 `OrdnanceLockerSmall` in place of the armour cells that fill that space, vs `b2c5`; read `LowOrdnance` and hit rows after 22 s | 0.92 baseline | 2 | open. `ordMax 72` ÷ 6 launchers = 12 salvos is arithmetic; the locker's worth is not |
-| M21 | OPEN | family is second-order to band: at equal cells and the same range rung, a kinetic and an energy fit are inside the seat floor | first the legal list (`tools/erapool.py legal` + `catalog.txt`, budget <= 1,830) per damage family, then the closest same-band cross-family pair at 18 cells on §7's skeleton, both seats, n = 3. Era-1 candidates miss by a rung: `ArmoredTurret` (kinetic, 9,100) vs `LaserTurretHeavy` (energy, 4,500) | — | 0 | open. **The goal depends on it.** If era 1 has no same-band cross-family pair, the family switch is a mod-phase question and G1 must be claimed per family, not across families |
+| M20 | OPEN | ordnance depth, not launcher count, caps a missile line at ~22 s | same six `LRMmk1`, +2 `OrdnanceLockerSmall` in place of the armour cells that fill that space, vs `b2c5`; read `LowOrdnance` and hit rows after 22 s | 0.92 baseline | 2 | open. `ordMax 72` ÷ 6 launchers = 12 salvos is arithmetic; the locker's worth is not. Hellstorm's 1 ordnance per shot reached 257 s of fire in 42 lockers (M38), so the 22 s cap belongs to the 5-per-shot missiles, not to the family |
+| M21 | OPEN | family is second-order to band: at equal cells and the same range rung, a kinetic and an energy fit are inside the seat floor | the closest same-band cross-family pair at equal gun cells on the §7 skeleton, both seats, n = 3, no reach cap. A legal pair exists: `AdvancedKineticTurret_3x3` 6,600 kinetic 321 dps (reach 400), `DualDisruptor` 6,500 energy 300 dps (reach 440), `HeavyPhasorTurret` 6,300 beam 520 dps (reach 1,660) | — | 0 | open, **unblocked**. The recorded blocker (9,100 kinetic vs 4,500 energy, a rung apart) took the wrong kinetic rung; these are 100-300 apart and all flyable |
 | M22 | MEASURED | siphon strips **shield power** into the firer's own store and deals no hull damage (`ShipModule.cs:1081-1088`) | 4 `SiphonBeamTurret2x2` (16 cells) + 3 `LaserTurret` vs the identical hull with those same cells as armour, vs `LLM Shield 5R`, both seats | siphon `raw` **0** across 555 and 1,533 hit rows, `shieldPowerAfter` -12/tick per beam; L **46.0** with siphon vs **27.8** for the armour control, attacker seat, both lost | 2+2 | closed as a **negative**: a siphon ship is a support, never a champion |
 | M23 | LAW | a shot must fit in the **store** before it can fire at all - 100 per reactor, 2,000 per `CombatEngine_2x1` | validator `powerStore` vs `energyPerShot` | store 200 against 507/shot: `OneTimeFireEfficiency` Critical, 0 shots; same hull at store 4,200 fires | 3 | frozen → §3.2 |
-| M24 | OPEN | ion `PowerDamage` lowers the enemy's fire rate at equal dps | 3 `IonBeamTurret2x2` (6,700) + 3 `LaserTurret` vs the same hull with the ion cells as lasers, vs `b2c5`, both seats, n = 3; read damage ticks per second on both | — | 0 | open. Legal at 1,830 (`Ionic Weaponry` 350, `IonBeam` 55 dps) |
-| M25 | OPEN | EMP disables systems but only through armour, never through shields | `EMPTurret2x2` + a kinetic finisher, vs an armour build and against a shield build, both seats | — | 0 | open. Legal at 1,830 (`EMP Cannons` 700); `ShipModule.cs:963` gates on not hitting shields |
-| M26 | OPEN | a tractor beam can hold a kiter inside the short band | `TractorBeamTurret2x2` + plasma, `ShortRange`, vs `LLM Broadside LRM`; read samples `distance` | — | 0 | open. Legal at 1,830 (`Tractor Beam` 400) |
+| M24 | OPEN | ion `PowerDamage` lowers the enemy's fire rate at equal dps | 3 `IonBeamTurret2x2` (6,700) + 3 `LaserTurret` vs the same hull with the ion cells as lasers, vs `b2c5`, both seats, n = 3; read damage ticks per second on both | — | 0 | open. Reach 350 (`Ionic Weaponry`), `IonBeam` 55 dps |
+| M25 | OPEN | EMP disables systems but only through armour, never through shields | `EMPTurret2x2` + a kinetic finisher, vs an armour build and against a shield build, both seats | — | 0 | open. Reach 700 (`EMP Cannons`); `ShipModule.cs:963` gates on not hitting shields |
+| M26 | OPEN | a tractor beam can hold a kiter inside the short band | `TractorBeamTurret2x2` + plasma, `ShortRange`, vs `LLM Broadside LRM`; read samples `distance` | — | 0 | open. Reach 400 (`Tractor Beam`) |
 | M27 | OPEN | the arena stalls an undecided pair at ~15 s with both ships alive, censoring all later exchange | `LLM Beam Band` (6 `LaserTurretHeavy`) vs `b2c5`, both seats: last hits at 15.0 s and 15.3 s, both ships at 37-40 %, then 44 s of `AwaitingOrders` / `inCombat 0` | 5 and 9 shots fired in 60 s | 2 | open. **Measurement blocker**: read the hit window before quoting any exchange from a long flight |
 | M28 | LAW | the era-1 tree is one purchase order, not a wall: 70 module-bearing nodes in ten labels - nine purchasable clusters plus the found relic branch - no purchasable cluster entering above 520, none finishing above 1,500 | `era-human.json` cost walk, grouped by knob | — | — | frozen → the tech clusters |
 | M29 | OPEN | one-knob screens do not compose: the best single-knob build loses to a 2-knob grid over the same winners | screens on store, flow, gun and defence, then the 2-knob grid at two levels (4 builds), every step both seats, n = 3; compare the best single-build against the best grid build | — | 0 | open. First grid flown 2026-11-28 (24 flights) and **void**: both heavy low-store builds fired 0 shots (M30). Refly after the fire check |
@@ -874,14 +1617,36 @@ family-agnostic instead of a pile of laser ships with the labels changed.
 | M32 | MEASURED | armour grade is not a knob at this level: 29 `SteelArmorSmall` → 29 `PlaSteelArmorSmall` (identical cells, identical placements, +29 mass, one module swapped) moves L by +0.04 attacker / -0.03 defender | `LLM Shield 5R` vs `LLM Arm Pla`, both seats, same run, vs `b2c5` | att **0.61 → 0.65**, def **0.74 → 0.71** - both inside the 0.11 floor | 3+3 | **closed, no effect**. The 2.75 / 1.14 first reported for this cell came from the broken attribution and is withdrawn |
 | M33 | LAW | a gun fires only inside its own `BaseRange`, and against a fixed opponent the standoff does most of the work: of 543 flight-sides that never closed inside their range, **0 fired**, while 10202 of 10254 that did fired | the whole duel corpus (`duel-*.json`, 10797 single-brand flight-sides), including `LLM S Heavy` / `LLM S Heavy P` / `LLM S Heavy F` vs `b2c5` | silent sides sit at 4,764-10,304 against ranges of 4,000-9,100; the one laser-3x3 flight that closed to 4,236 fired 2 shots | 10797 sides | frozen → §9.2. A 3x3 footprint is **not** the defect: `LaserTurretHeavy`'s 18 silent flights were all outside 4,500, and the 2x2 `LaserTurret` (range 4,000) is silent in the same way whenever the fight stays beyond 4,000 |
 | M34 | OPEN | `DisruptorTurret2x2` is the real never-fire: 84 of 112 flight-sides never fired, 48 of them while the fight was **inside** its 6,000 range | `e1a` tag across the corpus; Disruptor hulls vs `b2c5` and kin | closest approach 39-5172 in the silent-inside sides; 28 sides did fire, so the gun is not dead | 112 | frozen → §9.2, open item. Same signature the 3x3 laser first looked to have, but distance does not explain it |
+| M36 | MEASURED | kinetic is a **line**, and the top of it is the era's own seam: at equal hull and cells median L falls 12.90 -> 4.99 -> 1.46 -> 0.50 -> 0.22 as the gun climbs, and `DualMassDriver_2x5` (10,500) out-trades the 9,100 brawler | six builds at reach 0 / 400 / 530 / 1400 / 1830 on the Heavy Gunboat skeleton vs `b2c5`, both seats, n=3, 60 s; `combat-data/evolution/KINETIC-WALK.md` | R1 12.90, R2 4.99, R3 1.46, R4 0.50, R5 **0.22** (5/6 won, 3 shutouts) | 3+3 each | frozen → §3.1 |
+| M37 | MEASURED | power is reachability, not budget: `Fusion Reactor` is `PowerRadius` 1, a touched cell lights a module's whole footprint, and only a plant seeds a conduit - so a gun 4 cells off the plant block and off any conduit is dark no matter what the flow budget says. The first cruiser left 12 of 18 guns and the cockpit dark (13 `UnpoweredModules`, 0 damage); a conduit trunk per flank, seeded off the plants, lit all 18 | `LLM KIN R6 Cruiser` at reach 1,680, Gate 1 + 6 flights vs `b2c5`, before and after the reroute | 18 of 18 guns lit, 0 unpowered, median L 0.65 (0.77 A, 0.63 D, 5 of 6 won + 1 draw) | 6 | closed. Still loses to the 5-rung frigate (L 0.22): 18 x 7,700 does not beat 6 x 10,500. Generator rule: seed conduits from the N/S/W/E bands of the plant only - `GetNeighbouringConduits` ignores diagonals, and a diagonally seeded chain lights nothing (M10 had 2 dark guns per arm until the router seeded orthogonally) |
 | M35 | LAW | the 1,830 era line is a **weapon** seam, not a tree seam: `DualMassDriver_2x5` (1,830) is the last gun inside it, three modules land in the 640-point gap, and `Shield_10KW` (2,150) is the first combat module above it | `era-human.json` `reach` over every module and hull; `docs/era-explorer/human-eras.md` ("The 1830 → 2470 weapon seam is not empty") | — | — | frozen → the tech clusters |
+| M38 | MEASURED | the chaser's gun is a **rocket**, and the 2x2 `Hellstorm` is the one to buy: 9 launchers at 9,000 outrange the 9,100 brawler's approach, carry 1 ordnance per shot so 42 lockers give ordMax 1,104 and 257 s of fire, and win 6 of 6. The 1x1 `Rocket` (36 launchers, 12,000, 3 ordnance per shot) is the weaker buy: same cells, half the dps per cell, and 0 wins | `LLM M10R Hellstorm` (9 x 2x2 = 36 cells) and `LLM M10R Rocket` (36 x 1x1 = 36 cells) on the M10 LightCruiser skeleton, 7 plants, 42 lockers, both seats, n=3 vs `b2c5`; Gate 1 both clean, weapons=9 and weapons=36 | Hellstorm median L 0.48 [0.43-0.68], 6 of 6 killed; Rocket median L 2.38 [1.93-2.89], 0 of 6; head-to-head vs the gun arm median L 0.20 over 6 flights (2 kills) | 6 + 6 | closed. **Splash is not a double count.** One blast's hit rows at a single tick are distinct plates with distinct post-hit health (2131.2, 2280.2, 2280.3, ...) and distinct absorbed amounts; the 148,887 absorbed equals 47 % of the target's 317,160 module HP, which the health trace confirms (1.00 to 0.62). A splash weapon deposits more than its nominal dps into one hull because `LateralSplashFraction` gives every splashed external plate 0.5 x the blast on top of the penetration column, so `dealt` is damage applied and not damage per shot - weapon rows now carry `absorbedPerShot` (ArmoredTurret 659.8 per shot) to make the amplification visible. PD on the chaser is a loss: 8 `Hellstorm` + 4 `VulcanCannon` wins 2 of 9 against `b3c6` (6 lost, 1 draw, L median 1.42, 6 flights lost with **zero damage dealt**) and 7 + 8 wins 3 of 9 (5 lost, 1 draw, L median 1.57), where the plain 9-launcher chaser wins 5 of 6 (0 lost, 1 draw, L median 1.48). The PD guns stopped 13 missiles in 18 flights, and 9 of 18 flights dealt no rocket damage because they never came inside 9,000: their closest approach was 10298-10312 (median 10308) against the launcher's 9,000 range, while the flights that fired closed to 7068-7958, and b3c6 shoots from 18,000. It is not top speed - the hybrids are the faster hulls (72.3 and 77.1 against the plain arm's 68.3). What splits them is the warp-in: in the 9 silent flights the ship never left STL (peak 72-77) and closed 119-133 of the ~1,427 units it needed, while every firing flight hit 1,649-1,665 within the first ticks and closed 1,893-4,459 (the plain arm warped in all 6 of its flights), so the rockets only trade when the approach warp fires at all. The warp is a ~4 s spool, not a speed threshold: every flight that warped crossed at exactly 3.98 s (24 of 33 flights across both arms), so the hull's speed does not shift the warp time, and the arena spawns both ships facing each other, so the 9 silent runs are not misalignment either - they simply never start the spool, which with the 19 s cap and ~1,427 units to close means zero damage. Raw traces put the split downstream of the warp code entirely. The spool starts at ~1 s in every flight (WarpStatus ReadyToWarp, power 700/700, no inhibition, warp range good, both ships spawned facing each other), and the per-tick AI change log shows the silent runs have exactly one transition for the whole flight - none - so no stand-down and no lost target; the spool event trail stops after START with no ABORT, GO or EXIT. The cause is that the ship goes Active=false at ~2.5-2.7 s with 85-90 % of its hull left: one ArmoredMissile volley at t~2.1 s destroys 47 modules including 5 of its 7 reactors and 20 of its 44 conduits in the silent runs, while the flight that lived lost 9 conduits and no reactor. The damage routine explains it: an explosive hit spends itself module by module, each module soaking up to its remaining HP and passing the remainder on, so the 200-HP conduits that run the length of the hull barely slow it - one ArmoredMissile (2,800 raw) damaged 44 modules and reached the reactor row for it. On a 20x28 grid with 94 armour cells (16.8 %) the seven reactors sit in the centre columns x=8 and x=10, and the five front ones sit 3-8 cells from the nearest armour while the rear pair sits 2, so the centre lane x=7..12 carries only 22 armour cells in all, at y=13-19 behind the reactor stack. The reactors are 2x2 and the front four touch on every shared edge, so a detonation reaches the next at point-blank rather than splash range. The cockpit at 9,15 is 1x1 with a 2-cell armour gap and survived, so the ship dies of a severed power network, not of a bridge kill. An inactive ship gets no Ship.Update, so the half-open spool, the missing thrust, the missing AI transitions and the arena's 'attacker destroyed' verdict are all one symptom of that mission kill. It is not mass: 8 identical flights (PD4, seat A, 2,540 t in all) split 3 warped / 5 silent. Consequence for the design: the PD4/PD8 losses are a 2,100-2,800-per-hit missile alpha reaching a clustered reactor stack in the first two seconds, so spreading or armouring the power plants matters more than the PD guns, and the earlier 'warp spool / AI stand-down' reading should not be carried forward. It is not ordnance: the pool is one float per ship and `Weapon` charges `OrdnancePerShot` to it, but `VulcanCannon` costs 0.02 a shot against `Hellstorm`'s 1, so the PD fire in a silent flight took the pool from 1,092 to 1,091.44 (28 shots) and left the launchers fully loaded: on a 9,000-range chaser PD costs launcher cells and buys nothing, and half the flights never fire a rocket at all. Against the kinetic `b2c5` the PD4 arm still wins 2 of 2 (L median 0.53) and the PD8 arm 1 of 2 (L median 0.54), so the loss is against missiles, not weight |
+| M39 | MEASURED | **death is module loss, not hull loss**: `OnModuleDeath` calls `Die` only when hull <= 0 or `InternalSlotsHealthPercent < ShipDestroyThreshold` (`Ship_Events.cs:40`), and a **bridge kill is a mission kill, not a death** - `HasCommand` false sets `CombatDisabled` (`Ship.cs:717`) and stops combat, engines and resupply while the ship stays active. The `MODULEDIED` stream is therefore the damage map: one line per module with its grid cell, footprint, type, max HP, `critical=bridge|power|none` and the weapon that last landed | two flights of `LLM M10R Hellstorm PD4` vs `b3c6` in the arena, `STARDRIVE_LOG_FILE` set; `grep -c MODULEDIED` per flight | 57-82 death lines a flight, ~15 KB against 700-800 hit rows from the harness CSV; the PD4 lost 6 of 7 reactors inside 7 ms at 88.1 % hull, and `b3c6` lost its 600-HP cockpit to one Hellstorm at 85.9 % hull then flew on to die at 73.5 % | 4 | measured. Weapon blame is only in the line because the module stamps it at hit time - the projectile's reference is gone when the module dies, and `Weapon.Name` is null where the identifier is `Weapon.UID` (this also repaired `SHIPDIED`'s `lastWeapon`). Bulk cleanup at ship removal is deliberately not logged. Only deaths are logged, so the map joins with the design file, not with a per-hit trace |
+| M40 | MEASURED | **armour placement is a defence, and on this hull it is the cheapest one**: the chaser's 94 `SteelArmorSmall` sat amidships and aft (y12-24) while the bow face y0-4 carried lockers, guns and conduits and no armour, so the first `ArmoredMissile` volley reached the 4x4 reactor block without crossing armour. Moving the *same* 94 cells to a 2-deep bow wall plus a shell round the plant block - module count 203, cells 257 and cost 2083 unchanged - turns a 0-damage death into a kill | `LLM M10R Hellstorm PD4` (control) and `LLM M10R Hellstorm PD4 AF` vs `b3c6`, arena, 60 s, both seats, 4 control + 5 AF per seat | control dealt **0** in 4 of 4 and died at 87-92 % hull; AF dealt 26-41 k and killed `b3c6` 4 of 5, then 4 of 5 with the seats reversed | 18 | measured. Reactor losses did not stop (AF still lost 9 and 9 a run): the bow wall eats the first volley at 99 % hull instead of the plants eating it at 88 %, which buys the ~20 s needed to empty the magazines. 2 `Shield_1KW` in the armour's place (2083 -> 2114) did not hurt - 9/10 wins - but that is inside the seat floor at n=10, and both shields sat on the aft plant |
+| **M41** | packer seed | `mkdesign.py` with `seed` over 0-29 on `LLM M10R Hellstorm PD4 G` | `WARN unreachable` appears in 29 of 30 seeds (6-20 modules dark: engines and Hellstorms boxed in by armour); seed 12 places 191 modules, 31 conduits, 1,075 dps, no warning | layout | a build enters a corpus only from a seed that reports no dark module | open |
+| **M42** | spec addressing | `arena.sh` on a spec of absolute `.design` paths against one of ship names | paths fail in 92-117 ms with `FileNotFoundException: Could not find ship '<path>.design.design'`; names fly 9 pairs in 1,938 ms | harness | spec entries are ship names, never paths; the same bug killed the 900-pair night pass | closed |
+| M43 | MEASURED | **carrier against carrier is attrition at this hull scale**: 110-112 of 112 flights a generation hit the clock with both hulls alive | `LLM Kestrel CV` v1-v3 vs all 28 stock Human carriers, 4 wings each; `/mnt/fire/sdrun-kestrel*` | 0 wins in 336 flights; dealt 120-220 k a flight against 0.9-1.2 M hulls | 336 | closed. W-L is not the carrier signal; read dealt/taken |
+| M44 | MEASURED | **the flank battery is the carrier's damage knob**: 12 x 1x3 `MicroTorpedo` in the former armour columns lift dealt 9.30 -> 13.68 M and losses 7 -> 2 on the same matrix | `LLM Kestrel CV` (v1) vs `LLM Kestrel CV2`, one knob, 112 flights each | ratio 0.56 -> 0.81. The same cells with `IonCannon1x3` fail Gate 1 (demand 2,438 against 1,240 flow, 51 % coverage) | 224 | closed |
+| M45 | MEASURED | **bay count saturates**: 4 -> 6 `Raider Bay` cut launches 2,496 -> 2,295 and dealt 13.68 -> 9.14 M over the same 90 s | `LLM Kestrel CV2` vs `LLM Kestrel CV3`, one knob | the 30 s `HangarTimerConstant` gates sorties, not the number of bays | 224 | closed |
+| M46 | OPEN | **a designed wing is not automatically better**: `LLM Hammer Bomber` 1,771 and `LLM Wasp Interceptor` 840 damage per launch against stock `Rocket Scout` 1,764 and `Vulcan Scout` 973 | wing tags of the v2 carrier corpus, 28 flights each | the 3-gun Wasp loses to the 2-gun Vulcan Scout | 112 | open: the Wasp's third gun, its single ordnance locker and the thruster dropped for that locker are confounded - one knob at a time before the wing is judged. **2026-11-29, 300 s:** the 2-gun/3-locker arm (0.56) beat the 3-gun/1-locker arm (0.52) on the same carrier, so the magazine was part of the confound - the stock `Vulcan Scout` comparison is still unflown |
+| M47 | MEASURED | **the carrier magazine is the 5-minute clock**: ordMax 490 is empty at 48 - 50 s while the stock carrier's 1,210 ends at 770 - 900, so the Kestrel's guns stop at 69 - 167 s and the stock's at 290 - 291 s | samples `A.Ordnance` over 44 flights at 300 s, `LLM Kestrel CV2` x 4 wings x 11 opponents; hits csv last-hit time per attacker class | same fight reads 0.81 at 90 s and 0.52 at 300 s; `LLM Kestrel CV2` Gate 1 already said `LowOrdnance` Minor | 44 | closed -> §7b |
+| M48 | MEASURED | **a bay's sortie size outranks the bay count**: 4 `Raider Bay` launch 4 - 11 ships a flight, one stock `FighterBay` 9 - 42 (mean 24.5), on the same 30 s timer and the same pinned wing | `Carriers[] -> Hangars[] -> Launched[]` over 44 flights | per bay 1.0 - 2.8 against 9 - 42; M45's launch saturation is this fact seen from the carrier side | 44 | closed -> §7b |
+| M49 | MEASURED | **pinned on both sides, the wing is a defensive knob**: our wing is 3 - 10 % of dealt, the same design on the stock bay is 5 - 31 % of taken (0.19 - 1.43 M) | same corpus, `Carriers[]` split by side | Duo 0.56 > Wasp 0.52 > `ShortRange` 0.45 > rockets 0.40; `ShortRange` on a wing is a loss | 44 | closed -> §7b |
+| M50 | MEASURED | **siphon has no path to boarding defence**: `SiphonBeam` does no module damage (`DamageAmount` 0), drains no power store (`PowerDamage` unset) and only siphons shields; the defence pool is `Powered` wiring, not `PowerCurrent` | `LLM Kestrel CV26` = CV20 with 2 `EMPTurret2x2` -> 2 `SiphonBeamTurret2x2`, one knob, 10,400 research, vs `mk3-d` both seats, 20 flights | **9 captures in 20 (5 A / 4 B)** against CV20's 13 of 30 - the same rate, 700 points cheaper, no gain | 20 | closed -> §7c. Positive side: the siphon fit is a legal, cheaper, equally good boarder |
+| M51 | LAW | **boarding defence is a control-module pool, and ~8 points stop one marine**: `Bridge` 30 / `Cockpit` 10 / `CIC` 50, `Powered`-only, floor 1, no in-combat repair; the attacker rolls `Strength` x `BoardingStrength` (Space Marine 4.5) against it, the defence rolls 50 % - level (20 % EMPed) per point | `CV26` vs `mk3-d` (defence 50), 20 flights, landing counts per flight from `TroopLandings[]` | in the `Space Marine` seat **6+ landings captured 5 of 5, 5 or fewer 0 of 5**; ~1.3 ships per 50-defence cruiser by arithmetic (2-v-1 not flyable) | 20 | frozen -> §7c |
+| M52 | LAW | **EMP is a rate race against hull area + command protection, not a shield problem**: `EmpDamage` is skipped only on the plate whose own shield is live (`ShieldsAreActive` = `Active && ShieldPower > 1f`), except `ShieldPenChance` per projectile; `EmpTolerance` = `SurfaceArea` + `EMPProtection` (`Cockpit` 20 / `Bridge` 200 / `CIC` 400) and `EMPDamage` decays 60/s on high alert | code `ShipModule.cs:254/832/966`, `Ship.cs:418/421-423/538`; spawn JSON per design: `mk3-d` 310+240=**550**, `mk4-a` **550**, `Apollo` 420+200=**620**, `CV26` 420+20=**440**; `EmpCannon` 100 per 4 s = 25 EMP/s, floor 60/s | **two `EMPTurret2x2` are 50 EMP/s and can never stun anything**; 3 stun 550 in 37 s, 4 in 14 s, 5 in 8.5 s; one `EMPTorpedo` (4,500) stuns instantly for 66 s. CV24's two-turret EMP fit stayed at 5/10 against CV20's 13/30 for this reason. **A 75 % siphon / 23 % EMP split is below the floor by construction** - the minimum is 3 EMP of 8 mounts | 0 (code + spawn stats) | frozen -> §7c |
+| M53 | MEASURED | **a boarding carrier's defence is its cockpit plus its own troops**: `TroopCombatDefenseTurn` rolls every troop aboard at `BoardingStrength` per `Strength`, so `TroopBoardingDefense` adds to `MechanicalBoardingDefense` | `CV26` run JSON `ShipA`/`ShipB`: player Kestrel mechanical 10 + troop 80 = 90; Cordrazine Kestrel 10 + 56 (8 x `Owlwok Infantry` 7); `mk3-d` 50 + 0 | one marine takes an **empty** Kestrel (10, ~3 rounds) and is deleted by a loaded one (~36 defence successes in round one); no Kestrel was captured in 20 flights | 20 | frozen -> §7c |
+| M55 | MEASURED | **the flak turret's value is that it is the shortest damage-dealing gun aboard**: `WeaponsMinRange` is built from `DamageAmount > 0.1` weapons only, so `ShortRange` = min x 0.9 is set by the flak and never by a zero-damage EMP mount | `LLM Kestrel TA1 Flak SR` = `TA1 SR` with 2 `EMPTurret2x2` -> 2 `FlakTurret` in the same cells, 4 opponents x 20 flights, both seats, 600 s, one knob | flak 4,321 shots / 812 k absorbed; park 4,050 against 12,600 for the EMP fit; `Apollo` **10/20 captured** (10/10 player seat) against **0/20** in both EMP arms, landings 114 vs 59/56; median L 1.34 vs 1.13, so captures not exchange | 240 | closed -> §7c |
+| M54 | LAW | **a stun cuts the boarding load to four marines, not one**: EMP only changes `mechanicalDefenseChance` (50 -> 20 per pool point), so the pool deals 0.2 damage a point a round instead of 0.5, against 4.5 attack a marine | dice model (10-`Strength` marine, 45 dice, 5 s `TurnTimer` rounds, pool 50, level 0, 40k trials) validated against the CV26 wall: at 50 % it gives 4 marines 32 %, 5 98 %, 6 100 %, which is the measured "6 landings capture, 5 or fewer never" | at 20 %: 1 marine **0 %**, 2 0.1 %, 3 **67 %**, 4 **99.9 %**, 5 100 %; 4 capture in 20 s and 3 in 30 s, so the stun must outlast 20-30 s; pool 30 falls to 2, an 80-defence `CIC` still needs 5-6 | 0 (model) | frozen -> §7c |
 
 ### What the open cells say in order
 
-1. **M10 first.** It is a build, not an argument: the band's best damage is untested and every chaser
-   so far used 87–125 dps.
-2. **M21 second**, because the goal is a line per family and this cell decides whether "per family" is a
-   real constraint or just range in disguise.
+1. **M10 is closed, as a negative, and M38 gives the chaser its gun.** `LaserTurretHeavy` is not it: at
+   equal 36 cells the 2x2 `AF_Repeater` out-trades it 1.25 to 0.80, and both lose to `b2c5` (7.32 / 2.68).
+   The rocket boat does win - `Hellstorm` 0.48, 6 of 6 - so **M11 next**: put the defence question on a
+   ship that already wins.
+2. **M21 next**, because the goal is a line per family and this cell decides whether "per family" is a
+   real constraint or just range in disguise - and it is now unblocked (a same-band pair exists).
 3. **M11 and M18 third.** Survivability is the binding constraint (8.3–8.5 s dead) and the defence split
    is the knob with the most leverage on it; M11's shield result needs n before it is a claim.
 4. **M19 and M20 fourth.** They are single-knob, cheap, and they invalidate every dps figure taken while
@@ -898,3 +1663,80 @@ family-agnostic instead of a pile of laser ships with the labels changed.
     any gun under 5,000 is untested against it by construction and its range tier must be bought before it can be judged.
 8. **M27 before any long flight.** A pair that stalls at 15 s hides 44 s of exchange; check the hit
    window first, or the exchange you quote is a partial one dressed as a whole one.
+
+## 12. Training logic - how a flight becomes a lesson
+
+The matrix (§ The learning matrix) says which knob is unknown. This says what a corpus must contain,
+what a row must record, and what disqualifies it, in the order the evidence has to be gathered.
+
+### 12.1 The corpus is human designs only
+
+* Every node in a training corpus is authored by a human: stock `game/Content/ShipDesigns/**` with
+  `Prototypes/` excluded. LLM-built and evolved designs are *subjects*, never inputs - a corpus of our
+  own output teaches our own mistakes as if they were the world.
+* Vet every node before it flies: no station or orbital defence, a real `Size`, and at least one weapon
+  that can reach another ship. Of 1,326 stock designs, 1,041 survive that filter (`pool-human.json`).
+* Coverage is counted in (hull, weapon family, defence kind) triples, not in designs: two ships on one
+  hull with one weapon family teach one lesson between them.
+
+### 12.2 One tech cluster, 20 % outside it
+
+* A corpus is one cluster (see *Tech clusters*) with at most **20 %** of its nodes drawn from outside.
+  One cluster keeps rows comparable - the same dials move - and the 20 % stops the corpus from
+  memorising a single race's module map.
+* Measured 2026-11-28: Cordrazine 160 + 32 from 10 other styles = **192 designs, 16.7 % outside,
+  36,672 ordered pairs** (`pool-terran.json`, `spec-human.txt`).
+* Ordered pairs, both seats: `a|b` and `b|a` are two rows. A corpus flown one way measures the map
+  and the seat, not the ship.
+
+### 12.3 Curriculum order
+
+1. **Hull band** - one design per hull class per band, same weapons, so the hull is the only variable.
+2. **Weapon cluster** - the beam and kinetic families inside one band (§ §3.1, M5, M21).
+3. **Defence split** - shields against armour at equal cost, the cell M18 keeps failing to close.
+4. **Support** - drain, PD, engines, only on a hull that already wins without them.
+5. **Relic** - never as a training input; it is found, not bought, and moves three dials at once.
+
+A rung only flies designs that cleared the rung below it; a corpus that mixes rungs cannot attribute.
+
+### 12.4 The row a flight must write
+
+A pair row without `attacker.hull`, `defender.hull`, `start range`, `first hit time`, `last hit time`,
+`damage by weapon family` and a death/timeout outcome is a row that cannot teach: with a null weapon a
+hit teaches nothing, and with no first-hit time the exchange has no shape. Damage rows join the flight
+row on (flight id, time); an unjoined row is a lost lesson, not partial credit.
+
+### 12.5 Budget: the harness decides, not the night
+
+| mode | what it flies | measured cost |
+|---|---|---|
+| `arena` | up to 400 pairs on one map, one install | 46 s sim + 13 s write per 400 (6.7 pairs/s, 2026-11-28) |
+| `arena`, 8 installs (`fly-chunks.sh`) | 3,200 pairs per batch | **99.3 /s and 83.0 /s** (25,600 flights in 258 s) |
+| `matrix` (`shard-run.sh`) | one duel per process | ~30 s/pair, **2 /min** at 6 processes |
+
+Corpus work goes through `fly-chunks.sh`; a single controlled pair goes through matrix. Plan capacity
+from a rate measured the same day - the 36,672-pair corpus above is ~6 min at 100 /s, and the same
+corpus in matrix mode is ~10 days.
+
+**Instance width.** Six reflink installs is the widest clean configuration on this
+machine (12 cores, 15 GB). Six instances hold ~11 GB and every chunk passes; eight push
+~13 GB and every instance dies in empire setup with `NullReferenceException` at
+`Empire.GetAssaultShuttleName`, which reads like a bad design but is memory pressure.
+The 2026-11-26 ramp found the same ceiling from the other side: throughput flat at
+~15.5/s from 1 to 6 instances, then 11.4/s at 8. Do not raise the width past 6 to go
+faster; raise it only after `free -g` shows headroom during a full batch.
+
+### 12.6 Acceptance: when a corpus is finished
+
+* every ordered pair exactly once (`shard.py check`), no pair twice;
+* every design appears at least twice as attacker and twice as defender;
+* timeouts counted separately from deaths, and any pair with no damage re-flown before it is dropped;
+* the artifacts travel with the run and telemetry is never hand-edited (§ 0.2).
+
+### 12.7 What disqualifies a row
+
+* a shared `blackbox.log` (two processes, one log) - the flight is dropped, not retried silently;
+* `WARN unreachable` from the packer - the ship that flew is not the ship that was described, so the
+  build is re-planned with another seed before it may enter a corpus (a 30-seed search found one clean
+  layout at seed 12; see M41);
+* a `NEVER-IN-RANGE` or Critical shipyard issue - the row measures the pre-combat check, not combat.

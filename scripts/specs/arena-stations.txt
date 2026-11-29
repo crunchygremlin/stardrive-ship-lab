@@ -1,0 +1,111 @@
+# Station corpus: Terran stations flown like any other hull in the arena, so the design
+# corpus has fixed emplacements alongside ships. A station has no thrust, so every flight is
+# a standing fight: it either out-ranges or out-tanks its opponent, and cannot choose range.
+# Format: Attacker|Defender|tag|wing (4th field optional)
+
+# armed patrol / line stations, as attacker, against the carrier-corpus opponent spread
+Terran Patrol Station mk1|Apollo mk1-a|pat1-vs-apollo
+Terran Patrol Station mk1|Hades mk3-e|pat1-vs-hades
+Terran Patrol Station mk1|Dreadnought mk1-a|pat1-vs-dread
+Terran Patrol Station mk1|Light Carrier mk1-a|pat1-vs-lightcarrier
+Terran Patrol Station mk1|Missileboat mk1-b|pat1-vs-missileboat
+Terran Patrol Station mk1|Spearhead mk2-d|pat1-vs-spearhead
+Terran Patrol Station mk1|Heavy Dropship mk2|pat1-vs-dropship
+Terran Patrol Station mk1|Vulcan Scout|pat1-vs-vulcan
+Terran Patrol Station mk2|Apollo mk1-a|pat2-vs-apollo
+Terran Patrol Station mk2|Hades mk3-e|pat2-vs-hades
+Terran Patrol Station mk2|Dreadnought mk1-a|pat2-vs-dread
+Terran Patrol Station mk2|Light Carrier mk1-a|pat2-vs-lightcarrier
+Terran Patrol Station mk2|Missileboat mk1-b|pat2-vs-missileboat
+Terran Patrol Station mk2|Spearhead mk2-d|pat2-vs-spearhead
+Terran Patrol Station mk2|Heavy Dropship mk2|pat2-vs-dropship
+Terran Patrol Station mk2|Vulcan Scout|pat2-vs-vulcan
+Terran Small Patrol Station 1|Apollo mk1-a|smallpat-vs-apollo
+Terran Small Patrol Station 1|Hades mk3-e|smallpat-vs-hades
+Terran Small Patrol Station 1|Dreadnought mk1-a|smallpat-vs-dread
+Terran Small Patrol Station 1|Light Carrier mk1-a|smallpat-vs-lightcarrier
+Terran Small Patrol Station 1|Missileboat mk1-b|smallpat-vs-missileboat
+Terran Small Patrol Station 1|Spearhead mk2-d|smallpat-vs-spearhead
+Terran Small Patrol Station 1|Heavy Dropship mk2|smallpat-vs-dropship
+Terran Small Patrol Station 1|Vulcan Scout|smallpat-vs-vulcan
+
+# big line stations
+Terran-Station mk1-a|Apollo mk1-a|line1a-vs-apollo
+Terran-Station mk1-a|Hades mk3-e|line1a-vs-hades
+Terran-Station mk1-a|Dreadnought mk1-a|line1a-vs-dread
+Terran-Station mk1-a|Light Carrier mk1-a|line1a-vs-lightcarrier
+Terran-Station mk1-a|Missileboat mk1-b|line1a-vs-missileboat
+Terran-Station mk1-a|Spearhead mk2-d|line1a-vs-spearhead
+Terran-Station mk1-a|Heavy Dropship mk2|line1a-vs-dropship
+Terran-Station mk1-a|Vulcan Scout|line1a-vs-vulcan
+Terran-Station mk2|Apollo mk1-a|line2-vs-apollo
+Terran-Station mk2|Hades mk3-e|line2-vs-hades
+Terran-Station mk2|Dreadnought mk1-a|line2-vs-dread
+Terran-Station mk2|Light Carrier mk1-a|line2-vs-lightcarrier
+Terran-Station mk2|Missileboat mk1-b|line2-vs-missileboat
+Terran-Station mk2|Spearhead mk2-d|line2-vs-spearhead
+Terran-Station mk2|Heavy Dropship mk2|line2-vs-dropship
+Terran-Station mk2|Vulcan Scout|line2-vs-vulcan
+
+# small stations
+Terran Small Station mk1-a|Apollo mk1-a|small1a-vs-apollo
+Terran Small Station mk1-a|Hades mk3-e|small1a-vs-hades
+Terran Small Station mk1-a|Dreadnought mk1-a|small1a-vs-dread
+Terran Small Station mk1-a|Light Carrier mk1-a|small1a-vs-lightcarrier
+Terran Small Station mk1-a|Missileboat mk1-b|small1a-vs-missileboat
+Terran Small Station mk1-a|Spearhead mk2-d|small1a-vs-spearhead
+Terran Small Station mk1-a|Heavy Dropship mk2|small1a-vs-dropship
+Terran Small Station mk1-a|Vulcan Scout|small1a-vs-vulcan
+Terran Small Station mk3-a|Apollo mk1-a|small3a-vs-apollo
+Terran Small Station mk3-a|Hades mk3-e|small3a-vs-hades
+Terran Small Station mk3-a|Dreadnought mk1-a|small3a-vs-dread
+Terran Small Station mk3-a|Light Carrier mk1-a|small3a-vs-lightcarrier
+Terran Small Station mk3-a|Missileboat mk1-b|small3a-vs-missileboat
+Terran Small Station mk3-a|Spearhead mk2-d|small3a-vs-spearhead
+Terran Small Station mk3-a|Heavy Dropship mk2|small3a-vs-dropship
+Terran Small Station mk3-a|Vulcan Scout|small3a-vs-vulcan
+
+# civilian stations: armed, but built for a job, not a fight
+T-Mining-Station mk3|Apollo mk1-a|mining-vs-apollo
+T-Mining-Station mk3|Hades mk3-e|mining-vs-hades
+T-Mining-Station mk3|Dreadnought mk1-a|mining-vs-dread
+T-Mining-Station mk3|Light Carrier mk1-a|mining-vs-lightcarrier
+T-Mining-Station mk3|Missileboat mk1-b|mining-vs-missileboat
+T-Mining-Station mk3|Spearhead mk2-d|mining-vs-spearhead
+T-Mining-Station mk3|Heavy Dropship mk2|mining-vs-dropship
+T-Mining-Station mk3|Vulcan Scout|mining-vs-vulcan
+T-Reseatch-Station mk3|Apollo mk1-a|research-vs-apollo
+T-Reseatch-Station mk3|Hades mk3-e|research-vs-hades
+T-Reseatch-Station mk3|Dreadnought mk1-a|research-vs-dread
+T-Reseatch-Station mk3|Light Carrier mk1-a|research-vs-lightcarrier
+T-Reseatch-Station mk3|Missileboat mk1-b|research-vs-missileboat
+T-Reseatch-Station mk3|Spearhead mk2-d|research-vs-spearhead
+T-Reseatch-Station mk3|Heavy Dropship mk2|research-vs-dropship
+T-Reseatch-Station mk3|Vulcan Scout|research-vs-vulcan
+
+# the same stations in the defender slot, so the side is not a hidden variable
+Apollo mk1-a|Terran Patrol Station mk1|apollo-vs-pat1
+Dreadnought mk1-a|Terran Patrol Station mk1|dread-vs-pat1
+Hades mk3-e|Terran-Station mk2|hades-vs-line2
+Missileboat mk1-b|Terran-Station mk2|missileboat-vs-line2
+Spearhead mk2-d|Terran Small Station mk3-a|spearhead-vs-small3a
+Light Carrier mk1-a|Terran Small Patrol Station 1|lightcarrier-vs-smallpat
+
+# hangar stations: the wing knob on a hull that cannot run away
+Terran Patrol Station mk1|Apollo mk1-a|pat1-wing-rocket|Rocket Scout
+Terran Patrol Station mk1|Apollo mk1-a|pat1-wing-vulcan|Vulcan Scout
+Terran Patrol Station mk1|Dreadnought mk1-a|pat1-dread-wing-rocket|Rocket Scout
+Terran Patrol Station mk1|Dreadnought mk1-a|pat1-dread-wing-vulcan|Vulcan Scout
+Terran Patrol Station mk2|Missileboat mk1-b|pat2-missile-wing-rocket|Rocket Scout
+Terran Patrol Station mk2|Missileboat mk1-b|pat2-missile-wing-vulcan|Vulcan Scout
+Terran Small Patrol Station 1|Vulcan Scout|smallpat-vulcan-wing-rocket|Rocket Scout
+Terran Small Patrol Station 1|Vulcan Scout|smallpat-vulcan-wing-vulcan|Vulcan Scout
+
+# station against station: fixed emplacements shooting it out
+Terran Patrol Station mk1|Terran-Station mk2|pat1-vs-line2
+Terran Patrol Station mk2|Terran Patrol Station mk1|pat2-vs-pat1
+Terran Small Patrol Station 1|Terran Small Station mk1-a|smallpat-vs-small1a
+Terran-Station mk1-a|Terran-Station mk2|line1a-vs-line2
+Terran Small Station mk1-a|Terran Small Station mk3-a|small1a-vs-small3a
+T-Mining-Station mk3|Terran Small Station mk3-a|mining-vs-small3a
+T-Reseatch-Station mk3|T-Mining-Station mk3|research-vs-mining

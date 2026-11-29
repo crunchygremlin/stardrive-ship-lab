@@ -1,0 +1,10 @@
+# Wing-pinned launch pilot: does a carrier actually launch, and is the launched ship's damage
+# attributed back to its carrier? Run with STARDRIVE_COMBAT_WING="Rocket Scout".
+#   carriers: hangar bays only, so their flight is decided by the wing
+#   troop bays: the fixed Assault Shuttle, so this also covers the shuttle path
+Heavy Carrier mk1|Vulcan Scout|carrier-wing
+Light Carrier mk1-a|Rocket Scout|carrier-wing
+ManOfWar mk1-a|Apollo mk1-a|assault-shuttle
+Heavy Dropship mk2|Apollo mk1-b|assault-shuttle
+# side B is the AI empire, which normally forces every static hangar back to dynamic
+Apollo mk1-c|Heavy Carrier mk1|carrier-wing-defender

@@ -1,0 +1,9 @@
+# Ships the game itself needs, not ships being measured: if any of these is missing from the
+# loaded design set the fight faults instead of running.
+#   Draug-Slaver carries PirateAssaultBay (IsTroopBay), so spawning it calls
+#   Empire.GetAssaultShuttleName() -> the "Assault Shuttle" default that ReloadStarterShips
+#   has to load. Without that entry the run dies with a NullReferenceException at Empire.cs:440.
+#   Small Transport and Colony Ship are the Human defaults for freighter and colony ship.
+Draug-Slaver|Vulcan Scout|hangar-defaults
+Small Transport|Vulcan Scout|freighter-default
+Colony Ship|Vulcan Scout|colony-default

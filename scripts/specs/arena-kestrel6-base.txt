@@ -1,0 +1,9 @@
+# Carrier campaign baseline: CV2 vs the stock light carriers it shares a hull with, four wings.
+LLM Kestrel CV2|Light Carrier mk1-a|k0-mk1-rocket|Rocket Scout
+LLM Kestrel CV2|Light Carrier mk1-a|k0-mk1-vulcan|Vulcan Scout
+LLM Kestrel CV2|Light Carrier mk1-a|k0-mk1-duo|LLM Wasp Duo
+LLM Kestrel CV2|Light Carrier mk1-a|k0-mk1-inter|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-a|k0-mk2-rocket|Rocket Scout
+LLM Kestrel CV2|Light Carrier mk2-a|k0-mk2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Light Carrier mk2-a|k0-mk2-duo|LLM Wasp Duo
+LLM Kestrel CV2|Light Carrier mk2-a|k0-mk2-inter|LLM Wasp Interceptor

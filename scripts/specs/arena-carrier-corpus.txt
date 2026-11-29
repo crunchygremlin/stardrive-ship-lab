@@ -1,0 +1,559 @@
+# Carrier corpus: every Human carrier against a role-spread opponent set, flown twice with a
+# different wing pinned (4th field), so the hangar knob is compared on the same hull and enemy.
+# Launch radius is the carrier sensor range (SKILL.md 7b), so AttackerSensor per flight matters.
+Heavy Carrier mk1|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk1|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk1|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk2|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk2|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk3|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk3|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-a2|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-a2|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-b2|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-b2|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-c2|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-c2|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk4-d2|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk4-d2|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-a|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-a|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Apollo mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Hades mk3-e|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Vulcan Scout|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Heavy Carrier mk5-b|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Heavy Carrier mk5-b|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Apollo mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Hades mk3-e|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Hades mk3-e|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Spearhead mk2-d|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Vulcan Scout|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Vulcan Scout|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk1-a|Missileboat mk1-b|carrier-rocket|Rocket Scout
+HeavyCarrier mk1-a|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Apollo mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Hades mk3-e|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Hades mk3-e|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Spearhead mk2-d|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Vulcan Scout|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Vulcan Scout|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-a|Missileboat mk1-b|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-a|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Apollo mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Hades mk3-e|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Hades mk3-e|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Spearhead mk2-d|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Vulcan Scout|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Vulcan Scout|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-b|Missileboat mk1-b|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-b|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Apollo mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Hades mk3-e|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Hades mk3-e|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Spearhead mk2-d|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Vulcan Scout|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Vulcan Scout|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk2-c|Missileboat mk1-b|carrier-rocket|Rocket Scout
+HeavyCarrier mk2-c|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Apollo mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Hades mk3-e|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Hades mk3-e|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Spearhead mk2-d|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Vulcan Scout|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Vulcan Scout|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+HeavyCarrier mk3|Missileboat mk1-b|carrier-rocket|Rocket Scout
+HeavyCarrier mk3|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Apollo mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-a|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Hades mk3-e|carrier-rocket|Rocket Scout
+Hydra mk1-a|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-a|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Hydra mk1-a|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-a|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Vulcan Scout|carrier-rocket|Rocket Scout
+Hydra mk1-a|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Hydra mk1-a|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-a|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Hydra mk1-a|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Hydra mk1-a|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Hydra mk1-a|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Apollo mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-b|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Hades mk3-e|carrier-rocket|Rocket Scout
+Hydra mk1-b|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-b|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Hydra mk1-b|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-b|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Vulcan Scout|carrier-rocket|Rocket Scout
+Hydra mk1-b|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Hydra mk1-b|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-b|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Hydra mk1-b|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Hydra mk1-b|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Hydra mk1-b|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Apollo mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-c|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Hades mk3-e|carrier-rocket|Rocket Scout
+Hydra mk1-c|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-c|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Hydra mk1-c|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-c|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Vulcan Scout|carrier-rocket|Rocket Scout
+Hydra mk1-c|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Hydra mk1-c|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Hydra mk1-c|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Hydra mk1-c|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Hydra mk1-c|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Hydra mk1-c|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|Apollo mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|Hades mk3-e|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|Vulcan Scout|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Light Carrier mk1-a|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Light Carrier mk1-a|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Apollo mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Hades mk3-e|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Vulcan Scout|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-a|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Light Carrier mk2-a|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Apollo mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Hades mk3-e|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Vulcan Scout|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-b|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Light Carrier mk2-b|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Apollo mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Hades mk3-e|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Vulcan Scout|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-c|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Light Carrier mk2-c|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Apollo mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Hades mk3-e|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Vulcan Scout|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Light Carrier mk2-d|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Light Carrier mk2-d|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|Apollo mk1-a|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|Hades mk3-e|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|Vulcan Scout|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Perseverence SuperCarrier|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Perseverence SuperCarrier|Missileboat mk1-b|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Apollo mk1-a|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Apollo mk1-a|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Hades mk3-e|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Hades mk3-e|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|ManOfWar mk1-a|carrier-rocket|Rocket Scout
+Sparta-Class carrier|ManOfWar mk1-a|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Spearhead mk2-d|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Spearhead mk2-d|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Dreadnought mk1-a|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Dreadnought mk1-a|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Vulcan Scout|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Vulcan Scout|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Heavy Dropship mk2|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Heavy Dropship mk2|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Light Carrier mk1-a|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Light Carrier mk1-a|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Perseverence SuperCarrier|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Perseverence SuperCarrier|carrier-vulcan|Vulcan Scout
+Sparta-Class carrier|Missileboat mk1-b|carrier-rocket|Rocket Scout
+Sparta-Class carrier|Missileboat mk1-b|carrier-vulcan|Vulcan Scout

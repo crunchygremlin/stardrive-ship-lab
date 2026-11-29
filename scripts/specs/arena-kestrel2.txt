@@ -1,0 +1,112 @@
+LLM Kestrel CV2|Heavy Carrier mk1|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk1|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk1|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk1|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk1-a|k2-rocket|Rocket Scout
+LLM Kestrel CV2|HeavyCarrier mk1-a|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk1-a|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|HeavyCarrier mk1-a|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk2|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk2|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk2|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk2|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk2-a|k2-rocket|Rocket Scout
+LLM Kestrel CV2|HeavyCarrier mk2-a|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk2-a|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|HeavyCarrier mk2-a|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk2-b|k2-rocket|Rocket Scout
+LLM Kestrel CV2|HeavyCarrier mk2-b|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk2-b|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|HeavyCarrier mk2-b|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk2-c|k2-rocket|Rocket Scout
+LLM Kestrel CV2|HeavyCarrier mk2-c|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk2-c|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|HeavyCarrier mk2-c|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk3|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk3|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk3|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk3|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|HeavyCarrier mk3|k2-rocket|Rocket Scout
+LLM Kestrel CV2|HeavyCarrier mk3|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|HeavyCarrier mk3|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|HeavyCarrier mk3|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk4-a|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk4-a|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk4-a|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk4-a|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk4-a2|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk4-a2|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk4-a2|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk4-a2|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk4-b|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk4-b|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk4-b|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk4-b|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk4-b2|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk4-b2|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk4-b2|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk4-b2|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk4-c|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk4-c|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk4-c|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk4-c|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk4-c2|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk4-c2|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk4-c2|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk4-c2|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk4-d|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk4-d|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk4-d|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk4-d|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk4-d2|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk4-d2|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk4-d2|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk4-d2|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk5-a|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk5-a|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk5-a|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk5-a|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Heavy Carrier mk5-b|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Heavy Carrier mk5-b|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Heavy Carrier mk5-b|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Heavy Carrier mk5-b|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Hydra mk1-a|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Hydra mk1-a|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Hydra mk1-a|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Hydra mk1-a|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Hydra mk1-b|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Hydra mk1-b|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Hydra mk1-b|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Hydra mk1-b|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Hydra mk1-c|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Hydra mk1-c|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Hydra mk1-c|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Hydra mk1-c|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk1-a|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Light Carrier mk1-a|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk1-a|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Light Carrier mk1-a|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk2-a|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Light Carrier mk2-a|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-a|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Light Carrier mk2-a|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk2-b|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Light Carrier mk2-b|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-b|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Light Carrier mk2-b|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk2-c|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Light Carrier mk2-c|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-c|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Light Carrier mk2-c|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Light Carrier mk2-d|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Light Carrier mk2-d|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Light Carrier mk2-d|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Light Carrier mk2-d|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Perseverence SuperCarrier|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Perseverence SuperCarrier|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Perseverence SuperCarrier|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Perseverence SuperCarrier|k2-hammer|LLM Hammer Bomber
+LLM Kestrel CV2|Sparta-Class carrier|k2-rocket|Rocket Scout
+LLM Kestrel CV2|Sparta-Class carrier|k2-wasp|LLM Wasp Interceptor
+LLM Kestrel CV2|Sparta-Class carrier|k2-vulcan|Vulcan Scout
+LLM Kestrel CV2|Sparta-Class carrier|k2-hammer|LLM Hammer Bomber

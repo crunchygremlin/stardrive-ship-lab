@@ -1,0 +1,20 @@
+LLM Kestrel CV20|Blockade buster mk3-d|c20-a1|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel CV20|c20-b1|LLM Kestrel FA1
+LLM Kestrel CV20|Blockade buster mk3-d|c20-a2|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel CV20|c20-b2|LLM Kestrel FA1
+LLM Kestrel CV20|Blockade buster mk3-d|c20-a3|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel CV20|c20-b3|LLM Kestrel FA1
+LLM Kestrel CV20|Blockade buster mk3-d|c20-a4|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel CV20|c20-b4|LLM Kestrel FA1
+LLM Kestrel CV20|Blockade buster mk3-d|c20-a5|LLM Kestrel FA1
+Blockade buster mk3-d|LLM Kestrel CV20|c20-b5|LLM Kestrel FA1
+LLM Kestrel CV21|Blockade buster mk3-d|c21-a1|
+Blockade buster mk3-d|LLM Kestrel CV21|c21-b1|
+LLM Kestrel CV21|Blockade buster mk3-d|c21-a2|
+Blockade buster mk3-d|LLM Kestrel CV21|c21-b2|
+LLM Kestrel CV21|Blockade buster mk3-d|c21-a3|
+Blockade buster mk3-d|LLM Kestrel CV21|c21-b3|
+LLM Kestrel CV21|Blockade buster mk3-d|c21-a4|
+Blockade buster mk3-d|LLM Kestrel CV21|c21-b4|
+LLM Kestrel CV21|Blockade buster mk3-d|c21-a5|
+Blockade buster mk3-d|LLM Kestrel CV21|c21-b5|

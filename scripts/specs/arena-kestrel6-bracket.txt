@@ -1,0 +1,44 @@
+LLM Kestrel CV6|Light Carrier mk1-a|k6-cv6-mk1-a-r1|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk1-a|k6-cv6-mk1-a-r2|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk2-a|k6-cv6-mk2-a-r1|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk2-a|k6-cv6-mk2-a-r2|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk2-b|k6-cv6-mk2-b-r1|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk2-b|k6-cv6-mk2-b-r2|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk2-c|k6-cv6-mk2-c-r1|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk2-c|k6-cv6-mk2-c-r2|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk2-d|k6-cv6-mk2-d-r1|Rocket Scout
+LLM Kestrel CV6|Light Carrier mk2-d|k6-cv6-mk2-d-r2|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk1-a|k6-cv6-mk1-a-r1|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk1-a|k6-cv6-mk1-a-r2|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk2-a|k6-cv6-mk2-a-r1|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk2-a|k6-cv6-mk2-a-r2|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk2-b|k6-cv6-mk2-b-r1|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk2-b|k6-cv6-mk2-b-r2|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk2-c|k6-cv6-mk2-c-r1|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk2-c|k6-cv6-mk2-c-r2|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk3|k6-cv6-mk3-r1|Rocket Scout
+LLM Kestrel CV6|HeavyCarrier mk3|k6-cv6-mk3-r2|Rocket Scout
+LLM Kestrel CV6|Sparta-Class carrier|k6-cv6-carrier-r1|Rocket Scout
+LLM Kestrel CV6|Sparta-Class carrier|k6-cv6-carrier-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk1-a|k6-cv7-mk1-a-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk1-a|k6-cv7-mk1-a-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-a|k6-cv7-mk2-a-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-a|k6-cv7-mk2-a-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-b|k6-cv7-mk2-b-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-b|k6-cv7-mk2-b-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-c|k6-cv7-mk2-c-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-c|k6-cv7-mk2-c-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-d|k6-cv7-mk2-d-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-d|k6-cv7-mk2-d-r2|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk1-a|k6-cv7-mk1-a-r1|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk1-a|k6-cv7-mk1-a-r2|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk2-a|k6-cv7-mk2-a-r1|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk2-a|k6-cv7-mk2-a-r2|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk2-b|k6-cv7-mk2-b-r1|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk2-b|k6-cv7-mk2-b-r2|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk2-c|k6-cv7-mk2-c-r1|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk2-c|k6-cv7-mk2-c-r2|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk3|k6-cv7-mk3-r1|Rocket Scout
+LLM Kestrel CV7|HeavyCarrier mk3|k6-cv7-mk3-r2|Rocket Scout
+LLM Kestrel CV7|Sparta-Class carrier|k6-cv7-carrier-r1|Rocket Scout
+LLM Kestrel CV7|Sparta-Class carrier|k6-cv7-carrier-r2|Rocket Scout

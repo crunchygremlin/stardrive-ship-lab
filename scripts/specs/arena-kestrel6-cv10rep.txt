@@ -1,0 +1,16 @@
+LLM Kestrel CV7|Light Carrier mk2-b|k10-CV7-mk2b-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-b|k10-CV7-mk2b-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-b|k10-CV7-mk2b-r3|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-b|k10-CV7-mk2b-r4|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-c|k10-CV7-mk2c-r1|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-c|k10-CV7-mk2c-r2|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-c|k10-CV7-mk2c-r3|Rocket Scout
+LLM Kestrel CV7|Light Carrier mk2-c|k10-CV7-mk2c-r4|Rocket Scout
+LLM Kestrel CV10|Light Carrier mk2-b|k10-CV10-mk2b-r1|Rocket Scout
+LLM Kestrel CV10|Light Carrier mk2-b|k10-CV10-mk2b-r2|Rocket Scout
+LLM Kestrel CV10|Light Carrier mk2-b|k10-CV10-mk2b-r3|Rocket Scout
+LLM Kestrel CV10|Light Carrier mk2-b|k10-CV10-mk2b-r4|Rocket Scout
+LLM Kestrel CV10|Light Carrier mk2-c|k10-CV10-mk2c-r1|Rocket Scout
+LLM Kestrel CV10|Light Carrier mk2-c|k10-CV10-mk2c-r2|Rocket Scout
+LLM Kestrel CV10|Light Carrier mk2-c|k10-CV10-mk2c-r3|Rocket Scout
+LLM Kestrel CV10|Light Carrier mk2-c|k10-CV10-mk2c-r4|Rocket Scout

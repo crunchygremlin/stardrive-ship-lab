@@ -1,0 +1,8 @@
+LLM Kestrel CV4|Light Carrier mk1-a|k1-cv4-mk1-rocket|Rocket Scout
+LLM Kestrel CV4|Light Carrier mk1-a|k1-cv4-mk1-vulcan|Vulcan Scout
+LLM Kestrel CV4|Light Carrier mk1-a|k1-cv4-mk1-duo|LLM Wasp Duo
+LLM Kestrel CV4|Light Carrier mk1-a|k1-cv4-mk1-inter|LLM Wasp Interceptor
+LLM Kestrel CV4|Light Carrier mk2-a|k1-cv4-mk2-rocket|Rocket Scout
+LLM Kestrel CV4|Light Carrier mk2-a|k1-cv4-mk2-vulcan|Vulcan Scout
+LLM Kestrel CV4|Light Carrier mk2-a|k1-cv4-mk2-duo|LLM Wasp Duo
+LLM Kestrel CV4|Light Carrier mk2-a|k1-cv4-mk2-inter|LLM Wasp Interceptor

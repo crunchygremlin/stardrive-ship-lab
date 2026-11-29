@@ -1,0 +1,6 @@
+LLM Kestrel CV17|Neutron Mk1|role-a1|LLM Kestrel FA1
+LLM Kestrel CV17|Neutron Mk1|role-a2|LLM Kestrel FA1
+Neutron Mk1|LLM Kestrel CV17|role-b1|LLM Kestrel FA1
+Neutron Mk1|LLM Kestrel CV17|role-b2|LLM Kestrel FA1
+LLM Kestrel CV17|Neutron Mk1|role-a3|LLM Kestrel FA1
+Neutron Mk1|LLM Kestrel CV17|role-b3|LLM Kestrel FA1
