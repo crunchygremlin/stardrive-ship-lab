@@ -44,8 +44,9 @@ ul{margin:0 0 10px;padding-left:20px}li{margin:0 0 5px}
 <h1>Carrier campaign — the Kestrel line</h1>
 <p class="lede">Knob-by-knob tuning of <code>LLM Kestrel</code> on the <code>Terran/LightCarrier</code> hull and its
 hangar wing, against the stock carriers. <span class="dim">Updated 29 Nov 2026: a tech ladder against all five
-light carriers at once (budget = the opponent's full research, stepped down 20 % at a time), with a cluster
-allocation rule; rounds CV11 (illegal, 11,810) and CV12 (9,210) are flown and read.</span> Every number below is from an arena flight (300 s,
+light carriers at once (budget = the opponent's full research, held there &mdash; their hangar is what gets
+promoted when we win, and our tech never steps down), with a cluster allocation rule; rounds CV11 (illegal,
+11,810) through CV14 and the wing read are flown.</span> Every number below is from an arena flight (300 s,
 both seats, wing pinned on both sides) or from Gate 1 / the tech closure. <strong>Status: CV7 (2 &times; Flak on the CV6
 chassis) is still the champion &mdash; 1,930 chain / 8,110 total research against the opponent's 1,930 / 8,300. It
 beats <code>Light Carrier mk1-a</code> 2 of 2 and trades with the mk2 line. The ladder has moved the read: on
@@ -112,13 +113,15 @@ never the reason we won or lost &mdash; but it does decide whether a win is admi
 </div>
 
 <h2>Tech ladder: one design against all five light carriers</h2>
-<p>New test, 29 Nov 2026. One design, five opponents at once (<code>mk1-a</code>, <code>mk2-a/b/c/d</code>),
-20&ndash;30 flights per round, both seats. The budget is the opponent's own <strong>full research</strong>
-(mk2-d, 11,610), stepped down 20 % at a time until nothing legal can win:
-<strong>11,610 &rarr; 9,288 &rarr; 7,430 &rarr; 5,944 &rarr; 4,755 &rarr; 3,804 &rarr; 3,043 &rarr; 2,435 &rarr;
-1,948 &rarr; 1,558</strong>. The last step is illegal for this hull: a bare <code>Terran/LightCarrier</code> already
-needs 1,930 chain (<code>StarshipConstruction</code> 50 + <code>Corvettes</code> 200 +
-<code>FrigateConstruction</code> 480 + <code>Cruisers</code> 1,200), so the floor is 1,930.</p>
+<p>New test, 29 Nov 2026, direction revised the same day. One design, five opponents at once
+(<code>mk1-a</code>, <code>mk2-a/b/c/d</code>), 20&ndash;30 flights per round, both seats. The tier is the
+opponent's own <strong>full research</strong> (mk2-d, 11,610) and it stays there: our tech is never stepped down,
+and the thing that moves is the <em>opponent's</em> hangar. Their five bills, wing included, run
+<strong>8,350 &rarr; 9,570 &rarr; 10,110 &rarr; 10,570 &rarr; 11,610</strong>. The 20 % step-down series
+(11,610 &rarr; 9,288 &rarr; &hellip; &rarr; 1,558) is withdrawn before it produced a flight: a round made easier
+by lowering our own ceiling answers the wrong question. The floor it ran into is still true &mdash; a bare
+<code>Terran/LightCarrier</code> needs 1,930 chain (<code>StarshipConstruction</code> 50 +
+<code>Corvettes</code> 200 + <code>FrigateConstruction</code> 480 + <code>Cruisers</code> 1,200).</p>
 <div class="card">
 <h3>The allocation rule (revised 29 Nov)</h3>
 <ul>
@@ -138,7 +141,41 @@ picks the highest <code>BaseStrength</code> design the empire can build that fit
 <code>Vulcan Scout</code> at 151.6 &mdash; not the <code>Vulcan Scout</code> the arena pins. Its 530 full research
 adds <strong>50</strong> to <code>mk1-a</code>, <code>mk2-a</code> and <code>mk2-b</code> (whose sets miss one small
 tech) and <strong>0</strong> to <code>mk2-c/d</code>, so the 100 % tier stays 11,610. Our own wing's tech is counted
-the same way: <code>FA1</code> adds 50, taking CV13 to <strong>9,920</strong>.</li>
+the same way: <code>FA1</code> adds 50, taking CV13 to <strong>9,920</strong>. <em>Which</em> hangar each
+side flies is a ladder decision, not a free choice &mdash; see the direction card below.</li>
+</ul>
+</div>
+<div class="card">
+<h3>The ladder direction (second revision, 29 Nov)</h3>
+<ul>
+<li><strong>Our tech does not step down.</strong> The budget stays the opponent's full research &mdash; 11,610
+at the top of this set &mdash; and the design spends up to it. Resources are never freed by lowering our own
+ceiling; that was the first revision and it is withdrawn.</li>
+<li><strong>The target's hangar is frozen where it is.</strong> All five already run
+<code>DynamicLaunch</code> on every bay and the strongest stock pick is <code>Rocket Scout</code> (175.9
+against <code>Vulcan Scout</code>'s 151.6), so "leave them alone" costs nothing: the target is already
+flying its best stock fighter. <code>Vulcan Scout</code> and <code>Rocket Scout</code> both add
+<strong>50</strong> to <code>mk1-a/mk2-a/mk2-b</code> and <strong>0</strong> to <code>mk2-c/d</code>, so the
+harness default and the game's own pick are the same tier &mdash; the default is not a hidden discount.</li>
+<li><strong>A won round promotes the target's wing.</strong> Won means <strong>kills outnumber draws plus
+losses</strong> across the round. The promotion is a better fighter for the enemy, priced into their bill, so
+the tier rises and our ceiling rises with it: <code>Rocket Scout</code> (now; top tier
+<strong>11,610</strong>) &rarr; <code>LLM Kestrel Talon</code> (+570 on <code>mk1-a/mk2-a/mk2-b</code>, +520
+on <code>mk2-c/d</code>; top tier <strong>12,130</strong>) &rarr; <code>LLM Kestrel FA1</code> (+1,150 on the
+mk1/mk2-a-b bills, <strong>+0</strong> on <code>mk2-c/d</code> because they already own
+<code>CeramicArmor</code>; top tier <strong>11,610</strong>). FA1 is the cheap promotion: the wing read
+measured a plated shuttle at +45 % dealt and +83 % absorbed per launch, and the top carrier pays no new
+tech for it.</li>
+<li><strong>A lost round bumps our fighter tech to parity.</strong> Lost means more losses than kills. The
+first spend is the wing, because the wing is what decides these flights; the carrier follows only once the
+wing sits at the tier. Nothing is spent before a loss creates the need.</li>
+<li><strong>Draws are neutral.</strong> 5 W / 15 D / 0 L is a draw by this rule &mdash; no promotion, no bump,
+keep turning carrier knobs inside 11,610. That is the state after CV13/FA1.</li>
+<li><strong>Harness limit, stated now: the wing pin is symmetric.</strong> The spec's fourth field and
+<code>STARDRIVE_COMBAT_WING</code> both reach <code>PinHangars</code> for both sides
+(<code>CombatDataCollectionTests.cs:528</code>), and with no pin at all the arena disables launching instead
+of letting <code>DynamicLaunch</code> choose. So a target-only promotion needs a per-side wing field before
+step 1 can be flown honestly; until then any promotion upgrades our wing too.</li>
 </ul>
 </div>
 <table>
@@ -152,7 +189,8 @@ the same way: <code>FA1</code> adds 50, taking CV13 to <strong>9,920</strong>.</
 ratio, otherwise the winner is <code>none</code> and the flight is a draw. The percentages in the 100 % rows are the
 old per-cluster caps, kept for the record; under the revised rule they no longer bind, and CV11 fails only because
 11,810 is over the tier. CV13 plus the <code>FA1</code> wing costs 9,920 (the wing adds 50), which leaves
-<strong>1,690 of slack</strong> at the 100 % tier.</p>
+<strong>1,690 of slack</strong> at the 100 % tier &mdash; spendable under the revised direction, because
+nothing steps down.</p>
 <div class="card">
 <h3>What the revised budget actually buys</h3>
 <ul>
@@ -483,6 +521,11 @@ rate falls from 2/4 to 1/4.</li>
 
 <h2>Next</h2>
 <ul>
+<li><strong>The loop, as of 29 Nov:</strong> fly the round at 11,610 with the target on its stock
+<code>Rocket Scout</code> wing. Kills outnumbering draws + losses promotes the enemy wing (Talon takes the top
+tier to 12,130); a lost round bumps our wing to the tier first. Draws &mdash; including the current
+5 W / 15 D / 0 L &mdash; change neither side, so the work stays on the carrier: spend the 1,690 of slack
+(plate in carrier and wing, 2 &times; <code>LRMmk2</code>, 10,820) rather than stepping our tech down.</li>
 <li><strong>mk2-b / mk2-c</strong> are the near-even line, and at six flights each CV7 sits at 0.75&ndash;0.81
 median rather than the 0.91&ndash;0.95 the two-rep bracket read. The repeats also show the ceiling of this method:
 one design spanned 0.66&ndash;2.42 on the same opponent. More repeats will not close that; only removing the
