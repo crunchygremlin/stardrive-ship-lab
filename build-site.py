@@ -27,6 +27,7 @@ PAGES = [
     ("ships.html", "Ships"),
     ("data.html", "Data"),
     ("instrumentation.html", "Instrumentation"),
+    ("carriers.html", "Carriers"),
 ]
 
 CSS = """
@@ -496,6 +497,8 @@ def index_page(ships_count, rows_count):
  GitHub.</span></a>
  <a class="card" href="instrumentation.html"><b>Instrumentation</b><span>The three damage hooks and
  the harness that reads them — the code that makes a loss attributable.</span></a>
+ <a class="card" href="carriers.html"><b>Carriers</b><span>The Kestrel line, tuned knob by knob on
+ the Light Carrier hull, against the stock carriers.</span></a>
 </div>
 
 <h2>What this is</h2>
