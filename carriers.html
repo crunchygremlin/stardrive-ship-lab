@@ -190,6 +190,32 @@ spending, i.e. carrier.</li>
 </ul>
 </div>
 
+<h2>The wing: CV13's hangar is a knob too</h2>
+<p>The carrier fights as two ships, and the second one was never read in this ladder. Every CV12/CV13 flight
+spawns four bays' worth of <code>Vulcan Scout</code> &mdash; ours labelled <code>TEST_Vulcan Scout</code>, the
+enemy's the stock design, identical airframes. Read per launch out of <code>Carriers[].Hangars[].Launched[]</code>,
+the wing is the cleanest predictor of the scoreboard: in all five CV13 wins our wing out-damaged theirs
+(34&ndash;51 k against 6&ndash;18 k a flight); in the fifteen draws it dealt 4&ndash;20 k. The carrier's own battery is
+unchanged across those flights, so the wing exchange is doing the deciding.</p>
+<table>
+<tr><th>wing</th><th>cells / tech</th><th>launches a flight</th><th>dealt per launch</th><th>taken per launch</th><th>CV13 record</th></tr>
+<tr><td>Vulcan Scout <span class="dim">(stock, 2 &times; HVVulcan, no armour)</span></td><td>12 / 150</td><td>11.2</td><td>106</td><td>409</td><td>5 W / 15 D / 0 L</td></tr>
+<tr><td>LLM Kestrel FA1 <span class="dim">(4 cells plated)</span></td><td>16 / 150 <span class="dim">(0 new)</span></td><td>9.6</td><td class="ok">154</td><td class="warn">750</td><td>5 W / 15 D / 0 L</td></tr>
+</table>
+<p><strong>FA1 is one knob: the four cells the stock fighter leaves empty.</strong> Same shuttle, same two
+<code>HVVulcanCannon</code>, <code>Ceramic Armor Small</code> on <code>(0,0) (3,0) (0,1) (3,1)</code> &mdash; 3,250 hp
+each, and <code>CeramicArmor</code> is already on CV13's bill, so the wing costs 150 either way. Per launch the
+plated wing deals <strong>+45 %</strong> and absorbs <strong>+83 %</strong> before dying, and launches 14 % fewer
+sorties because it survives longer. The record does not move: <strong>5 W / 15 D / 0 L again</strong>, the same
+tier-1 drawing board. Armour made the wing better at its job without making it a winning job &mdash; the kills it
+needs are on the enemy hull, and the wing still cannot deliver 915 k inside 300 s.</p>
+<p class="dim">Two harness notes that cost a flight each. A design file's own <code>hangarShipUID</code> is
+<strong>not</strong> the arena's wing: the arena re-pins after spawn, so CV14 (CV13 with FA1 named in all four
+bays) still launched the side defaults, and only its <code>Mass</code> (4,311 &rarr; 4,417) showed the change. The
+wing has to be pinned in the spec (4th field, or <code>STARDRIVE_COMBAT_WING</code>) and read back from
+<code>Launched[].Design</code>. The pin applies to <strong>both</strong> carriers in the pair, so a wing comparison is
+across runs, not within one. Both of these are now written into the skill (&sect;7b and &sect;9.2b read 6).</p>
+
 <h2>Bracket: eleven stock carriers, two repeats, 300 s</h2>
 <p>Each cell is CV6 / CV7 against that hull, two flights each, <code>Rocket Scout</code> pinned on both sides.
 <strong>CV6: 3 kills, 9 draws, 10 losses, 0.69 overall (4.82 M dealt / 7.00 M taken). CV7: 2 kills, 10 draws,
@@ -411,6 +437,9 @@ hull has it). Tech: chain 570 (<code>Point Defense</code>), full 1,100.</li>
 <li><strong>CV12</strong> &mdash; the same knob at the affordable step: <code>PlaSteelArmorSmall</code> &rarr;
 <code>Ceramic Armor Small</code> (2,200 &rarr; 3,250 hp, 1:1 cells), +1,100 tech, 9,210 total. 5 W / 15 D / 0 L;
 no kill on <code>mk2-c</code>. Kept as the tier-1 design.</li>
+<li><strong>FA1</strong> &mdash; wing airframe: the stock fighter's four empty cells become <code>Ceramic Armor Small</code>
+(3,250 hp each, tech already on CV13's bill). +45 % dealt and +83 % absorbed per launch, but 5 W / 15 D / 0 L
+&mdash; the same record. Closed as a wing knob: it improves the exchange without changing the outcome.</li>
 <li><strong>CV13</strong> &mdash; knob 2 (gun arc) as a 1:1 cell swap: 2 &times; <code>FlakTurret</code> &rarr;
 2 &times; <code>LRMmk1</code>, because the Flak (4.5 km) never fires at the 11.2 km park. +240 dps and every mount
 now bears; 9,870 total. 5 W / 15 D / 0 L, but the wins move to <code>mk2-a</code> (2/4) and
