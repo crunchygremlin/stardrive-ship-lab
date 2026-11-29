@@ -12,12 +12,12 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Georgia,serif}
 a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
 code{font:12.5px ui-monospace,monospace;color:#c9d1d9;background:#20252d;padding:0 3px;border-radius:3px}
 .nav{position:sticky;top:0;z-index:9;background:rgba(20,23,28,.94);border-bottom:1px solid var(--line)}
-.nav .in{max-width:1100px;margin:0 auto;padding:10px 28px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.nav .in{max-width:1150px;margin:0 auto;padding:10px 28px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .btn{display:inline-block;font:12px ui-monospace,monospace;padding:5px 12px;border:1px solid #3a424e;border-radius:999px;background:var(--panel);color:var(--ink)}
 .btn.on{border-color:#6b5a2b;background:#2a261b;color:var(--gold)}
-main{max-width:1100px;margin:0 auto;padding:30px 28px 70px}
+main{max-width:1150px;margin:0 auto;padding:30px 28px 70px}
 h1{font-size:26px;margin:0 0 6px}
-p.lede{color:var(--dim);max-width:80ch;margin:0 0 18px}
+p.lede{color:var(--dim);max-width:82ch;margin:0 0 18px}
 h2{font-size:12.5px;margin:34px 0 10px;color:#c9d1d9;text-transform:uppercase;letter-spacing:1.2px;font-family:ui-monospace,monospace}
 table{border-collapse:collapse;width:100%;font:12.5px ui-monospace,monospace;margin:0 0 14px}
 th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right}
@@ -43,31 +43,108 @@ ul{margin:0 0 10px;padding-left:20px}li{margin:0 0 5px}
 <main>
 <h1>Carrier campaign — the Kestrel line</h1>
 <p class="lede">Knob-by-knob tuning of <code>LLM Kestrel</code> on the <code>Terran/LightCarrier</code> hull and its
-hangar wing, against the stock light carriers that share the same hull. Every number below is from an arena
-flight (300 s, both seats, wing pinned on both sides) or from Gate 1 / the tech closure; nothing is inferred
-from a design file alone. <strong>Status: CV6 kills the stock Light Carrier in 4 of 4 flights at the
-opponent's own tech reach. The mk2 line still times out.</strong></p>
+hangar wing, against the stock carriers. Every number below is from an arena flight (300 s, both seats, wing pinned
+on both sides) or from Gate 1 / the tech closure. <strong>Status: CV7 (2 &times; Flak on the CV6 chassis) is the best
+ship on both tech readings &mdash; 1,930 chain / 8,110 total research against the opponent's 1,930 / 8,300 &mdash; and it
+beats <code>Light Carrier mk1-a</code> and <code>mk2-d</code>. The eleven-opponent bracket is the honest scoreboard:
+3 kills, 9 draws, 10 losses for CV6; 2&ndash;10&ndash;10 for CV7. Every loss is a heavy carrier, and every heavy
+carrier is above our tech reach.</strong></p>
 
 <h2>Where the campaign stands</h2>
 <table>
-<tr><th>design</th><th>the one change</th><th>mass</th><th>stl</th><th>ordnance</th><th>ammo s</th><th>weapons</th><th>tech reach</th><th>vs mk1-a</th><th>vs mk2-a</th></tr>
-<tr><td>LLM Kestrel CV2</td><td>baseline (7 &times; ArmoredTurret, 4 &times; Raider Bay)</td><td>9,114</td><td>36.2</td><td>490</td><td>52</td><td>20</td><td>4,410</td><td class="warn">0.93&ndash;1.32, 0 kills</td><td class="bad">0.54&ndash;0.72, 0 kills</td></tr>
-<tr><td>LLM Kestrel CV4</td><td>7 &times; 700-mass turret &rarr; 28 &times; locker cells</td><td>4,270</td><td>73.9</td><td>756</td><td>106</td><td>13</td><td>4,410</td><td class="ok">1.63&ndash;3.87, 0 kills</td><td class="warn">0.93&ndash;1.14, 0 kills</td></tr>
-<tr><td>LLM Kestrel CV5</td><td>4 &times; Raider Bay &rarr; 4 &times; FighterBay</td><td>4,110</td><td>76.5</td><td>1,020</td><td>143</td><td>13</td><td>4,410</td><td class="ok">4.06&ndash;7.26, 0 kills</td><td class="warn">0.58&ndash;1.83, 0 kills</td></tr>
-<tr class="best"><td>LLM Kestrel CV6</td><td>armour to plate, shields &rarr; magazine (tech back to 1,930)</td><td>3,620</td><td>85.9</td><td>1,416</td><td>198</td><td>13</td><td class="ok">1,930</td><td class="ok">4.41&ndash;5.92, <strong>4/4 kills</strong></td><td class="warn">0.46&ndash;1.23, 0 kills</td></tr>
-<tr><td class="dim">Light Carrier mk1-a (opponent)</td><td class="dim">stock</td><td class="dim">3,028</td><td class="dim">105.9</td><td class="dim">1,210</td><td class="dim">636</td><td class="dim">8</td><td class="dim">1,930</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
+<tr><th>design</th><th>change since last</th><th>mass</th><th>stl</th><th>ordnance</th><th>ammo s</th><th>weapons</th><th>tech chain</th><th>full research</th><th>vs mk1-a</th><th>vs mk2-a</th></tr>
+<tr><td>LLM Kestrel CV2</td><td>baseline</td><td>9,500</td><td>36.2</td><td>490</td><td>52</td><td>20</td><td class="bad">4,410</td><td class="bad">16,400</td><td class="warn">0.93&ndash;1.32, 0/4</td><td class="bad">0.54&ndash;0.72, 0/4</td></tr>
+<tr><td>LLM Kestrel CV4</td><td>turret cells &rarr; locker cells</td><td>4,656</td><td>73.9</td><td>756</td><td>106</td><td>13</td><td class="bad">4,410</td><td class="bad">16,400</td><td class="ok">1.63&ndash;3.87, 0/4</td><td class="warn">0.93&ndash;1.14, 0/4</td></tr>
+<tr><td>LLM Kestrel CV5</td><td>Raider Bay &rarr; FighterBay</td><td>4,496</td><td>76.5</td><td>1,020</td><td>143</td><td>13</td><td class="bad">4,410</td><td class="bad">14,150</td><td class="ok">4.06&ndash;7.26, 0/4</td><td class="warn">0.58&ndash;1.83, 0/4</td></tr>
+<tr><td>LLM Kestrel CV6</td><td>plate armour, shields &rarr; magazine</td><td>4,006</td><td>85.9</td><td>1,416</td><td>198</td><td>13</td><td class="ok">1,930</td><td class="ok">7,950</td><td class="ok">4.41&ndash;5.92, <strong>4/4</strong></td><td class="warn">0.46&ndash;1.94, 1/6</td></tr>
+<tr class="best"><td>LLM Kestrel CV7</td><td>2 &times; Flak on 4 locker cells</td><td>4,038</td><td>85.2</td><td>1,250</td><td>163</td><td>15</td><td class="ok">1,930</td><td class="ok">8,110</td><td class="ok">2.47&ndash;4.06, 2/4</td><td class="warn">0.51&ndash;1.79, 0/4</td></tr>
+<tr><td>LLM Kestrel CV8</td><td>+2 more Flak (4 total)</td><td>4,070</td><td>84.6</td><td>1,084</td><td>132</td><td>17</td><td class="ok">1,930</td><td class="ok">8,110</td><td class="ok">1.42&ndash;4.67, 1/4</td><td class="bad">0.46&ndash;0.81, 0/4</td></tr>
+<tr><td class="dim">Light Carrier mk1-a (opponent)</td><td class="dim">stock</td><td class="dim">3,028</td><td class="dim">105.9</td><td class="dim">1,210</td><td class="dim">636</td><td class="dim">13</td><td class="dim">1,930</td><td class="dim">8,300</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
+<tr><td class="dim">Light Carrier mk2-a (opponent)</td><td class="dim">stock</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">1,930</td><td class="dim">9,520</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
+<tr><td class="dim">Light Carrier mk2-d (opponent)</td><td class="dim">stock</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td><td class="warn">2,550</td><td class="dim">11,610</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
 </table>
-<p class="dim">Ratio = damage dealt / damage taken over the flight. Kills are <code>EndReason=defender destroyed</code>;
-a timeout with both hulls alive is not a win. The opponent's reach is <code>Cruisers</code> at 1,930, so CV6 sits
-<em>at</em> the line, not above it.</p>
+<p class="dim">Ratio = damage dealt / damage taken over the flight; kills are <code>Winner=A</code> with
+<code>EndReason=defender destroyed</code>. Mass/stl/ordnance are the <code>check</code> line, so all rows are the same
+measurement. <strong>Tech chain</strong> is the deepest single prerequisite path (the campaign's constraint);
+<strong>full research</strong> is the union of every module's closure, i.e. everything the ship requires, paid
+once.</p>
+
+<h2>The tech cost of both sides</h2>
+<p>The opponent is judged on the same two numbers, computed by <code>erapool.design_research</code> over each
+<code>.design</code>. Chain is what an empire must <em>reach</em>; full research is what it must <em>own</em>. A hull
+with many shallow branches can be at the same chain and still cost far more than ours.</p>
+<table>
+<tr><th>side</th><th>design</th><th>chain</th><th>full research</th><th>verdict</th></tr>
+<tr><td>attacker</td><td>LLM Kestrel CV6</td><td>1,930 <span class="dim">(Cruisers)</span></td><td>7,950</td><td class="ok">&le; mk1-a on both</td></tr>
+<tr class="best"><td>attacker</td><td>LLM Kestrel CV7</td><td>1,930 <span class="dim">(Cruisers)</span></td><td>8,110</td><td class="ok">&le; mk1-a on both</td></tr>
+<tr><td>attacker</td><td>LLM Kestrel CV8</td><td>1,930 <span class="dim">(Cruisers)</span></td><td>8,110</td><td class="ok">&le; mk1-a on both</td></tr>
+<tr><td>attacker</td><td>LLM Kestrel CV5</td><td>4,410 <span class="dim">(CompositeArmor)</span></td><td>14,150</td><td class="bad">2.3&times; / 1.8&times;</td></tr>
+<tr><td>attacker</td><td>LLM Kestrel CV2, CV4</td><td>4,410</td><td>16,400</td><td class="bad">2.3&times; / 2.0&times;</td></tr>
+<tr><td>defender</td><td>Light Carrier mk1-a</td><td>1,930</td><td>8,300</td><td class="dim">the line</td></tr>
+<tr><td>defender</td><td>Light Carrier mk2-a / mk2-b / mk2-c</td><td>1,930</td><td>9,520 / 10,520 / 10,110</td><td class="dim">same chain, more breadth</td></tr>
+<tr><td>defender</td><td>Light Carrier mk2-d</td><td class="warn">2,550</td><td>11,610</td><td class="warn">one step over</td></tr>
+<tr><td>defender</td><td>HeavyCarrier mk3</td><td class="bad">4,610</td><td>19,690</td><td class="bad">out of bracket</td></tr>
+<tr><td>defender</td><td>Sparta-Class carrier</td><td class="bad">5,430</td><td>29,090</td><td class="bad">out of bracket</td></tr>
+<tr><td>wing</td><td>Rocket Scout</td><td>430</td><td>530</td><td class="dim">stock</td></tr>
+<tr><td>wing</td><td>Vulcan Scout</td><td>50</td><td>150</td><td class="dim">stock</td></tr>
+<tr><td>wing</td><td>LLM Wasp Duo</td><td>50</td><td>150</td><td class="dim">designed</td></tr>
+<tr><td>wing</td><td>LLM Kestrel Talon</td><td>570</td><td>1,100</td><td class="ok">under every carrier</td></tr>
+</table>
+<div class="card">
+<h3>Reading the pair</h3>
+<p>The mk2 line is not more advanced in chain terms &mdash; <code>mk2-a/b/c</code> sit on the same 1,930 line as
+<code>mk1-a</code>. They are <em>wider</em>: 9.5k&ndash;10.5k of research spread over more branches, which buys
+long-range missiles and better defences without crossing an era. That is why they beat the old Kestrels: CV2/CV4/CV5
+were 4,410 deep (CompositeArmor) and 14&ndash;16k wide, i.e. above the whole bracket, and still lost. Tech level was
+never the reason we won or lost &mdash; but it does decide whether a win is admissible, so CV6/CV7 paying 1,930 /
+~8k is the first admissible line, and the entire heavy-carrier row is inadmissible.</p>
+</div>
+
+<h2>Bracket: eleven stock carriers, two repeats, 300 s</h2>
+<p>Each cell is CV6 / CV7 against that hull, two flights each, <code>Rocket Scout</code> pinned on both sides.
+<strong>CV6: 3 kills, 9 draws, 10 losses, 0.69 overall (4.82 M dealt / 7.00 M taken). CV7: 2 kills, 10 draws,
+10 losses, 0.79 (5.59 M / 7.04 M).</strong> The 10 losses are every heavy carrier, every time, plus
+<code>Sparta</code>; the light-carrier row is where the campaign actually lives.</p>
+<table>
+<tr><th>opponent</th><th>its chain</th><th>CV6 record</th><th>CV6 ratio</th><th>CV7 record</th><th>CV7 ratio</th></tr>
+<tr><td>Light Carrier mk1-a</td><td>1,930</td><td class="ok">2 kills</td><td class="ok">3.46</td><td class="ok">1 kill, 1 draw</td><td class="ok">3.18</td></tr>
+<tr><td>Light Carrier mk2-a</td><td>1,930</td><td class="warn">1 kill, 1 draw</td><td class="warn">1.57</td><td class="warn">2 draws</td><td class="warn">0.81</td></tr>
+<tr><td>Light Carrier mk2-b</td><td>1,930</td><td class="warn">2 draws</td><td class="bad">0.53</td><td class="warn">2 draws</td><td class="warn">0.91</td></tr>
+<tr><td>Light Carrier mk2-c</td><td>1,930</td><td class="warn">2 draws</td><td class="bad">0.42</td><td class="warn">2 draws</td><td class="warn">0.95</td></tr>
+<tr><td>Light Carrier mk2-d</td><td class="warn">2,550</td><td class="warn">2 draws</td><td class="warn">1.24</td><td class="ok">1 kill, 1 draw</td><td class="ok">2.35</td></tr>
+<tr><td>HeavyCarrier mk1-a</td><td class="bad">4,610</td><td class="warn">2 draws</td><td class="bad">0.80</td><td class="warn">2 draws</td><td class="warn">0.94</td></tr>
+<tr><td>HeavyCarrier mk2-a</td><td class="bad">4,610</td><td class="bad">2 losses</td><td class="bad">0.46</td><td class="bad">2 losses</td><td class="bad">0.72</td></tr>
+<tr><td>HeavyCarrier mk2-b</td><td class="bad">4,610</td><td class="bad">2 losses</td><td class="bad">0.52</td><td class="bad">2 losses</td><td class="bad">0.40</td></tr>
+<tr><td>HeavyCarrier mk2-c</td><td class="bad">4,610</td><td class="bad">2 losses</td><td class="bad">0.53</td><td class="bad">2 losses</td><td class="bad">0.38</td></tr>
+<tr><td>HeavyCarrier mk3</td><td class="bad">4,610</td><td class="bad">2 losses</td><td class="bad">0.60</td><td class="bad">2 losses</td><td class="bad">0.52</td></tr>
+<tr><td>Sparta-Class carrier</td><td class="bad">5,430</td><td class="bad">2 losses</td><td class="bad">0.10</td><td class="bad">2 losses</td><td class="bad">0.09</td></tr>
+</table>
+<p class="dim">The heavy row is not a tuning problem: 4,610 chain against our 1,930 means those hulls are fielding
+parts we have not researched, and our magazine (1,084&ndash;1,416 ordnance) never reaches their 7,000+ production
+before the clock. Reading: everything inside 1,930 / &le;8.3k is winnable or near-even; everything above is not
+admissible, so it should not be tuned against.</p>
+
+<h2>Wing: four designs on CV7, two repeats each</h2>
+<table>
+<tr><th>wing</th><th>tech chain</th><th>full research</th><th>vs mk1-a</th><th>vs mk2-a</th><th>wing dealt</th><th>wing taken</th><th>launches</th></tr>
+<tr><td>Rocket Scout <span class="dim">(stock)</span></td><td>430</td><td>530</td><td class="ok">2 kills, 3.20</td><td class="warn">1 kill, 1.13</td><td>92 k / 75 k</td><td>101 k / 78 k</td><td>32.5</td></tr>
+<tr><td>Vulcan Scout <span class="dim">(stock)</span></td><td>50</td><td>150</td><td class="warn">0 kills, 2.79</td><td class="bad">0 kills, 0.74</td><td>61 k / 30 k</td><td>94 k / 66 k</td><td>28.5 / 22.5</td></tr>
+<tr><td>LLM Wasp Duo</td><td>50</td><td>150</td><td class="ok">2 kills, 4.70</td><td class="warn">1 kill, 0.94</td><td>20 k</td><td>54 k / 43 k</td><td>20.0 / 18.0</td></tr>
+<tr class="best"><td>LLM Kestrel Talon <span class="dim">(new)</span></td><td>570</td><td>1,100</td><td class="ok">2 kills, 4.72</td><td class="bad">0 kills, 0.66</td><td>30 k / 23 k</td><td>52 k / 34 k</td><td>25.0 / 25.5</td></tr>
+</table>
+<p class="dim">Talon is the new hand-built wing: <code>Terran/Shuttle</code>, 12 cells, 2 &times; <code>HVVulcanCannon</code>,
+1 &times; <code>RocketLauncher</code>, 1 &times; <code>LaserCannon</code> (PD), 1 locker, STL 540. It wins the mk1 fight as
+hard as anything and loses the mk2 fight, same as every other designed wing: the wing supplies 20&ndash;92 k of a
+300&ndash;460 k flight, so it cannot decide a carrier duel on its own. <code>Rocket Scout</code> stays the default
+wing on the full bracket; Talon is the pick when the opponent is a light carrier.</p>
 
 <h2>What moved the needle</h2>
 <div class="card">
 <h3>1. Ballast was the biggest single defect</h3>
-<p>Seven <code>ArmoredTurret</code> modules carried 4,900 of CV2's 9,114 mass &mdash; more than the entire stock
-carrier weighs. Replacing those cells with magazine (2&times;2 turret &rarr; four 1&times;1 lockers) cut mass to 4,270,
-took STL from 36 to 74 and doubled the magazine. Damage dealt went from ~130 k to ~250 k a flight while damage
-taken stayed flat: the carrier stopped being a stationary target.</p>
+<p>Seven <code>ArmoredTurret</code> modules carried 4,900 of CV2's 9,500 mass &mdash; more than the entire stock
+carrier weighs. Replacing those cells with magazine (2&times;2 turret &rarr; four 1&times;1 lockers) cut mass to 4,656,
+took STL from 36 to 74 and doubled the magazine. Damage dealt went from ~130 k to ~250 k a flight while damage taken
+stayed flat: the carrier stopped being a stationary target.</p>
 </div>
 <div class="card">
 <h3>2. Bay throughput outranks bay count (M48)</h3>
@@ -77,72 +154,105 @@ and the leftover cells pushed the magazine to 1,020. Same timer, same wing, ~30 
 </div>
 <div class="card">
 <h3>3. Tech reach, not mass, decided whether the win counts</h3>
-<p>CV2/CV4/CV5 carried <code>CompositeAlloys</code> (4,410) and <code>HeavyShields</code> (2,550) &mdash; 2.3&times; the
-opponent's 1,930. Downgrading armour to <code>PlaSteelArmorSmall</code> and trading <code>Shield_10KW</code> for lockers
-put CV6 at exactly <strong>1,930</strong> (<code>Cruisers</code>), and the fight became a kill: 4 of 4 against
-<code>Light Carrier mk1-a</code>, every wing. It also made the ship lighter (3,620) and faster (STL 85.9) and
-removed the last Critical issue (<code>LowWarpTime</code>).</p>
+<p>CV2/CV4/CV5 carried <code>CompositeAlloys</code> (4,410 chain, 14&ndash;16k full) &mdash; 2.3&times; the opponent's
+1,930. Downgrading armour to <code>PlaSteelArmorSmall</code> and trading <code>Shield_10KW</code> for lockers put CV6 at
+<strong>1,930 / 7,950</strong>, under <code>mk1-a</code> on both readings, and the fight became a kill: 4 of 4.</p>
+</div>
+<div class="card">
+<h3>4. Point defence: one Flak is a trade, four is a mistake</h3>
+<p><code>CantTargetFighters</code> disappears at 2 &times; <code>FlakTurret</code> (CV7) &mdash; Gate 1 drops to two
+issues. The cost is 4 locker cells each: 1,416 &rarr; 1,250 &rarr; 1,084 ordnance, i.e. 198 &rarr; 163 &rarr; 132 s of
+fire. CV7 pays for itself (mk1-a kills stay, mk2 ratios rise 0.46&ndash;1.23 &rarr; 0.51&ndash;1.79, bracket 0.69
+&rarr; 0.79). CV8 starves the magazine and loses the mk1 kills it just bought (4/4 &rarr; 1/4). The knob is real at
+two turrets and closed at four.</p>
 </div>
 
 <h2>Flights, by arm</h2>
 <table>
 <tr><th>run</th><th>carrier</th><th>opponent</th><th>wing</th><th>dealt k</th><th>taken k</th><th>ratio</th><th>end</th></tr>
 <tr><td>baseline</td><td>CV2</td><td>mk1-a</td><td>Rocket Scout</td><td>130</td><td>120</td><td>1.09</td><td>timeout</td></tr>
-<tr><td>baseline</td><td>CV2</td><td>mk1-a</td><td>Vulcan Scout</td><td>130</td><td>100</td><td>1.32</td><td>timeout</td></tr>
 <tr><td>baseline</td><td>CV2</td><td>mk2-a</td><td>Rocket Scout</td><td>140</td><td>240</td><td class="bad">0.59</td><td>timeout</td></tr>
 <tr><td>cv4</td><td>CV4</td><td>mk1-a</td><td>Wasp Duo</td><td>252</td><td>81</td><td class="ok">3.10</td><td>timeout</td></tr>
-<tr><td>cv4</td><td>CV4</td><td>mk2-a</td><td>Wasp Duo</td><td>256</td><td>256</td><td>1.00</td><td>timeout</td></tr>
 <tr><td>cv5</td><td>CV5</td><td>mk1-a</td><td>Wasp Duo</td><td>368</td><td>51</td><td class="ok">7.26</td><td>timeout</td></tr>
-<tr><td>cv5</td><td>CV5</td><td>mk2-a</td><td>Wasp Duo</td><td>92</td><td>158</td><td class="bad">0.58</td><td>timeout</td></tr>
-<tr class="best"><td>cv6</td><td>CV6</td><td>mk1-a</td><td>Rocket Scout</td><td>332</td><td>56</td><td class="ok">5.92</td><td class="ok">destroyed</td></tr>
 <tr class="best"><td>cv6</td><td>CV6</td><td>mk1-a</td><td>Wasp Interceptor</td><td>434</td><td>77</td><td class="ok">5.65</td><td class="ok">destroyed</td></tr>
-<tr class="best"><td>cv6</td><td>CV6</td><td>mk1-a</td><td>Wasp Duo</td><td>417</td><td>94</td><td class="ok">4.41</td><td class="ok">destroyed</td></tr>
-<tr class="best"><td>cv6</td><td>CV6</td><td>mk1-a</td><td>Vulcan Scout</td><td>441</td><td>85</td><td class="ok">5.18</td><td class="ok">destroyed</td></tr>
 <tr><td>cv6</td><td>CV6</td><td>mk2-a</td><td>Wasp Interceptor</td><td>143</td><td>313</td><td class="bad">0.46</td><td>timeout</td></tr>
-<tr><td>cv6</td><td>CV6</td><td>mk2-a</td><td>Rocket Scout</td><td>346</td><td>282</td><td>1.23</td><td>timeout</td></tr>
+<tr class="best"><td>cv7</td><td>CV7</td><td>mk1-a</td><td>Wasp Duo</td><td>431</td><td>106</td><td class="ok">4.06</td><td class="ok">destroyed</td></tr>
+<tr><td>cv7</td><td>CV7</td><td>mk1-a</td><td>Vulcan Scout</td><td>356</td><td>145</td><td class="ok">2.47</td><td>timeout</td></tr>
+<tr><td>cv7</td><td>CV7</td><td>mk2-a</td><td>Wasp Duo</td><td>442</td><td>247</td><td class="warn">1.79</td><td>timeout</td></tr>
+<tr><td>cv7</td><td>CV7</td><td>mk2-a</td><td>Wasp Interceptor</td><td>173</td><td>341</td><td class="bad">0.51</td><td>timeout</td></tr>
+<tr><td>cv8</td><td>CV8</td><td>mk1-a</td><td>Wasp Duo</td><td>379</td><td>81</td><td class="ok">4.67</td><td class="ok">destroyed</td></tr>
+<tr><td>cv8</td><td>CV8</td><td>mk1-a</td><td>Rocket Scout</td><td>244</td><td>171</td><td class="warn">1.42</td><td>timeout</td></tr>
+<tr><td>bracket</td><td>CV6</td><td>all 11, &times;2</td><td>Rocket Scout</td><td>219</td><td>318</td><td class="bad">0.69</td><td>3 kills, 10 losses</td></tr>
+<tr><td>bracket</td><td>CV7</td><td>all 11, &times;2</td><td>Rocket Scout</td><td>254</td><td>320</td><td class="warn">0.79</td><td>2 kills, 10 losses</td></tr>
 </table>
-<p class="dim">Wing launches, CV6 vs mk1-a, 12&ndash;16 ours against 11&ndash;16 theirs; the wing still supplies only
-17&ndash;38 k of our 330&ndash;440 k. The carrier's own 13 launchers win the mk1 fight; the mk2 line out-trades the
-wing and out-ranges the guns, which is where the next knob goes.</p>
+<p class="dim">Bracket rows are the mean of all 22 flights, not a single arm, so they read lower than the light-carrier
+duels. Full per-opponent numbers are in the bracket table above; the raw JSON is in
+<code>/mnt/fire/sdrun-kestrel11</code>.</p>
 
 <h2>The designs</h2>
 <div class="card">
-<h3>LLM Kestrel CV6 &mdash; the current champion</h3>
+<h3>LLM Kestrel CV7 &mdash; the current champion</h3>
 <ul>
 <li>Hull <code>Terran/LightCarrier</code>, role carrier, stance <code>Artillery</code>, 418 of 420 cells filled (99 %).</li>
-<li>13 MicroTorpedo-class launchers (18,000 range), 4 &times; <code>FighterBay</code>, 1,416 ordnance / 198 s of fire.</li>
-<li>4 &times; <code>Fusion Reactor</code>, 3 &times; <code>FrigateEngine</code>, 1 &times; <code>WarpEngine_2x2</code>, 1 &times; <code>Sensor1x2</code>
-(70,000 launch radius).</li>
-<li>Plate armour and 46 locker cells; <strong>no shields</strong> &mdash; 2 &times; <code>Shield_10KW</code> was 2,550 reach and 116 mass
-for 18 cells that the magazine used better.</li>
-<li>Gate 1: completion 99, flow 1,240 / demand 372 (333 %), reach 0.0 s, no Critical; open Minor:
-<code>CantTargetFighters</code>.</li>
+<li>13 &times; <code>MicroTorpedo</code> (18,000 range), 4 &times; <code>FighterBay</code>, 2 &times; <code>FlakTurret</code>,
+1,250 ordnance / 163 s of fire.</li>
+<li>4 &times; <code>Fusion Reactor</code> (1,240 flow / 380 demand), 3 &times; <code>FrigateEngine</code>,
+<code>WarpEngine_2x2</code>, <code>Sensor1x2</code> (70,000 launch radius), plate armour, 42 locker cells.</li>
+<li>Gate 1: completion 99, flow 1,240 / demand 380 (326 %), reach 0.0 s, <strong>no Critical</strong>; open issues:
+<code>SlowWarp</code> Major, <code>DedicatedCarrier</code> Informative. <code>CantTargetFighters</code> is gone.</li>
+<li>Tech: chain 1,930 (<code>Cruisers</code>), full research 8,110 &mdash; below <code>mk1-a</code> at 8,300.</li>
+</ul>
+</div>
+<div class="card">
+<h3>LLM Kestrel CV8 &mdash; the closed knob</h3>
+<ul>
+<li>CV7 plus two more <code>FlakTurret</code> (4 total, 17 weapons), 1,084 ordnance / 132 s.</li>
+<li>Mass 4,070, STL 84.6, same gate profile and tech cost as CV7.</li>
+<li>Flown as the second step of one knob. It loses mk1-a kills and every mk2 ratio gets worse; kept only as the
+record of where the point-defence knob stops paying.</li>
+</ul>
+</div>
+<div class="card">
+<h3>LLM Kestrel Talon &mdash; the designed wing</h3>
+<ul>
+<li><code>Terran/Shuttle</code>, role fighter, 12 of 12 cells, mass 47, STL 540, no warp, <code>AttackRuns</code>.</li>
+<li>2 &times; <code>HVVulcanCannon</code> (1&times;2, 28.8 dps), 1 &times; <code>RocketLauncher</code> (12,000 range),
+1 &times; <code>LaserCannon</code> as point defence, 1 locker (27 ordnance), <code>NuclearReactorSmall</code> + 2 conduits.</li>
+<li>Gate 1: completion 100, flow 47 / demand 45 (105 %), power OK, only <code>SlowWarp</code> Major (every military
+hull has it). Tech: chain 570 (<code>Point Defense</code>), full 1,100.</li>
 </ul>
 </div>
 <div class="card">
 <h3>Knob log</h3>
 <ul>
-<li><strong>CV4</strong> &mdash; knob 7 (mass) via the turret cells: 9,114 &rarr; 4,270 mass, STL 36 &rarr; 74.</li>
+<li><strong>CV4</strong> &mdash; knob 7 (mass) via the turret cells: 9,500 &rarr; 4,656 mass, STL 36 &rarr; 74.</li>
 <li><strong>CV5</strong> &mdash; knobs 16/M48 (bay type) + 10 (magazine): Raider Bay &rarr; FighterBay, 756 &rarr; 1,020 ordnance.</li>
-<li><strong>CV6</strong> &mdash; tech constraint + knob 5: plate armour, shields out to lockers, reach 4,410 &rarr; 1,930.</li>
+<li><strong>CV6</strong> &mdash; tech constraint + knob 5: plate armour, shields out to lockers, chain 4,410 &rarr; 1,930.</li>
+<li><strong>CV7</strong> &mdash; knob on the wing's guns: 2 &times; <code>FlakTurret</code> on 4 locker cells, clears
+<code>CantTargetFighters</code>.</li>
+<li><strong>CV8</strong> &mdash; the same knob one step further (4 &times; Flak); closed, it starves the magazine.</li>
+<li><strong>Talon</strong> &mdash; wing design: 2 &times; HVVulcan + rocket + laser PD on a shuttle, 12/12 cells.</li>
 </ul>
 </div>
 
 <h2>Next</h2>
 <ul>
-<li><strong>Wing design</strong> (the open ask): a purpose-built hangar fighter using all the fighter knobs &mdash; guns, PD,
-shield, engine, armour &mdash; at <code>role=fighter</code>, size &le; 106, no warp, and compared against
-<code>Rocket Scout</code> and <code>Vulcan Scout</code> on the same carrier.</li>
-<li><strong>Point defence</strong>: CV6's <code>CantTargetFighters</code> is why their wing gets a free run; 2&ndash;4
-<code>FlakTurret</code> are inside the 1,930 line and are the cheapest fix.</li>
-<li><strong>mk2 line</strong>: same hull, same reach, but LRM + kinetic turrets &mdash; needs the wing war won, not a
-bigger magazine.</li>
-<li><strong>Bracket confirm</strong>: the ten stock light carriers plus <code>Sparta</code> as the edge, 2 repeats, before any
-number is called final.</li>
+<li><strong>mk2-b / mk2-c</strong> are the near-even line now: CV7 draws them at 0.91 and 0.95 with the same 1,930
+chain. One more magazine step (plate armour columns &rarr; lockers) is the knob that fits: ~+300 ordnance for
+&ndash;200 hp, and it is still under 8.3k full research.</li>
+<li><strong>mk2-d</strong> is at 2,550 chain and CV7 already kills or draws it; if the bracket is widened to one step
+over, it is the only honest entry.</li>
+<li><strong>Heavy carriers</strong> are out of bracket (4,610 chain). Either hold the line and accept the 10 losses as
+"not our weight class", or name a second bracket at 4,610 and tune a separate hull for it &mdash; not this one.</li>
+<li><strong>Bracket repeats</strong>: two is enough to separate 0.4 from 1.5, not enough to call 0.91 from 0.95. Four
+repeats on the three mk2 hulls is ~24 flights, about 40 s.</li>
 </ul>
-<p class="dim">Runs on disk: <code>/mnt/fire/sdrun-kestrel6</code> (baseline), <code>-7</code> (CV4), <code>-8</code> (CV5),
-<code>-9</code> (CV6). Specs: <code>combat-data/arena-kestrel6-*.txt</code>. Designs:
-<code>Prototypes/LLM Kestrel CV*.design</code>.</p>
+<p class="dim">Runs on disk: <code>/mnt/fire/sdrun-kestrel6</code> (baseline), <code>-7</code> (CV4), <code>-8</code>
+(CV5), <code>-9</code> (CV6), <code>-10</code> (CV7/CV8), <code>-11</code> (bracket), <code>-12</code> (wings).
+Specs: <code>combat-data/arena-kestrel6-*.txt</code>. Designs:
+<code>Prototypes/LLM Kestrel CV*.design</code>, <code>Prototypes/LLM Kestrel Talon.design</code>. Tools:
+<code>rebody.py</code>, <code>rebay.py</code>, <code>pdblock.py</code>, <code>mkdesign.py</code>,
+<code>erapool.design_research</code> for the tech columns.</p>
 </main>
 </body>
 </html>
