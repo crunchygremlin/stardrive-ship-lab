@@ -135,6 +135,7 @@ carrier. That has not been reached yet.</li>
 <tr><th>round</th><th>design</th><th>total</th><th>carrier</th><th>defence</th><th>offence</th><th>tier</th><th>W / D / L</th></tr>
 <tr><td>probe</td><td>CV11 &mdash; plate &rarr; CompositeAlloys (2,200 &rarr; 5,400 hp/cell)</td><td class="bad">11,810</td><td>7,290</td><td class="bad">4,360 <span class="dim">(60 %)</span></td><td>160</td><td class="bad">over by 200</td><td>7 / 13 / 0</td></tr>
 <tr class="best"><td>100 %</td><td>CV12 &mdash; plate &rarr; Ceramic Armor (2,200 &rarr; 3,250 hp/cell)</td><td class="ok">9,210</td><td>7,290</td><td class="warn">1,760 <span class="dim">(24 %)</span></td><td class="ok">160 <span class="dim">(2.2 %)</span></td><td class="ok">11,610</td><td class="warn">5 / 15 / 0</td></tr>
+<tr><td>100 %</td><td>CV13 &mdash; 2 &times; Flak &rarr; 2 &times; LRMmk1 (same 2&times;2 cells, 120&deg; arc)</td><td class="ok">9,870</td><td>8,110</td><td class="ok">1,760 <span class="dim">(22 %)</span></td><td class="ok">0 <span class="dim">(0 %)</span></td><td class="ok">11,610</td><td class="warn">5 / 15 / 0</td></tr>
 </table>
 <p class="dim">W/D/L is <code>Winner</code> decoded from the harness: a timeout only awards a win at a 10:1 damage
 ratio, otherwise the winner is <code>none</code> and the flight is a draw. Defence percent is against the design's own
@@ -148,6 +149,25 @@ carrier spend; CV12's 1,760 is paid from excess carrier allowance, CV11's 4,360 
 <tr><td>mk2-c</td><td class="bad">0 / 4 / 0</td><td>396 k</td><td>274 k</td><td>0.63</td><td>0.55</td><td>186</td></tr>
 <tr><td>mk2-d</td><td class="warn">1 / 3 / 0</td><td>487 k</td><td>156 k</td><td>0.81</td><td>0.38</td><td class="bad">2</td></tr>
 </table>
+<div class="card">
+<h3>Why the 100 % tier still does not win: the cell arithmetic</h3>
+<p>The ship is never in danger (CV12 ends at 54&ndash;89 % hull, CV13 at 59&ndash;89 %), so the whole question is
+whether the magazine and the mounts can put ~785 k into <code>mk2-c/d</code> inside 300 s. Both are capped by
+the same 177 flexible cells (armour + guns + lockers), and the two caps meet at a fixed split:</p>
+<table>
+<tr><th>gun</th><th>dps per cell</th><th>damage per ordnance</th><th>dps &times; 300 s per cell</th><th>best split of 177 cells</th><th>ceiling</th></tr>
+<tr><td>MicroTorpedo <span class="dim">(1&times;3)</span></td><td>33.3</td><td>219</td><td>10,000</td><td>74 gun / 103 locker = 24 mounts + 25 lockers</td><td class="warn">~738 k</td></tr>
+<tr><td>LRMmk1 <span class="dim">(2&times;2)</span></td><td>30</td><td>218</td><td>9,000</td><td>~78 / 99</td><td class="warn">~700 k</td></tr>
+<tr><td>ConventionalTorpedo <span class="dim">(2&times;5)</span></td><td>59.6</td><td>163</td><td>17,880</td><td>~40 / 137 = 4 mounts + 34 lockers</td><td class="warn">~713 k</td></tr>
+<tr class="best"><td>LRMmk3 <span class="dim">(4&times;4)</span></td><td>51</td><td><strong>600</strong></td><td>15,300</td><td>~90 / 87 = 5 mounts + 21 lockers</td><td class="ok">~1.35 M</td></tr>
+</table>
+<p>Every gun that fits the 11,610 tier tops out at 700&ndash;740 k, i.e. <strong>6&ndash;11 % short</strong> of what
+<code>mk2-c/d</code> needs, no matter how the cells are split. <code>LRMmk3</code> is the only module that crosses
+the line, and it costs <code>QuadMissileTurret</code> at 5,500 on its own &mdash; taking CV12 from 9,210 to
+<strong>16,670</strong>, 43 % over the top tier. That is the real ladder finding: at the opponent's own research
+level the carrier-with-support cannot win; the only legal winning shape is a stripped hull that spends 8,750 of
+11,610 on that one technology plus the hull and bays.</p>
+</div>
 <div class="card">
 <h3>What the flights say (the 9.2b read, before any knob)</h3>
 <ul>
@@ -391,6 +411,11 @@ hull has it). Tech: chain 570 (<code>Point Defense</code>), full 1,100.</li>
 <li><strong>CV12</strong> &mdash; the same knob at the affordable step: <code>PlaSteelArmorSmall</code> &rarr;
 <code>Ceramic Armor Small</code> (2,200 &rarr; 3,250 hp, 1:1 cells), +1,100 tech, 9,210 total. 5 W / 15 D / 0 L;
 no kill on <code>mk2-c</code>. Kept as the tier-1 design.</li>
+<li><strong>CV13</strong> &mdash; knob 2 (gun arc) as a 1:1 cell swap: 2 &times; <code>FlakTurret</code> &rarr;
+2 &times; <code>LRMmk1</code>, because the Flak (4.5 km) never fires at the 11.2 km park. +240 dps and every mount
+now bears; 9,870 total. 5 W / 15 D / 0 L, but the wins move to <code>mk2-a</code> (2/4) and
+<code>mk2-b</code> deals 392 k. Costs <code>CantTargetFighters</code> Minor back, and the <code>mk1-a</code> kill
+rate falls from 2/4 to 1/4.</li>
 </ul>
 </div>
 
