@@ -43,12 +43,14 @@ ul{margin:0 0 10px;padding-left:20px}li{margin:0 0 5px}
 <main>
 <h1>Carrier campaign — the Kestrel line</h1>
 <p class="lede">Knob-by-knob tuning of <code>LLM Kestrel</code> on the <code>Terran/LightCarrier</code> hull and its
-hangar wing, against the stock carriers. <span class="dim">Updated 29 Nov 2026: CV10 (the locker-type knob) flown
-against CV7 on paired seeds plus four repeats, and the two stock light carriers we had not measured
-(<code>mk2-a</code>, <code>mk2-d</code>) put through the same gate.</span> Every number below is from an arena flight (300 s,
+hangar wing, against the stock carriers. <span class="dim">Updated 29 Nov 2026: a tech ladder against all five
+light carriers at once (budget = the opponent's full research, stepped down 20 % at a time), with a cluster
+allocation rule; rounds CV11 (illegal, 11,810) and CV12 (9,210) are flown and read.</span> Every number below is from an arena flight (300 s,
 both seats, wing pinned on both sides) or from Gate 1 / the tech closure. <strong>Status: CV7 (2 &times; Flak on the CV6
 chassis) is still the champion &mdash; 1,930 chain / 8,110 total research against the opponent's 1,930 / 8,300. It
-beats <code>Light Carrier mk1-a</code> 2 of 2 and trades with the mk2 line. The eleven-opponent bracket is the honest
+beats <code>Light Carrier mk1-a</code> 2 of 2 and trades with the mk2 line. The ladder has moved the read: on
+CV12 nothing kills us in 40 flights and we cannot kill <code>mk2-c/d</code> either &mdash; the magazine and the 100 dps
+<code>MicroTorpedo</code> are the binding constraint, so <code>LRMmk3</code> is the next knob. The eleven-opponent bracket is the honest
 scoreboard: 3 kills, 9 draws, 10 losses for CV6; 2&ndash;10&ndash;10 for CV7. Every bracket loss is a heavy carrier, and
 every heavy carrier is above our tech reach. CV10 was built to answer the mk2 line's 999 s magazine and lost:
 the magazine was never what the fight turned on.</strong></p>
@@ -106,6 +108,66 @@ long-range missiles and better defences without crossing an era. That is why the
 were 4,410 deep (CompositeArmor) and 14&ndash;16k wide, i.e. above the whole bracket, and still lost. Tech level was
 never the reason we won or lost &mdash; but it does decide whether a win is admissible, so CV6/CV7 paying 1,930 /
 ~8k is the first admissible line, and the entire heavy-carrier row is inadmissible.</p>
+</div>
+
+<h2>Tech ladder: one design against all five light carriers</h2>
+<p>New test, 29 Nov 2026. One design, five opponents at once (<code>mk1-a</code>, <code>mk2-a/b/c/d</code>),
+20&ndash;30 flights per round, both seats. The budget is the opponent's own <strong>full research</strong>
+(mk2-d, 11,610), stepped down 20 % at a time until nothing legal can win:
+<strong>11,610 &rarr; 9,288 &rarr; 7,430 &rarr; 5,944 &rarr; 4,755 &rarr; 3,804 &rarr; 3,043 &rarr; 2,435 &rarr;
+1,948 &rarr; 1,558</strong>. The last step is illegal for this hull: a bare <code>Terran/LightCarrier</code> already
+needs 1,930 chain (<code>StarshipConstruction</code> 50 + <code>Corvettes</code> 200 +
+<code>FrigateConstruction</code> 480 + <code>Cruisers</code> 1,200), so the floor is 1,930.</p>
+<div class="card">
+<h3>The allocation rule</h3>
+<ul>
+<li><strong>Carrier clusters first</strong> &mdash; shell, power, engines, ordnance, wing. That is the hull, its plants,
+its drives, its hangar and its missile lockers.</li>
+<li><strong>Defence &le; 15 % of the carrier cluster's cost</strong>, and <strong>one offensive cluster &le; 15 %</strong>.
+Both caps are computed per design against its own carrier spend, not against the tier.</li>
+<li><strong>Excess carrier allowance can go to other clusters</strong> (my choice), and the total still has to fit the
+tier. At the 100 % tier that slack is 4,320, which is how CV12 pays 1,760 of defence on a 7,290 carrier.</li>
+<li>If nothing legal wins, the 15 % offensive cap is lifted and any cluster may be bought &mdash; the ship stays a
+carrier. That has not been reached yet.</li>
+</ul>
+</div>
+<table>
+<tr><th>round</th><th>design</th><th>total</th><th>carrier</th><th>defence</th><th>offence</th><th>tier</th><th>W / D / L</th></tr>
+<tr><td>probe</td><td>CV11 &mdash; plate &rarr; CompositeAlloys (2,200 &rarr; 5,400 hp/cell)</td><td class="bad">11,810</td><td>7,290</td><td class="bad">4,360 <span class="dim">(60 %)</span></td><td>160</td><td class="bad">over by 200</td><td>7 / 13 / 0</td></tr>
+<tr class="best"><td>100 %</td><td>CV12 &mdash; plate &rarr; Ceramic Armor (2,200 &rarr; 3,250 hp/cell)</td><td class="ok">9,210</td><td>7,290</td><td class="warn">1,760 <span class="dim">(24 %)</span></td><td class="ok">160 <span class="dim">(2.2 %)</span></td><td class="ok">11,610</td><td class="warn">5 / 15 / 0</td></tr>
+</table>
+<p class="dim">W/D/L is <code>Winner</code> decoded from the harness: a timeout only awards a win at a 10:1 damage
+ratio, otherwise the winner is <code>none</code> and the flight is a draw. Defence percent is against the design's own
+carrier spend; CV12's 1,760 is paid from excess carrier allowance, CV11's 4,360 is not legal at any tier.</p>
+<h3>CV12, per opponent (two flights per seat, 300 s)</h3>
+<table>
+<tr><th>opponent</th><th>W / D / L</th><th>dealt</th><th>taken</th><th>our hull</th><th>their hull</th><th>our ordnance left</th></tr>
+<tr><td>mk1-a</td><td class="ok">2 / 2 / 0</td><td>410 k</td><td>145 k</td><td>0.89</td><td>0.33</td><td>25</td></tr>
+<tr><td>mk2-a</td><td class="warn">1 / 3 / 0</td><td>318 k</td><td>348 k</td><td>0.54</td><td>0.50</td><td>327</td></tr>
+<tr><td>mk2-b</td><td class="warn">1 / 3 / 0</td><td>276 k</td><td>307 k</td><td>0.58</td><td>0.62</td><td>377</td></tr>
+<tr><td>mk2-c</td><td class="bad">0 / 4 / 0</td><td>396 k</td><td>274 k</td><td>0.63</td><td>0.55</td><td>186</td></tr>
+<tr><td>mk2-d</td><td class="warn">1 / 3 / 0</td><td>487 k</td><td>156 k</td><td>0.81</td><td>0.38</td><td class="bad">2</td></tr>
+</table>
+<div class="card">
+<h3>What the flights say (the 9.2b read, before any knob)</h3>
+<ul>
+<li><strong>Nothing kills us.</strong> 40 flights across CV11 and CV12, zero losses, and every single fight reached the
+300 s clock. The old picture &mdash; the LRM stripping 6&ndash;12 torpedo mounts by t=130 &mdash; was a CV7 reading: on
+CV11/CV12 the mounts survive (2&ndash;5 of 12 lost) and the firing stops because the magazine empties or the command
+section takes the hit, not because the battery is gone.</li>
+<li><strong>We cannot kill them inside the clock.</strong> <code>mk2-c/d</code> carry 572 k hull and 343 k armour,
+so ~915 k has to land. CV12 deals 396 k (mk2-c) and 487 k (mk2-d) by t=300, with 186 and <strong>2</strong> ordnance
+left. Against <code>mk2-d</code> the magazine is the binding constraint; against <code>mk2-c</code> it is raw rate.
+The 11,205 m park holds for the whole fight, so only the 14&ndash;15 km missiles are in it &mdash; the 2 &times; Flak never
+fire.</li>
+<li><strong>The mechanism, in one line:</strong> 1,200 dps of 2,300-damage torpedoes against a 915 k hull, with 1,250
+ordnance in the ship &mdash; ~230 k of warhead per magazine. The knob is damage per ordnance, not protection,
+not storage and not the hull.</li>
+<li><strong>The candidate is already in the tree at the top tier:</strong> <code>LRMmk3</code> (4&times;4, reach 8,750,
+18,000 per shot, 30 ordnance, 22 s, 15 km, <strong>11,600 hp</strong>) is 600 damage per ordnance against the
+<code>MicroTorpedo</code>'s 219 and 817 dps against its 100. That is the next knob, and it is ordnance-cluster
+spending, i.e. carrier.</li>
+</ul>
 </div>
 
 <h2>Bracket: eleven stock carriers, two repeats, 300 s</h2>
@@ -324,6 +386,11 @@ hull has it). Tech: chain 570 (<code>Point Defense</code>), full 1,100.</li>
 <li><strong>CV10</strong> &mdash; knob 10 again, third way: 7 &times; 2&times;2 <code>OrdnanceLocker</code> in place of
 28 &times; <code>OrdnanceLockerSmall</code>, +294 ordnance at no tech and no cell cost; closed, the rounds go unspent.</li>
 <li><strong>Talon</strong> &mdash; wing design: 2 &times; HVVulcan + rocket + laser PD on a shuttle, 12/12 cells.</li>
+<li><strong>CV11</strong> &mdash; knob 6 (armour metallurgy) one step too far: CompositeAlloys at 4,360 defence tech
+(60 % of carrier) and 11,810 total, i.e. 200 over the 100 % tier. 7 W / 13 D / 0 L. Closed as inadmissible.</li>
+<li><strong>CV12</strong> &mdash; the same knob at the affordable step: <code>PlaSteelArmorSmall</code> &rarr;
+<code>Ceramic Armor Small</code> (2,200 &rarr; 3,250 hp, 1:1 cells), +1,100 tech, 9,210 total. 5 W / 15 D / 0 L;
+no kill on <code>mk2-c</code>. Kept as the tier-1 design.</li>
 </ul>
 </div>
 
