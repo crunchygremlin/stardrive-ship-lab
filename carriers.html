@@ -50,7 +50,7 @@ this page starts again from the beginning. The old page is kept as a backup:
 <ol>
 <li><strong>One ship, five fights.</strong> Our carrier fights the five stock light carriers at once:
 <code>mk1-a</code>, <code>mk2-a</code>, <code>mk2-b</code>, <code>mk2-c</code> and <code>mk2-d</code>.
-A round is 20 fights.</li>
+A round is 20 fights, and each fight gets <strong>ten minutes</strong>.</li>
 <li><strong>It must be a carrier.</strong> That is the only rule about how it is built: carrier hull, working
 fighter bays.</li>
 <li><strong>One budget for everything.</strong> The carrier, its guns and the fighters in its hangar all come out
@@ -73,32 +73,47 @@ level with the budget again.</li>
 </div>
 
 <h2>What has happened</h2>
-<p>Four rounds flown, 20 fights each (every opponent, both seats, twice). The first two were draws and the last
-three were wins, so the enemy's fighter went up the ladder each time.</p>
+<p>Four rounds flown, 20 fights each (every opponent, both seats, twice), every fight now given ten minutes.
+The old clock stopped fights at five minutes and called the unfinished ones draws. The extra five minutes lets
+them finish, and most of those draws were losses that had not happened yet.</p>
 <table>
-<tr><th>ship</th><th>enemy fighter</th><th>wins</th><th>draws</th><th>losses</th><th>runs out of ammo</th><th>our hull left</th></tr>
-<tr><td>CV13 <span class="dim">(before)</span></td><td>FA1</td><td>7</td><td>13</td><td>0</td><td>~170 s</td><td>0.71</td></tr>
-<tr><td>CV15 <span class="dim">(two big missiles)</span></td><td>FA1</td><td>6</td><td>14</td><td>0</td><td>~118 s</td><td>0.69</td></tr>
-<tr class="best"><td>CV16 <span class="dim">(more ammo)</span></td><td>FA1</td><td>12</td><td>8</td><td>0</td><td>never</td><td>0.70</td></tr>
-<tr class="best"><td>CV16</td><td>Talon</td><td>13</td><td>7</td><td>0</td><td>never</td><td>0.70</td></tr>
-<tr class="best"><td>CV16</td><td>FA1</td><td>11</td><td>9</td><td>0</td><td>never</td><td>0.67</td></tr>
+<tr><th>ship</th><th>enemy fighter</th><th>wins</th><th>draws</th><th>losses</th><th>runs dry</th><th>our hull left</th></tr>
+<tr><td>CV13 <span class="dim">(before)</span></td><td>FA1P</td><td>4</td><td>10</td><td>6</td><td>5 of 20</td><td>0.58</td></tr>
+<tr><td>CV15 <span class="dim">(two big missiles)</span></td><td>FA1P</td><td>2</td><td>7</td><td>11</td><td>8 of 20</td><td>0.49</td></tr>
+<tr class="best"><td>CV16 <span class="dim">(more ammo)</span></td><td>FA1P</td><td>10</td><td>5</td><td>5</td><td>never</td><td>0.65</td></tr>
+<tr class="best"><td>CV16</td><td>FA1</td><td>12</td><td>2</td><td>6</td><td>never</td><td>0.68</td></tr>
 </table>
-<p><strong>CV16 wins every round on kills, 0 losses, and never runs dry.</strong> A draw is a fight that hit
-the five-minute limit with both ships still flying, roughly half hull each; a round goes to whoever kills
-more, and CV16 kills 11 to 13 of every 20. It costs <strong>9,920 of the 11,610</strong> points, so 1,690 are
-still unspent.</p>
-<p>A bigger missile was the wrong answer: two <code>LRMmk2</code> made us shoot harder but each shot eats 32 of
-the magazine, so we were empty at 118 seconds and did <em>less</em> total damage. The right answer was more
-rounds: eight pairs of armour cells became eight big ammo boxes, taking the magazine from 1,264 to 2,304 and
-the firing time from 170 seconds to 279. We end with 40–95 % hull, so the armour was the right thing to pay.</p>
-<p class="dim">One caveat: the harness gives both sides the same hangar fighter, so in these rounds the enemy
-flew the ladder's fighter, not its own stock <code>Rocket Scout</code>. Fixing that needs a per-side hangar
-field in the harness.</p>
+<p><strong>CV16 is still the best ship here, but it is not unbeatable.</strong> Fifty long fights against FA1:
+26 wins, 19 losses, 5 draws. The losses all look alike: it dies with about a quarter of its hull left and
+1,200 rounds in the magazine, because a kill in this game takes out the bridge or the reactor instead of
+grinding the hull to zero. The engines read as destroyed at 150–250 seconds, it can no longer close or run,
+and the enemy's long-range missiles finish it.</p>
+<p>The magazine is still why it wins: no CV16 fight ran dry in 50, while CV13 ran dry in 5 of its 20 and CV15
+in 8 of 20 — and CV15, the ship with the big missiles and small magazine, fell from 6 wins at five minutes to
+2 at ten.</p>
+<p class="dim">One caveat: the same ship does much better in one starting seat than the other. In the 50
+FA1P fights it went 10 wins / 14 losses in one seat and 16 / 5 in the other, so a 20-fight round can swing on
+which side of the map it starts.</p>
+
+<h2>Awaiting orders</h2>
+<div class="card">
+<p><strong>We tested whether "awaiting orders" means the ship has given up. It usually does not.</strong> The
+flight recorder takes one snapshot a second, and it always lands on the same instant: a 20-millisecond slot
+between the carrier's attack order being cleared and re-issued. The AI log shows it back on target 20 ms later,
+every second, for the whole fight. So the state in the snapshot is a timing quirk, not the ship sitting still.</p>
+<p>There is a real version, and CV15 shows it. Eight of its twenty long fights run dry at 90–120 seconds; from
+that moment on every snapshot reads "awaiting orders" (against 1 % before) and its guns do no damage for the
+rest of the fight. Nothing re-arms it mid-battle, and the trickle of ammo it regenerates is not enough to load
+a shot. Its hangar fighters keep attacking, which is why the enemy still loses hull slowly.</p>
+<p><strong>CV16 never got there</strong> in 50 long fights (lowest magazine 1,164 rounds). When it stops fighting
+it is because its engines are gone, not because it is out of ammo. That is the next thing to fix.</p>
+</div>
 
 <h2>Did the hangar fighter matter?</h2>
 <div class="card">
 <p><strong>Not much, in our direction.</strong> We flew CV16 with three different hangar fighters, and once
-with none named at all (both sides then launched a small <code>Vulcan Scout</code>):</p>
+with none named at all (both sides then launched a small <code>Vulcan Scout</code>). These were flown on the
+old five-minute clock:</p>
 <table>
 <tr><th>hangar fighter</th><th>wins</th><th>draws</th><th>losses</th></tr>
 <tr><td>FA1P <span class="dim">(armoured FA1)</span></td><td>12</td><td>8</td><td>0</td></tr>
@@ -115,8 +130,9 @@ are a threat to us, not the thing that makes us win. The magazine made us win.</
 
 <h2>Where we are</h2>
 <p><strong>CV16 is the ship</strong>: carrier hull, four fighter bays, 12 <code>MicroTorpedo</code>, 2
-<code>LRMmk1</code>, 2,304 rounds of ammo, 4,305 mass, speed 79.9. It beats every light carrier in the set with
-the strongest enemy fighter the rules allow, and nothing has killed it in 60 fights.</p>
+<code>LRMmk1</code>, 2,304 rounds of ammo, 4,305 mass, speed 79.9, <strong>9,920 of the 11,610</strong> points. On
+the ten-minute clock it wins 10 of 20 against FA1P and 12 of 20 against FA1, and is killed in 5 or 6 of those
+20. CV13 wins 4 of 20 on the same clock and CV15 wins 2.</p>
 <table>
 <tr><th>opponent</th><th>research it owns</th></tr>
 <tr><td>Light Carrier mk1-a</td><td>8,350</td></tr>
@@ -129,12 +145,12 @@ the strongest enemy fighter the rules allow, and nothing has killed it in 60 fig
 <h2>The plan</h2>
 <div class="card">
 <ol>
-<li><strong>The enemy ladder is used up.</strong> FA1 is the last fighter on it and CV16 still wins 11 to 9, so
-future rounds are fought at the 11,610 budget against FA1.</li>
-<li><strong>Spend the 1,690 spare points</strong>, one change at a time. The ship is never in danger and never
-out of ammo, so the spare should buy damage: first one <code>LRMmk2</code> on the CV16 ammo base, then more if
-the round still wins.</li>
-<li><strong>Fly 20 fights each round</strong> and keep only changes that win.</li>
+<li><strong>The enemy ladder is used up.</strong> FA1 is the last fighter on it, so future rounds are fought at
+the 11,610 budget against FA1.</li>
+<li><strong>Spend the 1,690 spare points on staying alive</strong>, one change at a time. More damage is not the
+problem: the magazine never empties and the ship loses when its engines are knocked out. Armour or redundancy
+around the engines, and around the missile feed, is the first thing to try.</li>
+<li><strong>Fly 20 fights each round on the ten-minute clock</strong> and keep only changes that win.</li>
 </ol>
 </div>
 </main>
