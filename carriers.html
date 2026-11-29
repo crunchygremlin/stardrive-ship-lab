@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carrier campaign — Kestrel line</title>
+<style>
+:root{--bg:#14171c;--panel:#1b1f26;--ink:#e6e8ea;--dim:#8b949e;--line:#2b313a;
+--gold:#ffd479;--link:#8ecbff;--ok:#8ad06a;--bad:#ff7a5c;--warn:#e0b34a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Georgia,serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+code{font:12.5px ui-monospace,monospace;color:#c9d1d9;background:#20252d;padding:0 3px;border-radius:3px}
+.nav{position:sticky;top:0;z-index:9;background:rgba(20,23,28,.94);border-bottom:1px solid var(--line)}
+.nav .in{max-width:1100px;margin:0 auto;padding:10px 28px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;font:12px ui-monospace,monospace;padding:5px 12px;border:1px solid #3a424e;border-radius:999px;background:var(--panel);color:var(--ink)}
+.btn.on{border-color:#6b5a2b;background:#2a261b;color:var(--gold)}
+main{max-width:1100px;margin:0 auto;padding:30px 28px 70px}
+h1{font-size:26px;margin:0 0 6px}
+p.lede{color:var(--dim);max-width:80ch;margin:0 0 18px}
+h2{font-size:12.5px;margin:34px 0 10px;color:#c9d1d9;text-transform:uppercase;letter-spacing:1.2px;font-family:ui-monospace,monospace}
+table{border-collapse:collapse;width:100%;font:12.5px ui-monospace,monospace;margin:0 0 14px}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--dim);font-weight:400}
+tr.best td{background:#1f2419}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}.dim{color:var(--dim)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0 0 14px}
+.card h3{margin:0 0 6px;font-size:15px}
+ul{margin:0 0 10px;padding-left:20px}li{margin:0 0 5px}
+</style>
+</head>
+<body>
+<div class="nav"><div class="in">
+<a class="btn" href="index.html">Index</a>
+<a class="btn" href="state.html">State</a>
+<a class="btn" href="skill.html">Skill</a>
+<a class="btn" href="ships.html">Ships</a>
+<a class="btn" href="data.html">Data</a>
+<a class="btn" href="instrumentation.html">Instrumentation</a>
+<a class="btn on" href="carriers.html">Carriers</a>
+</div></div>
+<main>
+<h1>Carrier campaign — the Kestrel line</h1>
+<p class="lede">Knob-by-knob tuning of <code>LLM Kestrel</code> on the <code>Terran/LightCarrier</code> hull and its
+hangar wing, against the stock light carriers that share the same hull. Every number below is from an arena
+flight (300 s, both seats, wing pinned on both sides) or from Gate 1 / the tech closure; nothing is inferred
+from a design file alone. <strong>Status: CV6 kills the stock Light Carrier in 4 of 4 flights at the
+opponent's own tech reach. The mk2 line still times out.</strong></p>
+
+<h2>Where the campaign stands</h2>
+<table>
+<tr><th>design</th><th>the one change</th><th>mass</th><th>stl</th><th>ordnance</th><th>ammo s</th><th>weapons</th><th>tech reach</th><th>vs mk1-a</th><th>vs mk2-a</th></tr>
+<tr><td>LLM Kestrel CV2</td><td>baseline (7 &times; ArmoredTurret, 4 &times; Raider Bay)</td><td>9,114</td><td>36.2</td><td>490</td><td>52</td><td>20</td><td>4,410</td><td class="warn">0.93&ndash;1.32, 0 kills</td><td class="bad">0.54&ndash;0.72, 0 kills</td></tr>
+<tr><td>LLM Kestrel CV4</td><td>7 &times; 700-mass turret &rarr; 28 &times; locker cells</td><td>4,270</td><td>73.9</td><td>756</td><td>106</td><td>13</td><td>4,410</td><td class="ok">1.63&ndash;3.87, 0 kills</td><td class="warn">0.93&ndash;1.14, 0 kills</td></tr>
+<tr><td>LLM Kestrel CV5</td><td>4 &times; Raider Bay &rarr; 4 &times; FighterBay</td><td>4,110</td><td>76.5</td><td>1,020</td><td>143</td><td>13</td><td>4,410</td><td class="ok">4.06&ndash;7.26, 0 kills</td><td class="warn">0.58&ndash;1.83, 0 kills</td></tr>
+<tr class="best"><td>LLM Kestrel CV6</td><td>armour to plate, shields &rarr; magazine (tech back to 1,930)</td><td>3,620</td><td>85.9</td><td>1,416</td><td>198</td><td>13</td><td class="ok">1,930</td><td class="ok">4.41&ndash;5.92, <strong>4/4 kills</strong></td><td class="warn">0.46&ndash;1.23, 0 kills</td></tr>
+<tr><td class="dim">Light Carrier mk1-a (opponent)</td><td class="dim">stock</td><td class="dim">3,028</td><td class="dim">105.9</td><td class="dim">1,210</td><td class="dim">636</td><td class="dim">8</td><td class="dim">1,930</td><td class="dim">&mdash;</td><td class="dim">&mdash;</td></tr>
+</table>
+<p class="dim">Ratio = damage dealt / damage taken over the flight. Kills are <code>EndReason=defender destroyed</code>;
+a timeout with both hulls alive is not a win. The opponent's reach is <code>Cruisers</code> at 1,930, so CV6 sits
+<em>at</em> the line, not above it.</p>
+
+<h2>What moved the needle</h2>
+<div class="card">
+<h3>1. Ballast was the biggest single defect</h3>
+<p>Seven <code>ArmoredTurret</code> modules carried 4,900 of CV2's 9,114 mass &mdash; more than the entire stock
+carrier weighs. Replacing those cells with magazine (2&times;2 turret &rarr; four 1&times;1 lockers) cut mass to 4,270,
+took STL from 36 to 74 and doubled the magazine. Damage dealt went from ~130 k to ~250 k a flight while damage
+taken stayed flat: the carrier stopped being a stationary target.</p>
+</div>
+<div class="card">
+<h3>2. Bay throughput outranks bay count (M48)</h3>
+<p>Four <code>Raider Bay</code> (15 cells, 450 cost, 4&ndash;11 launches a 300 s flight) put 6&ndash;17 ships up.
+Four <code>FighterBay</code> in the same footprint (3&times;5 &rarr; 3&times;4 plus 3 locker cells) put 6&ndash;16 up,
+and the leftover cells pushed the magazine to 1,020. Same timer, same wing, ~30 % more ordnance for the swap.</p>
+</div>
+<div class="card">
+<h3>3. Tech reach, not mass, decided whether the win counts</h3>
+<p>CV2/CV4/CV5 carried <code>CompositeAlloys</code> (4,410) and <code>HeavyShields</code> (2,550) &mdash; 2.3&times; the
+opponent's 1,930. Downgrading armour to <code>PlaSteelArmorSmall</code> and trading <code>Shield_10KW</code> for lockers
+put CV6 at exactly <strong>1,930</strong> (<code>Cruisers</code>), and the fight became a kill: 4 of 4 against
+<code>Light Carrier mk1-a</code>, every wing. It also made the ship lighter (3,620) and faster (STL 85.9) and
+removed the last Critical issue (<code>LowWarpTime</code>).</p>
+</div>
+
+<h2>Flights, by arm</h2>
+<table>
+<tr><th>run</th><th>carrier</th><th>opponent</th><th>wing</th><th>dealt k</th><th>taken k</th><th>ratio</th><th>end</th></tr>
+<tr><td>baseline</td><td>CV2</td><td>mk1-a</td><td>Rocket Scout</td><td>130</td><td>120</td><td>1.09</td><td>timeout</td></tr>
+<tr><td>baseline</td><td>CV2</td><td>mk1-a</td><td>Vulcan Scout</td><td>130</td><td>100</td><td>1.32</td><td>timeout</td></tr>
+<tr><td>baseline</td><td>CV2</td><td>mk2-a</td><td>Rocket Scout</td><td>140</td><td>240</td><td class="bad">0.59</td><td>timeout</td></tr>
+<tr><td>cv4</td><td>CV4</td><td>mk1-a</td><td>Wasp Duo</td><td>252</td><td>81</td><td class="ok">3.10</td><td>timeout</td></tr>
+<tr><td>cv4</td><td>CV4</td><td>mk2-a</td><td>Wasp Duo</td><td>256</td><td>256</td><td>1.00</td><td>timeout</td></tr>
+<tr><td>cv5</td><td>CV5</td><td>mk1-a</td><td>Wasp Duo</td><td>368</td><td>51</td><td class="ok">7.26</td><td>timeout</td></tr>
+<tr><td>cv5</td><td>CV5</td><td>mk2-a</td><td>Wasp Duo</td><td>92</td><td>158</td><td class="bad">0.58</td><td>timeout</td></tr>
+<tr class="best"><td>cv6</td><td>CV6</td><td>mk1-a</td><td>Rocket Scout</td><td>332</td><td>56</td><td class="ok">5.92</td><td class="ok">destroyed</td></tr>
+<tr class="best"><td>cv6</td><td>CV6</td><td>mk1-a</td><td>Wasp Interceptor</td><td>434</td><td>77</td><td class="ok">5.65</td><td class="ok">destroyed</td></tr>
+<tr class="best"><td>cv6</td><td>CV6</td><td>mk1-a</td><td>Wasp Duo</td><td>417</td><td>94</td><td class="ok">4.41</td><td class="ok">destroyed</td></tr>
+<tr class="best"><td>cv6</td><td>CV6</td><td>mk1-a</td><td>Vulcan Scout</td><td>441</td><td>85</td><td class="ok">5.18</td><td class="ok">destroyed</td></tr>
+<tr><td>cv6</td><td>CV6</td><td>mk2-a</td><td>Wasp Interceptor</td><td>143</td><td>313</td><td class="bad">0.46</td><td>timeout</td></tr>
+<tr><td>cv6</td><td>CV6</td><td>mk2-a</td><td>Rocket Scout</td><td>346</td><td>282</td><td>1.23</td><td>timeout</td></tr>
+</table>
+<p class="dim">Wing launches, CV6 vs mk1-a, 12&ndash;16 ours against 11&ndash;16 theirs; the wing still supplies only
+17&ndash;38 k of our 330&ndash;440 k. The carrier's own 13 launchers win the mk1 fight; the mk2 line out-trades the
+wing and out-ranges the guns, which is where the next knob goes.</p>
+
+<h2>The designs</h2>
+<div class="card">
+<h3>LLM Kestrel CV6 &mdash; the current champion</h3>
+<ul>
+<li>Hull <code>Terran/LightCarrier</code>, role carrier, stance <code>Artillery</code>, 418 of 420 cells filled (99 %).</li>
+<li>13 MicroTorpedo-class launchers (18,000 range), 4 &times; <code>FighterBay</code>, 1,416 ordnance / 198 s of fire.</li>
+<li>4 &times; <code>Fusion Reactor</code>, 3 &times; <code>FrigateEngine</code>, 1 &times; <code>WarpEngine_2x2</code>, 1 &times; <code>Sensor1x2</code>
+(70,000 launch radius).</li>
+<li>Plate armour and 46 locker cells; <strong>no shields</strong> &mdash; 2 &times; <code>Shield_10KW</code> was 2,550 reach and 116 mass
+for 18 cells that the magazine used better.</li>
+<li>Gate 1: completion 99, flow 1,240 / demand 372 (333 %), reach 0.0 s, no Critical; open Minor:
+<code>CantTargetFighters</code>.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Knob log</h3>
+<ul>
+<li><strong>CV4</strong> &mdash; knob 7 (mass) via the turret cells: 9,114 &rarr; 4,270 mass, STL 36 &rarr; 74.</li>
+<li><strong>CV5</strong> &mdash; knobs 16/M48 (bay type) + 10 (magazine): Raider Bay &rarr; FighterBay, 756 &rarr; 1,020 ordnance.</li>
+<li><strong>CV6</strong> &mdash; tech constraint + knob 5: plate armour, shields out to lockers, reach 4,410 &rarr; 1,930.</li>
+</ul>
+</div>
+
+<h2>Next</h2>
+<ul>
+<li><strong>Wing design</strong> (the open ask): a purpose-built hangar fighter using all the fighter knobs &mdash; guns, PD,
+shield, engine, armour &mdash; at <code>role=fighter</code>, size &le; 106, no warp, and compared against
+<code>Rocket Scout</code> and <code>Vulcan Scout</code> on the same carrier.</li>
+<li><strong>Point defence</strong>: CV6's <code>CantTargetFighters</code> is why their wing gets a free run; 2&ndash;4
+<code>FlakTurret</code> are inside the 1,930 line and are the cheapest fix.</li>
+<li><strong>mk2 line</strong>: same hull, same reach, but LRM + kinetic turrets &mdash; needs the wing war won, not a
+bigger magazine.</li>
+<li><strong>Bracket confirm</strong>: the ten stock light carriers plus <code>Sparta</code> as the edge, 2 repeats, before any
+number is called final.</li>
+</ul>
+<p class="dim">Runs on disk: <code>/mnt/fire/sdrun-kestrel6</code> (baseline), <code>-7</code> (CV4), <code>-8</code> (CV5),
+<code>-9</code> (CV6). Specs: <code>combat-data/arena-kestrel6-*.txt</code>. Designs:
+<code>Prototypes/LLM Kestrel CV*.design</code>.</p>
+</main>
+</body>
+</html>
