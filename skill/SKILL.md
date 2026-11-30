@@ -799,8 +799,12 @@ The chain is short and every link is a hard gate (`AssaultShipCombat.cs`, `Carri
    empire's unlocked troops. A `Space Marine` is Strength 10, `BoardingStrength` 45.
 3. **A live, boardable target.** Hostile, `CanBeBoardedBy` (salvage platforms are pirate-only), and no
    NAP/peace/alliance (`Empire.MayNotBoard`), inside `DesiredCombatRange * 2`, and `SecondsAlive >= 2`.
-   The AI only commits when committed strength beats **half** the target's `BoardingDefenseTotal`
-   (`AssaultShipCombat.AssaultTargetShip`).
+   A non-faction boarder also refuses any target whose **role sorts at or below `drone`**
+   (`Target.ShipData.Role <= RoleName.drone`), and the check sits in `TryBoardShip` *before* the launch, so
+   such a target is never even approached. The AI only commits when committed strength beats **half** the
+   target's `BoardingDefenseTotal` (`AssaultShipCombat.AssaultTargetShip`). Note that this is the *automatic*
+   carrier tactic; a human order (`ShipMoveCommands.AttackSpecificShip`) checks only `CanBeBoardedBy` and
+   `MayNotBoard`, so a player can board a support hull that the AI will not touch.
 4. **Launch.** `ShipModule.LaunchBoardingParty` spawns the empire's `Assault Shuttle` design and moves
    one troop onto it; the shuttle escorts the carrier, then `ShipAI.DoBoardShip` flies it to
    `target.Radius + 300` and lands. Troops leaving the carrier lower its own boarding defence.
@@ -1130,10 +1134,20 @@ Ten opponents, 10 flights each, both seats, 600 s (`combat-data/arena-ta1-survey
 | `Opteris Station mk2-a` | 8 + 120 | 0 / 10 | 0 | 0.27 | 1.00 |
 | `Yamamoto Colider mk2` (Kulrathi capital) | 18 + 110 | 0 / 10 | 0 | 0.34 | 1.00 |
 
-* **The wall is delivery, not defence.** `DeathScythe mk2` carries the weakest package in the set - no troops,
-10 mechanical - and TA1 landed **zero** troops on it in 10 flights while both hulls finished at 76-81 %. The
-enemy holds `AttackRuns` at 2,700 and orbits through knife range; TA1 holds `Artillery` at 12,600 and backs
-off, so the assault shuttles never dock. A soft target that moves is boarded no more often than a hard one.
+* **Six of the ten rows were never boardable, and it is a role gate, not a hull trait.** `RoleName` numbers
+`station` 4, `troopShip` 10, `support` 11, `bomber` 12, `carrier` 13, then `drone` 17 - and every zero row
+sits under it: `DeathScythe` and `Ralyeh Salvage Ship Mk3` (`support`), `Quark Troopship` (`troopShip`),
+`Crimson Night` (`bomber`), `RazorLeaf` (`carrier`), `Opteris Station` (`station`). Telemetry agrees exactly:
+**0 `TroopAssaultBay` launches in 10 flights against each of them**, while all four targets above the line
+launched (`Venom` 27, `Yamamoto` 33, `Dodaving` 89, `Apollo` 112). The salvage ship is not special -
+`CanBeBoardedBy` restricts only the design literally named `Salvage Platform` (a pirate-held derelict marker),
+while `Ralyeh` is refused because its `Role=support` falls below `drone`, exactly like a carrier or a bomber.
+So a boarding hull's target list is **corvette and up**; everything the game files under support, carrier,
+bomber, troop ship or station cannot be boarded by the AI at all, however soft its defence.
+* **The wall is delivery, not defence.** `Yamamoto Colider mk2` is the one genuine delivery failure above the
+role line: 33 shuttle launches, **zero** landings in 10 flights, both hulls alive at 34 % / 100 %. Shuttle
+attrition in the approach, not the dice, is what stops a legal target. A soft target that the AI refuses to
+engage is boarded no more often than a hard one.
 * **Capture happens only where the target cannot shoot back.** 10 of the 11 captures in 100 flights are
 `Venom` (median 42 s); the same 50-point package as Apollo took 1 of 10 on `Dodaving` and 0 of 10 on Apollo,
 so hull shape and approach matter as much as the dice.
