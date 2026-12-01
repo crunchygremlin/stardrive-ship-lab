@@ -1,6 +1,6 @@
 ---
 name: llm-ship-construction
-description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run.
+description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; one skill per mod, with each mod's content tables rebuilt from a scan of that mod.
 ---
 
 # LLM ship construction (StarDrive, no script)
@@ -8,6 +8,13 @@ description: Build StarDrive fighting ships by hand (no era cap; a cap is a requ
 **Hand-built only.** You author the `.design`. You do not run `pile.py`, `mkdesign.py`, and you do not
 add a script to answer one question — the run writes the data, you read it with `awk`, `cut` or the
 existing `tools/rangecheck.py`. A new tool is a project decision, not a build step.
+
+**Every design this skill authors is marked as LLM-made.** The marker is a name prefix, so it
+survives in the file name, the `Name=` header, every spec line and every log: today `LLM `
+(`LLM Kestrel CV9`). It is a **switch, not a law** - a mod may use another marker (STSA writes
+`LLM-`) and older batches still carry older tags (`AI `, `FULL `, `KL `) - so set the prefix once
+when a mod's skill starts and use it there. Do not rename existing designs to match it: the marker
+only has to be unique inside the mod it lives in, and nothing in §1-§10 depends on the letters.
 
 This file is a learning procedure, used in this order:
 
@@ -1472,6 +1479,57 @@ reach 5,180), Dreadnought (`Titans`, reach 11,680). Each rung is a wall a smalle
 against light cruisers**, dead in 11 s; **light cruisers lose 0/12 against battleships**, dead in 15 s
 while taking 54,525–88,516. Do not spend a build on the smaller hull and hope.
 
+## 10b. One skill per mod, and the roster report
+
+This file is the **vanilla** line: one content root, one Human ladder, one set of hulls and modules.
+A mod is a different content root - StarDrive: Shattered Alliance ships 21 races, 352 hulls, 2,099
+designs and a 312-tech tree of its own - so its numbers cannot come from here. What can is the code.
+
+| carries across every mod (code, not content) | must be re-learned per mod (content) |
+|---|---|
+| the four pre-combat killers (§1) and the `.design` format (§2) | hulls, their cells, and the tech that unlocks each |
+| power store before flow (§3.2), the stance range formula (§5), PD's one job (§6) | module UIDs: cells, dps, range, arc, mass, power |
+| the fire check and the never-fire read (§9.1, §9.2) | the tech tree: prices, reach, switches, and the race gate |
+| `taken/dealt`, both seats, `n >= 3` (§0.1, §9.3) | dead modules, role flags, ship styles, race defaults |
+| the report shape (§0.1) and the matrix protocol (§11) | the mod's roster, archetypes and role coverage |
+| one name prefix for LLM-made designs | the prefix itself, and any tag the mod already uses |
+
+So the target is **one skill per mod**, cloned from this one: §1-§10 keep their laws, and every
+content table (knobs, tech clusters, hull ladder, roster) is replaced by a scan of that mod's own
+content and by flights on it. The first worked example is `~/Code/skills/stsa-ship-lab` over
+`~/Code/STSA-Ship`, which is where the roster report below comes from. Until a mod has its own
+skill, do not carry a vanilla number into it.
+
+### The roster: a line as research-cost groups
+
+A line is read as research-cost groups, not as a list of ships, because that is the ladder a player
+actually pays for. Group by the design's own tech closure (the cheapest-parent chain of every module
+tech it mounts, free and secret nodes at 0), price the hull's chain in a separate column, and sort.
+
+```
+group           ships  new mod  new hull  new all  designs
+G10 KVORT           2        0      1600     1600  LLM-K'vort mk1 [FF], LLM-Plasma Bird mk1 [PC]
+G10b ANVIL          1     5560         0     5560  LLM-D7 Anvil mk1 [CA]
+```
+
+- **`new mod` / `new hull` / `new all` are marginals, not keys**: the nodes that appear in no earlier
+  group. They add up to the line total, and they are what the ladder pays at that step - quote them,
+  never the group's own key.
+- **`dead-end`** is the part of the marginal no later group needs: research bought for this step's
+  ships alone. A wide dead-end cannot be split by an intermediate, because that branch leads nowhere.
+- **A label is permanent.** `G0`, `G0b`, `G1`...; an inserted group takes the label it follows plus a
+  letter, and nothing above it is renumbered.
+- **A step is cuttable only where no later design mounts the node.** Cutting a node a later design
+  still needs does not remove it from the line - it moves it forward and raises the next group, which
+  is the one thing the report must not do. To break a wide step, add an intermediate on a hull already
+  unlocked: it buys part of the next marginal, and the next marginal falls by exactly that amount.
+- **`W-D-L` comes from the flight logs**, scored on the last sample's hull fraction (`HealthPercent`),
+  with a margin inside +-5 % called a draw. A group with no flight on disk prints `unflown`.
+
+The tool is the mod's own: `tools/line-groups.py` (the table) and `tools/aar.py` (the same groups for
+the flown subset, plus per-opponent detail) in `~/Code/STSA-Ship`. Keep the labels stable - they are
+what lets a review say "G13 costs 10,480" and be understood next month.
+
 ## 11. The self-update - what you do at the end of every run
 
 This file is not maintained by hand. The operator (you) updates it after every run, **before** the
@@ -1646,6 +1704,7 @@ family-agnostic instead of a pile of laser ships with the labels changed.
 | M47 | MEASURED | **the carrier magazine is the 5-minute clock**: ordMax 490 is empty at 48 - 50 s while the stock carrier's 1,210 ends at 770 - 900, so the Kestrel's guns stop at 69 - 167 s and the stock's at 290 - 291 s | samples `A.Ordnance` over 44 flights at 300 s, `LLM Kestrel CV2` x 4 wings x 11 opponents; hits csv last-hit time per attacker class | same fight reads 0.81 at 90 s and 0.52 at 300 s; `LLM Kestrel CV2` Gate 1 already said `LowOrdnance` Minor | 44 | closed -> §7b |
 | M48 | MEASURED | **a bay's sortie size outranks the bay count**: 4 `Raider Bay` launch 4 - 11 ships a flight, one stock `FighterBay` 9 - 42 (mean 24.5), on the same 30 s timer and the same pinned wing | `Carriers[] -> Hangars[] -> Launched[]` over 44 flights | per bay 1.0 - 2.8 against 9 - 42; M45's launch saturation is this fact seen from the carrier side | 44 | closed -> §7b |
 | M49 | MEASURED | **pinned on both sides, the wing is a defensive knob**: our wing is 3 - 10 % of dealt, the same design on the stock bay is 5 - 31 % of taken (0.19 - 1.43 M) | same corpus, `Carriers[]` split by side | Duo 0.56 > Wasp 0.52 > `ShortRange` 0.45 > rockets 0.40; `ShortRange` on a wing is a loss | 44 | closed -> §7b |
+| M56 | skill | **one skill per mod**: the code laws (§1, §3.2, §5, §6) and the procedure (§9) carry across content roots; hulls, modules, tech prices, race gates and role flags do not | this file is the vanilla/Human line; `~/Code/skills/stsa-ship-lab` is the first mod-specific one, and §10b is the split | — | — | open. The next mod's skill is cloned from this file with every content table re-scanned, not copied |
 | M50 | MEASURED | **siphon has no path to boarding defence**: `SiphonBeam` does no module damage (`DamageAmount` 0), drains no power store (`PowerDamage` unset) and only siphons shields; the defence pool is `Powered` wiring, not `PowerCurrent` | `LLM Kestrel CV26` = CV20 with 2 `EMPTurret2x2` -> 2 `SiphonBeamTurret2x2`, one knob, 10,400 research, vs `mk3-d` both seats, 20 flights | **9 captures in 20 (5 A / 4 B)** against CV20's 13 of 30 - the same rate, 700 points cheaper, no gain | 20 | closed -> §7c. Positive side: the siphon fit is a legal, cheaper, equally good boarder |
 | M51 | LAW | **boarding defence is a control-module pool, and ~8 points stop one marine**: `Bridge` 30 / `Cockpit` 10 / `CIC` 50, `Powered`-only, floor 1, no in-combat repair; the attacker rolls `Strength` x `BoardingStrength` (Space Marine 4.5) against it, the defence rolls 50 % - level (20 % EMPed) per point | `CV26` vs `mk3-d` (defence 50), 20 flights, landing counts per flight from `TroopLandings[]` | in the `Space Marine` seat **6+ landings captured 5 of 5, 5 or fewer 0 of 5**; ~1.3 ships per 50-defence cruiser by arithmetic (2-v-1 not flyable) | 20 | frozen -> §7c |
 | M52 | LAW | **EMP is a rate race against hull area + command protection, not a shield problem**: `EmpDamage` is skipped only on the plate whose own shield is live (`ShieldsAreActive` = `Active && ShieldPower > 1f`), except `ShieldPenChance` per projectile; `EmpTolerance` = `SurfaceArea` + `EMPProtection` (`Cockpit` 20 / `Bridge` 200 / `CIC` 400) and `EMPDamage` decays 60/s on high alert | code `ShipModule.cs:254/832/966`, `Ship.cs:418/421-423/538`; spawn JSON per design: `mk3-d` 310+240=**550**, `mk4-a` **550**, `Apollo` 420+200=**620**, `CV26` 420+20=**440**; `EmpCannon` 100 per 4 s = 25 EMP/s, floor 60/s | **two `EMPTurret2x2` are 50 EMP/s and can never stun anything**; 3 stun 550 in 37 s, 4 in 14 s, 5 in 8.5 s; one `EMPTorpedo` (4,500) stuns instantly for 66 s. CV24's two-turret EMP fit stayed at 5/10 against CV20's 13/30 for this reason. **A 75 % siphon / 23 % EMP split is below the floor by construction** - the minimum is 3 EMP of 8 mounts | 0 (code + spawn stats) | frozen -> §7c |
