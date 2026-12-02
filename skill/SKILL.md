@@ -403,6 +403,44 @@ quadrupled. `t3` was flown twice and repeated exactly (660 bombs both times). Da
 - **Design rule:** a bomber rung is worth buying while the target's defence reach is under 1 650.
   Above it, bombs are a shield-stripping wave at 128+ bays, never a siege.
 
+### Bombs on a line hull: the vanilla answer
+
+Above 1 650 the limit is surviving bays, and vanilla ships the hull that solves it:
+`Alliance-Class Mk Ia Hvy Assault`, a `Terran/Battleship` with `Role=bomber`, **10 × Tactical
+Nuclear Bomb Bay** and 23 large + 11 small ordnance lockers - **3 411 ordnance, about 1 700 bombs,
+162 a bay** (2 ordnance a bomb; a bomb is 1 point of shield).
+
+| design | hull | role | bays | ordnance | bombs | a bay |
+|---|---|---|---:|---:|---:|---:|
+| `Alliance-Class Mk Ia Hvy Assault` | Terran/Battleship | bomber | 10 | 3 411 | ~1 700 | 170 |
+| `Hiver Invader mk1-a` | Opteris/Hiver | troopShip | 12 | 1 836 | 918 | 77 |
+| `Acolyte bomber mk1-a` | Ralyeh/Acolyte | bomber | 8 | 1 786 | 893 | 112 |
+| `DevilSpore mk1-c` | Pollops/Corpse Flower | bomber | 14 | 616 | 308 | 22 |
+
+The last row is the trap: **bays are launchers, lockers are the magazine**, and a hull can carry
+both without matching them. `DevilSpore` throws 14 bays for 22 bombs each - a burst, not a siege.
+
+PD II (900 shield), same planet and seed as the ladder, specs `combat-data/bb-shield-{1,2,4}.txt`:
+
+| arm | hulls | bays | bombs (shield) | first bomb | shield 0 | outcome |
+|---|---:|---:|---:|---:|---:|---|
+| `vb1` | 1 | 10 | 258 (258) | 90.6 s | never | **destroyed at 191 s**, no ground hits |
+| `vb2` | 2 | 20 | 1 102 (953) | 90.1 s | 283 s | **wiped 355 s**, 55 % / 73 % left |
+| `vb4` | 4 | 40 | 1 273 (923) | 84.9 s | 182 s | **wiped 198 s**, 4/4 at 100 % |
+
+- **Two battleships wipe the world four bombers cannot touch.** The 32-bay wing got 660 bombs and
+  left the floor at 262; 20 battleship bays broke a 900 shield and killed the colony.
+- **One hull is a loss, not a cheaper option.** 258 bombs is 29 % of the bill, and the building guns
+  end it at 191 s. A lone bombard ship draws every battery.
+- **The line hull arrives late.** First bomb 85-91 s against the stock bomber's 28.9 s and the STSA
+  D7's 5.6 s: a battleship is clamped to 300 speed on the approach and has to swing into orbit.
+- **Fit a flank, never the line.** Same four hulls, same seed, against a 3-ship `M10R Hellstorm`
+  fleet on a `bare` planet: orbiting they were 4/4 untouched and killed 3/3 cruisers; on `Bombard`
+  they were 4/4 alive but two damaged (89 % / 75 %), killed 1/3, left two at 100 % - and wiped the
+  planet at 116 s. The order does not disarm them: they stay in `Combat` and shoot back, but they
+  hold the bomb orbit instead of chasing, so they trade two kills for the planet.
+- **Two at PD II, three or four at PD III.** That is the whole fit; the rest of the line stays gun.
+
 ### How a knob becomes a flight
 
 The cluster table is a purchase order; the knobs are the work. Every flight in this phase is one of three
@@ -1471,8 +1509,9 @@ A freighter's trade plan has two shapes, not one. `Plan.PickupGoodsForStation` /
 - **How much loads.** `Planet_Trade.ExportableFood(exportPlanet, Ship targetStation, eta)`
   (`:374-386`) starts from `targetStation.CargoSpaceMax` - or `MiningStationCargoSpaceMax`, which is
   **half** of it (`Ship_Cargo.cs:36`) - and subtracts the food the station will burn on the way
-  (`TotalRefining x MiningStationFoodPerOneRefining`, one food per refining point,
-  `GamePlayGlobals.cs:46`, over the trip's ETA). Only `ExportFood` is gated; a station has no
+  (`TotalRefining x MiningStationFoodPerOneRefining`, a quarter of a food per refining point in the
+  shipped content at `game/Content/Globals.yaml:46`; the code default at `GamePlayGlobals.cs:46` is 1,
+  so read the content value before quoting a burn - over the trip's ETA). Only `ExportFood` is gated; a station has no
   `ImportFood` state, so the station's economy does not refuse a delivery.
 - **No inbound reservation.** Unlike the planet version, the station overload never reads a station-side
   `IncomingFood`, so several freighters can be aimed at one station and the later ones unload into a
@@ -1490,9 +1529,46 @@ A freighter's trade plan has two shapes, not one. `Plan.PickupGoodsForStation` /
   than the station's `CargoSpaceMax` is logged as wasted cargo and pushes the empire's own build ratio
   toward smaller, faster hulls - the same conclusion the planet table reaches, from the other side.
 
-Station supply is read, not yet flown: the `cargo` verb's importers are planets, so a station run
-(mining station hold = 50 % of the design's cargo, refining consumption per turn, two ships racing one
-station) is its own scenario before any number about it is quoted.
+Station supply has now been flown. `_runner station` (`Program.cs`) and
+`UnitTests/Ships/FreighterStationSupplyTests.cs` are the scenario behind it:
+`design | freighters | turns | tag | overrides`, one surplus colony and a cluster of five
+`Basic Mining Station`s 250,000 away on a ring, 100 turns. A station refines 4 points and the content
+burns 0.25 food per point, so one station eats 1 food a turn: the cluster wants 5/turn and holds 800
+in total, 160 a station (vanilla read 2026-12-02, `combat-data/station-scenarios.txt`; the run was
+flown twice, seeds 12345 and 777, and the two agree within 1 %):
+
+| design (hold) | 2 ships | 4 ships | 8 ships | stocked by turn (2 / 4 / 8) | food left in holds at 8 |
+|---|---:|---:|---:|---|---:|
+| `Owlwok Freighter S` (11) | 198 | 385 | 792 | never / never / 19 | 0 |
+| `Owlwok Freighter L` (174) | 1,077 | 1,144 | 1,194 | 37 / 23 / 10 | 803 |
+| `LLM Owl Freighter` (153) | 1,100 | 1,193 | 1,204 | 38 / 25 / 11 | 739 |
+
+Four rules come out of it:
+
+- **A cluster is cheap to run, and ship size buys cluster count.** A pair of Ls carries 10.8/turn
+  against the cluster's 5, and stocks it by turn 37; eight S ships carry 7.9/turn and only just cover
+  the same five stations (stocked by 19). Hold per ship, not fleet tonnage, sets how many stations one
+  fleet can feed.
+- **Delivered plateaus at burn + buffer.** 100 turns want 500 food, but the L rows deliver 1,077-1,194
+  because they also fill the cluster's 800-unit buffer. Past the fill the marginal ship adds nothing:
+  eight Ls leave 803 food in their own holds that no station had room for.
+- **Stock-up is the only hungry period.** The stations start empty, so the 41-107 food short in the
+  table is the fill; after the "stocked by" turn no station runs dry again in a 100-turn run. Size the
+  fleet by how fast the buffer fills, not by steady-state tonnage.
+- **Station supply has no inbound reservation.** The game's plan never reads a station-side
+  `IncomingFood` (above), so a run has to count the ships already bound for each station - this test
+  does, summing their holds - or several ships race one station and the later ones unload for nothing.
+
+**A friendly colony rearms, recharges and heals an orbiting ship, but never feeds it.** Once a turn
+`Planet.UpdateOwnedPlanet` calls `GeodeticManager.AffectNearbyShips` (`Planet.cs:885`,
+`GeodeticManager.cs:181-236`) for every ship in the system that is the owner's or an ally's and is
+within 7,000 units, orbiting the planet or tethered to it. Those ships get ordnance and power scaled
+by colony level (`Level x 5` with a space port, `x 2` without, `x 0.1` in space combat, at least 0.1;
+power is ten times that), a platform gets its full magazine, shields are charged when the ship has not
+been in combat this turn, and troops are healed - plus, for the owner only and out of space combat,
+troops are loaded from the garrison. Nothing in that path touches `Cargo.Food` or `Cargo.Production`.
+So an orbital on a colony's doorstep is armed and repaired for free forever, and still needs a
+freighter for every unit of food it refines.
 
 ### What can be checked, and what has to be flown
 
