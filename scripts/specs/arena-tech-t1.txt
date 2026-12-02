@@ -1,0 +1,2 @@
+# tech ladder, arm 1: Military reach 150 - Bunker + Military Outpost, no shield
+Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2|bare|600||t1|level=4;habitable=28;troops=23;pop=4000;money=0;dock=0;seed=41700;buildings=Bunker,Military Outpost

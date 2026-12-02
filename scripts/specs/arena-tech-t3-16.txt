@@ -1,0 +1,2 @@
+# tech ladder, arm 3 quadrupled: 16 Neutron Mk2 = 128 bays against PD II (900 shield)
+Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2|bare|600||t3-16|level=4;habitable=28;troops=23;pop=4000;money=0;dock=0;seed=41700;buildings=Bunker,Military Outpost,Gun Emplacement,Colony Shield,Heavy Autocannon,Planetary Shield

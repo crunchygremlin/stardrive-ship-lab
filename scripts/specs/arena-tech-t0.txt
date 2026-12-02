@@ -1,0 +1,2 @@
+# tech ladder, arm 0: no military buildings at all (defence reach 0) - the delivery control
+Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2|bare|600||t0|level=4;habitable=28;troops=23;pop=4000;money=0;dock=0;seed=41700

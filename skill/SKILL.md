@@ -363,6 +363,46 @@ Where to read it each time: `<Cost>` in `Technology/Socio-logistics/PlanetaryDef
 in `Buildings/Military/*.xml`; `UnlockedMod` / `TroopsUnlocked` for the assault modules. Recompute
 reach from the `<RootNode>` chain before quoting a crossover - repricing one node moves the gate.
 
+### The shield is the tech gate: when a bomber wing stops paying
+
+The same ladder read from the attacker's side. Defensive research buys `PlanetaryShieldStrengthAdded`,
+and a bomb is one point of it (`NuclearBomb.BombHardDamage 1`), so each tier sets a bomb bill the
+wing must pay inside its magazines - while the colony recharges 1 per 5 s under threat. **A wing
+needs `shieldMax + 0.2 × seconds` bombs, against `bays × magazine` carried.** The tech raises the
+bill; nothing on the wing side raises the supply except more bays.
+
+Specs `combat-data/arena-tech-t{0..4}.txt` and `arena-tech-t{3,4}-{8,16}.txt` (published as
+`scripts/specs/arena-tech-*.txt`): `bare` preset plus
+`buildings=` (only what that tech unlocks), `level=4;habitable=28;troops=23;money=0;dock=0`,
+`seed=41700`, 600 s, one arm per spec, 4 × `Neutron Bomber Mk2` = 32 bays unless doubled or
+quadrupled. `t3` was flown twice and repeated exactly (660 bombs both times). Data `/tmp/tech-vanilla`.
+
+| tech | shield | bays | bombs (shield) | first/last | min shield | outcome |
+|---|---:|---:|---:|---|---:|---|
+| 0 | 0 | 32 | 362 | 28.9 / 86.7 | - | wiped 56 s |
+| 150 | 0 | 32 | 422 | 28.9 / 94.5 | - | wiped 54 s |
+| 650 | 300 | 32 | 461 (311) | 28.9 / 98.7 | 0 @ 79 | wiped 97 s, 1 building destroyed |
+| 1 650 | 900 | 32 | 660 (660) | 28.9 / 138.4 | 262 @ 139 | nothing on the ground; 0/4 alive |
+| 1 650 | 900 | 64 | 1 208 (918) | 28.9 / 131.6 | 0 @ 105 | **wiped 116 s**, 8/8 alive |
+| 1 650 | 900 | 128 | 1 091 (910) | 28.9 / 82.2 | 0 @ 76 | **wiped 80 s**, 13/16 alive |
+| 3 850 | 1 900 | 32 | 8 | 42.5 / 42.7 | 1 892 @ 43 | 0/4 alive, dead at 17 s |
+| 3 850 | 1 900 | 64 | 134 | 42.5 / 79.1 | 1 774 @ 79 | 0/8 alive |
+| 3 850 | 1 900 | 128 | 959 | 39.0 / 118.9 | 957 @ 119 | 0/16 alive |
+
+- **The crossover is `PlanetaryDefenseII` (reach 1 650).** A 32-bay wing kills a colony at PD I and
+  cannot land one bomb at PD II; 900 shield is 2.2× its 676-bomb magazine. The measured floor, 262,
+  is the model's: 900 + 0.2×110 ≈ 922 needed against 660 delivered.
+- **Bay count multiplies per tier.** PD II costs ~6 hulls (922/169), PD III ~12 on paper - and the
+  128-bay arm still failed because the wing died first: System Defence Torpedo and Cloud Peak kill
+  all 16, so at PD III attrition replaces arithmetic as the limit.
+- **The stock bomber arrives late.** First bomb at 28.9 s, outside the 25 s `BombingLeadTurns`
+  window; the STSA D7 lands at 5.6 s. That is a hull property, not a tech one, and the ladder is
+  otherwise identical in the mod (same seven building XMLs, same tech costs): only the magazine
+  (169 vs 104 a hull) and PD III survival differ. STSA half and its table: `~/Code/STSA-Ship`
+  (`specs/stsa-planet.md`, `specs/stsa-tech-*.txt`).
+- **Design rule:** a bomber rung is worth buying while the target's defence reach is under 1 650.
+  Above it, bombs are a shield-stripping wave at 128+ bays, never a siege.
+
 ### How a knob becomes a flight
 
 The cluster table is a purchase order; the knobs are the work. Every flight in this phase is one of three

@@ -1,0 +1,2 @@
+# tech ladder, arm 2: PlanetaryDefenseI reach 650 - + Gun Emplacement, Colony Shield (300 shield)
+Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2,Neutron Bomber Mk2|bare|600||t2|level=4;habitable=28;troops=23;pop=4000;money=0;dock=0;seed=41700;buildings=Bunker,Military Outpost,Gun Emplacement,Colony Shield
