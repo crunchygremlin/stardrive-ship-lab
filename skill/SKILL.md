@@ -1938,7 +1938,11 @@ G10b ANVIL          1     5560         0     5560  LLM-D7 Anvil mk1 [CA]
 
 The tool is the mod's own: `tools/line-groups.py` (the table) and `tools/aar.py` (the same groups for
 the flown subset, plus per-opponent detail) in `~/Code/STSA-Ship`. Keep the labels stable - they are
-what lets a review say "G13 costs 10,480" and be understood next month.
+what lets a review say "G13 costs 10,480" and be understood next month. The AAR reports the **empire
+under test**, not a side of a duel: its `--race` names that empire and each flight is scored from the
+seat its **hull** says it is (`Terran/Fed_*` is StarFleet, `Klingon/Kling_*` Klingon), because the
+duel's `Empire` field is only the A/B slot marker. A mod-vs-mod flight between two of the tested
+empire's own ships is scored for both seats.
 
 ## 11. The self-update - what you do at the end of every run
 
