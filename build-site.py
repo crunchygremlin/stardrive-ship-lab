@@ -489,7 +489,7 @@ matters.</p>
 
 # --------------------------------------------------------------------------- index
 
-def index_page(ships_count, rows_count):
+def index_page(ships_count, rows_count, open_count):
     body = f"""
 <div class="grid">
  <a class="card" href="state.html"><b>State</b><span>Readiness, the champions by module signature, and
@@ -529,7 +529,7 @@ beats a symmetric wall.</li>
 </ul>
 
 <h2>What is open</h2>
-<p>Seventeen of {rows_count} matrix rows are unearned. The order to close them is on the state page:
+<p>{open_count} of {rows_count} matrix rows are unearned. The order to close them is on the state page:
 the heavy laser as a chaser's gun, the shield/armour split, plant coverage under simultaneous fire,
 ordnance depth, and the one genuine never-fire — <code>DisruptorTurret2x2</code>, silent inside its own
 range in 48 of 112 flight-sides.</p>
@@ -546,7 +546,7 @@ about building ships in it, published from
     return shell("StarDrive ship lab", "index.html", body,
                  lede="Era-1 warships built by hand, flown in an instrumented arena, and reported as "
                       "exchanges rather than opinions. One budget, {rows} questions, {won} answers so far."
-                      .format(rows=rows_count, won=rows_count - 17),
+                      .format(rows=rows_count, won=rows_count - open_count),
                  facts="<span>race: <b>Human / Terran</b></span><span>era: <b>1,830</b></span>"
                        "<span>flights: <b>5,425</b></span><span>designs: <b>%d</b></span>"
                        "<span>matrix: <b>%d rows</b></span><span>checked: <b>2026-11-28</b></span>"
@@ -565,7 +565,7 @@ def skill_page(src, out):
     entries = [e for e in toc if e[0] in (2, 3)][1:]
     aside = "<h2>On this page</h2>" + "".join(
         '<a class="l%d" href="#%s">%s</a>' % (lvl, hid, label) for lvl, label, hid in entries)
-    rows = len(re.findall(r"^\| M\d+ \|", text, re.M))
+    rows = len(re.findall(r"^\| (?:\*\*)?M\d+", text, re.M))
     return shell("The skill", "skill.html", body,
                  lede="The construction procedure itself: the knobs and the instrument that reads each "
                       "one, the ten tech clusters, the frozen steps, and the learning matrix below them.",
@@ -729,11 +729,16 @@ def main(argv=None):
     out.mkdir(parents=True, exist_ok=True)
 
     ships_count = len(list((src / "game/Content/ShipDesigns/Prototypes").glob("LLM*.design")))
-    rows = len(re.findall(r"^\| M\d+ \|",
-                          (src / "combat-data/skills/llm-ship-construction/SKILL.md").read_text(),
-                          re.M))
+    # Count every matrix row, including the bold ones (`| **M41** |`) the old pattern skipped, and
+    # read the open count off the status column instead of hard-coding it in the prose.
+    matrix_rows = [ln for ln in (src / "combat-data/skills/llm-ship-construction/SKILL.md")
+                   .read_text().splitlines()
+                   if re.match(r"^\| (?:\*\*)?M\d+", ln)]
+    rows = len(matrix_rows)
+    open_count = sum(1 for ln in matrix_rows
+                     if ln.strip().strip("|").split("|")[-1].strip().lower().startswith("open"))
 
-    (out / "index.html").write_text(index_page(ships_count, rows), encoding="utf-8")
+    (out / "index.html").write_text(index_page(ships_count, rows, open_count), encoding="utf-8")
     (out / "state.html").write_text(state_page(src, out), encoding="utf-8")
     (out / "skill.html").write_text(skill_page(src, out), encoding="utf-8")
     (out / "ships.html").write_text(ships_page(src, out), encoding="utf-8")

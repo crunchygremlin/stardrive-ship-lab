@@ -1,6 +1,6 @@
 ---
 name: llm-ship-construction
-description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; one skill per mod, with each mod's content tables rebuilt from a scan of that mod.
+description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; one skill per mod, with each mod's content tables rebuilt from a scan of that mod; and the civilian and orbital hulls (freighter, colony, construction, station), whose laws are area budgets and empire defaults rather than exchanges.
 ---
 
 # LLM ship construction (StarDrive, no script)
@@ -31,8 +31,9 @@ This file is a learning procedure, used in this order:
 
 Nothing enters §1–§10 except through the matrix. Nothing leaves the matrix without a loss.
 
-**No era cap.** Build from any hull and module the installed tree exposes - no freighters, stations or
-fighters, which are not duel hulls. Record each part's `reach` (root-cumulative research,
+**No era cap.** Build from any hull and module the installed tree exposes. Freighters, stations and
+fighters are not duel hulls and do not belong on the combat ladder, but they are buildable designs with
+laws of their own - the station as a fighting hull in §7c, the civilian and orbital set in §7d. Record each part's `reach` (root-cumulative research,
 `era-human.json`) beside the design so a capped run can be rebuilt, but reach never refuses a part:
 1,830 is the name of band 1 of the Human ladder, not a build constraint. Cap a run only when an era run
 is asked for, and then as its own named experiment with the cap written beside it. Long-form record: `evolution/ARCHETYPES.md` (ship classes), `evolution/STANCES.md`
@@ -191,6 +192,8 @@ reproduced; a probe that moves two dials at once is measured against nothing.
 | 17 | carrier sensor range | `Sensor1x2` / `Sensor2x2` count | json `AttackerSensor`; launch radius = sensor radius | §7b |
 | 18 | station stance | `DefaultCombatState` in the `.design` (station hull has 0 thrust) | json `DefaultCombatState`/`CombatState`; samples `combatState`, `desiredRange` | §7c |
 | 19 | troop bay + barracks | `TroopAssaultBay` count; barracks `TroopsSupplied` | snapshot `TroopBays`/`TroopCount`/`MechanicalBoardingDefense`; json `TroopLandings`, `Boardings` | §7c |
+| 20 | cargo share | hold modules x cells against the hull's surface | derived `Role` and `CargoSpaceMax` in the spawn snapshot | §7d |
+| 21 | orbital slot | station vs platform role; `IsShipyard` hull | colony screen orbital count (27 / 3), `GetMaintenanceCost` | §7d |
 
 Two rules the table encodes:
 
@@ -282,6 +285,83 @@ Counted from `reach`: 113 of 168 non-secret modules sit at or below 1,830, the s
 records for band 1. That is a census, not a gate - the other 55 are flyable today and the nearest are
 cheap (2,150 shields, 2,470 PD). Build at each module and hull that turns a dial an instrument already
 reads, write the reach beside the design, and cap a run only when it is asked for (M35).
+
+### Design sets and the research walk
+
+The walk runs over *designs*, not only over techs, so the design set is the other half of the tech
+tree. With `DisableShipPicker` on, `ShipTechLineFocusing.UseShipTechProgression` re-scores every
+researchable design on each pick: it sorts by the remaining locked bill, takes the cheapest
+design's researchable techs, and jumps a hull tech when a design has only its hull left. With
+`EnableShipTechLineFocusing` on, `ShipPicker` keeps one `BestCombatShip` until it is buildable and
+multiplies each candidate's bill by `researchDepth / techsResearched` - a penalty for sharing few
+already-known techs.
+
+Measured on vanilla (170 priceable Human designs, cheapest-closure bills): the whole set is bought
+out of **68 techs**, and only **22** of them - 16% of the sticker spend - sit off the top ship's
+path. That is what line focusing usually gets for free: the set is a corridor, so the cheapest-bill
+walk cannot wander. Three properties make a set branchy, and all three are authored:
+
+- **dead ends** - a tech exactly one design needs. It is paid for and never reused; count them,
+they are the cheapest thing in a roster to audit.
+- **branches per rung** - a rung that opens a weapon family buys cheap techs later rungs reuse; a
+rung that opens a *role* (carrier, bomber wing, station) buys a cluster for one hull.
+- **bill shape** - off-path share is a ratio, so it falls when the top ship's bill is huge even if
+the absolute detour did not shrink. Report off-path in credits beside the share, and per rung.
+
+The focusing switch changes none of those numbers; it picks which ship is chased, never which
+techs exist. At game start every design knows the same handful of techs, so the picker's ranking is
+the cheapest-bill ranking either way. Treat focusing as a tie-breaker between similar bills, not as
+a repair for a branchy set.
+
+Two rules follow for any ladder we write:
+
+- **an off-path budget per rung**, capped at roughly that rung's own bill or the next one's. It is
+  600 credits against a 700 bill or 17 000 against a 25 000 bill - the same permission, and it grows
+  on its own as the ladder gets expensive.
+- **essential roles are scheduled, not drifted into.** A bomber, troop, carrier or station rung
+  where the theme fields it; because it opens a role rather than a family it is the largest single
+  detour a rung can take, and it wants the late half where the bills can carry it.
+
+### The planetary-defence gate: when a troop ship pays
+
+Invasion is priced by the defender's buildings, not by the attacker's ship. `TotalInvadeInjure` is
+the sum of every military building's `InvadeInjurePoints` and it is applied in full to **every**
+landing troop (`Troop.TryLandTroop` -> `DamageTroop(planet.TotalInvadeInjure)`), behind a garrison
+that fights at full health. So "build troop ships now?" has a tech-score answer: compare the
+defence ladder the defender can have reached against the assault techs the attacker holds.
+
+Read **2026-12-01** from `game/Content` - **re-read it after any content change; these numbers are
+a reading, not a constant**:
+
+| tech | cost | reach | unlocks | injury added | cumulative | shield |
+|---|---:|---:|---|---:|---:|---:|
+| `Military` | 150 | 150 | Bunker 110 (Def 40, CS 50), Military Outpost 125 | 0 | 0 | - |
+| `PlanetaryDefenseI` | 500 | 650 | Gun Emplacement 75, Colony Shield 150 | 1 | 1 | +300 |
+| `PlanetaryDefenseII` | 1 000 | 1 650 | Planetary Shield 250, Heavy Autocannon 200 | 2 | 3 | +600 |
+| `PlanetaryDefenseIII` | 2 200 | 3 850 | Planet Fortification 500, System Defence Torpedo 550, Cloud Peak 600 | 2 | 5 | +1 000 |
+| `CorvetteSquadron` / `FrigateSquadron` | 550 / 800 | 1 150 / 1 950 | launch pads 350 / 550 | 0 | - | - |
+
+Attacker side, same comparison: `FigateEngines` (220, reach 360) lands `NuclearBombBay2x2`;
+`ShipboardAssault` (600, reach 1 100) lands `TroopAssaultBay` and `MarineBarracks2x2`;
+`SustainedWarefare` (750, reach 1 850) lands the 6x3 barracks.
+
+The rule of thumb, all else equal:
+
+- defence reach **< 650** (Bunker and Outpost, no injury): plain troop ships are the cheapest route
+  and the troop rung belongs to the early half.
+- **650-1 650** (one point of injury, a Gun Emplacement): troops still work at two to three times
+  the garrison, because a militia is 10 HP and every landing hull pays 1.
+- **>= 1 650** (Planetary Shield and Heavy Autocannon, injury 3): budget bombers first. Bomb bays
+  gate 1 290 points *earlier* than this, they kill the garrison (measured: 24 militia gone in
+  600 s under 4 bombers) and they make the landing cheaper than the defenders.
+- **>= 3 850** (Torpedo, Cloud Peak, Fortification, injury 5): the surface needs a wave, not a
+  transport. Measured on a full garrison: 30 troops landed 23, injury took 115 of their 300 HP on
+  touchdown, and the rest died killing one defender.
+
+Where to read it each time: `<Cost>` in `Technology/Socio-logistics/PlanetaryDefense*.xml` and
+`Military.xml`; `<Cost>`, `<InvadeInjurePoints>`, `<PlanetaryShieldStrengthAdded>` and `<Defense>`
+in `Buildings/Military/*.xml`; `UnlockedMod` / `TroopsUnlocked` for the assault modules. Recompute
+reach from the `<RootNode>` chain before quoting a crossover - repricing one node moves the gate.
 
 ### How a knob becomes a flight
 
@@ -1217,6 +1297,184 @@ a boarding landing, `false` is a friendly rebase or a recovered shuttle. The spa
 `TroopCount`, `TroopCapacity`, `MechanicalBoardingDefense`, `TroopBoardingDefense` and `TroopBays`, so a
 flight can be read without guessing what the hull brought.
 
+## 7d. Civilian and orbital hulls: freighter, colony, construction, station
+
+Four roles share one property: a duel cannot score them. The arena reads `dealt` against `taken`, and
+these hulls carry cargo, research, refining or a shipyard flag instead. Their build laws are still laws -
+they are read out of `RoleData`, `ShipDesignIssues` and the colony build code, and confirmed from the
+spawn snapshot rather than from a loss.
+
+### The role is derived from module **area**, not from the header
+
+`Role=` is a claim; `RoleData.GetDesignRole` (`RoleData.cs:30-99`) overwrites it from the modules:
+
+| if the design has | the role becomes |
+|---|---|
+| a `Colony` module | `colony` |
+| a salvage bay | `support` - a salvage ship is never a freighter or a warship |
+| `Role=freighter` + `Civilian` + cargo cells >= **50 %** of the hull surface | `freighter` |
+| a `Construction` module, on a hull at or above freighter | `construction` |
+| on a **freighter hull**, cargo cells >= **1 %** | `freighter`, and `ShipCategory` is set to `Civilian` |
+| on a freighter hull, no cargo module at all | reverted to `Unclassified`, with a log warning |
+
+So a freighter is a **cell budget**: cargo cells against the hull's own surface. Guns, armour, reactors
+and engines all count against that share. A freighter hull with a full gun deck can push the share down
+far enough that the ship stops being a freighter - it still spawns, still flies, and never trades.
+`IsFreighter` (`ShipDesign_Stats.cs:193`) is the conjunction that has to hold (`Role==freighter &&
+ShipCategory==Civilian && !IsSalvageShip`), and it is what `IsCandidateForTradingBuild` reads.
+
+Two header facts worth knowing because they are the exception: `Role=station` and `Role=platform` are
+taken at face value (`RoleData.cs:37-38`), and `IsShipyard` is copied from the **hull**
+(`ShipDesign.cs:105`), not from the `.design` header. A shipyard is a hull choice, not a flag you set.
+
+### Freighters: the hold is the ship
+
+`CargoSpaceMax` is the plain sum of every mounted module's `CargoCapacity` (`ShipStats.cs:91`), and the
+loading rate is a shuttle count: `ShuttlesFor(cargo) = cargo / 20`, clamped to 1-20
+(`CargoShuttles.cs:23`, `:146`). **Past 400 cargo the loading time stops improving** - the shuttles cap
+before the hold does. That is asserted, not inferred (`UnitTests/Ships/CargoShuttleTests.cs:106-112`).
+
+Cargo per cell and per credit, vanilla read 2026-12-01 (`ShipModules/**`); re-read for any other content
+root before quoting:
+
+| module | cells | capacity | cap/cell | cap/credit | cost |
+|---|---:|---:|---:|---:|---:|
+| `ContainerDeck` (3x4) | 12 | 35 | **2.92** | **1.46** | 24 |
+| `LargeCargoHold` (3x3) | 9 | 25 | 2.78 | 0.69 | 36 |
+| `ExoticStorage` (1x1) | 1 | 2 | 2.00 | 1.00 | 2 |
+| `MediumCargoHold` (2x2) | 4 | 6 | 1.50 | 0.75 | 8 |
+| `BasicCargoHold` (1x1) | 1 | 1 | 1.00 | 0.50 | 2 |
+| `SalvageUnit` (4x4) | 16 | 65 | 4.06 | 1.30 | 50 |
+
+`ContainerDeck` is the buy - three times the density of the 2x2 hold and twice its capacity per credit.
+The salvage pods are denser still and are the wrong module: a salvage bay turns the hull into `support`,
+and trade never takes a salvage ship (`ShipDesign_Stats.cs:193`).
+
+The flag defaults to **true** (`ShipModuleFlyweight.cs:252`), so a hold is offered on a freighter unless
+the module says `<FreighterModule>false</FreighterModule>`. Twenty-three vanilla modules say so - the
+heavy guns (`ArmoredTurret`, `DualMassDriver_2x5`, `PhasorTurret4x4`, `DisruptorTurret4x4`,
+`FusionTurret3x3`, the two `DarkMatterCannon`s, `ArmoredMissile`, `ClusterMissile`, `Hellstorm`, `LRMmk3`,
+`Light Torpedo`), the research and processing units, the repair drones, the warp inhibitor and the
+salvage pods. Everything else is offered. A hand-authored freighter that mounts one of those guns is a
+ship a player cannot rebuild in the yard, whatever the game does with the file.
+
+What the stock freighters look like, same read - 24 designs, all cargo, no doctrine:
+
+| design | hull cells | cargo cells | share | capacity | cost | guns |
+|---|---:|---:|---:|---:|---:|---:|
+| Draylok Transporter L | 256 | 178 | 69.5 % | 444 | 587 | 0 |
+| Trawler Transport L | 144 | 97 | 67.4 % | 281 | 291 | 0 |
+| Large Freighter | 216 | 128 | 59.3 % | 326 | 407 | 0 |
+| Ralyeh Transport L | 224 | 104 | 46.4 % | 269 | 326 | 0 |
+| Medium Freighter | 126 | 45 | 35.7 % | 97 | 233 | 0 |
+| Small Transport | 40 | 14 | 35.0 % | 18 | 79 | 0 |
+
+The band is **32-70 % cargo cells**, capacity 11-444, cost 69-587, and 22 of the 24 carry no gun at all.
+Two carry two. That is the whole genre: a design that needs a gun to be worth flying is not a freighter.
+
+### Stations and orbitals: what the empire will actually buy
+
+A station is an orbital a **planet** builds, not a shipyard product, and the numbers that decide it are
+slots and upkeep, not dps:
+
+- **27 orbitals a planet** (`ShipBuilder.OrbitalsLimit`), of which **3 can be shipyards**
+  (`ShipYardsLimit`), enforced per planet at `Planet_BuildDefenses.cs:370-378`.
+- **The governor builds them and picks by cost.** `BuildOrScrapStations` asks
+  `Owner.BestStationWeCanBuild` / `BestPlatformWeCanBuild` (`:272-273`), which is
+  `BestShipWeCanBuild(role)`. So a second, cheaper station design does not sit beside the first - it
+  becomes what every colony in the empire builds. Price a station as the empire's default, not as a
+  private toy.
+- **The wanted count rises with colony rank** (`:532-566`): nothing at ranks 1-2; 3 platforms / 1 station
+  at rank 3; 5 / 2 / 2 (platforms / stations / shipyards) at rank 5; 9 / 6 / 3 at ranks 14-15. Platforms
+  and stations are **halved when the empire is not at war**, and a research colony wants no shipyard.
+- **Upkeep is the cheapest in the game.** A station or platform pays x0.35 of cost-based upkeep (x0.7 of
+  hull-based), then the civilian modifier and half again under Privatization
+  (`ShipMaintenance.cs:56-73`). A 3.4 M-HP station costs a fraction of a capital's upkeep.
+
+The build gate differs from a ship's in four places (`ShipDesignIssues.cs`):
+
+| check | ships | stations | platforms |
+|---|---|---|---|
+| no command module | Critical | **Critical** | exempt (`:112`) |
+| 1 command module and >= 500 cells | Major | **Major** (`:118`) - past 500 cells, carry two | Major |
+| hangars + `HoldPosition` | - | **Critical** (`:126`) | Critical |
+| short ammo time | `LowOrdnance` | `LowOrdnance` | **skipped** (`:188`) |
+
+`IsStation` is `Role==station && !IsShipyard` (`ShipDesign_Stats.cs:184`), so declaring a hull a shipyard
+changes what the design *is*, not just its label - and a weapon with `ExcludesStations` cannot target a
+station at all (`Weapon.cs:784-785`), so read the enemy's fit before assuming a station's dps will be
+answered.
+
+The stock stations sort into three classes, same 2026-12-01 read:
+
+| class | hull | cost | guns | example |
+|---|---|---:|---:|---|
+| small | 784 cells (28x28) | 1,640-3,548 | 20-36 | `Terran Small Station mk1-a` |
+| line | 2,300-2,842 cells | 4,900-16,500 | 31-131 | `Terran-Station mk2`, 6,365 / 70 |
+| economy | 1,768-2,500 cells | 4,300-11,300 | 32-82, plus 5-10 % cargo cells | `T-Research Station mk2`, 6,792 / 45 |
+
+The economy class is flagged by its modules, not by its name: `IsResearchStation` needs
+`BaseResearchPerTurn > 0` and `IsMiningStation` needs `BaseRefiningPerTurn > 0`
+(`ShipDesign_Stats.cs:194-195`), and only `ResearchArray` / `ResearchLab` / `ProcessingUnit` add either.
+A "research station" with no array is a gun platform with a misleading name.
+
+### What can be checked, and what has to be flown
+
+- **A station** flies in the arena like any other design (§7c), so it gets Gate 1 and a corpus.
+- **Gate 1 still applies to all of them.** `check` reports the derived role and any Critical issue, which
+  is how a freighter that no longer derives as a freighter, or a 600-cell station with one cockpit, is
+  caught before it reaches a save.
+
+### Freighter throughput: the `cargo` verb
+
+`_runner` has a `cargo` verb (`Program.cs:44-47`), and `UnitTests/Ships/FreighterCargoTests.cs` is the
+scenario behind it: `design | systems | colonies | freighters | turns | tag | overrides`. It builds two
+or three solar systems 250,000 units apart, one colony or two in each, makes the first a surplus farm
+world and the rest importers that work no farms, then runs the empire's own hand-out rule every turn -
+an idle freighter goes to the importer with the least food on the way - and counts every pickup and
+unload rather than the colonies' stores.
+
+Freighters, three systems x two colonies (five importers), 100 turns of 5 s, a 150-food store
+each, the farm making 40 a turn, colonies of 1 B (vanilla read 2026-12-02,
+`combat-data/cargo-scenarios.txt`). The last row is the LLM build,
+`Prototypes/LLM Owl Freighter.design` - the same hull with a 153-food `ContainerDeck` hold sized to
+the store, 288 mass against the stock L's 328 and `stl` 247 against 217:
+
+| design (hold) | ships | food delivered | fed from turn | stores at cap |
+|---|---:|---:|---:|---:|
+| `Owlwok Freighter S` (11) | 4 / 8 / 12 | 374 / 748 / 1085 | never / 35 / 9 | 0 / 0 / 2 |
+| `Owlwok Freighter M` (39) | 4 / 8 / 12 | 909 / 1153 / 1158 | 90 / 12 / 11 | 1 / 2 / 3 |
+| `Owlwok Freighter L` (174) | 2 / 4 / 8 | 855 / 1125 / 1161 | never / 24 / 11 | 1 / 2 / 5 |
+| `LLM Owl Freighter` (153) | 2 / 4 / 8 | 849 / 1130 / 1160 | never / 24 / 13 | 2 / 2 / 3 |
+
+Four rules come out of it, and only the first is about the hold:
+
+- **The trip, not the hold, is the unit of throughput.** A three-system round trip is roughly 11-20
+  turns for these hulls, so a design delivers its hold about once a cycle whatever the hold is.
+- **Delivered food saturates at what the stores and the colonists take** - five 150-food stores plus
+  1 B of people each is about 1,250 units in 100 turns. Past that a twelfth M-ship adds 5 units in 100
+  turns (1,158 against 1,153); extra ships buy *how soon the stores fill*, not volume.
+- **A store takes only what it has room for.** A 174-hold L loading for a 150-food store leaves with 41
+  on average (4 ships) and cycles the rest - hold past the importer's store is wasted cargo.
+- **One freighter per store at a time.** An inbound ship reserves its whole hold as `IncomingFood`
+  (`Planet_Trade.cs:75-101`), closing that store until it lands, so ships beyond the number of open
+  importers idle. That is why 4 L-ships reach 96 % of an 8-ship fleet's food.
+
+Read a freighter as `hold x importers / cycle`: size the hold to the store, and the fleet to the number
+of importing colonies, not to the tonnage you want to move.
+
+**The hold is a floor, not a rate.** The LLM build cuts the hold from 174 to 153 and the hull from 328
+to 288 mass (`ContainerDeck` at 0.51 mass per unit of cargo against `MediumCargoHold` at 1.0, plus no
+`BasicCargoHold`), so it is 12 % lighter and its `stl` is 14 % higher. It delivers 849 / 1,130 / 1,160
+against the stock ship's 855 / 1,125 / 1,161, and its average pickup is 41.4 against 41.0: **the
+lighter, faster, smaller-hold ship moves the same food.** The pickup is capped by the store's free room
+and the drop by the colonists' appetite, so buy a hold at least the store's size and spend nothing more
+on it - the cells past that are worth nothing at any hull speed.
+
+Before quoting the table, know that the seed is the line's index in the spec (`DefaultSeed + index`), so
+appending a design re-rolls every earlier row. Regenerate the whole file and quote one run; never splice
+rows from two runs.
+
 ## 8. Side branches - take them for a reason
 
 * **Shields** convert production into **time**, not kills: 0.33–0.53 exchange, and the one design that
@@ -1651,7 +1909,7 @@ And one thing that is not an axis but is the goal: **the build has to transfer a
 (M21). Everything above is taught on one family at a time; that cell is what makes the line
 family-agnostic instead of a pile of laser ships with the labels changed.
 
-## The matrix, as it stands (2026-11-28)
+## The matrix, as it stands (2026-12-02)
 
 | id | tier | claim | probe / input | loss | n | status |
 |---|---|---|---|---|---|---|
@@ -1711,6 +1969,10 @@ family-agnostic instead of a pile of laser ships with the labels changed.
 | M53 | MEASURED | **a boarding carrier's defence is its cockpit plus its own troops**: `TroopCombatDefenseTurn` rolls every troop aboard at `BoardingStrength` per `Strength`, so `TroopBoardingDefense` adds to `MechanicalBoardingDefense` | `CV26` run JSON `ShipA`/`ShipB`: player Kestrel mechanical 10 + troop 80 = 90; Cordrazine Kestrel 10 + 56 (8 x `Owlwok Infantry` 7); `mk3-d` 50 + 0 | one marine takes an **empty** Kestrel (10, ~3 rounds) and is deleted by a loaded one (~36 defence successes in round one); no Kestrel was captured in 20 flights | 20 | frozen -> §7c |
 | M55 | MEASURED | **the flak turret's value is that it is the shortest damage-dealing gun aboard**: `WeaponsMinRange` is built from `DamageAmount > 0.1` weapons only, so `ShortRange` = min x 0.9 is set by the flak and never by a zero-damage EMP mount | `LLM Kestrel TA1 Flak SR` = `TA1 SR` with 2 `EMPTurret2x2` -> 2 `FlakTurret` in the same cells, 4 opponents x 20 flights, both seats, 600 s, one knob | flak 4,321 shots / 812 k absorbed; park 4,050 against 12,600 for the EMP fit; `Apollo` **10/20 captured** (10/10 player seat) against **0/20** in both EMP arms, landings 114 vs 59/56; median L 1.34 vs 1.13, so captures not exchange | 240 | closed -> §7c |
 | M54 | LAW | **a stun cuts the boarding load to four marines, not one**: EMP only changes `mechanicalDefenseChance` (50 -> 20 per pool point), so the pool deals 0.2 damage a point a round instead of 0.5, against 4.5 attack a marine | dice model (10-`Strength` marine, 45 dice, 5 s `TurnTimer` rounds, pool 50, level 0, 40k trials) validated against the CV26 wall: at 50 % it gives 4 marines 32 %, 5 98 %, 6 100 %, which is the measured "6 landings capture, 5 or fewer never" | at 20 %: 1 marine **0 %**, 2 0.1 %, 3 **67 %**, 4 **99.9 %**, 5 100 %; 4 capture in 20 s and 3 in 30 s, so the stun must outlast 20-30 s; pool 30 falls to 2, an 80-defence `CIC` still needs 5-6 | 0 (model) | frozen -> §7c |
+| M57 | LAW | **a freighter is defined by cargo area, not by its header**: `GetDesignRole` re-derives the role and wants cargo cells >= 50 % of the hull surface on a non-freighter hull, >= 1 % on a freighter hull, and reverts a cargo-less freighter hull to `Unclassified` | code `RoleData.cs:30-99`; `IsFreighter` at `ShipDesign_Stats.cs:193` | - | - | frozen -> §7d |
+| M58 | ANSWERED | **freighter throughput is a cycle, not a hold**: the `cargo` verb drives `FreighterCargoTests` - two or three systems, one farm world, the rest importing, one design and fleet size per line | three systems x two colonies, five 150-food stores, 100 turns of 5 s: 4 `Owlwok Freighter L` (174 hold) deliver 1,120 and keep every store fed from turn 25; 8 deliver 1,165 with all five stores at cap; 12 `Owlwok Freighter M` (39 hold) deliver 1,164 against the 8-ship 1,153 | 4 L = 96 % of 8 L | 0 | measured 2026-12-02, `combat-data/cargo-scenarios.txt`. The trip (roughly 11-20 turns a cycle), the store the goods land in (a 174 hold on a 150 store leaves with 42) and one inbound ship per store (`IncomingFood` closes it) set the rate; the hold only sets the load |
+| M59 | LAW | **the governor picks orbitals by cost, so a station design is an empire default**: `BuildOrScrapStations` builds `BestStationWeCanBuild`, 27 orbitals a planet with 3 shipyards, wanted counts by colony rank and halved without a war | code `Planet_BuildDefenses.cs:272-273, 370-378, 532-566`; `ShipBuilder.cs:13-14` | - | - | frozen -> §7d |
+| M60 | LAW | **a station's validator is a ship's plus three**: no-command Critical, a second command module Major past 500 cells, hangars with `HoldPosition` Critical - and a platform is exempt from no-command and from `LowOrdnance` | code `ShipDesignIssues.cs:112, 118, 126, 188`; `IsStation` at `ShipDesign_Stats.cs:184`; `ExcludesStations` at `Weapon.cs:784` | - | - | frozen -> §7d |
 
 ### What the open cells say in order
 
