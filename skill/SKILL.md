@@ -1418,6 +1418,42 @@ The economy class is flagged by its modules, not by its name: `IsResearchStation
 (`ShipDesign_Stats.cs:194-195`), and only `ResearchArray` / `ResearchLab` / `ProcessingUnit` add either.
 A "research station" with no array is a gun platform with a misleading name.
 
+### Freighters also supply stations - and that is a second target type
+
+A freighter's trade plan has two shapes, not one. `Plan.PickupGoodsForStation` /
+`DropOffGoodsForStation` (`ShipAI.cs:641`) carry a `TargetStation` ship instead of a `Planet`
+(`ShipAI.Goals.cs:498-521`), and the load is sized against the **station's own cargo hold**:
+
+- **Who asks for it.** `SupplyGoodsToStation` (`Commands/Goals/SupplyGoodsToStation.cs`) is added by
+  `MiningOps.cs:233` for a mining station (food on a non-cybernetic empire, production on a cybernetic
+  one) and by `ProcessResearchStation.cs:207` for a research station (production). The empire picks the
+  exporter and the ship itself, through `Empire.TryDispatchGoodsSupplyToStation`.
+- **How much loads.** `Planet_Trade.ExportableFood(exportPlanet, Ship targetStation, eta)`
+  (`:374-386`) starts from `targetStation.CargoSpaceMax` - or `MiningStationCargoSpaceMax`, which is
+  **half** of it (`Ship_Cargo.cs:36`) - and subtracts the food the station will burn on the way
+  (`TotalRefining x MiningStationFoodPerOneRefining`, one food per refining point,
+  `GamePlayGlobals.cs:46`, over the trip's ETA). Only `ExportFood` is gated; a station has no
+  `ImportFood` state, so the station's economy does not refuse a delivery.
+- **No inbound reservation.** Unlike the planet version, the station overload never reads a station-side
+  `IncomingFood`, so several freighters can be aimed at one station and the later ones unload into a
+  full hold. That is the asymmetry against the planet rule ("one inbound ship per store").
+- **How much unloads.** `UnloadGoodsForStation` (`ShipAI_Trade.cs:105-137`) gives a mining station at
+  most `MaxSupplyForMiningStation = MiningStationCargoSpaceMax - GetFood()` (`Ship_Cargo.cs:37`), so
+  half the hold is kept as the station's own refining buffer; a non-mining station takes
+  `CargoSpaceFree`. Gates: `CanSupplyStation` wants the same loyalty for exporter and station, an
+  unquarantined exporter and a station that is not dismantling; `CanDeliverToStation` adds an active
+  station and no `InTradeBlockade`.
+- **The station teaches the empire how to build freighters.** After every unload the empire records
+  `UpdateAverageFreightFTL` / `UpdateAverageFreightCargoCap` and calls
+  `IncreaseFastVsBigFreighterRatio(fullBeforeUnload && CargoSpaceUsed < 1 ? UnloadedAllCargo :
+  ExcessCargoLeft)`, then may refit the ship (`CheckForRefitFreighter(ship, 10)`). So a hold bigger
+  than the station's `CargoSpaceMax` is logged as wasted cargo and pushes the empire's own build ratio
+  toward smaller, faster hulls - the same conclusion the planet table reaches, from the other side.
+
+Station supply is read, not yet flown: the `cargo` verb's importers are planets, so a station run
+(mining station hold = 50 % of the design's cargo, refining consumption per turn, two ships racing one
+station) is its own scenario before any number about it is quoted.
+
 ### What can be checked, and what has to be flown
 
 - **A station** flies in the arena like any other design (§7c), so it gets Gate 1 and a corpus.
