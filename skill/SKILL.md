@@ -476,6 +476,23 @@ Same PD II world, `seed=41700`, 600 s, specs `combat-data/bb-class-*.txt`:
   wing - which in vanilla means cruisers and above. Frigates and gunships are shield-stripping
   screens at 1 000+ bays, not siege hulls.
 
+**Is the ladder the hull or the roster?** Both, and only the first half moves. A hand-built
+`HeavyGunboat` (10 bays, 26 `OrdnanceLocker`, two `HVVulcanCannon`) carries **3 422 ordnance =
+1 711 bombs** where the stock `Hellmaker` carries 90 on the same 108 cells - so the magazine is a
+design choice, not a volume limit. Flown at PD II it still crosses at **16 hulls**, not 2: eight
+hulls delivered 364 bombs and died, twelve delivered 919 and left the shield at 900, sixteen wiped
+at 132.9 s. The surviving constraint is `bays x launch rate x hulls that stay in the fight`, which
+is why the stock ladder's crossover barely moves (18 -> 16). Two design facts fall out:
+
+* **A no-weapon hull cannot bomb at all.** `ShipAI.Combat` flees any ship with `Weapons.Count == 0`,
+  so a pure locker barge closes and is ordered away. Budget a gun for the approach, not for damage.
+* **The custom hull pays in approach time.** First bomb 68-72 s against the stock frigate's 45 s.
+
+**PD III ends the class question.** 1 900 shield plus `System Defence Torpedo` and `Cloud Peak`:
+12 cruisers delivered 1 547 bombs (81 % of the shield), 32 frigates 1 109, 4 battleships 98 - every
+arm ended with the wing dead and the shield at full. Above PD II bombs are a 128-bay stripping
+wave, whatever class carries them, and no magazine size changes that.
+
 ### How a knob becomes a flight
 
 The cluster table is a purchase order; the knobs are the work. Every flight in this phase is one of three
@@ -1566,7 +1583,8 @@ A freighter's trade plan has two shapes, not one. `Plan.PickupGoodsForStation` /
 
 Station supply has now been flown. `_runner station` (`Program.cs`) and
 `UnitTests/Ships/FreighterStationSupplyTests.cs` are the scenario behind it:
-`design | freighters | turns | tag | overrides`, one surplus colony and a cluster of five
+`design | freighters | turns | tag | overrides` (`stationcargo=` scales the station's hold, below),
+one surplus colony and a cluster of five
 `Basic Mining Station`s 250,000 away on a ring, 100 turns. A station refines 4 points and the content
 burns 0.25 food per point, so one station eats 1 food a turn: the cluster wants 5/turn and holds 800
 in total, 160 a station (vanilla read 2026-12-02, `combat-data/station-scenarios.txt`; the run was
@@ -1625,8 +1643,40 @@ It does not beat the freighter it was meant to replace, and that is the finding:
   first full buffer at every fleet size: stocked turn 44 / 27 / 13 against 39 / 25 / 11.
 - **So the station freighter is the planet freighter.** The 153-hold `LLM Owl Freighter` delivers
   within 1 % of the biggest stock design at a third of its mass and stocks the cluster first at two
-  and four ships. The lever left is the route - the cluster's distance and the 160 buffer - not the
-  ship.
+  and four ships. The lever left is the route and the station's own hold, not the ship - and the
+  next section flies the hold.
+
+### More station storage buys load, not supply
+
+The obvious next lever is the station's 160: bolt on cargo and the freighter has somewhere to put
+the 161 it already carries. It works, and it is still the wrong lever.
+
+`stationcargo=` on the `station` runner multiplies the station's `CargoSpaceMax` after spawn, which
+is exactly what a storage mod does to it - `MiningStationCargoSpaceMax` is half of it. Same seed
+(9092), two ships, five stations burning 5/turn, spec `combat-data/station-buffer-scenarios.txt`:
+
+| station hold | Kuma pickup / arrived | Owl pickup / arrived | stocked by (Kuma / Owl) | short (Kuma / Owl) |
+|---|---|---|---|---|
+| 160 (vanilla) | 83.3 / 1,050 | 78.1 / 1,093 | 44 / 38 | 125 / 106 |
+| 320 (2x storage) | 146.6 / 1,760 | 133.1 / 1,863 | 44 / 39 | 126 / 109 |
+| 640 (4x storage) | 161.0 / 1,932 | 153.0 / 2,142 | 42 / 38 | 120 / 108 |
+
+- **The load grows; the hunger does not move.** Doubling the hold nearly doubles the average pickup
+  (83 to 147 on the Kuma) and lifts the run from 1,050 to 1,760 delivered, yet the shortfall stays at
+  ~125 and the cluster is stocked on the same turn. The 125 is the queue for a first delivery - five
+  stations, two ships, one load each per ~15 turns - not the cap, so no amount of storage removes it.
+- **At 4x the ship becomes the limit, and the slow ship still loses.** The Kuma loads exactly its
+  161 every trip and leaves 161 in its hold, while the 153-hold Owl delivers 10 % more (2,142 against
+  1,932) because it makes 14 trips to the Kuma's 13. Trips beat tons at this distance; a bigger
+  station makes a bigger hull no more worth building.
+- **The mod is 120 cells, and the empire pays it everywhere.** The vanilla `Basic Mining Station`
+  occupies 356 of its 784 cells, so +320 cargo is ten `ContainerDeck`s (3x4, 35 cap each): +240
+  credits, +180 mass - and `BestStationWeCanBuild` picks one station design for the whole empire, so
+  every colony's orbital is rebuilt heavier, not just the one being supplied.
+- **Same verdict at four and eight ships.** At 2x storage, 4 ships deliver 1,954 (Kuma) / 1,987
+  (Owl) and 8 ships 1,996 / 1,994 - a flat ~20/turn that is the 1,600 buffer filling, after which the
+  extra ships sit on 732 / 726 units no station had room for. The Owl still stocks the cluster first
+  at every size (39 / 25 / 12 against 44 / 28 / 13).
 
 **A friendly colony rearms, recharges and heals an orbiting ship, but never feeds it.** Once a turn
 `Planet.UpdateOwnedPlanet` calls `GeodeticManager.AffectNearbyShips` (`Planet.cs:885`,
