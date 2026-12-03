@@ -1775,6 +1775,20 @@ and the support hull can add bombs only to a fleet that already qualified. Salva
 `Role=support` but the military planner skips them (`IsSalvageShip` guard), so they never fill the
 slot.
 
+**A race with no non-salvage `Role=support` design has no support slot at all.** The flag the picker
+reads is `Empire.CanBuildSupportShips`, set by `MarkShipRolesUsableForEmpire` only for
+`Role=support && !IsSalvageShip`; the role is the `.design` header, because `RoleData` is recomputed
+only in the shipyard or with `--fix-roles`. Without the flag `FleetRatios` forces `MinSupport = 0`, so
+`GetCoreFleet` and `GetSupplementalFleet` add nothing, `ShipsPerFullFleet` is one hull smaller, and
+nothing is substituted - `ShipBuilder` also filters salvage ships out of every role pick, so the
+salvage ship cannot stand in. In vanilla that race is **Opteris**, whose only support-role files are
+salvage ships. The opposite failure is more common: Corsair, Draug, Kulrathi, Ralyeh and Vulfar
+declare `Role=support` on hulls with no supply bay and no repair drone (12-106 cells, up to 12
+weapons), so the flag is true and the slot is filled by a ship that resupplies nothing. Only
+Cordazine (`Kwark support`), Human (`IronMaiden mk2`), Draylock (`Vulture`), Pollops
+(`SunFlower`/`RaptorLake`) and Remnant (`Support Drone`) carry a bay or a drone. The picker checks
+the label, never the modules.
+
 **Measured (2026-12-03, fleet lab, 180 s, seeds 12345/777).** `LLM Support Frigate L1`: Heavy Gunboat,
 94/94 slots, 2 `OrdnanceSupplyBay` + 1 `RepairDrone` + 1 `NuclearBombBay2x2` + `LRMmk1` + `EnergyPDRapid`
 + `Shield_1KW`, 280 production, 170 % power, 354 ordnance, `gunRange` 13 000 against the stock
@@ -1805,6 +1819,13 @@ text's "50" is wrong), twice a 72-round boat's load, so what runs out is one lau
   is the only ship in the arm that takes damage - all 26-30 % at 9 700 range, before it closes, while
   the unarmed variants fly to 400-3 000 m untouched. Spend the 8 two-cell recesses on bays and
   lockers, and treat the reserve as funding for the next shuttle rather than a magazine.
+- **The bay is the lever only while the pool outlasts it (600 s, seeds 12345/777/4242).** The lone
+  Broadside in the reference arm is destroyed at 37-40 s on every seed, before a second magazine, so
+  the unsupported arm never tests resupply - all four attackers and all four defenders are gone by
+  600 s. A supplier in the slot keeps the boat to 430-600 s, and the arm wins 3/3 (L2), 2/3 (L3),
+  1/3 (L1). L2's three bays refilled 16 times to L3's 14: 698 and 728 ordnance fund about five
+  141-round shuttles each, so past ~5 loads in 600 s the pool, not the bay count, is the limit. The
+  180 s "third bay = one extra delivery" holds only while `pool / 141 > bays x window / 60`.
 - **The carrier slots are the worst deal in the picker.** At 600 s the Light Carrier group (7 613)
 kept 1/4, launched 8 hangar ships and killed **no** defender; the cost-matched gun group (5 388) kept
 2/5, killed 3 and held its first loss to 264 s. `bays x wing / cooldown` is paid in minutes, and at
