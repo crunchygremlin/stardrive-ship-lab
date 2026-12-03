@@ -1746,6 +1746,59 @@ Before quoting the table, know that the seed is the line's index in the spec (`D
 appending a design re-rolls every earlier row. Regenerate the whole file and quote one run; never splice
 rows from two runs.
 
+## 7c. The support slot: the picker counts hulls, not production
+
+Before designing a support ship, read the picker. `FleetBuildRatios.yaml` asks for **Support [1,2] at
+every tier**, Carriers [3,5] from the cruiser tier, Bombers [1,3]; `FleetRatios` takes the **Min**
+unless `EnableRandomizedAIFleetSizes` is on, so a cruiser-tier AI fleet wants 1 support, 3 carriers
+and 1 bomber before it leaves the yard. `FleetShips.GetCoreFleet` only adds carrier and support once
+a core hull exists, and `IsCombatShip` counts both, so a support hull joins the fleet and
+`Fleet.SortIntoFlanks` puts it in the **Rear**.
+
+**The slot count is cost-blind; the cost is not free.** `RoleCounts.CalculateDesiredShips` is
+`Ceiling(buildBudget / PerUnitMaintenanceMax)` with `buildBudget = PerUnitMaintenanceMax x
+capacity/totalFleetMaintenance x wantedMin`, so the design's own cost cancels. A cheaper support hull
+does **not** buy more support slots. What it does buy is the role's contribution to
+`TotalFleetMaintenanceMin` (`PerUnitMaintenanceMax x MinSupport`), the denominator every role's build
+capacity divides by - an expensive support hull shrinks the rest of the fleet.
+
+**Role is inferred from module area, and bomber is tested first** (`RoleData.GetDesignRole`): >5 % Bomb
+-> `bomber`, then >10 % hangar -> `carrier`, then >10 % supply/troop hangar or >10 % special (supply
+bay, repair drone, warp inhibitor, transporter) -> `support`. A 2x2 bomb bay on a 94-slot hull is
+4.26 %, so **one bay is the most a hull that size can carry and stay a support ship**; a second makes
+it a bomber. Two supply bays plus one repair drone = 12.8 % -> support.
+
+**Bombs on a support hull are cargo, not a bomb package.** `FleetShips.BombSecsAvailable`,
+`GetBombers` and `Fleet.ReadyBombSecs` all gate on `DesignRole == bomber`, so the bay never counts
+toward the fleet's bomb budget: the assault task only exists if role-bombers supply the bomb seconds,
+and the support hull can add bombs only to a fleet that already qualified. Salvage ships are
+`Role=support` but the military planner skips them (`IsSalvageShip` guard), so they never fill the
+slot.
+
+**Measured (2026-12-03, fleet lab, 180 s, seeds 12345/777).** `LLM Support Frigate L1`: Heavy Gunboat,
+94/94 slots, 2 `OrdnanceSupplyBay` + 1 `RepairDrone` + 1 `NuclearBombBay2x2` + `LRMmk1` + `EnergyPDRapid`
++ `Shield_1KW`, 280 production, 170 % power, 354 ordnance, `gunRange` 13 000 against the stock
+`Hellmaker mk1-a`'s 3 100.
+
+| arm | prod | alive | ref survived | 1st loss | defenders | hp |
+|---|---|---|---|---|---|---|
+| ref group (4 ships) | 5 146 | 2/4 | 180 | 40 s | 4/4 | 4.00 |
+| ref + support frigate | 5 426 | 4/5, 4/5 | 180, 180 | 10, 4 s | 3/4 | 3.00 |
+| ref + 2 support frigates | 5 706 | 5/6, 4/6 | 180, 180 | 123, 11 s | 3/4, 4/4 | 3.00, 3.73 |
+| ref + `Kwark support mk1` | 7 927 | 5/5, 5/5 | 180, 180 | 0, 0 s | 3/4 | 3.00 |
+| cost-matched gun group | 7 265 | 2/4 | 180 | 6 s | 4/4 | 4.00 |
+
+- **A 280-production hull bought what the 2 781-production one bought**: 4/5 against 5/5, both alive
+at 180 s, both costing the defender a ship. In this window the slot buys a hull that soaks alpha, not
+a support system.
+- **The resupply did not land.** The missile boat ended 6/72 with one frigate and 5/60 with two, while
+the Kwark arm ended 72/72 on one seed; the frigate's own pool ended 54-77/232 because its rounds went
+into its own LRM. One shuttle per bay per 60 s does not keep a 72-round boat fed in 3 minutes.
+- **The carrier slots are the worst deal in the picker.** At 600 s the Light Carrier group (7 613)
+kept 1/4, launched 8 hangar ships and killed **no** defender; the cost-matched gun group (5 388) kept
+2/5, killed 3 and held its first loss to 264 s. `bays x wing / cooldown` is paid in minutes, and at
+600 s the wing still has not out-earned three gun hulls.
+
 ## 8. Side branches - take them for a reason
 
 * **Shields** convert production into **time**, not kills: 0.33–0.53 exchange, and the one design that
