@@ -397,9 +397,9 @@ def ships_page(src, out):
     body += "<h2>Layouts</h2><p class=note>One cell per character, the left edge is the bow; the letter " \
             "key is under each grid.</p>" + "".join(details)
     return shell("Ships", "ships.html", body,
-                 lede="Thirty-eight hand-authored era-1 hulls, with the one thing that matters: what is "
-                      "bolted on, and how many cells it costs. The champion subset is on the state page; "
-                      "this is the whole workshop.",
+                 lede="%d hand-authored hulls, with the one thing that matters: what is bolted on, and "
+                      "how many cells it costs. The champion subset is on the state page; this is the "
+                      "whole workshop." % len(designs),
                  facts="<span>designs: <b>%d</b></span><span>hull: <b>Heavy Gunboat 6&times;18</b></span>"
                        "<span>era: <b>1,830</b></span><span>authored: <b>hand, no script</b></span>" % len(designs))
 

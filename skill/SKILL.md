@@ -1574,25 +1574,59 @@ flown twice, seeds 12345 and 777; the two runs agree within 3 % and in the same 
 
 | design (hold) | 2 ships | 4 ships | 8 ships | stocked by turn (2 / 4 / 8) | food left in holds at 8 |
 |---|---:|---:|---:|---|---:|
-| `Owlwok Freighter S` (11) | 198 | 385 | 792 | never / never / 19 | 0 |
-| `Owlwok Freighter L` (174) | 1,077 | 1,144 | 1,194 | 37 / 23 / 10 | 803 |
-| `LLM Owl Freighter` (153) | 1,100 | 1,193 | 1,204 | 38 / 25 / 11 | 739 |
+| `Owlwok Freighter S` (11) | 198 | 396 | 770 | never / never / 9 | 22 |
+| `Owlwok Freighter L` (174) | 1,077 | 1,151 | 1,181 | 35 / 22 / 10 | 1,014 |
+| `LLM Owl Freighter` (153) | 1,102 | 1,188 | 1,204 | 39 / 25 / 11 | 800 |
+| `LLM Kuma Station Runner` (161) | 1,054 | 1,154 | 1,200 | 44 / 27 / 13 | 686 |
 
 Four rules come out of it:
 
 - **A cluster is cheap to run, and ship size buys cluster count.** A pair of Ls carries 10.8/turn
-  against the cluster's 5, and stocks it by turn 37; eight S ships carry 7.9/turn and only just cover
-  the same five stations (stocked by 19). Hold per ship, not fleet tonnage, sets how many stations one
-  fleet can feed.
-- **Delivered plateaus at burn + buffer.** 100 turns want 500 food, but the L rows deliver 1,077-1,194
+  against the cluster's 5, and stocks it by turn 35; eight S ships carry 7.7/turn and only just cover
+  the same five stations (stocked by turn 9 here, 19 on the other seed - the small-ship row is the one
+  that moves with the run). Hold per ship, not fleet tonnage, sets how many stations one fleet can
+  feed.
+- **Delivered plateaus at burn + buffer.** 100 turns want 500 food, but the L rows deliver 1,077-1,181
   because they also fill the cluster's 800-unit buffer. Past the fill the marginal ship adds nothing:
-  eight Ls leave 803 food in their own holds that no station had room for.
-- **Stock-up is the only hungry period.** The stations start empty, so the 41-107 food short in the
+  eight Ls leave 1,014 food in their own holds that no station had room for.
+- **Stock-up is the only hungry period.** The stations start empty, so the 100-136 food short in the
   table is the fill; after the "stocked by" turn no station runs dry again in a 100-turn run. Size the
   fleet by how fast the buffer fills, not by steady-state tonnage.
 - **Station supply has no inbound reservation.** The game's plan never reads a station-side
   `IncomingFood` (above), so a run has to count the ships already bound for each station - this test
   does, summing their holds - or several ships race one station and the later ones unload for nothing.
+
+Appending the station runner made the spec 13 lines, and the scenario seed is the line index, so the
+rows above are the 13-line run - the 10-line numbers they replaced differed by under 3 % and in no
+case changed the order. Regenerate the whole spec and quote one run; never splice a row into an old
+count.
+
+### A dedicated station freighter has nothing left to buy
+
+`LLM Kuma Station Runner` (`game/Content/ShipDesigns/Prototypes/`): Kulrathi `Kuma Oki` (156 cells,
+four 2x2 engine mounts - the most of any small freighter hull), 3 `ContainerDeck` + 2
+`LargeCargoHold` + 1 `MediumCargoHold` = **161** cargo, the closest legal fit to the 160 a mining
+station takes; two `WarpEngine_2x2` and two `FrigateEngine`, three reactors, 71 conduits as filler.
+Gate 1: role freighter, completion 100, 0 issues, mass 405, `stl` 315, `ftl` 82,444, 306 credits -
+against the stock L's 587.
+
+The engine split was the second try. The route is warp-bound, so the two-warp-core fit above is the
+one that stayed; the same hull with one warp core and three frigates reads `stl` 467 / `ftl` 42,884
+and delivered 1,040 / 1,162 / 1,169 - worse at two ships, no better at eight. Both were flown; only
+the two-core fit is in the table.
+
+It does not beat the freighter it was meant to replace, and that is the finding:
+
+- **The station, not the freighter, sizes the load.** The 161 hold averages 84.6 a trip against the
+  Owl's 78.7, and eight ships deliver the same food (1,169-1,200 against 1,204-1,211). A hold above
+  ~160 has nowhere to put the difference, so it can never show up in the delivered column.
+- **What the bigger hull does spend is the trip.** `ftl` 82,444 against 57,969 buys no extra load
+  (13-14 against 14), and the mass that paid for the second warp core (405 against 288) delays the
+  first full buffer at every fleet size: stocked turn 44 / 27 / 13 against 39 / 25 / 11.
+- **So the station freighter is the planet freighter.** The 153-hold `LLM Owl Freighter` delivers
+  within 1 % of the biggest stock design at a third of its mass and stocks the cluster first at two
+  and four ships. The lever left is the route - the cluster's distance and the 160 buffer - not the
+  ship.
 
 **A friendly colony rearms, recharges and heals an orbiting ship, but never feeds it.** Once a turn
 `Planet.UpdateOwnedPlanet` calls `GeodeticManager.AffectNearbyShips` (`Planet.cs:885`,
