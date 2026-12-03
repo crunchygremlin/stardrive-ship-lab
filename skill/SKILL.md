@@ -1791,9 +1791,20 @@ slot.
 - **A 280-production hull bought what the 2 781-production one bought**: 4/5 against 5/5, both alive
 at 180 s, both costing the defender a ship. In this window the slot buys a hull that soaks alpha, not
 a support system.
-- **The resupply did not land.** The missile boat ended 6/72 with one frigate and 5/60 with two, while
-the Kwark arm ended 72/72 on one seed; the frigate's own pool ended 54-77/232 because its rounds went
-into its own LRM. One shuttle per bay per 60 s does not keep a 72-round boat fed in 3 minutes.
+- **The resupply lands, and tempo is the cap - not the pool.** The end-of-flight figure was the wrong
+measure: per-sample ordnance shows the missile boat 72 -> 6 by 45 s and back to **72** at 93 s. One
+shuttle carries **~141** ordnance (clean mothership steps of 141 in the unarmed variants - the module
+text's "50" is wrong), twice a 72-round boat's load, so what runs out is one launch per bay per
+`hangerTimerConstant` (60 s).
+- **Measured on one hull, one variable at a time (2026-12-03, 180 s, seeds 12345/777).** `L1` (2 bays +
+  bomb + LRM, 280 production, 354 ordnance) delivered 1-2 times and its arm ended 3.68-3.72 hp with the
+  support hull itself at 0.70-0.74. `L3` - the same hull with the bomb and LRM swapped for 3 lockers,
+  255 - delivered twice and ended 3.95 with the support hull **untouched**. `L2` - a third bay instead
+  of them, 277 - delivered three times and ended 3.95. Defender kills: identical in all six flights.
+- **A gun on the support hull is paid for twice**: it spends the reserve it is meant to ferry, and it
+  is the only ship in the arm that takes damage - all 26-30 % at 9 700 range, before it closes, while
+  the unarmed variants fly to 400-3 000 m untouched. Spend the 8 two-cell recesses on bays and
+  lockers, and treat the reserve as funding for the next shuttle rather than a magazine.
 - **The carrier slots are the worst deal in the picker.** At 600 s the Light Carrier group (7 613)
 kept 1/4, launched 8 hangar ships and killed **no** defender; the cost-matched gun group (5 388) kept
 2/5, killed 3 and held its first loss to 264 s. `bays x wing / cooldown` is paid in minutes, and at
