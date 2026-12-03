@@ -441,6 +441,41 @@ PD II (900 shield), same planet and seed as the ladder, specs `combat-data/bb-sh
   hold the bomb orbit instead of chasing, so they trade two kills for the planet.
 - **Two at PD II, three or four at PD III.** That is the whole fit; the rest of the line stays gun.
 
+### Which class carries the bill: gunship, frigate, cruiser, battleship
+
+The class question is one number: **bombs a hull**. Against PD II's ~900 shield plus 0.2 a second,
+a wing has to deliver about 950 bombs, so the crossover is `950 / bombs a hull` - plus whatever
+attrition adds. In vanilla that number is a **magazine ladder**, because bays are nearly flat while
+lockers are not: the small hulls get small lockers (22 ordnance = 11 bombs each) and nothing bigger.
+
+| class (hull) | stock bomb design | bays | bombs a hull | measured crossover |
+|---|---|---:|---:|---|
+| gunship / corvette (XenoGunship) | `Light Ancient Bomber` | 2 | 26 | **48 hulls** (36 got 827, floor 86) |
+| frigate (Terran/HeavyGunboat) | `Hellmaker mk1-a` | 6 | 90 | **18 hulls** (16 broke the shield, 15 did not) |
+| cruiser (Terran/LightCruiser) | `Sweeper mk1-a` | 7 | 264 | **5 hulls** (4 got 873, floor 58) |
+| battleship (Terran/Battleship) | `Alliance-Class Mk Ia Hvy Assault` | 10 | 1 705 | **2 hulls** (1 destroyed at 191 s) |
+
+Same PD II world, `seed=41700`, 600 s, specs `combat-data/bb-class-*.txt`:
+
+| arm | hulls | bombs | shield floor | outcome | alive |
+|---|---:|---:|---:|---|---:|
+| `vgs24` / `vgs36` / `vgs48` | 24 / 36 / 48 | 525 / 827 / 1 063 | 388 / 86 / 0 | fail / fail / **wiped 94 s** | 21/24, 20/36, 37/48 |
+| `vfr14` / `vfr15` / `vfr16` / `vfr18` | 14 / 15 / 16 / 18 | 818 / 885 / 953 / 1 156 | 97 / 30 / 0 / 0 | fail / fail / shield only, pop 1.80 / **wiped 116 s** | 6/14, 10/15, 11/16, 13/18 |
+| `vcr4` / `vcr5` / `vcr6` | 4 / 5 / 6 | 873 / 1 064 / 1 082 | 58 / 0 / 0 | fail / **wiped 174 s** / **wiped 152 s** | 1/4, 5/5, 6/6 |
+
+- **The shift is at cruiser, and it is a magazine shift.** 5 light cruisers carry 1 320 bombs between
+  them; 15 frigates carry 1 350 and still miss, because 90 a hull is under a tenth of the bill and
+  the hulls are lost faster than they empty. Frigates are not cheaper than cruisers here - they are
+  the same price paid eighteen times, with 5 of 18 hulls dead on the way.
+- **Gunships are a swarm, not a fit.** 48 hulls (96 bays) wipe at 94 s; 36 leave the shield at 86.
+  That is more tonnage than a battleship division for the same world.
+- **Battleship is the only class where one hull is a real magazine** (1 705 bombs, 162 a bay). The
+  price is the approach: first bomb at 85-91 s against the cruiser's 23 s, and a lone hull is killed
+  before it lands half its load.
+- **Rule of thumb:** at PD II a class pays if `bombs a hull x 5` clears ~950 without losing half the
+  wing - which in vanilla means cruisers and above. Frigates and gunships are shield-stripping
+  screens at 1 000+ bays, not siege hulls.
+
 ### How a knob becomes a flight
 
 The cluster table is a purchase order; the knobs are the work. Every flight in this phase is one of three
@@ -1535,7 +1570,7 @@ Station supply has now been flown. `_runner station` (`Program.cs`) and
 `Basic Mining Station`s 250,000 away on a ring, 100 turns. A station refines 4 points and the content
 burns 0.25 food per point, so one station eats 1 food a turn: the cluster wants 5/turn and holds 800
 in total, 160 a station (vanilla read 2026-12-02, `combat-data/station-scenarios.txt`; the run was
-flown twice, seeds 12345 and 777, and the two agree within 1 %):
+flown twice, seeds 12345 and 777; the two runs agree within 3 % and in the same order):
 
 | design (hold) | 2 ships | 4 ships | 8 ships | stocked by turn (2 / 4 / 8) | food left in holds at 8 |
 |---|---:|---:|---:|---|---:|
@@ -1938,11 +1973,7 @@ G10b ANVIL          1     5560         0     5560  LLM-D7 Anvil mk1 [CA]
 
 The tool is the mod's own: `tools/line-groups.py` (the table) and `tools/aar.py` (the same groups for
 the flown subset, plus per-opponent detail) in `~/Code/STSA-Ship`. Keep the labels stable - they are
-what lets a review say "G13 costs 10,480" and be understood next month. The AAR reports the **empire
-under test**, not a side of a duel: its `--race` names that empire and each flight is scored from the
-seat its **hull** says it is (`Terran/Fed_*` is StarFleet, `Klingon/Kling_*` Klingon), because the
-duel's `Empire` field is only the A/B slot marker. A mod-vs-mod flight between two of the tested
-empire's own ships is scored for both seats.
+what lets a review say "G13 costs 10,480" and be understood next month.
 
 ## 11. The self-update - what you do at the end of every run
 
