@@ -535,7 +535,8 @@ Cheapest checks first; all four are refused or ignored rather than flagged polit
 3. **`NEVER-IN-RANGE`** — it cannot cross into its own shortest weapon range inside a 60 s flight from
    a 10,300-unit start. A 4,500-range ship needs speed a frigate does not have by default (M10).
 4. **A malformed file** — `Modules=N` must equal the exact count of placement lines under it, or the
-   game cannot find the design at all: `SPAWN-FAILED|Failed to find ship template`.
+   game cannot find the design at all: `SPAWN-FAILED|Failed to find ship template`. A `ModName=` that
+does not match the active mod fails the same way (§2).
 
 ## 2. The file format (write it yourself)
 
@@ -566,6 +567,11 @@ x,y;index[;W,H]                     # one line per placement, 0-based, x=0..W-1,
 * `ModuleUIDs` takes the **module** UID, not the weapon type: `LaserCannon` is the module, `PDLaser` is
   a weapon type and yields `SPAWN-FAILED`.
 * There is no `.meta` sidecar to write for a prototype.
+* `ModName` is a **spawn filter**, not a label. `IsShipValidForCurrentMod` accepts a design only when its
+  `ModName` equals the active mod, and an empty `ModName` only when no mod is active; a mismatch fails
+  exactly like a missing design (`Failed to find ship template`). A design written for a named mod
+  therefore cannot be flown from a tree with no mod active - blank the header on the test copy, never
+  in the source set. (proved on STSA, unconfirmed on vanilla)
 
 ## 3. Attrition: shoot first, shoot most, keep shooting
 
@@ -598,6 +604,16 @@ A gun that cannot pay for its shot is indistinguishable from a gun that misses.
 * `LaserTurret` costs **507 power per shot** on a 4 s cycle, and `LaserTurretHeavy` 584 on 2 s.
 * Ordnance: `ordMax 72` empties six `LRMmk1` in **22 s**. Check `ordMax` against the fight length
   before believing a missile build.
+* **Ordnance is one pool per ship.** `baseOrdnanceMax` sums every module's `OrdinanceCapacity`, and a
+  weapon charges `OrdnancePerShot` to that single float. A torpedo hull is therefore a magazine for
+  free - a 4-bay bomb fit on a ship with 7,076 ordnance needs no locker at all - while a 0.02-a-shot PD
+  gun spends nothing. Budget the pool, not the lockers. (M38, proved on STSA)
+* **A weapon spends power per shot, and `PowerDraw` is 0 for every weapon.** The power budget
+  (`sum(PowerDraw)` against `PowerFlowMax`) says a gun is *lit*, not *fed*: firing charges
+  `PowerRequiredToFire` out of the store. STSA's tube costs 800 a shot and 106/s sustained against a
+  `Fusion Reactor`'s 100 store, so a plant reserve sized to light four tubes fires none of them; the
+  symptom is `weapons=N`, coverage fine, zero shots. Print thrust beside the tubes on a small hull -
+  every added tube can cost an engine cell. (proved on STSA, unconfirmed on vanilla)
 * **The shot must fit in the store before the plant matters.** A `LaserTurret` costs 507 per shot and a
   `Fusion Reactor` stores 100, so two reactors cap a hull at 200 and the yard reports
   `OneTimeFireEfficiency` **Critical** - "100 % of the ship's energy weapons cannot fire a single shot" -
@@ -2071,6 +2087,13 @@ the ship never engaged divides by zero and drags everything.
 | a fight that hit the cap | **censored** — the exchange is an average over a fight that did not finish. Re-fly at the default 240 s before recording it |
 | a design killed under 10 s | a survival result, not an exchange result. Quote the seconds and the damage taken |
 
+**When the hulls are not matched, score the exchange, not `W-D-L`.** A bench that pairs a 48-cell
+corvette with a 144-cell frigate cannot be won, so the win column is a coin flip; the number that moves
+is `dealt / taken` from `DamageByWeaponAndDefence` (summed per attacker weapon x victim defence). Read
+hp % beside it, because damage without a kill is the normal case against a repair drone - a 550k/64k
+(8.55x) flight still lost two of six when the drone recycled 234k. Use `W-D-L` only inside a matched
+band and the exchange across a ladder. (proved on STSA, unconfirmed on vanilla)
+
 Exploration runs at `STARDRIVE_COMBAT_SECONDS=60`; the cap is 240 s when the variable is unset, and every
 fight here ends early anyway because something dies.
 
@@ -2132,8 +2155,8 @@ not be one - vanilla is this file's default content line, and a second skill ove
 these tables and then disagree with them. `Mods/` is empty in the pristine checkout, so vanilla is
 what you get when no mod is named.
 
-A mod's numbers are **not** a skill and not a clone of this file. They are a **data sheet**: one file
-per mod, read when the brief names that mod, bundled beside this one so it travels with it:
+A mod's numbers are **not** a skill and not a clone of this file. They are a **resource file** - one
+data sheet per mod, read when the brief names that mod, bundled beside this one so it travels with it:
 
     combat-data/skills/llm-ship-construction/references/mods/<mod>.md
 
@@ -2207,9 +2230,9 @@ sheet, in this order:
 
 One file per mod, named after the mod. Race, cluster and rung are sections inside it, never files:
 the whole point of a single skill is that one load is the whole method, and a pile of per-race files
-turns routing into a search problem. The first sheet is `references/mods/stsa.md` - Star Trek:
-Shattered Alliance, 21 races, 352 hulls, 2,099 designs, 312 techs - rebuilt from `~/Code/STSA-Ship`
-and flown there.
+turns routing into a search problem. The first resource file is `references/mods/stsa.md` - Star Trek:
+Shattered Alliance, rebuilt from `~/Code/STSA-Ship` and flown there. The counts stay in that file, not
+here.
 
 ### The roster: a line as research-cost groups
 
