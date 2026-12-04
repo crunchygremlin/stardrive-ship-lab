@@ -1,6 +1,6 @@
 ---
 name: llm-ship-construction
-description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; one skill, with each mod's numbers kept in a data sheet beside it rather than in a second skill; and the civilian and orbital hulls (freighter, colony, construction, station), whose laws are area budgets and empire defaults rather than exchanges.
+description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; one skill, with each mod's numbers kept in a resource directory beside it (one file per tech cluster) rather than in a second skill; and the civilian and orbital hulls (freighter, colony, construction, station), whose laws are area budgets and empire defaults rather than exchanges.
 ---
 
 # LLM ship construction (StarDrive, no script)
@@ -25,7 +25,7 @@ This file is a learning procedure, used in this order:
 | the knobs | before §1 | every dial you can set, and the instrument that reads it back |
 | the tech clusters | before §1 | the ten labelled clusters - a cluster is a knob-set, not a damage family |
 | report and logs | §0 | how to write a result down, and every path the data lands in |
-| a mod's data | §10b | one sheet per mod under `references/mods/`, read after this file routes to it |
+| a mod's data | §10b | one resource directory per mod under `references/mods/<mod>/` (schema in `references/mods/SCHEMA.md`), read after this file routes to its `00-index.md` |
 | the steps | §1–§10 | **frozen** knowledge. Measured, paid for, no longer under discussion |
 | the self-update | §11 | what you change in this file at the end of every run |
 | the learning matrix | after the footer | open questions, each with the flight that settles it |
@@ -2152,7 +2152,7 @@ reach 5,180), Dreadnought (`Titans`, reach 11,680). Each rung is a wall a smalle
 against light cruisers**, dead in 11 s; **light cruisers lose 0/12 against battleships**, dead in 15 s
 while taking 54,525–88,516. Do not spend a build on the smaller hull and hope.
 
-## 10b. One skill, one data sheet per mod
+## 10b. One skill, one resource directory per mod
 
 This file is the **skill**. It is read for every ship task, mod or not: the laws, the procedure, the
 routing below, and the vanilla/Human content all live here. There is no vanilla skill and there must
@@ -2160,29 +2160,34 @@ not be one - vanilla is this file's default content line, and a second skill ove
 these tables and then disagree with them. `Mods/` is empty in the pristine checkout, so vanilla is
 what you get when no mod is named.
 
-A mod's numbers are **not** a skill and not a clone of this file. They are a **resource file** - one
-data sheet per mod, read when the brief names that mod, bundled beside this one so it travels with it:
+A mod's numbers are **not** a skill and not a clone of this file. They are a **resource directory** -
+one per mod, read when the brief names that mod, bundled beside this one so it travels with it. The
+layout is fixed by `references/mods/SCHEMA.md`:
 
-    combat-data/skills/llm-ship-construction/references/mods/<mod>.md
+    combat-data/skills/llm-ship-construction/references/mods/<mod>/
+        00-index.md               the only entry point: flags, divergences, inventory, races, file map
+        ladder.md                 rungs, prices, cost/hp dials, plate, the built line
+        clusters/<id>-<slug>.md    one per tech cluster
+        notes.md                  loading, dataset caveats, dead content, gaps
 
-A sheet carries no frontmatter, no description and no procedure. It is data - hulls, module numbers,
-tech prices and gates, race defaults, the `Globals.yaml` flags that say which vanilla sets the mod
-inherits, and the command that printed each table. It never says how to build, because how to build
-is here. That is what makes the pair safe: a sheet can be wrong about a number, and cannot disagree
-about a law.
+A resource file carries no frontmatter, no description and no procedure. It is data - hulls, module
+numbers, tech prices and gates, race defaults, the `Globals.yaml` flags that say which vanilla sets
+the mod inherits, and the command that printed each table. It never says how to build, because how to
+build is here. That is what makes the pair safe: a number can be wrong, and cannot disagree about a
+law.
 
-The dependency runs one way. **This file is loaded first and routes to the sheet**; a sheet is never
-an entry point and is never loaded on its own. So nothing has to be cross-referenced between two
-files that can each be edited, a renumbering here breaks nothing there, and a stale sheet shows up as
-a wrong number - visible, falsifiable - rather than as a missing section or a dead `§N`. Each sheet
-opens with one line saying it is data and that this file is the skill, so a sheet read alone recovers
-in one sentence instead of inventing a method.
+The dependency runs one way. **This file is loaded first and routes to the index**; a mod's directory
+is never an entry point and no file in it is loaded on its own. So nothing has to be cross-referenced
+between two files that can each be edited, a renumbering here breaks nothing there, and a stale number
+shows up as a wrong number - visible, falsifiable - rather than as a missing section or a dead `§N`.
+Every file opens with the same header block naming mod, kind, id and scope, plus one line saying the
+method is here, so a file read alone recovers in one sentence instead of inventing a method.
 
-What a sheet can never hold: a rule about the executable, a procedure, a restated vanilla table. What
-it always holds: the mod's own numbers, and the flags that decide which of this file's tables still
-apply to it.
+What a resource file can never hold: a rule about the executable, a procedure, a restated vanilla
+table. What it always holds: the mod's own numbers, and the flags that decide which of this file's
+tables still apply to it.
 
-| this file holds (law, or vanilla data) | the sheet holds (that mod's data) |
+| this file holds (law, or vanilla data) | the mod's files hold (that mod's data) |
 |---|---|
 | the four pre-combat killers (§1) and the `.design` format (§2) | hulls, their cells, and the tech that unlocks each |
 | power store before flow (§3.2), the stance range formula (§5), PD's one job (§6) | module UIDs: cells, dps, range, arc, mass, power |
@@ -2191,7 +2196,7 @@ apply to it.
 | the report shape (§0.1) and the matrix protocol (§11) | the mod's roster, archetypes and role coverage |
 | one name prefix for LLM-made designs | that prefix, and any tag the mod already uses |
 
-### What goes in the sheet, and what stays here
+### What goes in the files, and what stays here
 
 The test is not where the flight happened, and not whether a sentence would survive deleting the
 mod's folder - both ask the author to imagine a universe they never loaded. The test is **what kind
@@ -2202,9 +2207,10 @@ of statement it is**:
    parser, the scoring rules: all of it is code and all of it belongs here, in the run that found it.
    If only a mod flight has tested it, say so on the line - `proved on STSA, unconfirmed on vanilla` -
    but the law goes here, not below a mod's footer where the next session will not look.
-2. **A number, UID, price, gate, flag or roster of that mod -> the sheet**, with the command that
-   printed it. Never here. One home, or the two diverge and neither is the truth.
-3. **Something the mod inherits from vanilla unchanged -> neither.** It is already above; the sheet
+2. **A number, UID, price, gate, flag or roster of that mod -> its directory**, in the file the
+   schema assigns it, with the command that printed it. Never here. One home, or the two diverge and
+   neither is the truth.
+3. **Something the mod inherits from vanilla unchanged -> neither.** It is already above; the index
    carries one line naming the flag that makes it so, and a consequence, not a copy.
 
 A flag is per system, not per mod. STSA replaces ships and techs and inherits modules, weapons,
@@ -2213,31 +2219,33 @@ file's, while every vanilla `reach` is wrong because the unlocking tech is STSA'
 never write "vanilla applies".
 
 The recurring failure is the same one in both directions: a law learned on a mod gets filed in the
-sheet because that is where the log is, and a vanilla table gets copied into the sheet because it was
+mod's files because that is where the log is, and a vanilla table gets copied into them because it was
 open at the time. Rule 1 and rule 3 are the two cures.
 
-### A mod with no sheet yet
+### A mod with no resources yet
 
 Do not improvise a build order by grepping the mod's folder mid-flight, and do not clone this file
 with the numbers swapped - that is the second skill again, and it drifts within a month. Write the
-sheet, in this order:
+directory, in this order:
 
 1. **`Globals.yaml` first.** Its `UseVanilla*` flags decide which of this file's tables still apply.
-   Write them at the top of the sheet before anything else, with the consequence of each.
+   Write them in the index before anything else, with the consequence of each.
 2. **Print, do not type.** Scan the mod's content: hulls and cells, the module map, the tech tree
    with prices and parents, the race gates and defaults. One command under each table, so the next
    content update shows what moved.
 3. **Write the divergences as a list**, not a narrative: each line is a thing this mod does
-   differently from the vanilla line above. A mod with no divergences needs no sheet.
+   differently from the vanilla line above. A mod with no divergences needs no directory.
 4. **Fly one rung for real** before trusting a number. A scan is a reading, not a measurement.
-5. **Add the path to the file map at the top of this file**, so the next session finds it without
-   grepping the disk.
+5. **Add the index path to the file map at the top of this file**, so the next session finds it
+   without grepping the disk.
 
-One file per mod, named after the mod. Race, cluster and rung are sections inside it, never files:
-the whole point of a single skill is that one load is the whole method, and a pile of per-race files
-turns routing into a search problem. The first resource file is `references/mods/stsa.md` - Star Trek:
-Shattered Alliance, rebuilt from `~/Code/STSA-Ship` and flown there. The counts stay in that file, not
-here.
+One directory per mod, named after the mod: `00-index.md`, `ladder.md`, `clusters/<id>-<slug>.md`,
+`notes.md`, nothing deeper. Split by **cluster** - the module catalogue a design is built from - and
+by nothing else: the clusters are few and every one is listed in the index, while per-race or
+per-rung files turn routing into a search. The index is the only entry point, so this file cites the
+index and the reader makes one hop. First resource directory: `references/mods/stsa/` - Star Trek:
+Shattered Alliance, 11 cluster files, rebuilt from `~/Code/STSA-Ship` and flown there. The counts
+stay in that directory, not here.
 
 ### The roster: a line as research-cost groups
 
