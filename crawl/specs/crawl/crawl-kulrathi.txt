@@ -1,0 +1,43 @@
+# Kulrathi - tech crawl, fixed Remnant bench, both seats
+LLM-Claw Razor r0|Support Drone|crawl-kulrathi-0
+Support Drone|LLM-Claw Razor r0|crawl-kulrathi-0
+LLM-Claw Razor r0|Medium Ancient Bomber|crawl-kulrathi-0
+Medium Ancient Bomber|LLM-Claw Razor r0|crawl-kulrathi-0
+LLM-Claw Razor r0|Ancient Frigate|crawl-kulrathi-0
+Ancient Frigate|LLM-Claw Razor r0|crawl-kulrathi-0
+LLM-Claw Claw r380|Support Drone|crawl-kulrathi-380
+Support Drone|LLM-Claw Claw r380|crawl-kulrathi-380
+LLM-Claw Claw r380|Medium Ancient Bomber|crawl-kulrathi-380
+Medium Ancient Bomber|LLM-Claw Claw r380|crawl-kulrathi-380
+LLM-Claw Claw r380|Ancient Frigate|crawl-kulrathi-380
+Ancient Frigate|LLM-Claw Claw r380|crawl-kulrathi-380
+LLM-Claw Mauler r1280|Support Drone|crawl-kulrathi-1280
+Support Drone|LLM-Claw Mauler r1280|crawl-kulrathi-1280
+LLM-Claw Mauler r1280|Medium Ancient Bomber|crawl-kulrathi-1280
+Medium Ancient Bomber|LLM-Claw Mauler r1280|crawl-kulrathi-1280
+LLM-Claw Mauler r1280|Ancient Frigate|crawl-kulrathi-1280
+Ancient Frigate|LLM-Claw Mauler r1280|crawl-kulrathi-1280
+LLM-Claw Ravager r4780|Support Drone|crawl-kulrathi-4780
+Support Drone|LLM-Claw Ravager r4780|crawl-kulrathi-4780
+LLM-Claw Ravager r4780|Medium Ancient Bomber|crawl-kulrathi-4780
+Medium Ancient Bomber|LLM-Claw Ravager r4780|crawl-kulrathi-4780
+LLM-Claw Ravager r4780|Ancient Frigate|crawl-kulrathi-4780
+Ancient Frigate|LLM-Claw Ravager r4780|crawl-kulrathi-4780
+LLM-Claw Yamamoto r11280|Support Drone|crawl-kulrathi-11280
+Support Drone|LLM-Claw Yamamoto r11280|crawl-kulrathi-11280
+LLM-Claw Yamamoto r11280|Medium Ancient Bomber|crawl-kulrathi-11280
+Medium Ancient Bomber|LLM-Claw Yamamoto r11280|crawl-kulrathi-11280
+LLM-Claw Yamamoto r11280|Ancient Frigate|crawl-kulrathi-11280
+Ancient Frigate|LLM-Claw Yamamoto r11280|crawl-kulrathi-11280
+LLM-Claw Yamamoto r14781|Support Drone|crawl-kulrathi-14781
+Support Drone|LLM-Claw Yamamoto r14781|crawl-kulrathi-14781
+LLM-Claw Yamamoto r14781|Medium Ancient Bomber|crawl-kulrathi-14781
+Medium Ancient Bomber|LLM-Claw Yamamoto r14781|crawl-kulrathi-14781
+LLM-Claw Yamamoto r14781|Ancient Frigate|crawl-kulrathi-14781
+Ancient Frigate|LLM-Claw Yamamoto r14781|crawl-kulrathi-14781
+LLM-Claw Protector r23781|Support Drone|crawl-kulrathi-23781
+Support Drone|LLM-Claw Protector r23781|crawl-kulrathi-23781
+LLM-Claw Protector r23781|Medium Ancient Bomber|crawl-kulrathi-23781
+Medium Ancient Bomber|LLM-Claw Protector r23781|crawl-kulrathi-23781
+LLM-Claw Protector r23781|Ancient Frigate|crawl-kulrathi-23781
+Ancient Frigate|LLM-Claw Protector r23781|crawl-kulrathi-23781

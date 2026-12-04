@@ -1,0 +1,37 @@
+# Dominion - tech crawl, fixed Remnant bench, both seats
+LLM-Chain Dominator r0|Support Drone|crawl-dominion-0
+Support Drone|LLM-Chain Dominator r0|crawl-dominion-0
+LLM-Chain Dominator r0|Medium Ancient Bomber|crawl-dominion-0
+Medium Ancient Bomber|LLM-Chain Dominator r0|crawl-dominion-0
+LLM-Chain Dominator r0|Ancient Frigate|crawl-dominion-0
+Ancient Frigate|LLM-Chain Dominator r0|crawl-dominion-0
+LLM-Chain Chimera r380|Support Drone|crawl-dominion-380
+Support Drone|LLM-Chain Chimera r380|crawl-dominion-380
+LLM-Chain Chimera r380|Medium Ancient Bomber|crawl-dominion-380
+Medium Ancient Bomber|LLM-Chain Chimera r380|crawl-dominion-380
+LLM-Chain Chimera r380|Ancient Frigate|crawl-dominion-380
+Ancient Frigate|LLM-Chain Chimera r380|crawl-dominion-380
+LLM-Chain Leviathan r1280|Support Drone|crawl-dominion-1280
+Support Drone|LLM-Chain Leviathan r1280|crawl-dominion-1280
+LLM-Chain Leviathan r1280|Medium Ancient Bomber|crawl-dominion-1280
+Medium Ancient Bomber|LLM-Chain Leviathan r1280|crawl-dominion-1280
+LLM-Chain Leviathan r1280|Ancient Frigate|crawl-dominion-1280
+Ancient Frigate|LLM-Chain Leviathan r1280|crawl-dominion-1280
+LLM-Chain Enslaver r4780|Support Drone|crawl-dominion-4780
+Support Drone|LLM-Chain Enslaver r4780|crawl-dominion-4780
+LLM-Chain Enslaver r4780|Medium Ancient Bomber|crawl-dominion-4780
+Medium Ancient Bomber|LLM-Chain Enslaver r4780|crawl-dominion-4780
+LLM-Chain Enslaver r4780|Ancient Frigate|crawl-dominion-4780
+Ancient Frigate|LLM-Chain Enslaver r4780|crawl-dominion-4780
+LLM-Chain Devastator r11280|Support Drone|crawl-dominion-11280
+Support Drone|LLM-Chain Devastator r11280|crawl-dominion-11280
+LLM-Chain Devastator r11280|Medium Ancient Bomber|crawl-dominion-11280
+Medium Ancient Bomber|LLM-Chain Devastator r11280|crawl-dominion-11280
+LLM-Chain Devastator r11280|Ancient Frigate|crawl-dominion-11280
+Ancient Frigate|LLM-Chain Devastator r11280|crawl-dominion-11280
+LLM-Chain Reaper r23781|Support Drone|crawl-dominion-23781
+Support Drone|LLM-Chain Reaper r23781|crawl-dominion-23781
+LLM-Chain Reaper r23781|Medium Ancient Bomber|crawl-dominion-23781
+Medium Ancient Bomber|LLM-Chain Reaper r23781|crawl-dominion-23781
+LLM-Chain Reaper r23781|Ancient Frigate|crawl-dominion-23781
+Ancient Frigate|LLM-Chain Reaper r23781|crawl-dominion-23781

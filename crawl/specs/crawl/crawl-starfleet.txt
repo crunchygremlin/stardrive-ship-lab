@@ -1,0 +1,37 @@
+# StarFleet - tech crawl, fixed Remnant bench, both seats
+LLM-Sabre Oberth r100|Support Drone|crawl-starfleet-100
+Support Drone|LLM-Sabre Oberth r100|crawl-starfleet-100
+LLM-Sabre Oberth r100|Medium Ancient Bomber|crawl-starfleet-100
+Medium Ancient Bomber|LLM-Sabre Oberth r100|crawl-starfleet-100
+LLM-Sabre Oberth r100|Ancient Frigate|crawl-starfleet-100
+Ancient Frigate|LLM-Sabre Oberth r100|crawl-starfleet-100
+LLM-Sabre Miranda r480|Support Drone|crawl-starfleet-480
+Support Drone|LLM-Sabre Miranda r480|crawl-starfleet-480
+LLM-Sabre Miranda r480|Medium Ancient Bomber|crawl-starfleet-480
+Medium Ancient Bomber|LLM-Sabre Miranda r480|crawl-starfleet-480
+LLM-Sabre Miranda r480|Ancient Frigate|crawl-starfleet-480
+Ancient Frigate|LLM-Sabre Miranda r480|crawl-starfleet-480
+LLM-Sabre Excelsior r1380|Support Drone|crawl-starfleet-1380
+Support Drone|LLM-Sabre Excelsior r1380|crawl-starfleet-1380
+LLM-Sabre Excelsior r1380|Medium Ancient Bomber|crawl-starfleet-1380
+Medium Ancient Bomber|LLM-Sabre Excelsior r1380|crawl-starfleet-1380
+LLM-Sabre Excelsior r1380|Ancient Frigate|crawl-starfleet-1380
+Ancient Frigate|LLM-Sabre Excelsior r1380|crawl-starfleet-1380
+LLM-Sabre Akira r4880|Support Drone|crawl-starfleet-4880
+Support Drone|LLM-Sabre Akira r4880|crawl-starfleet-4880
+LLM-Sabre Akira r4880|Medium Ancient Bomber|crawl-starfleet-4880
+Medium Ancient Bomber|LLM-Sabre Akira r4880|crawl-starfleet-4880
+LLM-Sabre Akira r4880|Ancient Frigate|crawl-starfleet-4880
+Ancient Frigate|LLM-Sabre Akira r4880|crawl-starfleet-4880
+LLM-Sabre Sovereign r11380|Support Drone|crawl-starfleet-11380
+Support Drone|LLM-Sabre Sovereign r11380|crawl-starfleet-11380
+LLM-Sabre Sovereign r11380|Medium Ancient Bomber|crawl-starfleet-11380
+Medium Ancient Bomber|LLM-Sabre Sovereign r11380|crawl-starfleet-11380
+LLM-Sabre Sovereign r11380|Ancient Frigate|crawl-starfleet-11380
+Ancient Frigate|LLM-Sabre Sovereign r11380|crawl-starfleet-11380
+LLM-Sabre Galaxy Class r23881|Support Drone|crawl-starfleet-23881
+Support Drone|LLM-Sabre Galaxy Class r23881|crawl-starfleet-23881
+LLM-Sabre Galaxy Class r23881|Medium Ancient Bomber|crawl-starfleet-23881
+Medium Ancient Bomber|LLM-Sabre Galaxy Class r23881|crawl-starfleet-23881
+LLM-Sabre Galaxy Class r23881|Ancient Frigate|crawl-starfleet-23881
+Ancient Frigate|LLM-Sabre Galaxy Class r23881|crawl-starfleet-23881

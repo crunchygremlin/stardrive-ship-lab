@@ -1,0 +1,37 @@
+# Human - tech crawl, fixed Remnant bench, both seats
+LLM-Charger Hunter r0|Support Drone|crawl-human-0
+Support Drone|LLM-Charger Hunter r0|crawl-human-0
+LLM-Charger Hunter r0|Medium Ancient Bomber|crawl-human-0
+Medium Ancient Bomber|LLM-Charger Hunter r0|crawl-human-0
+LLM-Charger Hunter r0|Ancient Frigate|crawl-human-0
+Ancient Frigate|LLM-Charger Hunter r0|crawl-human-0
+LLM-Charger HeavyGunboat r380|Support Drone|crawl-human-380
+Support Drone|LLM-Charger HeavyGunboat r380|crawl-human-380
+LLM-Charger HeavyGunboat r380|Medium Ancient Bomber|crawl-human-380
+Medium Ancient Bomber|LLM-Charger HeavyGunboat r380|crawl-human-380
+LLM-Charger HeavyGunboat r380|Ancient Frigate|crawl-human-380
+Ancient Frigate|LLM-Charger HeavyGunboat r380|crawl-human-380
+LLM-Charger LightCarrier r1280|Support Drone|crawl-human-1280
+Support Drone|LLM-Charger LightCarrier r1280|crawl-human-1280
+LLM-Charger LightCarrier r1280|Medium Ancient Bomber|crawl-human-1280
+Medium Ancient Bomber|LLM-Charger LightCarrier r1280|crawl-human-1280
+LLM-Charger LightCarrier r1280|Ancient Frigate|crawl-human-1280
+Ancient Frigate|LLM-Charger LightCarrier r1280|crawl-human-1280
+LLM-Charger Battleship r4780|Support Drone|crawl-human-4780
+Support Drone|LLM-Charger Battleship r4780|crawl-human-4780
+LLM-Charger Battleship r4780|Medium Ancient Bomber|crawl-human-4780
+Medium Ancient Bomber|LLM-Charger Battleship r4780|crawl-human-4780
+LLM-Charger Battleship r4780|Ancient Frigate|crawl-human-4780
+Ancient Frigate|LLM-Charger Battleship r4780|crawl-human-4780
+LLM-Charger Dreadnought r11280|Support Drone|crawl-human-11280
+Support Drone|LLM-Charger Dreadnought r11280|crawl-human-11280
+LLM-Charger Dreadnought r11280|Medium Ancient Bomber|crawl-human-11280
+Medium Ancient Bomber|LLM-Charger Dreadnought r11280|crawl-human-11280
+LLM-Charger Dreadnought r11280|Ancient Frigate|crawl-human-11280
+Ancient Frigate|LLM-Charger Dreadnought r11280|crawl-human-11280
+LLM-Charger Scarlet r23781|Support Drone|crawl-human-23781
+Support Drone|LLM-Charger Scarlet r23781|crawl-human-23781
+LLM-Charger Scarlet r23781|Medium Ancient Bomber|crawl-human-23781
+Medium Ancient Bomber|LLM-Charger Scarlet r23781|crawl-human-23781
+LLM-Charger Scarlet r23781|Ancient Frigate|crawl-human-23781
+Ancient Frigate|LLM-Charger Scarlet r23781|crawl-human-23781

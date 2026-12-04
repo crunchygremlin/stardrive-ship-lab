@@ -1,6 +1,6 @@
 ---
 name: llm-ship-construction
-description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; one skill, with each mod's numbers kept in a resource directory beside it (one file per tech cluster) rather than in a second skill; and the civilian and orbital hulls (freighter, colony, construction, station), whose laws are area budgets and empire defaults rather than exchanges.
+description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; starts every call by checking which mod is loaded, then reads that mod's resource directory (one file per tech cluster) - one skill, never a skill per mod; and the civilian and orbital hulls (freighter, colony, construction, station), whose laws are area budgets and empire defaults rather than exchanges.
 ---
 
 # LLM ship construction (StarDrive, no script)
@@ -2157,8 +2157,8 @@ while taking 54,525–88,516. Do not spend a build on the smaller hull and hope.
 This file is the **skill**. It is read for every ship task, mod or not: the laws, the procedure, the
 routing below, and the vanilla/Human content all live here. There is no vanilla skill and there must
 not be one - vanilla is this file's default content line, and a second skill over it would duplicate
-these tables and then disagree with them. `Mods/` is empty in the pristine checkout, so vanilla is
-what you get when no mod is named.
+these tables and then disagree with them. `Mods/` holds only `ExampleMod` in the pristine
+checkout, so vanilla is what you get when no mod folder is installed.
 
 A mod's numbers are **not** a skill and not a clone of this file. They are a **resource directory** -
 one per mod, read when the brief names that mod, bundled beside this one so it travels with it. The
@@ -2195,6 +2195,38 @@ tables still apply to it.
 | `taken/dealt`, both seats, `n >= 3` (§0.1, §9.3) | dead modules, role flags, ship styles, race defaults |
 | the report shape (§0.1) and the matrix protocol (§11) | the mod's roster, archetypes and role coverage |
 | one name prefix for LLM-made designs | that prefix, and any tag the mod already uses |
+
+### Which mod is loaded - checked at the start of every call
+
+The mod is the folder under `<game>/Mods/`, and the game names it in that folder's `Globals.yaml` under
+`Globals: Mod:`. **Check it every time, before you read a number.** The same game directory can gain,
+lose or swap its mod between sessions, and nothing in this file remembers which one was loaded last,
+so a remembered answer is not an answer:
+
+```bash
+g=/mnt/fire/StarDrive/game          # or <install>/game for a modded install
+ls "$g/Mods"                        # ExampleMod alone = vanilla
+for f in "$g"/Mods/*/Globals.yaml; do
+  echo "-- $(basename "$(dirname "$f")")"
+  grep -A9 '^  Mod:' "$f" | grep -E 'Name:|UseVanilla(Ships|Techs):'
+done
+grep -i '^ActiveMod' ~/.config/StarDrive/StarDrive.user.config 2>/dev/null   # what the game loaded last
+```
+
+`GlobalStats.SaveActiveMod` writes that config line as `ActiveMod: Mods/<folder>/`, and an empty value
+is vanilla. The folder name is the slug a mod's directory uses, `Mod: Name:` is what the report should
+quote, and the `UseVanilla*` lines are the flags whose consequences fill the index's `## Flags` table.
+
+- **`ExampleMod` only, or an empty `ActiveMod` -> vanilla.** This file is the whole answer; there is no
+  directory to route to and nothing to look up.
+- **A real folder -> that mod's `00-index.md`**, then the one cluster file or `ladder.md` the brief
+  needs. Folder present and directory absent -> write the directory first (below); never build from
+  grep.
+- **`ActiveMod` names a different folder than the one you are reading -> two installs.** Say which game
+  directory the design was built and flown in; built here and scored there is not a measurement.
+
+Quote the check's output in the report - the folder, the mod name, the flags - so a wrong mod shows up
+in the first line of the session instead of in a number three sections later.
 
 ### What goes in the files, and what stays here
 

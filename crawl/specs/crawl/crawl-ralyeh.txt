@@ -1,0 +1,37 @@
+# Ralyeh - tech crawl, fixed Remnant bench, both seats
+LLM-Psalm Missionary r100|Support Drone|crawl-ralyeh-100
+Support Drone|LLM-Psalm Missionary r100|crawl-ralyeh-100
+LLM-Psalm Missionary r100|Medium Ancient Bomber|crawl-ralyeh-100
+Medium Ancient Bomber|LLM-Psalm Missionary r100|crawl-ralyeh-100
+LLM-Psalm Missionary r100|Ancient Frigate|crawl-ralyeh-100
+Ancient Frigate|LLM-Psalm Missionary r100|crawl-ralyeh-100
+LLM-Psalm Zion r480|Support Drone|crawl-ralyeh-480
+Support Drone|LLM-Psalm Zion r480|crawl-ralyeh-480
+LLM-Psalm Zion r480|Medium Ancient Bomber|crawl-ralyeh-480
+Medium Ancient Bomber|LLM-Psalm Zion r480|crawl-ralyeh-480
+LLM-Psalm Zion r480|Ancient Frigate|crawl-ralyeh-480
+Ancient Frigate|LLM-Psalm Zion r480|crawl-ralyeh-480
+LLM-Psalm Acolyte r1380|Support Drone|crawl-ralyeh-1380
+Support Drone|LLM-Psalm Acolyte r1380|crawl-ralyeh-1380
+LLM-Psalm Acolyte r1380|Medium Ancient Bomber|crawl-ralyeh-1380
+Medium Ancient Bomber|LLM-Psalm Acolyte r1380|crawl-ralyeh-1380
+LLM-Psalm Acolyte r1380|Ancient Frigate|crawl-ralyeh-1380
+Ancient Frigate|LLM-Psalm Acolyte r1380|crawl-ralyeh-1380
+LLM-Psalm Sceptre r4880|Support Drone|crawl-ralyeh-4880
+Support Drone|LLM-Psalm Sceptre r4880|crawl-ralyeh-4880
+LLM-Psalm Sceptre r4880|Medium Ancient Bomber|crawl-ralyeh-4880
+Medium Ancient Bomber|LLM-Psalm Sceptre r4880|crawl-ralyeh-4880
+LLM-Psalm Sceptre r4880|Ancient Frigate|crawl-ralyeh-4880
+Ancient Frigate|LLM-Psalm Sceptre r4880|crawl-ralyeh-4880
+LLM-Psalm Godcaller r11380|Support Drone|crawl-ralyeh-11380
+Support Drone|LLM-Psalm Godcaller r11380|crawl-ralyeh-11380
+LLM-Psalm Godcaller r11380|Medium Ancient Bomber|crawl-ralyeh-11380
+Medium Ancient Bomber|LLM-Psalm Godcaller r11380|crawl-ralyeh-11380
+LLM-Psalm Godcaller r11380|Ancient Frigate|crawl-ralyeh-11380
+Ancient Frigate|LLM-Psalm Godcaller r11380|crawl-ralyeh-11380
+LLM-Psalm Pious r23881|Support Drone|crawl-ralyeh-23881
+Support Drone|LLM-Psalm Pious r23881|crawl-ralyeh-23881
+LLM-Psalm Pious r23881|Medium Ancient Bomber|crawl-ralyeh-23881
+Medium Ancient Bomber|LLM-Psalm Pious r23881|crawl-ralyeh-23881
+LLM-Psalm Pious r23881|Ancient Frigate|crawl-ralyeh-23881
+Ancient Frigate|LLM-Psalm Pious r23881|crawl-ralyeh-23881

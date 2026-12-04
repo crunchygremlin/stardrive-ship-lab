@@ -1,0 +1,37 @@
+# vulcan - tech crawl, fixed Remnant bench, both seats
+LLM-Sehlat Hellis r100|Support Drone|crawl-vulcan-100
+Support Drone|LLM-Sehlat Hellis r100|crawl-vulcan-100
+LLM-Sehlat Hellis r100|Medium Ancient Bomber|crawl-vulcan-100
+Medium Ancient Bomber|LLM-Sehlat Hellis r100|crawl-vulcan-100
+LLM-Sehlat Hellis r100|Ancient Frigate|crawl-vulcan-100
+Ancient Frigate|LLM-Sehlat Hellis r100|crawl-vulcan-100
+LLM-Sehlat Taurik r480|Support Drone|crawl-vulcan-480
+Support Drone|LLM-Sehlat Taurik r480|crawl-vulcan-480
+LLM-Sehlat Taurik r480|Medium Ancient Bomber|crawl-vulcan-480
+Medium Ancient Bomber|LLM-Sehlat Taurik r480|crawl-vulcan-480
+LLM-Sehlat Taurik r480|Ancient Frigate|crawl-vulcan-480
+Ancient Frigate|LLM-Sehlat Taurik r480|crawl-vulcan-480
+LLM-Sehlat Mirres r1380|Support Drone|crawl-vulcan-1380
+Support Drone|LLM-Sehlat Mirres r1380|crawl-vulcan-1380
+LLM-Sehlat Mirres r1380|Medium Ancient Bomber|crawl-vulcan-1380
+Medium Ancient Bomber|LLM-Sehlat Mirres r1380|crawl-vulcan-1380
+LLM-Sehlat Mirres r1380|Ancient Frigate|crawl-vulcan-1380
+Ancient Frigate|LLM-Sehlat Mirres r1380|crawl-vulcan-1380
+LLM-Sehlat Tran r4880|Support Drone|crawl-vulcan-4880
+Support Drone|LLM-Sehlat Tran r4880|crawl-vulcan-4880
+LLM-Sehlat Tran r4880|Medium Ancient Bomber|crawl-vulcan-4880
+Medium Ancient Bomber|LLM-Sehlat Tran r4880|crawl-vulcan-4880
+LLM-Sehlat Tran r4880|Ancient Frigate|crawl-vulcan-4880
+Ancient Frigate|LLM-Sehlat Tran r4880|crawl-vulcan-4880
+LLM-Sehlat Trankis r11380|Support Drone|crawl-vulcan-11380
+Support Drone|LLM-Sehlat Trankis r11380|crawl-vulcan-11380
+LLM-Sehlat Trankis r11380|Medium Ancient Bomber|crawl-vulcan-11380
+Medium Ancient Bomber|LLM-Sehlat Trankis r11380|crawl-vulcan-11380
+LLM-Sehlat Trankis r11380|Ancient Frigate|crawl-vulcan-11380
+Ancient Frigate|LLM-Sehlat Trankis r11380|crawl-vulcan-11380
+LLM-Sehlat Tokra r23881|Support Drone|crawl-vulcan-23881
+Support Drone|LLM-Sehlat Tokra r23881|crawl-vulcan-23881
+LLM-Sehlat Tokra r23881|Medium Ancient Bomber|crawl-vulcan-23881
+Medium Ancient Bomber|LLM-Sehlat Tokra r23881|crawl-vulcan-23881
+LLM-Sehlat Tokra r23881|Ancient Frigate|crawl-vulcan-23881
+Ancient Frigate|LLM-Sehlat Tokra r23881|crawl-vulcan-23881

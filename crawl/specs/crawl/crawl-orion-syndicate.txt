@@ -1,0 +1,13 @@
+# Orion Syndicate - tech crawl, fixed Remnant bench, both seats
+LLM-Ledger Corsair r480|Support Drone|crawl-orion-syndicate-480
+Support Drone|LLM-Ledger Corsair r480|crawl-orion-syndicate-480
+LLM-Ledger Corsair r480|Medium Ancient Bomber|crawl-orion-syndicate-480
+Medium Ancient Bomber|LLM-Ledger Corsair r480|crawl-orion-syndicate-480
+LLM-Ledger Corsair r480|Ancient Frigate|crawl-orion-syndicate-480
+Ancient Frigate|LLM-Ledger Corsair r480|crawl-orion-syndicate-480
+LLM-Ledger Corsair r28350|Support Drone|crawl-orion-syndicate-28350
+Support Drone|LLM-Ledger Corsair r28350|crawl-orion-syndicate-28350
+LLM-Ledger Corsair r28350|Medium Ancient Bomber|crawl-orion-syndicate-28350
+Medium Ancient Bomber|LLM-Ledger Corsair r28350|crawl-orion-syndicate-28350
+LLM-Ledger Corsair r28350|Ancient Frigate|crawl-orion-syndicate-28350
+Ancient Frigate|LLM-Ledger Corsair r28350|crawl-orion-syndicate-28350

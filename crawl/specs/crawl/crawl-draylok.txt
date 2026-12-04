@@ -1,0 +1,37 @@
+# Draylok - tech crawl, fixed Remnant bench, both seats
+LLM-Talon Crescent r100|Support Drone|crawl-draylok-100
+Support Drone|LLM-Talon Crescent r100|crawl-draylok-100
+LLM-Talon Crescent r100|Medium Ancient Bomber|crawl-draylok-100
+Medium Ancient Bomber|LLM-Talon Crescent r100|crawl-draylok-100
+LLM-Talon Crescent r100|Ancient Frigate|crawl-draylok-100
+Ancient Frigate|LLM-Talon Crescent r100|crawl-draylok-100
+LLM-Talon Scythe r480|Support Drone|crawl-draylok-480
+Support Drone|LLM-Talon Scythe r480|crawl-draylok-480
+LLM-Talon Scythe r480|Medium Ancient Bomber|crawl-draylok-480
+Medium Ancient Bomber|LLM-Talon Scythe r480|crawl-draylok-480
+LLM-Talon Scythe r480|Ancient Frigate|crawl-draylok-480
+Ancient Frigate|LLM-Talon Scythe r480|crawl-draylok-480
+LLM-Talon Bird of Prey r1380|Support Drone|crawl-draylok-1380
+Support Drone|LLM-Talon Bird of Prey r1380|crawl-draylok-1380
+LLM-Talon Bird of Prey r1380|Medium Ancient Bomber|crawl-draylok-1380
+Medium Ancient Bomber|LLM-Talon Bird of Prey r1380|crawl-draylok-1380
+LLM-Talon Bird of Prey r1380|Ancient Frigate|crawl-draylok-1380
+Ancient Frigate|LLM-Talon Bird of Prey r1380|crawl-draylok-1380
+LLM-Talon Warbird r4880|Support Drone|crawl-draylok-4880
+Support Drone|LLM-Talon Warbird r4880|crawl-draylok-4880
+LLM-Talon Warbird r4880|Medium Ancient Bomber|crawl-draylok-4880
+Medium Ancient Bomber|LLM-Talon Warbird r4880|crawl-draylok-4880
+LLM-Talon Warbird r4880|Ancient Frigate|crawl-draylok-4880
+Ancient Frigate|LLM-Talon Warbird r4880|crawl-draylok-4880
+LLM-Talon Sentinel r11380|Support Drone|crawl-draylok-11380
+Support Drone|LLM-Talon Sentinel r11380|crawl-draylok-11380
+LLM-Talon Sentinel r11380|Medium Ancient Bomber|crawl-draylok-11380
+Medium Ancient Bomber|LLM-Talon Sentinel r11380|crawl-draylok-11380
+LLM-Talon Sentinel r11380|Ancient Frigate|crawl-draylok-11380
+Ancient Frigate|LLM-Talon Sentinel r11380|crawl-draylok-11380
+LLM-Talon Aferka r23881|Support Drone|crawl-draylok-23881
+Support Drone|LLM-Talon Aferka r23881|crawl-draylok-23881
+LLM-Talon Aferka r23881|Medium Ancient Bomber|crawl-draylok-23881
+Medium Ancient Bomber|LLM-Talon Aferka r23881|crawl-draylok-23881
+LLM-Talon Aferka r23881|Ancient Frigate|crawl-draylok-23881
+Ancient Frigate|LLM-Talon Aferka r23881|crawl-draylok-23881

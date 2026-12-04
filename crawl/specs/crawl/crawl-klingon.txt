@@ -1,0 +1,43 @@
+# Klingon - tech crawl, fixed Remnant bench, both seats
+LLM-Blade Brel r0|Support Drone|crawl-klingon-0
+Support Drone|LLM-Blade Brel r0|crawl-klingon-0
+LLM-Blade Brel r0|Medium Ancient Bomber|crawl-klingon-0
+Medium Ancient Bomber|LLM-Blade Brel r0|crawl-klingon-0
+LLM-Blade Brel r0|Ancient Frigate|crawl-klingon-0
+Ancient Frigate|LLM-Blade Brel r0|crawl-klingon-0
+LLM-Blade Riskadh r380|Support Drone|crawl-klingon-380
+Support Drone|LLM-Blade Riskadh r380|crawl-klingon-380
+LLM-Blade Riskadh r380|Medium Ancient Bomber|crawl-klingon-380
+Medium Ancient Bomber|LLM-Blade Riskadh r380|crawl-klingon-380
+LLM-Blade Riskadh r380|Ancient Frigate|crawl-klingon-380
+Ancient Frigate|LLM-Blade Riskadh r380|crawl-klingon-380
+LLM-Blade Vorcha r1280|Support Drone|crawl-klingon-1280
+Support Drone|LLM-Blade Vorcha r1280|crawl-klingon-1280
+LLM-Blade Vorcha r1280|Medium Ancient Bomber|crawl-klingon-1280
+Medium Ancient Bomber|LLM-Blade Vorcha r1280|crawl-klingon-1280
+LLM-Blade Vorcha r1280|Ancient Frigate|crawl-klingon-1280
+Ancient Frigate|LLM-Blade Vorcha r1280|crawl-klingon-1280
+LLM-Blade Kron r4780|Support Drone|crawl-klingon-4780
+Support Drone|LLM-Blade Kron r4780|crawl-klingon-4780
+LLM-Blade Kron r4780|Medium Ancient Bomber|crawl-klingon-4780
+Medium Ancient Bomber|LLM-Blade Kron r4780|crawl-klingon-4780
+LLM-Blade Kron r4780|Ancient Frigate|crawl-klingon-4780
+Ancient Frigate|LLM-Blade Kron r4780|crawl-klingon-4780
+LLM-Blade Warblood r11280|Support Drone|crawl-klingon-11280
+Support Drone|LLM-Blade Warblood r11280|crawl-klingon-11280
+LLM-Blade Warblood r11280|Medium Ancient Bomber|crawl-klingon-11280
+Medium Ancient Bomber|LLM-Blade Warblood r11280|crawl-klingon-11280
+LLM-Blade Warblood r11280|Ancient Frigate|crawl-klingon-11280
+Ancient Frigate|LLM-Blade Warblood r11280|crawl-klingon-11280
+LLM-Blade QehRal r14781|Support Drone|crawl-klingon-14781
+Support Drone|LLM-Blade QehRal r14781|crawl-klingon-14781
+LLM-Blade QehRal r14781|Medium Ancient Bomber|crawl-klingon-14781
+Medium Ancient Bomber|LLM-Blade QehRal r14781|crawl-klingon-14781
+LLM-Blade QehRal r14781|Ancient Frigate|crawl-klingon-14781
+Ancient Frigate|LLM-Blade QehRal r14781|crawl-klingon-14781
+LLM-Blade NeghVar r23781|Support Drone|crawl-klingon-23781
+Support Drone|LLM-Blade NeghVar r23781|crawl-klingon-23781
+LLM-Blade NeghVar r23781|Medium Ancient Bomber|crawl-klingon-23781
+Medium Ancient Bomber|LLM-Blade NeghVar r23781|crawl-klingon-23781
+LLM-Blade NeghVar r23781|Ancient Frigate|crawl-klingon-23781
+Ancient Frigate|LLM-Blade NeghVar r23781|crawl-klingon-23781

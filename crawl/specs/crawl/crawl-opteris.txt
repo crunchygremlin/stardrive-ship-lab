@@ -1,0 +1,37 @@
+# Opteris - tech crawl, fixed Remnant bench, both seats
+LLM-Chitin Worker r0|Support Drone|crawl-opteris-0
+Support Drone|LLM-Chitin Worker r0|crawl-opteris-0
+LLM-Chitin Worker r0|Medium Ancient Bomber|crawl-opteris-0
+Medium Ancient Bomber|LLM-Chitin Worker r0|crawl-opteris-0
+LLM-Chitin Worker r0|Ancient Frigate|crawl-opteris-0
+Ancient Frigate|LLM-Chitin Worker r0|crawl-opteris-0
+LLM-Chitin Soldier r380|Support Drone|crawl-opteris-380
+Support Drone|LLM-Chitin Soldier r380|crawl-opteris-380
+LLM-Chitin Soldier r380|Medium Ancient Bomber|crawl-opteris-380
+Medium Ancient Bomber|LLM-Chitin Soldier r380|crawl-opteris-380
+LLM-Chitin Soldier r380|Ancient Frigate|crawl-opteris-380
+Ancient Frigate|LLM-Chitin Soldier r380|crawl-opteris-380
+LLM-Chitin Chitin r1280|Support Drone|crawl-opteris-1280
+Support Drone|LLM-Chitin Chitin r1280|crawl-opteris-1280
+LLM-Chitin Chitin r1280|Medium Ancient Bomber|crawl-opteris-1280
+Medium Ancient Bomber|LLM-Chitin Chitin r1280|crawl-opteris-1280
+LLM-Chitin Chitin r1280|Ancient Frigate|crawl-opteris-1280
+Ancient Frigate|LLM-Chitin Chitin r1280|crawl-opteris-1280
+LLM-Chitin Hiver r4780|Support Drone|crawl-opteris-4780
+Support Drone|LLM-Chitin Hiver r4780|crawl-opteris-4780
+LLM-Chitin Hiver r4780|Medium Ancient Bomber|crawl-opteris-4780
+Medium Ancient Bomber|LLM-Chitin Hiver r4780|crawl-opteris-4780
+LLM-Chitin Hiver r4780|Ancient Frigate|crawl-opteris-4780
+Ancient Frigate|LLM-Chitin Hiver r4780|crawl-opteris-4780
+LLM-Chitin Queen r11280|Support Drone|crawl-opteris-11280
+Support Drone|LLM-Chitin Queen r11280|crawl-opteris-11280
+LLM-Chitin Queen r11280|Medium Ancient Bomber|crawl-opteris-11280
+Medium Ancient Bomber|LLM-Chitin Queen r11280|crawl-opteris-11280
+LLM-Chitin Queen r11280|Ancient Frigate|crawl-opteris-11280
+Ancient Frigate|LLM-Chitin Queen r11280|crawl-opteris-11280
+LLM-Chitin Queen r23781|Support Drone|crawl-opteris-23781
+Support Drone|LLM-Chitin Queen r23781|crawl-opteris-23781
+LLM-Chitin Queen r23781|Medium Ancient Bomber|crawl-opteris-23781
+Medium Ancient Bomber|LLM-Chitin Queen r23781|crawl-opteris-23781
+LLM-Chitin Queen r23781|Ancient Frigate|crawl-opteris-23781
+Ancient Frigate|LLM-Chitin Queen r23781|crawl-opteris-23781

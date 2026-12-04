@@ -1,0 +1,49 @@
+# Cardassia - tech crawl, fixed Remnant bench, both seats
+LLM-Sabre Janissary r0|Support Drone|crawl-cardassia-0
+Support Drone|LLM-Sabre Janissary r0|crawl-cardassia-0
+LLM-Sabre Janissary r0|Medium Ancient Bomber|crawl-cardassia-0
+Medium Ancient Bomber|LLM-Sabre Janissary r0|crawl-cardassia-0
+LLM-Sabre Janissary r0|Ancient Frigate|crawl-cardassia-0
+Ancient Frigate|LLM-Sabre Janissary r0|crawl-cardassia-0
+LLM-Sabre Vasad r380|Support Drone|crawl-cardassia-380
+Support Drone|LLM-Sabre Vasad r380|crawl-cardassia-380
+LLM-Sabre Vasad r380|Medium Ancient Bomber|crawl-cardassia-380
+Medium Ancient Bomber|LLM-Sabre Vasad r380|crawl-cardassia-380
+LLM-Sabre Vasad r380|Ancient Frigate|crawl-cardassia-380
+Ancient Frigate|LLM-Sabre Vasad r380|crawl-cardassia-380
+LLM-Sabre Makur r1280|Support Drone|crawl-cardassia-1280
+Support Drone|LLM-Sabre Makur r1280|crawl-cardassia-1280
+LLM-Sabre Makur r1280|Medium Ancient Bomber|crawl-cardassia-1280
+Medium Ancient Bomber|LLM-Sabre Makur r1280|crawl-cardassia-1280
+LLM-Sabre Makur r1280|Ancient Frigate|crawl-cardassia-1280
+Ancient Frigate|LLM-Sabre Makur r1280|crawl-cardassia-1280
+LLM-Sabre Loknar r4780|Support Drone|crawl-cardassia-4780
+Support Drone|LLM-Sabre Loknar r4780|crawl-cardassia-4780
+LLM-Sabre Loknar r4780|Medium Ancient Bomber|crawl-cardassia-4780
+Medium Ancient Bomber|LLM-Sabre Loknar r4780|crawl-cardassia-4780
+LLM-Sabre Loknar r4780|Ancient Frigate|crawl-cardassia-4780
+Ancient Frigate|LLM-Sabre Loknar r4780|crawl-cardassia-4780
+LLM-Sabre Kulinor r6600|Support Drone|crawl-cardassia-6600
+Support Drone|LLM-Sabre Kulinor r6600|crawl-cardassia-6600
+LLM-Sabre Kulinor r6600|Medium Ancient Bomber|crawl-cardassia-6600
+Medium Ancient Bomber|LLM-Sabre Kulinor r6600|crawl-cardassia-6600
+LLM-Sabre Kulinor r6600|Ancient Frigate|crawl-cardassia-6600
+Ancient Frigate|LLM-Sabre Kulinor r6600|crawl-cardassia-6600
+LLM-Sabre Hutet r11280|Support Drone|crawl-cardassia-11280
+Support Drone|LLM-Sabre Hutet r11280|crawl-cardassia-11280
+LLM-Sabre Hutet r11280|Medium Ancient Bomber|crawl-cardassia-11280
+Medium Ancient Bomber|LLM-Sabre Hutet r11280|crawl-cardassia-11280
+LLM-Sabre Hutet r11280|Ancient Frigate|crawl-cardassia-11280
+Ancient Frigate|LLM-Sabre Hutet r11280|crawl-cardassia-11280
+LLM-Sabre Brinok r14781|Support Drone|crawl-cardassia-14781
+Support Drone|LLM-Sabre Brinok r14781|crawl-cardassia-14781
+LLM-Sabre Brinok r14781|Medium Ancient Bomber|crawl-cardassia-14781
+Medium Ancient Bomber|LLM-Sabre Brinok r14781|crawl-cardassia-14781
+LLM-Sabre Brinok r14781|Ancient Frigate|crawl-cardassia-14781
+Ancient Frigate|LLM-Sabre Brinok r14781|crawl-cardassia-14781
+LLM-Sabre Tonga r23781|Support Drone|crawl-cardassia-23781
+Support Drone|LLM-Sabre Tonga r23781|crawl-cardassia-23781
+LLM-Sabre Tonga r23781|Medium Ancient Bomber|crawl-cardassia-23781
+Medium Ancient Bomber|LLM-Sabre Tonga r23781|crawl-cardassia-23781
+LLM-Sabre Tonga r23781|Ancient Frigate|crawl-cardassia-23781
+Ancient Frigate|LLM-Sabre Tonga r23781|crawl-cardassia-23781

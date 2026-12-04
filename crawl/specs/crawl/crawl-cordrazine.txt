@@ -1,0 +1,37 @@
+# Cordrazine - tech crawl, fixed Remnant bench, both seats
+LLM-Ward Litving r100|Support Drone|crawl-cordrazine-100
+Support Drone|LLM-Ward Litving r100|crawl-cordrazine-100
+LLM-Ward Litving r100|Medium Ancient Bomber|crawl-cordrazine-100
+Medium Ancient Bomber|LLM-Ward Litving r100|crawl-cordrazine-100
+LLM-Ward Litving r100|Ancient Frigate|crawl-cordrazine-100
+Ancient Frigate|LLM-Ward Litving r100|crawl-cordrazine-100
+LLM-Ward Metving r480|Support Drone|crawl-cordrazine-480
+Support Drone|LLM-Ward Metving r480|crawl-cordrazine-480
+LLM-Ward Metving r480|Medium Ancient Bomber|crawl-cordrazine-480
+Medium Ancient Bomber|LLM-Ward Metving r480|crawl-cordrazine-480
+LLM-Ward Metving r480|Ancient Frigate|crawl-cordrazine-480
+Ancient Frigate|LLM-Ward Metving r480|crawl-cordrazine-480
+LLM-Ward Storving r1380|Support Drone|crawl-cordrazine-1380
+Support Drone|LLM-Ward Storving r1380|crawl-cordrazine-1380
+LLM-Ward Storving r1380|Medium Ancient Bomber|crawl-cordrazine-1380
+Medium Ancient Bomber|LLM-Ward Storving r1380|crawl-cordrazine-1380
+LLM-Ward Storving r1380|Ancient Frigate|crawl-cordrazine-1380
+Ancient Frigate|LLM-Ward Storving r1380|crawl-cordrazine-1380
+LLM-Ward Dodaving r4880|Support Drone|crawl-cordrazine-4880
+Support Drone|LLM-Ward Dodaving r4880|crawl-cordrazine-4880
+LLM-Ward Dodaving r4880|Medium Ancient Bomber|crawl-cordrazine-4880
+Medium Ancient Bomber|LLM-Ward Dodaving r4880|crawl-cordrazine-4880
+LLM-Ward Dodaving r4880|Ancient Frigate|crawl-cordrazine-4880
+Ancient Frigate|LLM-Ward Dodaving r4880|crawl-cordrazine-4880
+LLM-Ward Mordaving r11380|Support Drone|crawl-cordrazine-11380
+Support Drone|LLM-Ward Mordaving r11380|crawl-cordrazine-11380
+LLM-Ward Mordaving r11380|Medium Ancient Bomber|crawl-cordrazine-11380
+Medium Ancient Bomber|LLM-Ward Mordaving r11380|crawl-cordrazine-11380
+LLM-Ward Mordaving r11380|Ancient Frigate|crawl-cordrazine-11380
+Ancient Frigate|LLM-Ward Mordaving r11380|crawl-cordrazine-11380
+LLM-Ward Tornaving r23881|Support Drone|crawl-cordrazine-23881
+Support Drone|LLM-Ward Tornaving r23881|crawl-cordrazine-23881
+LLM-Ward Tornaving r23881|Medium Ancient Bomber|crawl-cordrazine-23881
+Medium Ancient Bomber|LLM-Ward Tornaving r23881|crawl-cordrazine-23881
+LLM-Ward Tornaving r23881|Ancient Frigate|crawl-cordrazine-23881
+Ancient Frigate|LLM-Ward Tornaving r23881|crawl-cordrazine-23881

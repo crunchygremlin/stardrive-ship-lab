@@ -6,6 +6,7 @@
 Reads, from the game checkout:
 
     combat-data/skills/llm-ship-construction/SKILL.md      -> skill/SKILL.md, skill.html
+    combat-data/skills/llm-ship-construction/references/mods/ -> skill/references/mods/
     combat-data/STATE.html                                 -> state.html (body reused)
     game/Content/ShipDesigns/Prototypes/LLM*.design         -> ships/*.design, ships.html
     combat-data/tools/*.py, arena specs                     -> scripts/
@@ -28,6 +29,7 @@ PAGES = [
     ("data.html", "Data"),
     ("instrumentation.html", "Instrumentation"),
     ("carriers.html", "Carriers"),
+    ("crawl.html", "Crawl"),
 ]
 
 CSS = """
@@ -489,7 +491,7 @@ matters.</p>
 
 # --------------------------------------------------------------------------- index
 
-def index_page(ships_count, rows_count, open_count):
+def index_page(ships_count, rows_count, open_count, crawl_races=17, crawl_ships=99):
     body = f"""
 <div class="grid">
  <a class="card" href="state.html"><b>State</b><span>Readiness, the champions by module signature, and
@@ -504,6 +506,9 @@ def index_page(ships_count, rows_count, open_count):
  the harness that reads them — the code that makes a loss attributable.</span></a>
  <a class="card" href="carriers.html"><b>Carriers</b><span>The Kestrel line, tuned knob by knob on
  the Light Carrier hull, against the stock carriers.</span></a>
+ <a class="card" href="crawl.html"><b>{crawl_races} races, {crawl_ships} ships</b><span>The tech
+ crawl: every researchable race to the end of its tree, one design per hull rung, flown against
+ the Remnant.</span></a>
 </div>
 
 <h2>What this is</h2>
@@ -559,6 +564,14 @@ def skill_page(src, out):
     text = (src / "combat-data/skills/llm-ship-construction/SKILL.md").read_text(encoding="utf-8")
     (out / "skill").mkdir(exist_ok=True)
     (out / "skill/SKILL.md").write_text(text, encoding="utf-8")
+    # The mod resources travel with the skill: one skill, one directory per mod beside it.
+    mods = src / "combat-data/skills/llm-ship-construction/references/mods"
+    dest = out / "skill/references/mods"
+    shutil.rmtree(dest, ignore_errors=True)
+    shutil.copytree(mods, dest)
+    indexes = sorted(dest.glob("*/00-index.md"))
+    sheet_links = ", ".join('<a href="skill/references/mods/%s/00-index.md">%s</a>'
+                            % (i.parent.name, i.parent.name) for i in indexes) or "none"
     body, toc = markdown(text)
     # the h1 becomes the page header, so drop the duplicate from the body
     body = re.sub(r"^<h1[^>]*>.*?</h1>\s*", "", body, count=1, flags=re.S)
@@ -571,11 +584,56 @@ def skill_page(src, out):
                       "one, the ten tech clusters, the frozen steps, and the learning matrix below them.",
                  facts="<span>sections: <b>&sect;0&ndash;&sect;11</b></span><span>matrix: <b>%d rows</b></span>"
                        "<span>era: <b>1,830</b></span><span>updated: <b>every run</b></span>"
-                       '<span>raw: <b><a href="skill/SKILL.md">SKILL.md</a></b></span>' % rows,
+                       '<span>raw: <b><a href="skill/SKILL.md">SKILL.md</a></b></span>'
+                       '<span>mod resources: <b>%s</b></span>' % (rows, sheet_links),
                  aside=aside)
 
 
 # --------------------------------------------------------------------------- instrumentation
+
+def crawl_page(stsa, out):
+    """The tech crawl: method and results from the working repo, plus the raw ledger."""
+    doc = (stsa / "specs/tech-crawl.md").read_text(encoding="utf-8")
+    ledger = (stsa / "specs/crawl-ledger.md").read_text(encoding="utf-8")
+    designs = stsa / "designs/crawl"
+    n_ships = len(list(designs.glob("*/*.design")))
+    n_races = len(re.findall(r"^## (.+)$", ledger, re.M))
+    rows = [ln for ln in ledger.splitlines() if re.match(r"^\| \d+", ln)]
+    passes = sum(1 for ln in rows if ln.rstrip().endswith("| ok |"))
+
+    dest = out / "crawl"
+    shutil.rmtree(dest, ignore_errors=True)
+    shutil.copytree(designs, dest / "designs")
+    (dest / "specs").mkdir(parents=True)
+    shutil.copy(stsa / "specs/tech-crawl.md", dest / "specs/tech-crawl.md")
+    shutil.copy(stsa / "specs/crawl-ledger.md", dest / "specs/crawl-ledger.md")
+    shutil.copy(stsa / "specs/crawl-all.txt", dest / "specs/crawl-all.txt")
+    shutil.copytree(stsa / "specs/crawl", dest / "specs/crawl")
+    shutil.copy(stsa / "tools/tech-crawl.py", dest / "tech-crawl.py")
+
+    body, toc = markdown(doc)
+    body = re.sub(r"^<h1[^>]*>.*?</h1>\s*", "", body, count=1, flags=re.S)
+    lbody, _ = markdown(ledger)
+    lbody = re.sub(r"^<h1[^>]*>.*?</h1>\s*", "", lbody, count=1, flags=re.S)
+    body = (body + '<h2 id="ledger">The ledger</h2>\n<p class="note">Six flights per design, '
+            'both seats, 60 s. Verdicts compare each rung with the one below it.</p>\n' + lbody)
+    entries = [(2, "The ledger", "ledger")] + [e for e in toc if e[0] == 2]
+    aside = "<h2>On this page</h2>" + "".join(
+        '<a class="l%d" href="#%s">%s</a>' % (lvl, hid, label) for lvl, label, hid in entries)
+    aside += ('<h2>Raw</h2><a href="crawl/specs/crawl-ledger.md">ledger (md)</a>'
+              '<a href="crawl/specs/tech-crawl.md">campaign notes</a>'
+              '<a href="crawl/specs/crawl-all.txt">594-flight spec</a>'
+              '<a href="crawl/tech-crawl.py">tech-crawl.py</a>')
+    return shell("Tech crawl", "crawl.html", body,
+                 lede="Every researchable race, one design per hull rung, up to the end of its tech "
+                      "tree and flown against the same Remnant bench. The curve is the point: each "
+                      "rung should deal no less damage and lose no more of its hull than the one below.",
+                 facts="<span>races: <b>%d</b></span><span>designs: <b>%d</b></span>"
+                       "<span>flights: <b>%d</b></span><span>transitions passing: <b>%d / %d</b></span>"
+                       "<span>window: <b>60 s</b></span>"
+                       % (n_races, n_ships, len(rows) * 6, passes, len(rows) - n_races),
+                 aside=aside)
+
 
 def instrumentation_page(out):
     body = """
@@ -722,6 +780,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--source", default=None, help="the StarDrive checkout (default: two levels up)")
     ap.add_argument("--out", default=str(pathlib.Path(__file__).resolve().parent))
+    ap.add_argument("--crawl", default=str(pathlib.Path(__file__).resolve().parent.parent / "STSA-Ship"),
+                    help="the working repo holding specs/tech-crawl.md and designs/crawl")
     args = ap.parse_args(argv)
     here = pathlib.Path(__file__).resolve().parent
     src = pathlib.Path(args.source).resolve() if args.source else here.parent.parent
@@ -738,12 +798,19 @@ def main(argv=None):
     open_count = sum(1 for ln in matrix_rows
                      if ln.strip().strip("|").split("|")[-1].strip().lower().startswith("open"))
 
-    (out / "index.html").write_text(index_page(ships_count, rows, open_count), encoding="utf-8")
+    crawl = pathlib.Path(args.crawl).resolve()
+    ledger_text = (crawl / "specs/crawl-ledger.md").read_text(encoding="utf-8")
+    crawl_races = len(re.findall(r"^## (.+)$", ledger_text, re.M))
+    crawl_ships = len(list((crawl / "designs/crawl").glob("*/*.design")))
+
+    (out / "index.html").write_text(index_page(ships_count, rows, open_count,
+                                                crawl_races, crawl_ships), encoding="utf-8")
     (out / "state.html").write_text(state_page(src, out), encoding="utf-8")
     (out / "skill.html").write_text(skill_page(src, out), encoding="utf-8")
     (out / "ships.html").write_text(ships_page(src, out), encoding="utf-8")
     (out / "data.html").write_text(data_page(out), encoding="utf-8")
     (out / "instrumentation.html").write_text(instrumentation_page(out), encoding="utf-8")
+    (out / "crawl.html").write_text(crawl_page(crawl, out), encoding="utf-8")
     n_tools, n_specs = copy_scripts(src, out)
     print("wrote index, state, skill, ships, data: %d designs, %d tools, %d specs, %d matrix rows"
           % (ships_count, n_tools, n_specs, rows))

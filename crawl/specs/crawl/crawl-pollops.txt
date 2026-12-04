@@ -1,0 +1,37 @@
+# Pollops - tech crawl, fixed Remnant bench, both seats
+LLM-Bloom Thicket r100|Support Drone|crawl-pollops-100
+Support Drone|LLM-Bloom Thicket r100|crawl-pollops-100
+LLM-Bloom Thicket r100|Medium Ancient Bomber|crawl-pollops-100
+Medium Ancient Bomber|LLM-Bloom Thicket r100|crawl-pollops-100
+LLM-Bloom Thicket r100|Ancient Frigate|crawl-pollops-100
+Ancient Frigate|LLM-Bloom Thicket r100|crawl-pollops-100
+LLM-Bloom Fern r480|Support Drone|crawl-pollops-480
+Support Drone|LLM-Bloom Fern r480|crawl-pollops-480
+LLM-Bloom Fern r480|Medium Ancient Bomber|crawl-pollops-480
+Medium Ancient Bomber|LLM-Bloom Fern r480|crawl-pollops-480
+LLM-Bloom Fern r480|Ancient Frigate|crawl-pollops-480
+Ancient Frigate|LLM-Bloom Fern r480|crawl-pollops-480
+LLM-Bloom Chrysalis r1380|Support Drone|crawl-pollops-1380
+Support Drone|LLM-Bloom Chrysalis r1380|crawl-pollops-1380
+LLM-Bloom Chrysalis r1380|Medium Ancient Bomber|crawl-pollops-1380
+Medium Ancient Bomber|LLM-Bloom Chrysalis r1380|crawl-pollops-1380
+LLM-Bloom Chrysalis r1380|Ancient Frigate|crawl-pollops-1380
+Ancient Frigate|LLM-Bloom Chrysalis r1380|crawl-pollops-1380
+LLM-Bloom Corpse Flower r4880|Support Drone|crawl-pollops-4880
+Support Drone|LLM-Bloom Corpse Flower r4880|crawl-pollops-4880
+LLM-Bloom Corpse Flower r4880|Medium Ancient Bomber|crawl-pollops-4880
+Medium Ancient Bomber|LLM-Bloom Corpse Flower r4880|crawl-pollops-4880
+LLM-Bloom Corpse Flower r4880|Ancient Frigate|crawl-pollops-4880
+Ancient Frigate|LLM-Bloom Corpse Flower r4880|crawl-pollops-4880
+LLM-Bloom Entangler r11380|Support Drone|crawl-pollops-11380
+Support Drone|LLM-Bloom Entangler r11380|crawl-pollops-11380
+LLM-Bloom Entangler r11380|Medium Ancient Bomber|crawl-pollops-11380
+Medium Ancient Bomber|LLM-Bloom Entangler r11380|crawl-pollops-11380
+LLM-Bloom Entangler r11380|Ancient Frigate|crawl-pollops-11380
+Ancient Frigate|LLM-Bloom Entangler r11380|crawl-pollops-11380
+LLM-Bloom Eldritch r23881|Support Drone|crawl-pollops-23881
+Support Drone|LLM-Bloom Eldritch r23881|crawl-pollops-23881
+LLM-Bloom Eldritch r23881|Medium Ancient Bomber|crawl-pollops-23881
+Medium Ancient Bomber|LLM-Bloom Eldritch r23881|crawl-pollops-23881
+LLM-Bloom Eldritch r23881|Ancient Frigate|crawl-pollops-23881
+Ancient Frigate|LLM-Bloom Eldritch r23881|crawl-pollops-23881

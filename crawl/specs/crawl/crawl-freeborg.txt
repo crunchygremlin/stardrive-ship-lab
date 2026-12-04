@@ -1,0 +1,43 @@
+# FreeBorg - tech crawl, fixed Remnant bench, both seats
+LLM-Node Scout r100|Support Drone|crawl-freeborg-100
+Support Drone|LLM-Node Scout r100|crawl-freeborg-100
+LLM-Node Scout r100|Medium Ancient Bomber|crawl-freeborg-100
+Medium Ancient Bomber|LLM-Node Scout r100|crawl-freeborg-100
+LLM-Node Scout r100|Ancient Frigate|crawl-freeborg-100
+Ancient Frigate|LLM-Node Scout r100|crawl-freeborg-100
+LLM-Node Coffin r480|Support Drone|crawl-freeborg-480
+Support Drone|LLM-Node Coffin r480|crawl-freeborg-480
+LLM-Node Coffin r480|Medium Ancient Bomber|crawl-freeborg-480
+Medium Ancient Bomber|LLM-Node Coffin r480|crawl-freeborg-480
+LLM-Node Coffin r480|Ancient Frigate|crawl-freeborg-480
+Ancient Frigate|LLM-Node Coffin r480|crawl-freeborg-480
+LLM-Node Cylinder r1380|Support Drone|crawl-freeborg-1380
+Support Drone|LLM-Node Cylinder r1380|crawl-freeborg-1380
+LLM-Node Cylinder r1380|Medium Ancient Bomber|crawl-freeborg-1380
+Medium Ancient Bomber|LLM-Node Cylinder r1380|crawl-freeborg-1380
+LLM-Node Cylinder r1380|Ancient Frigate|crawl-freeborg-1380
+Ancient Frigate|LLM-Node Cylinder r1380|crawl-freeborg-1380
+LLM-Node Sphere r4880|Support Drone|crawl-freeborg-4880
+Support Drone|LLM-Node Sphere r4880|crawl-freeborg-4880
+LLM-Node Sphere r4880|Medium Ancient Bomber|crawl-freeborg-4880
+Medium Ancient Bomber|LLM-Node Sphere r4880|crawl-freeborg-4880
+LLM-Node Sphere r4880|Ancient Frigate|crawl-freeborg-4880
+Ancient Frigate|LLM-Node Sphere r4880|crawl-freeborg-4880
+LLM-Node Pyramid r11380|Support Drone|crawl-freeborg-11380
+Support Drone|LLM-Node Pyramid r11380|crawl-freeborg-11380
+LLM-Node Pyramid r11380|Medium Ancient Bomber|crawl-freeborg-11380
+Medium Ancient Bomber|LLM-Node Pyramid r11380|crawl-freeborg-11380
+LLM-Node Pyramid r11380|Ancient Frigate|crawl-freeborg-11380
+Ancient Frigate|LLM-Node Pyramid r11380|crawl-freeborg-11380
+LLM-Node TacticalPyramid r14881|Support Drone|crawl-freeborg-14881
+Support Drone|LLM-Node TacticalPyramid r14881|crawl-freeborg-14881
+LLM-Node TacticalPyramid r14881|Medium Ancient Bomber|crawl-freeborg-14881
+Medium Ancient Bomber|LLM-Node TacticalPyramid r14881|crawl-freeborg-14881
+LLM-Node TacticalPyramid r14881|Ancient Frigate|crawl-freeborg-14881
+Ancient Frigate|LLM-Node TacticalPyramid r14881|crawl-freeborg-14881
+LLM-Node Cube r23881|Support Drone|crawl-freeborg-23881
+Support Drone|LLM-Node Cube r23881|crawl-freeborg-23881
+LLM-Node Cube r23881|Medium Ancient Bomber|crawl-freeborg-23881
+Medium Ancient Bomber|LLM-Node Cube r23881|crawl-freeborg-23881
+LLM-Node Cube r23881|Ancient Frigate|crawl-freeborg-23881
+Ancient Frigate|LLM-Node Cube r23881|crawl-freeborg-23881

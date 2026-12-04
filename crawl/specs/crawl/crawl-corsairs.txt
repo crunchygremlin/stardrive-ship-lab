@@ -1,0 +1,13 @@
+# Corsairs - tech crawl, fixed Remnant bench, both seats
+LLM-Wake Corsair r480|Support Drone|crawl-corsairs-480
+Support Drone|LLM-Wake Corsair r480|crawl-corsairs-480
+LLM-Wake Corsair r480|Medium Ancient Bomber|crawl-corsairs-480
+Medium Ancient Bomber|LLM-Wake Corsair r480|crawl-corsairs-480
+LLM-Wake Corsair r480|Ancient Frigate|crawl-corsairs-480
+Ancient Frigate|LLM-Wake Corsair r480|crawl-corsairs-480
+LLM-Wake Corsair r28350|Support Drone|crawl-corsairs-28350
+Support Drone|LLM-Wake Corsair r28350|crawl-corsairs-28350
+LLM-Wake Corsair r28350|Medium Ancient Bomber|crawl-corsairs-28350
+Medium Ancient Bomber|LLM-Wake Corsair r28350|crawl-corsairs-28350
+LLM-Wake Corsair r28350|Ancient Frigate|crawl-corsairs-28350
+Ancient Frigate|LLM-Wake Corsair r28350|crawl-corsairs-28350

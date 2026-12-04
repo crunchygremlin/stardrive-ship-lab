@@ -1,0 +1,594 @@
+LLM-Sabre Janissary r0|Support Drone|crawl-cardassia-0
+Support Drone|LLM-Sabre Janissary r0|crawl-cardassia-0
+LLM-Sabre Janissary r0|Medium Ancient Bomber|crawl-cardassia-0
+Medium Ancient Bomber|LLM-Sabre Janissary r0|crawl-cardassia-0
+LLM-Sabre Janissary r0|Ancient Frigate|crawl-cardassia-0
+Ancient Frigate|LLM-Sabre Janissary r0|crawl-cardassia-0
+LLM-Sabre Vasad r380|Support Drone|crawl-cardassia-380
+Support Drone|LLM-Sabre Vasad r380|crawl-cardassia-380
+LLM-Sabre Vasad r380|Medium Ancient Bomber|crawl-cardassia-380
+Medium Ancient Bomber|LLM-Sabre Vasad r380|crawl-cardassia-380
+LLM-Sabre Vasad r380|Ancient Frigate|crawl-cardassia-380
+Ancient Frigate|LLM-Sabre Vasad r380|crawl-cardassia-380
+LLM-Sabre Makur r1280|Support Drone|crawl-cardassia-1280
+Support Drone|LLM-Sabre Makur r1280|crawl-cardassia-1280
+LLM-Sabre Makur r1280|Medium Ancient Bomber|crawl-cardassia-1280
+Medium Ancient Bomber|LLM-Sabre Makur r1280|crawl-cardassia-1280
+LLM-Sabre Makur r1280|Ancient Frigate|crawl-cardassia-1280
+Ancient Frigate|LLM-Sabre Makur r1280|crawl-cardassia-1280
+LLM-Sabre Loknar r4780|Support Drone|crawl-cardassia-4780
+Support Drone|LLM-Sabre Loknar r4780|crawl-cardassia-4780
+LLM-Sabre Loknar r4780|Medium Ancient Bomber|crawl-cardassia-4780
+Medium Ancient Bomber|LLM-Sabre Loknar r4780|crawl-cardassia-4780
+LLM-Sabre Loknar r4780|Ancient Frigate|crawl-cardassia-4780
+Ancient Frigate|LLM-Sabre Loknar r4780|crawl-cardassia-4780
+LLM-Sabre Kulinor r6600|Support Drone|crawl-cardassia-6600
+Support Drone|LLM-Sabre Kulinor r6600|crawl-cardassia-6600
+LLM-Sabre Kulinor r6600|Medium Ancient Bomber|crawl-cardassia-6600
+Medium Ancient Bomber|LLM-Sabre Kulinor r6600|crawl-cardassia-6600
+LLM-Sabre Kulinor r6600|Ancient Frigate|crawl-cardassia-6600
+Ancient Frigate|LLM-Sabre Kulinor r6600|crawl-cardassia-6600
+LLM-Sabre Hutet r11280|Support Drone|crawl-cardassia-11280
+Support Drone|LLM-Sabre Hutet r11280|crawl-cardassia-11280
+LLM-Sabre Hutet r11280|Medium Ancient Bomber|crawl-cardassia-11280
+Medium Ancient Bomber|LLM-Sabre Hutet r11280|crawl-cardassia-11280
+LLM-Sabre Hutet r11280|Ancient Frigate|crawl-cardassia-11280
+Ancient Frigate|LLM-Sabre Hutet r11280|crawl-cardassia-11280
+LLM-Sabre Brinok r14781|Support Drone|crawl-cardassia-14781
+Support Drone|LLM-Sabre Brinok r14781|crawl-cardassia-14781
+LLM-Sabre Brinok r14781|Medium Ancient Bomber|crawl-cardassia-14781
+Medium Ancient Bomber|LLM-Sabre Brinok r14781|crawl-cardassia-14781
+LLM-Sabre Brinok r14781|Ancient Frigate|crawl-cardassia-14781
+Ancient Frigate|LLM-Sabre Brinok r14781|crawl-cardassia-14781
+LLM-Sabre Tonga r23781|Support Drone|crawl-cardassia-23781
+Support Drone|LLM-Sabre Tonga r23781|crawl-cardassia-23781
+LLM-Sabre Tonga r23781|Medium Ancient Bomber|crawl-cardassia-23781
+Medium Ancient Bomber|LLM-Sabre Tonga r23781|crawl-cardassia-23781
+LLM-Sabre Tonga r23781|Ancient Frigate|crawl-cardassia-23781
+Ancient Frigate|LLM-Sabre Tonga r23781|crawl-cardassia-23781
+LLM-Ward Litving r100|Support Drone|crawl-cordrazine-100
+Support Drone|LLM-Ward Litving r100|crawl-cordrazine-100
+LLM-Ward Litving r100|Medium Ancient Bomber|crawl-cordrazine-100
+Medium Ancient Bomber|LLM-Ward Litving r100|crawl-cordrazine-100
+LLM-Ward Litving r100|Ancient Frigate|crawl-cordrazine-100
+Ancient Frigate|LLM-Ward Litving r100|crawl-cordrazine-100
+LLM-Ward Metving r480|Support Drone|crawl-cordrazine-480
+Support Drone|LLM-Ward Metving r480|crawl-cordrazine-480
+LLM-Ward Metving r480|Medium Ancient Bomber|crawl-cordrazine-480
+Medium Ancient Bomber|LLM-Ward Metving r480|crawl-cordrazine-480
+LLM-Ward Metving r480|Ancient Frigate|crawl-cordrazine-480
+Ancient Frigate|LLM-Ward Metving r480|crawl-cordrazine-480
+LLM-Ward Storving r1380|Support Drone|crawl-cordrazine-1380
+Support Drone|LLM-Ward Storving r1380|crawl-cordrazine-1380
+LLM-Ward Storving r1380|Medium Ancient Bomber|crawl-cordrazine-1380
+Medium Ancient Bomber|LLM-Ward Storving r1380|crawl-cordrazine-1380
+LLM-Ward Storving r1380|Ancient Frigate|crawl-cordrazine-1380
+Ancient Frigate|LLM-Ward Storving r1380|crawl-cordrazine-1380
+LLM-Ward Dodaving r4880|Support Drone|crawl-cordrazine-4880
+Support Drone|LLM-Ward Dodaving r4880|crawl-cordrazine-4880
+LLM-Ward Dodaving r4880|Medium Ancient Bomber|crawl-cordrazine-4880
+Medium Ancient Bomber|LLM-Ward Dodaving r4880|crawl-cordrazine-4880
+LLM-Ward Dodaving r4880|Ancient Frigate|crawl-cordrazine-4880
+Ancient Frigate|LLM-Ward Dodaving r4880|crawl-cordrazine-4880
+LLM-Ward Mordaving r11380|Support Drone|crawl-cordrazine-11380
+Support Drone|LLM-Ward Mordaving r11380|crawl-cordrazine-11380
+LLM-Ward Mordaving r11380|Medium Ancient Bomber|crawl-cordrazine-11380
+Medium Ancient Bomber|LLM-Ward Mordaving r11380|crawl-cordrazine-11380
+LLM-Ward Mordaving r11380|Ancient Frigate|crawl-cordrazine-11380
+Ancient Frigate|LLM-Ward Mordaving r11380|crawl-cordrazine-11380
+LLM-Ward Tornaving r23881|Support Drone|crawl-cordrazine-23881
+Support Drone|LLM-Ward Tornaving r23881|crawl-cordrazine-23881
+LLM-Ward Tornaving r23881|Medium Ancient Bomber|crawl-cordrazine-23881
+Medium Ancient Bomber|LLM-Ward Tornaving r23881|crawl-cordrazine-23881
+LLM-Ward Tornaving r23881|Ancient Frigate|crawl-cordrazine-23881
+Ancient Frigate|LLM-Ward Tornaving r23881|crawl-cordrazine-23881
+LLM-Wake Corsair r480|Support Drone|crawl-corsairs-480
+Support Drone|LLM-Wake Corsair r480|crawl-corsairs-480
+LLM-Wake Corsair r480|Medium Ancient Bomber|crawl-corsairs-480
+Medium Ancient Bomber|LLM-Wake Corsair r480|crawl-corsairs-480
+LLM-Wake Corsair r480|Ancient Frigate|crawl-corsairs-480
+Ancient Frigate|LLM-Wake Corsair r480|crawl-corsairs-480
+LLM-Wake Corsair r28350|Support Drone|crawl-corsairs-28350
+Support Drone|LLM-Wake Corsair r28350|crawl-corsairs-28350
+LLM-Wake Corsair r28350|Medium Ancient Bomber|crawl-corsairs-28350
+Medium Ancient Bomber|LLM-Wake Corsair r28350|crawl-corsairs-28350
+LLM-Wake Corsair r28350|Ancient Frigate|crawl-corsairs-28350
+Ancient Frigate|LLM-Wake Corsair r28350|crawl-corsairs-28350
+LLM-Chain Dominator r0|Support Drone|crawl-dominion-0
+Support Drone|LLM-Chain Dominator r0|crawl-dominion-0
+LLM-Chain Dominator r0|Medium Ancient Bomber|crawl-dominion-0
+Medium Ancient Bomber|LLM-Chain Dominator r0|crawl-dominion-0
+LLM-Chain Dominator r0|Ancient Frigate|crawl-dominion-0
+Ancient Frigate|LLM-Chain Dominator r0|crawl-dominion-0
+LLM-Chain Chimera r380|Support Drone|crawl-dominion-380
+Support Drone|LLM-Chain Chimera r380|crawl-dominion-380
+LLM-Chain Chimera r380|Medium Ancient Bomber|crawl-dominion-380
+Medium Ancient Bomber|LLM-Chain Chimera r380|crawl-dominion-380
+LLM-Chain Chimera r380|Ancient Frigate|crawl-dominion-380
+Ancient Frigate|LLM-Chain Chimera r380|crawl-dominion-380
+LLM-Chain Leviathan r1280|Support Drone|crawl-dominion-1280
+Support Drone|LLM-Chain Leviathan r1280|crawl-dominion-1280
+LLM-Chain Leviathan r1280|Medium Ancient Bomber|crawl-dominion-1280
+Medium Ancient Bomber|LLM-Chain Leviathan r1280|crawl-dominion-1280
+LLM-Chain Leviathan r1280|Ancient Frigate|crawl-dominion-1280
+Ancient Frigate|LLM-Chain Leviathan r1280|crawl-dominion-1280
+LLM-Chain Enslaver r4780|Support Drone|crawl-dominion-4780
+Support Drone|LLM-Chain Enslaver r4780|crawl-dominion-4780
+LLM-Chain Enslaver r4780|Medium Ancient Bomber|crawl-dominion-4780
+Medium Ancient Bomber|LLM-Chain Enslaver r4780|crawl-dominion-4780
+LLM-Chain Enslaver r4780|Ancient Frigate|crawl-dominion-4780
+Ancient Frigate|LLM-Chain Enslaver r4780|crawl-dominion-4780
+LLM-Chain Devastator r11280|Support Drone|crawl-dominion-11280
+Support Drone|LLM-Chain Devastator r11280|crawl-dominion-11280
+LLM-Chain Devastator r11280|Medium Ancient Bomber|crawl-dominion-11280
+Medium Ancient Bomber|LLM-Chain Devastator r11280|crawl-dominion-11280
+LLM-Chain Devastator r11280|Ancient Frigate|crawl-dominion-11280
+Ancient Frigate|LLM-Chain Devastator r11280|crawl-dominion-11280
+LLM-Chain Reaper r23781|Support Drone|crawl-dominion-23781
+Support Drone|LLM-Chain Reaper r23781|crawl-dominion-23781
+LLM-Chain Reaper r23781|Medium Ancient Bomber|crawl-dominion-23781
+Medium Ancient Bomber|LLM-Chain Reaper r23781|crawl-dominion-23781
+LLM-Chain Reaper r23781|Ancient Frigate|crawl-dominion-23781
+Ancient Frigate|LLM-Chain Reaper r23781|crawl-dominion-23781
+LLM-Talon Crescent r100|Support Drone|crawl-draylok-100
+Support Drone|LLM-Talon Crescent r100|crawl-draylok-100
+LLM-Talon Crescent r100|Medium Ancient Bomber|crawl-draylok-100
+Medium Ancient Bomber|LLM-Talon Crescent r100|crawl-draylok-100
+LLM-Talon Crescent r100|Ancient Frigate|crawl-draylok-100
+Ancient Frigate|LLM-Talon Crescent r100|crawl-draylok-100
+LLM-Talon Scythe r480|Support Drone|crawl-draylok-480
+Support Drone|LLM-Talon Scythe r480|crawl-draylok-480
+LLM-Talon Scythe r480|Medium Ancient Bomber|crawl-draylok-480
+Medium Ancient Bomber|LLM-Talon Scythe r480|crawl-draylok-480
+LLM-Talon Scythe r480|Ancient Frigate|crawl-draylok-480
+Ancient Frigate|LLM-Talon Scythe r480|crawl-draylok-480
+LLM-Talon Bird of Prey r1380|Support Drone|crawl-draylok-1380
+Support Drone|LLM-Talon Bird of Prey r1380|crawl-draylok-1380
+LLM-Talon Bird of Prey r1380|Medium Ancient Bomber|crawl-draylok-1380
+Medium Ancient Bomber|LLM-Talon Bird of Prey r1380|crawl-draylok-1380
+LLM-Talon Bird of Prey r1380|Ancient Frigate|crawl-draylok-1380
+Ancient Frigate|LLM-Talon Bird of Prey r1380|crawl-draylok-1380
+LLM-Talon Warbird r4880|Support Drone|crawl-draylok-4880
+Support Drone|LLM-Talon Warbird r4880|crawl-draylok-4880
+LLM-Talon Warbird r4880|Medium Ancient Bomber|crawl-draylok-4880
+Medium Ancient Bomber|LLM-Talon Warbird r4880|crawl-draylok-4880
+LLM-Talon Warbird r4880|Ancient Frigate|crawl-draylok-4880
+Ancient Frigate|LLM-Talon Warbird r4880|crawl-draylok-4880
+LLM-Talon Sentinel r11380|Support Drone|crawl-draylok-11380
+Support Drone|LLM-Talon Sentinel r11380|crawl-draylok-11380
+LLM-Talon Sentinel r11380|Medium Ancient Bomber|crawl-draylok-11380
+Medium Ancient Bomber|LLM-Talon Sentinel r11380|crawl-draylok-11380
+LLM-Talon Sentinel r11380|Ancient Frigate|crawl-draylok-11380
+Ancient Frigate|LLM-Talon Sentinel r11380|crawl-draylok-11380
+LLM-Talon Aferka r23881|Support Drone|crawl-draylok-23881
+Support Drone|LLM-Talon Aferka r23881|crawl-draylok-23881
+LLM-Talon Aferka r23881|Medium Ancient Bomber|crawl-draylok-23881
+Medium Ancient Bomber|LLM-Talon Aferka r23881|crawl-draylok-23881
+LLM-Talon Aferka r23881|Ancient Frigate|crawl-draylok-23881
+Ancient Frigate|LLM-Talon Aferka r23881|crawl-draylok-23881
+LLM-Node Scout r100|Support Drone|crawl-freeborg-100
+Support Drone|LLM-Node Scout r100|crawl-freeborg-100
+LLM-Node Scout r100|Medium Ancient Bomber|crawl-freeborg-100
+Medium Ancient Bomber|LLM-Node Scout r100|crawl-freeborg-100
+LLM-Node Scout r100|Ancient Frigate|crawl-freeborg-100
+Ancient Frigate|LLM-Node Scout r100|crawl-freeborg-100
+LLM-Node Coffin r480|Support Drone|crawl-freeborg-480
+Support Drone|LLM-Node Coffin r480|crawl-freeborg-480
+LLM-Node Coffin r480|Medium Ancient Bomber|crawl-freeborg-480
+Medium Ancient Bomber|LLM-Node Coffin r480|crawl-freeborg-480
+LLM-Node Coffin r480|Ancient Frigate|crawl-freeborg-480
+Ancient Frigate|LLM-Node Coffin r480|crawl-freeborg-480
+LLM-Node Cylinder r1380|Support Drone|crawl-freeborg-1380
+Support Drone|LLM-Node Cylinder r1380|crawl-freeborg-1380
+LLM-Node Cylinder r1380|Medium Ancient Bomber|crawl-freeborg-1380
+Medium Ancient Bomber|LLM-Node Cylinder r1380|crawl-freeborg-1380
+LLM-Node Cylinder r1380|Ancient Frigate|crawl-freeborg-1380
+Ancient Frigate|LLM-Node Cylinder r1380|crawl-freeborg-1380
+LLM-Node Sphere r4880|Support Drone|crawl-freeborg-4880
+Support Drone|LLM-Node Sphere r4880|crawl-freeborg-4880
+LLM-Node Sphere r4880|Medium Ancient Bomber|crawl-freeborg-4880
+Medium Ancient Bomber|LLM-Node Sphere r4880|crawl-freeborg-4880
+LLM-Node Sphere r4880|Ancient Frigate|crawl-freeborg-4880
+Ancient Frigate|LLM-Node Sphere r4880|crawl-freeborg-4880
+LLM-Node Pyramid r11380|Support Drone|crawl-freeborg-11380
+Support Drone|LLM-Node Pyramid r11380|crawl-freeborg-11380
+LLM-Node Pyramid r11380|Medium Ancient Bomber|crawl-freeborg-11380
+Medium Ancient Bomber|LLM-Node Pyramid r11380|crawl-freeborg-11380
+LLM-Node Pyramid r11380|Ancient Frigate|crawl-freeborg-11380
+Ancient Frigate|LLM-Node Pyramid r11380|crawl-freeborg-11380
+LLM-Node TacticalPyramid r14881|Support Drone|crawl-freeborg-14881
+Support Drone|LLM-Node TacticalPyramid r14881|crawl-freeborg-14881
+LLM-Node TacticalPyramid r14881|Medium Ancient Bomber|crawl-freeborg-14881
+Medium Ancient Bomber|LLM-Node TacticalPyramid r14881|crawl-freeborg-14881
+LLM-Node TacticalPyramid r14881|Ancient Frigate|crawl-freeborg-14881
+Ancient Frigate|LLM-Node TacticalPyramid r14881|crawl-freeborg-14881
+LLM-Node Cube r23881|Support Drone|crawl-freeborg-23881
+Support Drone|LLM-Node Cube r23881|crawl-freeborg-23881
+LLM-Node Cube r23881|Medium Ancient Bomber|crawl-freeborg-23881
+Medium Ancient Bomber|LLM-Node Cube r23881|crawl-freeborg-23881
+LLM-Node Cube r23881|Ancient Frigate|crawl-freeborg-23881
+Ancient Frigate|LLM-Node Cube r23881|crawl-freeborg-23881
+LLM-Charger Hunter r0|Support Drone|crawl-human-0
+Support Drone|LLM-Charger Hunter r0|crawl-human-0
+LLM-Charger Hunter r0|Medium Ancient Bomber|crawl-human-0
+Medium Ancient Bomber|LLM-Charger Hunter r0|crawl-human-0
+LLM-Charger Hunter r0|Ancient Frigate|crawl-human-0
+Ancient Frigate|LLM-Charger Hunter r0|crawl-human-0
+LLM-Charger HeavyGunboat r380|Support Drone|crawl-human-380
+Support Drone|LLM-Charger HeavyGunboat r380|crawl-human-380
+LLM-Charger HeavyGunboat r380|Medium Ancient Bomber|crawl-human-380
+Medium Ancient Bomber|LLM-Charger HeavyGunboat r380|crawl-human-380
+LLM-Charger HeavyGunboat r380|Ancient Frigate|crawl-human-380
+Ancient Frigate|LLM-Charger HeavyGunboat r380|crawl-human-380
+LLM-Charger LightCarrier r1280|Support Drone|crawl-human-1280
+Support Drone|LLM-Charger LightCarrier r1280|crawl-human-1280
+LLM-Charger LightCarrier r1280|Medium Ancient Bomber|crawl-human-1280
+Medium Ancient Bomber|LLM-Charger LightCarrier r1280|crawl-human-1280
+LLM-Charger LightCarrier r1280|Ancient Frigate|crawl-human-1280
+Ancient Frigate|LLM-Charger LightCarrier r1280|crawl-human-1280
+LLM-Charger Battleship r4780|Support Drone|crawl-human-4780
+Support Drone|LLM-Charger Battleship r4780|crawl-human-4780
+LLM-Charger Battleship r4780|Medium Ancient Bomber|crawl-human-4780
+Medium Ancient Bomber|LLM-Charger Battleship r4780|crawl-human-4780
+LLM-Charger Battleship r4780|Ancient Frigate|crawl-human-4780
+Ancient Frigate|LLM-Charger Battleship r4780|crawl-human-4780
+LLM-Charger Dreadnought r11280|Support Drone|crawl-human-11280
+Support Drone|LLM-Charger Dreadnought r11280|crawl-human-11280
+LLM-Charger Dreadnought r11280|Medium Ancient Bomber|crawl-human-11280
+Medium Ancient Bomber|LLM-Charger Dreadnought r11280|crawl-human-11280
+LLM-Charger Dreadnought r11280|Ancient Frigate|crawl-human-11280
+Ancient Frigate|LLM-Charger Dreadnought r11280|crawl-human-11280
+LLM-Charger Scarlet r23781|Support Drone|crawl-human-23781
+Support Drone|LLM-Charger Scarlet r23781|crawl-human-23781
+LLM-Charger Scarlet r23781|Medium Ancient Bomber|crawl-human-23781
+Medium Ancient Bomber|LLM-Charger Scarlet r23781|crawl-human-23781
+LLM-Charger Scarlet r23781|Ancient Frigate|crawl-human-23781
+Ancient Frigate|LLM-Charger Scarlet r23781|crawl-human-23781
+LLM-Blade Brel r0|Support Drone|crawl-klingon-0
+Support Drone|LLM-Blade Brel r0|crawl-klingon-0
+LLM-Blade Brel r0|Medium Ancient Bomber|crawl-klingon-0
+Medium Ancient Bomber|LLM-Blade Brel r0|crawl-klingon-0
+LLM-Blade Brel r0|Ancient Frigate|crawl-klingon-0
+Ancient Frigate|LLM-Blade Brel r0|crawl-klingon-0
+LLM-Blade Riskadh r380|Support Drone|crawl-klingon-380
+Support Drone|LLM-Blade Riskadh r380|crawl-klingon-380
+LLM-Blade Riskadh r380|Medium Ancient Bomber|crawl-klingon-380
+Medium Ancient Bomber|LLM-Blade Riskadh r380|crawl-klingon-380
+LLM-Blade Riskadh r380|Ancient Frigate|crawl-klingon-380
+Ancient Frigate|LLM-Blade Riskadh r380|crawl-klingon-380
+LLM-Blade Vorcha r1280|Support Drone|crawl-klingon-1280
+Support Drone|LLM-Blade Vorcha r1280|crawl-klingon-1280
+LLM-Blade Vorcha r1280|Medium Ancient Bomber|crawl-klingon-1280
+Medium Ancient Bomber|LLM-Blade Vorcha r1280|crawl-klingon-1280
+LLM-Blade Vorcha r1280|Ancient Frigate|crawl-klingon-1280
+Ancient Frigate|LLM-Blade Vorcha r1280|crawl-klingon-1280
+LLM-Blade Kron r4780|Support Drone|crawl-klingon-4780
+Support Drone|LLM-Blade Kron r4780|crawl-klingon-4780
+LLM-Blade Kron r4780|Medium Ancient Bomber|crawl-klingon-4780
+Medium Ancient Bomber|LLM-Blade Kron r4780|crawl-klingon-4780
+LLM-Blade Kron r4780|Ancient Frigate|crawl-klingon-4780
+Ancient Frigate|LLM-Blade Kron r4780|crawl-klingon-4780
+LLM-Blade Warblood r11280|Support Drone|crawl-klingon-11280
+Support Drone|LLM-Blade Warblood r11280|crawl-klingon-11280
+LLM-Blade Warblood r11280|Medium Ancient Bomber|crawl-klingon-11280
+Medium Ancient Bomber|LLM-Blade Warblood r11280|crawl-klingon-11280
+LLM-Blade Warblood r11280|Ancient Frigate|crawl-klingon-11280
+Ancient Frigate|LLM-Blade Warblood r11280|crawl-klingon-11280
+LLM-Blade QehRal r14781|Support Drone|crawl-klingon-14781
+Support Drone|LLM-Blade QehRal r14781|crawl-klingon-14781
+LLM-Blade QehRal r14781|Medium Ancient Bomber|crawl-klingon-14781
+Medium Ancient Bomber|LLM-Blade QehRal r14781|crawl-klingon-14781
+LLM-Blade QehRal r14781|Ancient Frigate|crawl-klingon-14781
+Ancient Frigate|LLM-Blade QehRal r14781|crawl-klingon-14781
+LLM-Blade NeghVar r23781|Support Drone|crawl-klingon-23781
+Support Drone|LLM-Blade NeghVar r23781|crawl-klingon-23781
+LLM-Blade NeghVar r23781|Medium Ancient Bomber|crawl-klingon-23781
+Medium Ancient Bomber|LLM-Blade NeghVar r23781|crawl-klingon-23781
+LLM-Blade NeghVar r23781|Ancient Frigate|crawl-klingon-23781
+Ancient Frigate|LLM-Blade NeghVar r23781|crawl-klingon-23781
+LLM-Claw Razor r0|Support Drone|crawl-kulrathi-0
+Support Drone|LLM-Claw Razor r0|crawl-kulrathi-0
+LLM-Claw Razor r0|Medium Ancient Bomber|crawl-kulrathi-0
+Medium Ancient Bomber|LLM-Claw Razor r0|crawl-kulrathi-0
+LLM-Claw Razor r0|Ancient Frigate|crawl-kulrathi-0
+Ancient Frigate|LLM-Claw Razor r0|crawl-kulrathi-0
+LLM-Claw Claw r380|Support Drone|crawl-kulrathi-380
+Support Drone|LLM-Claw Claw r380|crawl-kulrathi-380
+LLM-Claw Claw r380|Medium Ancient Bomber|crawl-kulrathi-380
+Medium Ancient Bomber|LLM-Claw Claw r380|crawl-kulrathi-380
+LLM-Claw Claw r380|Ancient Frigate|crawl-kulrathi-380
+Ancient Frigate|LLM-Claw Claw r380|crawl-kulrathi-380
+LLM-Claw Mauler r1280|Support Drone|crawl-kulrathi-1280
+Support Drone|LLM-Claw Mauler r1280|crawl-kulrathi-1280
+LLM-Claw Mauler r1280|Medium Ancient Bomber|crawl-kulrathi-1280
+Medium Ancient Bomber|LLM-Claw Mauler r1280|crawl-kulrathi-1280
+LLM-Claw Mauler r1280|Ancient Frigate|crawl-kulrathi-1280
+Ancient Frigate|LLM-Claw Mauler r1280|crawl-kulrathi-1280
+LLM-Claw Ravager r4780|Support Drone|crawl-kulrathi-4780
+Support Drone|LLM-Claw Ravager r4780|crawl-kulrathi-4780
+LLM-Claw Ravager r4780|Medium Ancient Bomber|crawl-kulrathi-4780
+Medium Ancient Bomber|LLM-Claw Ravager r4780|crawl-kulrathi-4780
+LLM-Claw Ravager r4780|Ancient Frigate|crawl-kulrathi-4780
+Ancient Frigate|LLM-Claw Ravager r4780|crawl-kulrathi-4780
+LLM-Claw Yamamoto r11280|Support Drone|crawl-kulrathi-11280
+Support Drone|LLM-Claw Yamamoto r11280|crawl-kulrathi-11280
+LLM-Claw Yamamoto r11280|Medium Ancient Bomber|crawl-kulrathi-11280
+Medium Ancient Bomber|LLM-Claw Yamamoto r11280|crawl-kulrathi-11280
+LLM-Claw Yamamoto r11280|Ancient Frigate|crawl-kulrathi-11280
+Ancient Frigate|LLM-Claw Yamamoto r11280|crawl-kulrathi-11280
+LLM-Claw Yamamoto r14781|Support Drone|crawl-kulrathi-14781
+Support Drone|LLM-Claw Yamamoto r14781|crawl-kulrathi-14781
+LLM-Claw Yamamoto r14781|Medium Ancient Bomber|crawl-kulrathi-14781
+Medium Ancient Bomber|LLM-Claw Yamamoto r14781|crawl-kulrathi-14781
+LLM-Claw Yamamoto r14781|Ancient Frigate|crawl-kulrathi-14781
+Ancient Frigate|LLM-Claw Yamamoto r14781|crawl-kulrathi-14781
+LLM-Claw Protector r23781|Support Drone|crawl-kulrathi-23781
+Support Drone|LLM-Claw Protector r23781|crawl-kulrathi-23781
+LLM-Claw Protector r23781|Medium Ancient Bomber|crawl-kulrathi-23781
+Medium Ancient Bomber|LLM-Claw Protector r23781|crawl-kulrathi-23781
+LLM-Claw Protector r23781|Ancient Frigate|crawl-kulrathi-23781
+Ancient Frigate|LLM-Claw Protector r23781|crawl-kulrathi-23781
+LLM-Chitin Worker r0|Support Drone|crawl-opteris-0
+Support Drone|LLM-Chitin Worker r0|crawl-opteris-0
+LLM-Chitin Worker r0|Medium Ancient Bomber|crawl-opteris-0
+Medium Ancient Bomber|LLM-Chitin Worker r0|crawl-opteris-0
+LLM-Chitin Worker r0|Ancient Frigate|crawl-opteris-0
+Ancient Frigate|LLM-Chitin Worker r0|crawl-opteris-0
+LLM-Chitin Soldier r380|Support Drone|crawl-opteris-380
+Support Drone|LLM-Chitin Soldier r380|crawl-opteris-380
+LLM-Chitin Soldier r380|Medium Ancient Bomber|crawl-opteris-380
+Medium Ancient Bomber|LLM-Chitin Soldier r380|crawl-opteris-380
+LLM-Chitin Soldier r380|Ancient Frigate|crawl-opteris-380
+Ancient Frigate|LLM-Chitin Soldier r380|crawl-opteris-380
+LLM-Chitin Chitin r1280|Support Drone|crawl-opteris-1280
+Support Drone|LLM-Chitin Chitin r1280|crawl-opteris-1280
+LLM-Chitin Chitin r1280|Medium Ancient Bomber|crawl-opteris-1280
+Medium Ancient Bomber|LLM-Chitin Chitin r1280|crawl-opteris-1280
+LLM-Chitin Chitin r1280|Ancient Frigate|crawl-opteris-1280
+Ancient Frigate|LLM-Chitin Chitin r1280|crawl-opteris-1280
+LLM-Chitin Hiver r4780|Support Drone|crawl-opteris-4780
+Support Drone|LLM-Chitin Hiver r4780|crawl-opteris-4780
+LLM-Chitin Hiver r4780|Medium Ancient Bomber|crawl-opteris-4780
+Medium Ancient Bomber|LLM-Chitin Hiver r4780|crawl-opteris-4780
+LLM-Chitin Hiver r4780|Ancient Frigate|crawl-opteris-4780
+Ancient Frigate|LLM-Chitin Hiver r4780|crawl-opteris-4780
+LLM-Chitin Queen r11280|Support Drone|crawl-opteris-11280
+Support Drone|LLM-Chitin Queen r11280|crawl-opteris-11280
+LLM-Chitin Queen r11280|Medium Ancient Bomber|crawl-opteris-11280
+Medium Ancient Bomber|LLM-Chitin Queen r11280|crawl-opteris-11280
+LLM-Chitin Queen r11280|Ancient Frigate|crawl-opteris-11280
+Ancient Frigate|LLM-Chitin Queen r11280|crawl-opteris-11280
+LLM-Chitin Queen r23781|Support Drone|crawl-opteris-23781
+Support Drone|LLM-Chitin Queen r23781|crawl-opteris-23781
+LLM-Chitin Queen r23781|Medium Ancient Bomber|crawl-opteris-23781
+Medium Ancient Bomber|LLM-Chitin Queen r23781|crawl-opteris-23781
+LLM-Chitin Queen r23781|Ancient Frigate|crawl-opteris-23781
+Ancient Frigate|LLM-Chitin Queen r23781|crawl-opteris-23781
+LLM-Ledger Corsair r480|Support Drone|crawl-orion-syndicate-480
+Support Drone|LLM-Ledger Corsair r480|crawl-orion-syndicate-480
+LLM-Ledger Corsair r480|Medium Ancient Bomber|crawl-orion-syndicate-480
+Medium Ancient Bomber|LLM-Ledger Corsair r480|crawl-orion-syndicate-480
+LLM-Ledger Corsair r480|Ancient Frigate|crawl-orion-syndicate-480
+Ancient Frigate|LLM-Ledger Corsair r480|crawl-orion-syndicate-480
+LLM-Ledger Corsair r28350|Support Drone|crawl-orion-syndicate-28350
+Support Drone|LLM-Ledger Corsair r28350|crawl-orion-syndicate-28350
+LLM-Ledger Corsair r28350|Medium Ancient Bomber|crawl-orion-syndicate-28350
+Medium Ancient Bomber|LLM-Ledger Corsair r28350|crawl-orion-syndicate-28350
+LLM-Ledger Corsair r28350|Ancient Frigate|crawl-orion-syndicate-28350
+Ancient Frigate|LLM-Ledger Corsair r28350|crawl-orion-syndicate-28350
+LLM-Bloom Thicket r100|Support Drone|crawl-pollops-100
+Support Drone|LLM-Bloom Thicket r100|crawl-pollops-100
+LLM-Bloom Thicket r100|Medium Ancient Bomber|crawl-pollops-100
+Medium Ancient Bomber|LLM-Bloom Thicket r100|crawl-pollops-100
+LLM-Bloom Thicket r100|Ancient Frigate|crawl-pollops-100
+Ancient Frigate|LLM-Bloom Thicket r100|crawl-pollops-100
+LLM-Bloom Fern r480|Support Drone|crawl-pollops-480
+Support Drone|LLM-Bloom Fern r480|crawl-pollops-480
+LLM-Bloom Fern r480|Medium Ancient Bomber|crawl-pollops-480
+Medium Ancient Bomber|LLM-Bloom Fern r480|crawl-pollops-480
+LLM-Bloom Fern r480|Ancient Frigate|crawl-pollops-480
+Ancient Frigate|LLM-Bloom Fern r480|crawl-pollops-480
+LLM-Bloom Chrysalis r1380|Support Drone|crawl-pollops-1380
+Support Drone|LLM-Bloom Chrysalis r1380|crawl-pollops-1380
+LLM-Bloom Chrysalis r1380|Medium Ancient Bomber|crawl-pollops-1380
+Medium Ancient Bomber|LLM-Bloom Chrysalis r1380|crawl-pollops-1380
+LLM-Bloom Chrysalis r1380|Ancient Frigate|crawl-pollops-1380
+Ancient Frigate|LLM-Bloom Chrysalis r1380|crawl-pollops-1380
+LLM-Bloom Corpse Flower r4880|Support Drone|crawl-pollops-4880
+Support Drone|LLM-Bloom Corpse Flower r4880|crawl-pollops-4880
+LLM-Bloom Corpse Flower r4880|Medium Ancient Bomber|crawl-pollops-4880
+Medium Ancient Bomber|LLM-Bloom Corpse Flower r4880|crawl-pollops-4880
+LLM-Bloom Corpse Flower r4880|Ancient Frigate|crawl-pollops-4880
+Ancient Frigate|LLM-Bloom Corpse Flower r4880|crawl-pollops-4880
+LLM-Bloom Entangler r11380|Support Drone|crawl-pollops-11380
+Support Drone|LLM-Bloom Entangler r11380|crawl-pollops-11380
+LLM-Bloom Entangler r11380|Medium Ancient Bomber|crawl-pollops-11380
+Medium Ancient Bomber|LLM-Bloom Entangler r11380|crawl-pollops-11380
+LLM-Bloom Entangler r11380|Ancient Frigate|crawl-pollops-11380
+Ancient Frigate|LLM-Bloom Entangler r11380|crawl-pollops-11380
+LLM-Bloom Eldritch r23881|Support Drone|crawl-pollops-23881
+Support Drone|LLM-Bloom Eldritch r23881|crawl-pollops-23881
+LLM-Bloom Eldritch r23881|Medium Ancient Bomber|crawl-pollops-23881
+Medium Ancient Bomber|LLM-Bloom Eldritch r23881|crawl-pollops-23881
+LLM-Bloom Eldritch r23881|Ancient Frigate|crawl-pollops-23881
+Ancient Frigate|LLM-Bloom Eldritch r23881|crawl-pollops-23881
+LLM-Psalm Missionary r100|Support Drone|crawl-ralyeh-100
+Support Drone|LLM-Psalm Missionary r100|crawl-ralyeh-100
+LLM-Psalm Missionary r100|Medium Ancient Bomber|crawl-ralyeh-100
+Medium Ancient Bomber|LLM-Psalm Missionary r100|crawl-ralyeh-100
+LLM-Psalm Missionary r100|Ancient Frigate|crawl-ralyeh-100
+Ancient Frigate|LLM-Psalm Missionary r100|crawl-ralyeh-100
+LLM-Psalm Zion r480|Support Drone|crawl-ralyeh-480
+Support Drone|LLM-Psalm Zion r480|crawl-ralyeh-480
+LLM-Psalm Zion r480|Medium Ancient Bomber|crawl-ralyeh-480
+Medium Ancient Bomber|LLM-Psalm Zion r480|crawl-ralyeh-480
+LLM-Psalm Zion r480|Ancient Frigate|crawl-ralyeh-480
+Ancient Frigate|LLM-Psalm Zion r480|crawl-ralyeh-480
+LLM-Psalm Acolyte r1380|Support Drone|crawl-ralyeh-1380
+Support Drone|LLM-Psalm Acolyte r1380|crawl-ralyeh-1380
+LLM-Psalm Acolyte r1380|Medium Ancient Bomber|crawl-ralyeh-1380
+Medium Ancient Bomber|LLM-Psalm Acolyte r1380|crawl-ralyeh-1380
+LLM-Psalm Acolyte r1380|Ancient Frigate|crawl-ralyeh-1380
+Ancient Frigate|LLM-Psalm Acolyte r1380|crawl-ralyeh-1380
+LLM-Psalm Sceptre r4880|Support Drone|crawl-ralyeh-4880
+Support Drone|LLM-Psalm Sceptre r4880|crawl-ralyeh-4880
+LLM-Psalm Sceptre r4880|Medium Ancient Bomber|crawl-ralyeh-4880
+Medium Ancient Bomber|LLM-Psalm Sceptre r4880|crawl-ralyeh-4880
+LLM-Psalm Sceptre r4880|Ancient Frigate|crawl-ralyeh-4880
+Ancient Frigate|LLM-Psalm Sceptre r4880|crawl-ralyeh-4880
+LLM-Psalm Godcaller r11380|Support Drone|crawl-ralyeh-11380
+Support Drone|LLM-Psalm Godcaller r11380|crawl-ralyeh-11380
+LLM-Psalm Godcaller r11380|Medium Ancient Bomber|crawl-ralyeh-11380
+Medium Ancient Bomber|LLM-Psalm Godcaller r11380|crawl-ralyeh-11380
+LLM-Psalm Godcaller r11380|Ancient Frigate|crawl-ralyeh-11380
+Ancient Frigate|LLM-Psalm Godcaller r11380|crawl-ralyeh-11380
+LLM-Psalm Pious r23881|Support Drone|crawl-ralyeh-23881
+Support Drone|LLM-Psalm Pious r23881|crawl-ralyeh-23881
+LLM-Psalm Pious r23881|Medium Ancient Bomber|crawl-ralyeh-23881
+Medium Ancient Bomber|LLM-Psalm Pious r23881|crawl-ralyeh-23881
+LLM-Psalm Pious r23881|Ancient Frigate|crawl-ralyeh-23881
+Ancient Frigate|LLM-Psalm Pious r23881|crawl-ralyeh-23881
+LLM-Talon GallantWing r0|Support Drone|crawl-romulan-0
+Support Drone|LLM-Talon GallantWing r0|crawl-romulan-0
+LLM-Talon GallantWing r0|Medium Ancient Bomber|crawl-romulan-0
+Medium Ancient Bomber|LLM-Talon GallantWing r0|crawl-romulan-0
+LLM-Talon GallantWing r0|Ancient Frigate|crawl-romulan-0
+Ancient Frigate|LLM-Talon GallantWing r0|crawl-romulan-0
+LLM-Talon Veles r380|Support Drone|crawl-romulan-380
+Support Drone|LLM-Talon Veles r380|crawl-romulan-380
+LLM-Talon Veles r380|Medium Ancient Bomber|crawl-romulan-380
+Medium Ancient Bomber|LLM-Talon Veles r380|crawl-romulan-380
+LLM-Talon Veles r380|Ancient Frigate|crawl-romulan-380
+Ancient Frigate|LLM-Talon Veles r380|crawl-romulan-380
+LLM-Talon Griffin r1280|Support Drone|crawl-romulan-1280
+Support Drone|LLM-Talon Griffin r1280|crawl-romulan-1280
+LLM-Talon Griffin r1280|Medium Ancient Bomber|crawl-romulan-1280
+Medium Ancient Bomber|LLM-Talon Griffin r1280|crawl-romulan-1280
+LLM-Talon Griffin r1280|Ancient Frigate|crawl-romulan-1280
+Ancient Frigate|LLM-Talon Griffin r1280|crawl-romulan-1280
+LLM-Talon Noraxan r4780|Support Drone|crawl-romulan-4780
+Support Drone|LLM-Talon Noraxan r4780|crawl-romulan-4780
+LLM-Talon Noraxan r4780|Medium Ancient Bomber|crawl-romulan-4780
+Medium Ancient Bomber|LLM-Talon Noraxan r4780|crawl-romulan-4780
+LLM-Talon Noraxan r4780|Ancient Frigate|crawl-romulan-4780
+Ancient Frigate|LLM-Talon Noraxan r4780|crawl-romulan-4780
+LLM-Talon Venator r11280|Support Drone|crawl-romulan-11280
+Support Drone|LLM-Talon Venator r11280|crawl-romulan-11280
+LLM-Talon Venator r11280|Medium Ancient Bomber|crawl-romulan-11280
+Medium Ancient Bomber|LLM-Talon Venator r11280|crawl-romulan-11280
+LLM-Talon Venator r11280|Ancient Frigate|crawl-romulan-11280
+Ancient Frigate|LLM-Talon Venator r11280|crawl-romulan-11280
+LLM-Talon DDeridex r23781|Support Drone|crawl-romulan-23781
+Support Drone|LLM-Talon DDeridex r23781|crawl-romulan-23781
+LLM-Talon DDeridex r23781|Medium Ancient Bomber|crawl-romulan-23781
+Medium Ancient Bomber|LLM-Talon DDeridex r23781|crawl-romulan-23781
+LLM-Talon DDeridex r23781|Ancient Frigate|crawl-romulan-23781
+Ancient Frigate|LLM-Talon DDeridex r23781|crawl-romulan-23781
+LLM-Sabre Oberth r100|Support Drone|crawl-starfleet-100
+Support Drone|LLM-Sabre Oberth r100|crawl-starfleet-100
+LLM-Sabre Oberth r100|Medium Ancient Bomber|crawl-starfleet-100
+Medium Ancient Bomber|LLM-Sabre Oberth r100|crawl-starfleet-100
+LLM-Sabre Oberth r100|Ancient Frigate|crawl-starfleet-100
+Ancient Frigate|LLM-Sabre Oberth r100|crawl-starfleet-100
+LLM-Sabre Miranda r480|Support Drone|crawl-starfleet-480
+Support Drone|LLM-Sabre Miranda r480|crawl-starfleet-480
+LLM-Sabre Miranda r480|Medium Ancient Bomber|crawl-starfleet-480
+Medium Ancient Bomber|LLM-Sabre Miranda r480|crawl-starfleet-480
+LLM-Sabre Miranda r480|Ancient Frigate|crawl-starfleet-480
+Ancient Frigate|LLM-Sabre Miranda r480|crawl-starfleet-480
+LLM-Sabre Excelsior r1380|Support Drone|crawl-starfleet-1380
+Support Drone|LLM-Sabre Excelsior r1380|crawl-starfleet-1380
+LLM-Sabre Excelsior r1380|Medium Ancient Bomber|crawl-starfleet-1380
+Medium Ancient Bomber|LLM-Sabre Excelsior r1380|crawl-starfleet-1380
+LLM-Sabre Excelsior r1380|Ancient Frigate|crawl-starfleet-1380
+Ancient Frigate|LLM-Sabre Excelsior r1380|crawl-starfleet-1380
+LLM-Sabre Akira r4880|Support Drone|crawl-starfleet-4880
+Support Drone|LLM-Sabre Akira r4880|crawl-starfleet-4880
+LLM-Sabre Akira r4880|Medium Ancient Bomber|crawl-starfleet-4880
+Medium Ancient Bomber|LLM-Sabre Akira r4880|crawl-starfleet-4880
+LLM-Sabre Akira r4880|Ancient Frigate|crawl-starfleet-4880
+Ancient Frigate|LLM-Sabre Akira r4880|crawl-starfleet-4880
+LLM-Sabre Sovereign r11380|Support Drone|crawl-starfleet-11380
+Support Drone|LLM-Sabre Sovereign r11380|crawl-starfleet-11380
+LLM-Sabre Sovereign r11380|Medium Ancient Bomber|crawl-starfleet-11380
+Medium Ancient Bomber|LLM-Sabre Sovereign r11380|crawl-starfleet-11380
+LLM-Sabre Sovereign r11380|Ancient Frigate|crawl-starfleet-11380
+Ancient Frigate|LLM-Sabre Sovereign r11380|crawl-starfleet-11380
+LLM-Sabre Galaxy Class r23881|Support Drone|crawl-starfleet-23881
+Support Drone|LLM-Sabre Galaxy Class r23881|crawl-starfleet-23881
+LLM-Sabre Galaxy Class r23881|Medium Ancient Bomber|crawl-starfleet-23881
+Medium Ancient Bomber|LLM-Sabre Galaxy Class r23881|crawl-starfleet-23881
+LLM-Sabre Galaxy Class r23881|Ancient Frigate|crawl-starfleet-23881
+Ancient Frigate|LLM-Sabre Galaxy Class r23881|crawl-starfleet-23881
+LLM-Fang Type III r0|Support Drone|crawl-vulfen-0
+Support Drone|LLM-Fang Type III r0|crawl-vulfen-0
+LLM-Fang Type III r0|Medium Ancient Bomber|crawl-vulfen-0
+Medium Ancient Bomber|LLM-Fang Type III r0|crawl-vulfen-0
+LLM-Fang Type III r0|Ancient Frigate|crawl-vulfen-0
+Ancient Frigate|LLM-Fang Type III r0|crawl-vulfen-0
+LLM-Fang Type VII r380|Support Drone|crawl-vulfen-380
+Support Drone|LLM-Fang Type VII r380|crawl-vulfen-380
+LLM-Fang Type VII r380|Medium Ancient Bomber|crawl-vulfen-380
+Medium Ancient Bomber|LLM-Fang Type VII r380|crawl-vulfen-380
+LLM-Fang Type VII r380|Ancient Frigate|crawl-vulfen-380
+Ancient Frigate|LLM-Fang Type VII r380|crawl-vulfen-380
+LLM-Fang Type X r1280|Support Drone|crawl-vulfen-1280
+Support Drone|LLM-Fang Type X r1280|crawl-vulfen-1280
+LLM-Fang Type X r1280|Medium Ancient Bomber|crawl-vulfen-1280
+Medium Ancient Bomber|LLM-Fang Type X r1280|crawl-vulfen-1280
+LLM-Fang Type X r1280|Ancient Frigate|crawl-vulfen-1280
+Ancient Frigate|LLM-Fang Type X r1280|crawl-vulfen-1280
+LLM-Fang Type XIII r4780|Support Drone|crawl-vulfen-4780
+Support Drone|LLM-Fang Type XIII r4780|crawl-vulfen-4780
+LLM-Fang Type XIII r4780|Medium Ancient Bomber|crawl-vulfen-4780
+Medium Ancient Bomber|LLM-Fang Type XIII r4780|crawl-vulfen-4780
+LLM-Fang Type XIII r4780|Ancient Frigate|crawl-vulfen-4780
+Ancient Frigate|LLM-Fang Type XIII r4780|crawl-vulfen-4780
+LLM-Fang Type XIX r11280|Support Drone|crawl-vulfen-11280
+Support Drone|LLM-Fang Type XIX r11280|crawl-vulfen-11280
+LLM-Fang Type XIX r11280|Medium Ancient Bomber|crawl-vulfen-11280
+Medium Ancient Bomber|LLM-Fang Type XIX r11280|crawl-vulfen-11280
+LLM-Fang Type XIX r11280|Ancient Frigate|crawl-vulfen-11280
+Ancient Frigate|LLM-Fang Type XIX r11280|crawl-vulfen-11280
+LLM-Fang Type XVI r23781|Support Drone|crawl-vulfen-23781
+Support Drone|LLM-Fang Type XVI r23781|crawl-vulfen-23781
+LLM-Fang Type XVI r23781|Medium Ancient Bomber|crawl-vulfen-23781
+Medium Ancient Bomber|LLM-Fang Type XVI r23781|crawl-vulfen-23781
+LLM-Fang Type XVI r23781|Ancient Frigate|crawl-vulfen-23781
+Ancient Frigate|LLM-Fang Type XVI r23781|crawl-vulfen-23781
+LLM-Sehlat Hellis r100|Support Drone|crawl-vulcan-100
+Support Drone|LLM-Sehlat Hellis r100|crawl-vulcan-100
+LLM-Sehlat Hellis r100|Medium Ancient Bomber|crawl-vulcan-100
+Medium Ancient Bomber|LLM-Sehlat Hellis r100|crawl-vulcan-100
+LLM-Sehlat Hellis r100|Ancient Frigate|crawl-vulcan-100
+Ancient Frigate|LLM-Sehlat Hellis r100|crawl-vulcan-100
+LLM-Sehlat Taurik r480|Support Drone|crawl-vulcan-480
+Support Drone|LLM-Sehlat Taurik r480|crawl-vulcan-480
+LLM-Sehlat Taurik r480|Medium Ancient Bomber|crawl-vulcan-480
+Medium Ancient Bomber|LLM-Sehlat Taurik r480|crawl-vulcan-480
+LLM-Sehlat Taurik r480|Ancient Frigate|crawl-vulcan-480
+Ancient Frigate|LLM-Sehlat Taurik r480|crawl-vulcan-480
+LLM-Sehlat Mirres r1380|Support Drone|crawl-vulcan-1380
+Support Drone|LLM-Sehlat Mirres r1380|crawl-vulcan-1380
+LLM-Sehlat Mirres r1380|Medium Ancient Bomber|crawl-vulcan-1380
+Medium Ancient Bomber|LLM-Sehlat Mirres r1380|crawl-vulcan-1380
+LLM-Sehlat Mirres r1380|Ancient Frigate|crawl-vulcan-1380
+Ancient Frigate|LLM-Sehlat Mirres r1380|crawl-vulcan-1380
+LLM-Sehlat Tran r4880|Support Drone|crawl-vulcan-4880
+Support Drone|LLM-Sehlat Tran r4880|crawl-vulcan-4880
+LLM-Sehlat Tran r4880|Medium Ancient Bomber|crawl-vulcan-4880
+Medium Ancient Bomber|LLM-Sehlat Tran r4880|crawl-vulcan-4880
+LLM-Sehlat Tran r4880|Ancient Frigate|crawl-vulcan-4880
+Ancient Frigate|LLM-Sehlat Tran r4880|crawl-vulcan-4880
+LLM-Sehlat Trankis r11380|Support Drone|crawl-vulcan-11380
+Support Drone|LLM-Sehlat Trankis r11380|crawl-vulcan-11380
+LLM-Sehlat Trankis r11380|Medium Ancient Bomber|crawl-vulcan-11380
+Medium Ancient Bomber|LLM-Sehlat Trankis r11380|crawl-vulcan-11380
+LLM-Sehlat Trankis r11380|Ancient Frigate|crawl-vulcan-11380
+Ancient Frigate|LLM-Sehlat Trankis r11380|crawl-vulcan-11380
+LLM-Sehlat Tokra r23881|Support Drone|crawl-vulcan-23881
+Support Drone|LLM-Sehlat Tokra r23881|crawl-vulcan-23881
+LLM-Sehlat Tokra r23881|Medium Ancient Bomber|crawl-vulcan-23881
+Medium Ancient Bomber|LLM-Sehlat Tokra r23881|crawl-vulcan-23881
+LLM-Sehlat Tokra r23881|Ancient Frigate|crawl-vulcan-23881
+Ancient Frigate|LLM-Sehlat Tokra r23881|crawl-vulcan-23881

@@ -1,0 +1,37 @@
+# Vulfen - tech crawl, fixed Remnant bench, both seats
+LLM-Fang Type III r0|Support Drone|crawl-vulfen-0
+Support Drone|LLM-Fang Type III r0|crawl-vulfen-0
+LLM-Fang Type III r0|Medium Ancient Bomber|crawl-vulfen-0
+Medium Ancient Bomber|LLM-Fang Type III r0|crawl-vulfen-0
+LLM-Fang Type III r0|Ancient Frigate|crawl-vulfen-0
+Ancient Frigate|LLM-Fang Type III r0|crawl-vulfen-0
+LLM-Fang Type VII r380|Support Drone|crawl-vulfen-380
+Support Drone|LLM-Fang Type VII r380|crawl-vulfen-380
+LLM-Fang Type VII r380|Medium Ancient Bomber|crawl-vulfen-380
+Medium Ancient Bomber|LLM-Fang Type VII r380|crawl-vulfen-380
+LLM-Fang Type VII r380|Ancient Frigate|crawl-vulfen-380
+Ancient Frigate|LLM-Fang Type VII r380|crawl-vulfen-380
+LLM-Fang Type X r1280|Support Drone|crawl-vulfen-1280
+Support Drone|LLM-Fang Type X r1280|crawl-vulfen-1280
+LLM-Fang Type X r1280|Medium Ancient Bomber|crawl-vulfen-1280
+Medium Ancient Bomber|LLM-Fang Type X r1280|crawl-vulfen-1280
+LLM-Fang Type X r1280|Ancient Frigate|crawl-vulfen-1280
+Ancient Frigate|LLM-Fang Type X r1280|crawl-vulfen-1280
+LLM-Fang Type XIII r4780|Support Drone|crawl-vulfen-4780
+Support Drone|LLM-Fang Type XIII r4780|crawl-vulfen-4780
+LLM-Fang Type XIII r4780|Medium Ancient Bomber|crawl-vulfen-4780
+Medium Ancient Bomber|LLM-Fang Type XIII r4780|crawl-vulfen-4780
+LLM-Fang Type XIII r4780|Ancient Frigate|crawl-vulfen-4780
+Ancient Frigate|LLM-Fang Type XIII r4780|crawl-vulfen-4780
+LLM-Fang Type XIX r11280|Support Drone|crawl-vulfen-11280
+Support Drone|LLM-Fang Type XIX r11280|crawl-vulfen-11280
+LLM-Fang Type XIX r11280|Medium Ancient Bomber|crawl-vulfen-11280
+Medium Ancient Bomber|LLM-Fang Type XIX r11280|crawl-vulfen-11280
+LLM-Fang Type XIX r11280|Ancient Frigate|crawl-vulfen-11280
+Ancient Frigate|LLM-Fang Type XIX r11280|crawl-vulfen-11280
+LLM-Fang Type XVI r23781|Support Drone|crawl-vulfen-23781
+Support Drone|LLM-Fang Type XVI r23781|crawl-vulfen-23781
+LLM-Fang Type XVI r23781|Medium Ancient Bomber|crawl-vulfen-23781
+Medium Ancient Bomber|LLM-Fang Type XVI r23781|crawl-vulfen-23781
+LLM-Fang Type XVI r23781|Ancient Frigate|crawl-vulfen-23781
+Ancient Frigate|LLM-Fang Type XVI r23781|crawl-vulfen-23781
