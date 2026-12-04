@@ -1,6 +1,6 @@
 ---
 name: llm-ship-construction
-description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; one skill per mod, with each mod's content tables rebuilt from a scan of that mod; and the civilian and orbital hulls (freighter, colony, construction, station), whose laws are area budgets and empire defaults rather than exchanges.
+description: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; one skill, with each mod's numbers kept in a data sheet beside it rather than in a second skill; and the civilian and orbital hulls (freighter, colony, construction, station), whose laws are area budgets and empire defaults rather than exchanges.
 ---
 
 # LLM ship construction (StarDrive, no script)
@@ -12,8 +12,8 @@ existing `tools/rangecheck.py`. A new tool is a project decision, not a build st
 **Every design this skill authors is marked as LLM-made.** The marker is a name prefix, so it
 survives in the file name, the `Name=` header, every spec line and every log: today `LLM `
 (`LLM Kestrel CV9`). It is a **switch, not a law** - a mod may use another marker (STSA writes
-`LLM-`) and older batches still carry older tags (`AI `, `FULL `, `KL `) - so set the prefix once
-when a mod's skill starts and use it there. Do not rename existing designs to match it: the marker
+`LLM-`) and older batches still carry older tags (`AI `, `FULL `, `KL `) - so set the prefix once in that
+mod's data sheet (§10b) and use it there. Do not rename existing designs to match it: the marker
 only has to be unique inside the mod it lives in, and nothing in §1-§10 depends on the letters.
 
 This file is a learning procedure, used in this order:
@@ -25,6 +25,7 @@ This file is a learning procedure, used in this order:
 | the knobs | before §1 | every dial you can set, and the instrument that reads it back |
 | the tech clusters | before §1 | the ten labelled clusters - a cluster is a knob-set, not a damage family |
 | report and logs | §0 | how to write a result down, and every path the data lands in |
+| a mod's data | §10b | one sheet per mod under `references/mods/`, read after this file routes to it |
 | the steps | §1–§10 | **frozen** knowledge. Measured, paid for, no longer under discussion |
 | the self-update | §11 | what you change in this file at the end of every run |
 | the learning matrix | after the footer | open questions, each with the flight that settles it |
@@ -2123,64 +2124,92 @@ reach 5,180), Dreadnought (`Titans`, reach 11,680). Each rung is a wall a smalle
 against light cruisers**, dead in 11 s; **light cruisers lose 0/12 against battleships**, dead in 15 s
 while taking 54,525–88,516. Do not spend a build on the smaller hull and hope.
 
-## 10b. One skill per mod, and the roster report
+## 10b. One skill, one data sheet per mod
 
-This file is the **vanilla** line: one content root, one Human ladder, one set of hulls and modules.
-A mod is a different content root - StarDrive: Shattered Alliance ships 21 races, 352 hulls, 2,099
-designs and a 312-tech tree of its own - so its numbers cannot come from here. What can is the code.
+This file is the **skill**. It is read for every ship task, mod or not: the laws, the procedure, the
+routing below, and the vanilla/Human content all live here. There is no vanilla skill and there must
+not be one - vanilla is this file's default content line, and a second skill over it would duplicate
+these tables and then disagree with them. `Mods/` is empty in the pristine checkout, so vanilla is
+what you get when no mod is named.
 
-| carries across every mod (code, not content) | must be re-learned per mod (content) |
+A mod's numbers are **not** a skill and not a clone of this file. They are a **data sheet**: one file
+per mod, read when the brief names that mod, bundled beside this one so it travels with it:
+
+    combat-data/skills/llm-ship-construction/references/mods/<mod>.md
+
+A sheet carries no frontmatter, no description and no procedure. It is data - hulls, module numbers,
+tech prices and gates, race defaults, the `Globals.yaml` flags that say which vanilla sets the mod
+inherits, and the command that printed each table. It never says how to build, because how to build
+is here. That is what makes the pair safe: a sheet can be wrong about a number, and cannot disagree
+about a law.
+
+The dependency runs one way. **This file is loaded first and routes to the sheet**; a sheet is never
+an entry point and is never loaded on its own. So nothing has to be cross-referenced between two
+files that can each be edited, a renumbering here breaks nothing there, and a stale sheet shows up as
+a wrong number - visible, falsifiable - rather than as a missing section or a dead `§N`. Each sheet
+opens with one line saying it is data and that this file is the skill, so a sheet read alone recovers
+in one sentence instead of inventing a method.
+
+What a sheet can never hold: a rule about the executable, a procedure, a restated vanilla table. What
+it always holds: the mod's own numbers, and the flags that decide which of this file's tables still
+apply to it.
+
+| this file holds (law, or vanilla data) | the sheet holds (that mod's data) |
 |---|---|
 | the four pre-combat killers (§1) and the `.design` format (§2) | hulls, their cells, and the tech that unlocks each |
 | power store before flow (§3.2), the stance range formula (§5), PD's one job (§6) | module UIDs: cells, dps, range, arc, mass, power |
 | the fire check and the never-fire read (§9.1, §9.2) | the tech tree: prices, reach, switches, and the race gate |
 | `taken/dealt`, both seats, `n >= 3` (§0.1, §9.3) | dead modules, role flags, ship styles, race defaults |
 | the report shape (§0.1) and the matrix protocol (§11) | the mod's roster, archetypes and role coverage |
-| one name prefix for LLM-made designs | the prefix itself, and any tag the mod already uses |
+| one name prefix for LLM-made designs | that prefix, and any tag the mod already uses |
 
-So the target is **one skill per mod**, cloned from this one: §1-§10 keep their laws, and every
-content table (knobs, tech clusters, hull ladder, roster) is replaced by a scan of that mod's own
-content and by flights on it. The first worked example is `~/Code/skills/stsa-ship-lab` over
-`~/Code/STSA-Ship`, which is where the roster report below comes from. Until a mod has its own
-skill, do not carry a vanilla number into it.
+### What goes in the sheet, and what stays here
 
-### Which file does a fact go in?
+The test is not where the flight happened, and not whether a sentence would survive deleting the
+mod's folder - both ask the author to imagine a universe they never loaded. The test is **what kind
+of statement it is**:
 
-A clone with the content swapped has exactly one home per fact, and the split is decided by **where
-the fact is true**, not where you found it. The usual failure is a law learned while flying a mod
-getting filed in the mod skill because that is where the flight happened. Discovery location is not
-ownership.
+1. **A rule about the executable -> here.** Just because a mod flight found it does not make it the
+   mod's. Store before flow, the aim formula, PD cannot shoot ships, the seat bias, the `.design`
+   parser, the scoring rules: all of it is code and all of it belongs here, in the run that found it.
+   If only a mod flight has tested it, say so on the line - `proved on STSA, unconfirmed on vanilla` -
+   but the law goes here, not below a mod's footer where the next session will not look.
+2. **A number, UID, price, gate, flag or roster of that mod -> the sheet**, with the command that
+   printed it. Never here. One home, or the two diverge and neither is the truth.
+3. **Something the mod inherits from vanilla unchanged -> neither.** It is already above; the sheet
+   carries one line naming the flag that makes it so, and a consequence, not a copy.
 
-Three questions, in this order; the first *yes* decides.
+A flag is per system, not per mod. STSA replaces ships and techs and inherits modules, weapons,
+buildings and races, so a plain vanilla UID is valid there and its cells, dps, mass and cost are this
+file's, while every vanilla `reach` is wrong because the unlocking tech is STSA's. Name the flag;
+never write "vanilla applies".
 
-1. **Would it still be true with the mod's `Globals.yaml` and content folder deleted?** Then it is
-   **core**. Power store before flow (§3.2), the stance aim formula (§5), PD cannot shoot ships (§6),
-   the `.design` parser (§2), the seat bias and the noise floor all live in the executable and survive
-   an empty mod. The mod skill cites `core §N`; it does not restate the sentence, because two copies
-   diverge the first time one is corrected.
-2. **Does it cite this mod's own files?** Then it is **content**, and it belongs in the mod skill: a
-   module's cells, dps or price, a hull's gate, a rung's reach, a race's default stance or style, a
-   switch in `Globals.yaml`, the cluster map. Each such table carries the command that printed it,
-   because the next content update moves it and nothing else will tell you.
-3. **Does the mod inherit the vanilla system instead of replacing it?** Then it is neither - it is a
-   **pointer**. Write one line with the flag and its consequence, and let core's table stand:
-   "`UseVanillaModules: true`, so vanilla module UIDs are valid here and the knobs table above §1
-   applies." Copying that table is the one thing that cannot be maintained: a vanilla content update
-   moves core and leaves the mod's copy silently stale.
+The recurring failure is the same one in both directions: a law learned on a mod gets filed in the
+sheet because that is where the log is, and a vanilla table gets copied into the sheet because it was
+open at the time. Rule 1 and rule 3 are the two cures.
 
-Two tests for the ambiguous cases:
+### A mod with no sheet yet
 
-- **The second-mod test.** If a second mod's skill would need this paragraph edited in the same way,
-  the fact is core or a pointer. If it would only be re-typed word for word, it is law: write it once.
-- **A flag is per system, not per mod.** STSA sets `UseVanillaModules: true` and `UseVanillaTechs:
-  false`, so core's module cell/dps numbers are valid inside it while every vanilla `reach` is wrong,
-  because the unlocking tech is STSA's. Name the flag each shared table depends on; never claim
-  "vanilla applies" unqualified.
+Do not improvise a build order by grepping the mod's folder mid-flight, and do not clone this file
+with the numbers swapped - that is the second skill again, and it drifts within a month. Write the
+sheet, in this order:
 
-So a mod skill owes two things beyond its own content: a short section near the top naming the core
-sections it delegates to (§1's killers, §2's format, §3.2, §5, §6, §9's fire read, §0.1/§9.3's
-scoring, §11's self-update), so the pointer is read before the mod's numbers are; and, in return, any
-new law it proves written back into those sections here rather than into itself.
+1. **`Globals.yaml` first.** Its `UseVanilla*` flags decide which of this file's tables still apply.
+   Write them at the top of the sheet before anything else, with the consequence of each.
+2. **Print, do not type.** Scan the mod's content: hulls and cells, the module map, the tech tree
+   with prices and parents, the race gates and defaults. One command under each table, so the next
+   content update shows what moved.
+3. **Write the divergences as a list**, not a narrative: each line is a thing this mod does
+   differently from the vanilla line above. A mod with no divergences needs no sheet.
+4. **Fly one rung for real** before trusting a number. A scan is a reading, not a measurement.
+5. **Add the path to the file map at the top of this file**, so the next session finds it without
+   grepping the disk.
+
+One file per mod, named after the mod. Race, cluster and rung are sections inside it, never files:
+the whole point of a single skill is that one load is the whole method, and a pile of per-race files
+turns routing into a search problem. The first sheet is `references/mods/stsa.md` - Star Trek:
+Shattered Alliance, 21 races, 352 hulls, 2,099 designs, 312 techs - rebuilt from `~/Code/STSA-Ship`
+and flown there.
 
 ### The roster: a line as research-cost groups
 
@@ -2386,7 +2415,7 @@ family-agnostic instead of a pile of laser ships with the labels changed.
 | M47 | MEASURED | **the carrier magazine is the 5-minute clock**: ordMax 490 is empty at 48 - 50 s while the stock carrier's 1,210 ends at 770 - 900, so the Kestrel's guns stop at 69 - 167 s and the stock's at 290 - 291 s | samples `A.Ordnance` over 44 flights at 300 s, `LLM Kestrel CV2` x 4 wings x 11 opponents; hits csv last-hit time per attacker class | same fight reads 0.81 at 90 s and 0.52 at 300 s; `LLM Kestrel CV2` Gate 1 already said `LowOrdnance` Minor | 44 | closed -> §7b |
 | M48 | MEASURED | **a bay's sortie size outranks the bay count**: 4 `Raider Bay` launch 4 - 11 ships a flight, one stock `FighterBay` 9 - 42 (mean 24.5), on the same 30 s timer and the same pinned wing | `Carriers[] -> Hangars[] -> Launched[]` over 44 flights | per bay 1.0 - 2.8 against 9 - 42; M45's launch saturation is this fact seen from the carrier side | 44 | closed -> §7b |
 | M49 | MEASURED | **pinned on both sides, the wing is a defensive knob**: our wing is 3 - 10 % of dealt, the same design on the stock bay is 5 - 31 % of taken (0.19 - 1.43 M) | same corpus, `Carriers[]` split by side | Duo 0.56 > Wasp 0.52 > `ShortRange` 0.45 > rockets 0.40; `ShortRange` on a wing is a loss | 44 | closed -> §7b |
-| M56 | skill | **one skill per mod**: the code laws (§1, §3.2, §5, §6) and the procedure (§9) carry across content roots; hulls, modules, tech prices, race gates and role flags do not | this file is the vanilla/Human line; `~/Code/skills/stsa-ship-lab` is the first mod-specific one, and §10b is the split | — | — | open. The next mod's skill is cloned from this file with every content table re-scanned, not copied |
+| M56 | skill | **one skill, one data sheet per mod**: this file holds the code laws (§1, §3.2, §5, §6), the procedure (§9), the routing (§10b) and the vanilla line; a mod adds only its own numbers, gates and flags, in a sheet this file routes to | `references/mods/stsa.md` is the first sheet; the old second skill at `~/Code/skills/stsa-ship-lab` is retired | — | — | open. A sheet is written by scanning the mod and flying one rung, never by cloning this file |
 | M50 | MEASURED | **siphon has no path to boarding defence**: `SiphonBeam` does no module damage (`DamageAmount` 0), drains no power store (`PowerDamage` unset) and only siphons shields; the defence pool is `Powered` wiring, not `PowerCurrent` | `LLM Kestrel CV26` = CV20 with 2 `EMPTurret2x2` -> 2 `SiphonBeamTurret2x2`, one knob, 10,400 research, vs `mk3-d` both seats, 20 flights | **9 captures in 20 (5 A / 4 B)** against CV20's 13 of 30 - the same rate, 700 points cheaper, no gain | 20 | closed -> §7c. Positive side: the siphon fit is a legal, cheaper, equally good boarder |
 | M51 | LAW | **boarding defence is a control-module pool, and ~8 points stop one marine**: `Bridge` 30 / `Cockpit` 10 / `CIC` 50, `Powered`-only, floor 1, no in-combat repair; the attacker rolls `Strength` x `BoardingStrength` (Space Marine 4.5) against it, the defence rolls 50 % - level (20 % EMPed) per point | `CV26` vs `mk3-d` (defence 50), 20 flights, landing counts per flight from `TroopLandings[]` | in the `Space Marine` seat **6+ landings captured 5 of 5, 5 or fewer 0 of 5**; ~1.3 ships per 50-defence cruiser by arithmetic (2-v-1 not flyable) | 20 | frozen -> §7c |
 | M52 | LAW | **EMP is a rate race against hull area + command protection, not a shield problem**: `EmpDamage` is skipped only on the plate whose own shield is live (`ShieldsAreActive` = `Active && ShieldPower > 1f`), except `ShieldPenChance` per projectile; `EmpTolerance` = `SurfaceArea` + `EMPProtection` (`Cockpit` 20 / `Bridge` 200 / `CIC` 400) and `EMPDamage` decays 60/s on high alert | code `ShipModule.cs:254/832/966`, `Ship.cs:418/421-423/538`; spawn JSON per design: `mk3-d` 310+240=**550**, `mk4-a` **550**, `Apollo` 420+200=**620**, `CV26` 420+20=**440**; `EmpCannon` 100 per 4 s = 25 EMP/s, floor 60/s | **two `EMPTurret2x2` are 50 EMP/s and can never stun anything**; 3 stun 550 in 37 s, 4 in 14 s, 5 in 8.5 s; one `EMPTorpedo` (4,500) stuns instantly for 66 s. CV24's two-turret EMP fit stayed at 5/10 against CV20's 13/30 for this reason. **A 75 % siphon / 23 % EMP split is below the floor by construction** - the minimum is 3 EMP of 8 mounts | 0 (code + spawn stats) | frozen -> §7c |
