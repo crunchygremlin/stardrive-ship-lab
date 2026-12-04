@@ -567,11 +567,16 @@ x,y;index[;W,H]                     # one line per placement, 0-based, x=0..W-1,
 * `ModuleUIDs` takes the **module** UID, not the weapon type: `LaserCannon` is the module, `PDLaser` is
   a weapon type and yields `SPAWN-FAILED`.
 * There is no `.meta` sidecar to write for a prototype.
-* `ModName` is a **spawn filter**, not a label. `IsShipValidForCurrentMod` accepts a design only when its
-  `ModName` equals the active mod, and an empty `ModName` only when no mod is active; a mismatch fails
-  exactly like a missing design (`Failed to find ship template`). A design written for a named mod
-  therefore cannot be flown from a tree with no mod active - blank the header on the test copy, never
-  in the source set. (proved on STSA, unconfirmed on vanilla)
+* `ModName` is a **spawn filter**, not a label, and it is two checks, not one. Which design files are
+  read at all is the mod's `UseVanillaShips`: `false` loads only the mod's `ShipDesigns`, `true` loads
+  vanilla first and then overrides by name with the mod's files. Then
+  `GlobalStats.IsShipValidForCurrentMod` decides whether a loaded design may spawn: no mod active -> an
+  empty `ModName` only; mod active with `UseVanillaShips: true` -> empty or the mod's own name; mod
+  active with `UseVanillaShips: false` -> **only the exact mod name**. Either refusal surfaces as
+  `SPAWN-FAILED|Failed to find ship template`, exactly like a missing design. So a design written for a
+  named mod cannot be flown from a modless tree (blank the header on the test copy, never in the source
+  set), and a vanilla design cannot be flown under a mod that dropped vanilla ships. (read from
+  `GlobalStats.cs` and `ResourceManager.GetAllShipDesigns`)
 
 ## 3. Attrition: shoot first, shoot most, keep shooting
 
