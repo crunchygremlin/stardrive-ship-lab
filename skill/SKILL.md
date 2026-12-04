@@ -2144,6 +2144,44 @@ content and by flights on it. The first worked example is `~/Code/skills/stsa-sh
 `~/Code/STSA-Ship`, which is where the roster report below comes from. Until a mod has its own
 skill, do not carry a vanilla number into it.
 
+### Which file does a fact go in?
+
+A clone with the content swapped has exactly one home per fact, and the split is decided by **where
+the fact is true**, not where you found it. The usual failure is a law learned while flying a mod
+getting filed in the mod skill because that is where the flight happened. Discovery location is not
+ownership.
+
+Three questions, in this order; the first *yes* decides.
+
+1. **Would it still be true with the mod's `Globals.yaml` and content folder deleted?** Then it is
+   **core**. Power store before flow (§3.2), the stance aim formula (§5), PD cannot shoot ships (§6),
+   the `.design` parser (§2), the seat bias and the noise floor all live in the executable and survive
+   an empty mod. The mod skill cites `core §N`; it does not restate the sentence, because two copies
+   diverge the first time one is corrected.
+2. **Does it cite this mod's own files?** Then it is **content**, and it belongs in the mod skill: a
+   module's cells, dps or price, a hull's gate, a rung's reach, a race's default stance or style, a
+   switch in `Globals.yaml`, the cluster map. Each such table carries the command that printed it,
+   because the next content update moves it and nothing else will tell you.
+3. **Does the mod inherit the vanilla system instead of replacing it?** Then it is neither - it is a
+   **pointer**. Write one line with the flag and its consequence, and let core's table stand:
+   "`UseVanillaModules: true`, so vanilla module UIDs are valid here and the knobs table above §1
+   applies." Copying that table is the one thing that cannot be maintained: a vanilla content update
+   moves core and leaves the mod's copy silently stale.
+
+Two tests for the ambiguous cases:
+
+- **The second-mod test.** If a second mod's skill would need this paragraph edited in the same way,
+  the fact is core or a pointer. If it would only be re-typed word for word, it is law: write it once.
+- **A flag is per system, not per mod.** STSA sets `UseVanillaModules: true` and `UseVanillaTechs:
+  false`, so core's module cell/dps numbers are valid inside it while every vanilla `reach` is wrong,
+  because the unlocking tech is STSA's. Name the flag each shared table depends on; never claim
+  "vanilla applies" unqualified.
+
+So a mod skill owes two things beyond its own content: a short section near the top naming the core
+sections it delegates to (§1's killers, §2's format, §3.2, §5, §6, §9's fire read, §0.1/§9.3's
+scoring, §11's self-update), so the pointer is read before the mod's numbers are; and, in return, any
+new law it proves written back into those sections here rather than into itself.
+
 ### The roster: a line as research-cost groups
 
 A line is read as research-cost groups, not as a list of ships, because that is the ladder a player
