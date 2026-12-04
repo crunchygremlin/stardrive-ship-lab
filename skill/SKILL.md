@@ -1678,6 +1678,36 @@ is exactly what a storage mod does to it - `MiningStationCargoSpaceMax` is half 
   extra ships sit on 732 / 726 units no station had room for. The Owl still stocks the cluster first
   at every size (39 / 25 / 12 against 44 / 28 / 13).
 
+### One ship per station is the whole lever
+
+The storage run says the shortfall is a queue for a first delivery. The fleet sets that queue, and
+the answer is one hull per station, not a bigger fleet. Same seed (9092), same five stations burning
+5/turn, 100 turns, `combat-data/station-pairs-scenarios.txt` - an 8-line spec, so the grid differs
+from the 11-line storage run and the two-ship shortfall reads 124 against its 125:
+
+| ships | Kuma delivered / short / fed from | Owl delivered / short / fed from | food still aboard (Kuma / Owl) |
+|---|---:|---:|---:|
+| 2 | 1,054 / 124 / turn 42 | 1,100 / 110 / turn 39 | 45 / 0 |
+| 5 | 1,183 / 62 / turn 13 | 1,188 / 52 / turn 12 | 117 / 238 |
+| 10 | 1,169 / 63 / turn 13 | 1,200 / 52 / turn 11 | 1,106 / 985 |
+| 20 | 1,219 / 58 / turn 12 | 1,209 / 50 / turn 10 | 2,627 / 2,567 |
+
+- **One ship per station halves the shortfall; the second one per station buys nothing.** Two ships
+  already arrive 10.5/turn against a 5/turn burn, so tonnage was never the limit. Five ships - one
+  per station - take the shortfall from 124 to 62 and move the cluster from starved until turn 42 to
+  fed from turn 13. Ten and twenty ships deliver the same 1,169-1,219: the fleet is a queue for the
+  cluster, and past one ship per station the queue is empty.
+- **The residual ~60 is flight time, not capacity.** Five stations times roughly twelve turns of the
+  first round trip is the whole number, and it barely moves across the fleet (62 / 63 / 58), so no
+  count of hulls removes it. Only a shorter route does.
+- **Per-ship delivery collapses 527 -> 237 -> 117 -> 61** on the Kuma (550 -> 238 -> 120 -> 60 on the
+  Owl), and every hull past the fifth comes home loaded - 1,106 and 2,627 food no station had room
+  for. Past that point the run is no longer short of food, it is short of nothing: the extra ships
+  only fill each other's holds.
+- **The light hull wins the only period that matters.** The Owl stocks the cluster first at all four
+  sizes (39 / 12 / 11 / 10 against 42 / 13 / 13 / 12), because the hungry phase is the first
+  delivery, not the steady state.
+
 **A friendly colony rearms, recharges and heals an orbiting ship, but never feeds it.** Once a turn
 `Planet.UpdateOwnedPlanet` calls `GeodeticManager.AffectNearbyShips` (`Planet.cs:885`,
 `GeodeticManager.cs:181-236`) for every ship in the system that is the owner's or an ally's and is
