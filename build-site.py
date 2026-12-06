@@ -6,7 +6,7 @@
 Reads, from the game checkout:
 
     combat-data/skills/llm-ship-construction/SKILL.md      -> skill/SKILL.md, skill.html
-    combat-data/skills/llm-ship-construction/references/mods/ -> skill/references/mods/
+    combat-data/skills/llm-ship-construction/references/    -> skill/references/
     combat-data/STATE.html                                 -> state.html (body reused)
     game/Content/ShipDesigns/Prototypes/LLM*.design         -> ships/*.design, ships.html
     combat-data/tools/*.py, arena specs                     -> scripts/
@@ -30,6 +30,7 @@ PAGES = [
     ("instrumentation.html", "Instrumentation"),
     ("carriers.html", "Carriers"),
     ("crawl.html", "Crawl"),
+    ("fleet.html", "Fleet"),
 ]
 
 CSS = """
@@ -509,6 +510,8 @@ def index_page(ships_count, rows_count, open_count, crawl_races=17, crawl_ships=
  <a class="card" href="crawl.html"><b>{crawl_races} races, {crawl_ships} ships</b><span>The tech
  crawl: every researchable race to the end of its tree, one design per hull rung, flown against
  the Remnant.</span></a>
+ <a class="card" href="fleet.html"><b>Fleet</b><span>The six billets flown as a fleet: scrub the
+ fight, see where the sort put each hull, and which flank bled first.</span></a>
 </div>
 
 <h2>What this is</h2>
@@ -564,12 +567,13 @@ def skill_page(src, out):
     text = (src / "combat-data/skills/llm-ship-construction/SKILL.md").read_text(encoding="utf-8")
     (out / "skill").mkdir(exist_ok=True)
     (out / "skill/SKILL.md").write_text(text, encoding="utf-8")
-    # The mod resources travel with the skill: one skill, one directory per mod beside it.
-    mods = src / "combat-data/skills/llm-ship-construction/references/mods"
-    dest = out / "skill/references/mods"
+    # Every register travels with the skill: the mods, strategies, movement and fleet
+    # directories are read from the same package, so a site copy without them routes to nothing.
+    refs = src / "combat-data/skills/llm-ship-construction/references"
+    dest = out / "skill/references"
     shutil.rmtree(dest, ignore_errors=True)
-    shutil.copytree(mods, dest)
-    indexes = sorted(dest.glob("*/00-index.md"))
+    shutil.copytree(refs, dest, ignore=shutil.ignore_patterns("__pycache__"))
+    indexes = sorted((dest / "mods").glob("*/00-index.md"))
     sheet_links = ", ".join('<a href="skill/references/mods/%s/00-index.md">%s</a>'
                             % (i.parent.name, i.parent.name) for i in indexes) or "none"
     body, toc = markdown(text)

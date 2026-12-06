@@ -2279,6 +2279,34 @@ index and the reader makes one hop. First resource directory: `references/mods/s
 Shattered Alliance, 11 cluster files, rebuilt from `~/Code/STSA-Ship` and flown there. The counts
 stay in that directory, not here.
 
+The **vanilla** counterpart is a strategy register, not a resource directory:
+`references/strategies/` (inside this package) holds `SCHEMA.md` plus one file per design strategy. A strategy names a
+primary, a secondary and a tertiary cluster, the cell ratio it spends, the reason, its ships and the
+research plan; `E1.md` in the same directory is the current field record. Read it before authoring a
+vanilla line, because the **ship set is the research order**: `UseShipTechProgression` sorts the
+researchable designs by their locked bill, so the cheapest installed design is the one the picker
+buys first, and a design two hull techs out is filtered out of the picker entirely. Install order and
+bill order are the plan; a strategy file that contradicts them is the file that is wrong.
+
+`references/movement/` is the third register, same shape (`SCHEMA.md` plus one file per mechanism,
+`m<N>-<slug>.md`): how the engine moves the hull, read out of the checkout and quoted with its
+lines. First file `m1-warp-end.md` - a warp step is clipped where it crosses a gravity well entry or
+its own exit circle, whichever comes first, and the well's clip inhibits warp for a second; the
+fleet only jumps when hulls holding 95 % of its surface report ready. Read it before building
+a hull for a job that has to arrive.
+
+`references/fleet/` is the fourth register, same shape (`SCHEMA.md` plus one file per mechanism,
+`f<N>-<slug>.md`): how a group of hulls is requisitioned into a fleet, sorted into flanks, placed in
+a formation, stamped with a stance and ordered to move. First file `f1-scenarios.md` - a `defend=`
+pool is turned into a fleet by the AI's own requisition, `SortIntoFlanks` puts every hull against the
+fleet means (defence first, then range, then a coin flip for the side), and
+`SetAIDefaultTactics` overwrites the screen and centre while leaving left, right and rear on the
+design's `DefaultCombatState`. The hull itself is this file's job and is authored in the ship lab
+(`~/Code/stardrive-ship-lab`; designs in `game/Content/ShipDesigns/Prototypes/LLM*.design`,
+published on `ships.html`) - the fleet file only says which flank those numbers will land it in.
+Read it before designing a hull for a flank: a design does not pick its flank, and its stance only
+survives on the flanks the fleet does not write.
+
 ### The roster: a line as research-cost groups
 
 A line is read as research-cost groups, not as a list of ships, because that is the ladder a player
@@ -2430,7 +2458,7 @@ And one thing that is not an axis but is the goal: **the build has to transfer a
 (M21). Everything above is taught on one family at a time; that cell is what makes the line
 family-agnostic instead of a pile of laser ships with the labels changed.
 
-## The matrix, as it stands (2026-12-02)
+## The matrix, as it stands (2026-12-04)
 
 | id | tier | claim | probe / input | loss | n | status |
 |---|---|---|---|---|---|---|
@@ -2475,6 +2503,7 @@ family-agnostic instead of a pile of laser ships with the labels changed.
 | M39 | MEASURED | **death is module loss, not hull loss**: `OnModuleDeath` calls `Die` only when hull <= 0 or `InternalSlotsHealthPercent < ShipDestroyThreshold` (`Ship_Events.cs:40`), and a **bridge kill is a mission kill, not a death** - `HasCommand` false sets `CombatDisabled` (`Ship.cs:717`) and stops combat, engines and resupply while the ship stays active. The `MODULEDIED` stream is therefore the damage map: one line per module with its grid cell, footprint, type, max HP, `critical=bridge|power|none` and the weapon that last landed | two flights of `LLM M10R Hellstorm PD4` vs `b3c6` in the arena, `STARDRIVE_LOG_FILE` set; `grep -c MODULEDIED` per flight | 57-82 death lines a flight, ~15 KB against 700-800 hit rows from the harness CSV; the PD4 lost 6 of 7 reactors inside 7 ms at 88.1 % hull, and `b3c6` lost its 600-HP cockpit to one Hellstorm at 85.9 % hull then flew on to die at 73.5 % | 4 | measured. Weapon blame is only in the line because the module stamps it at hit time - the projectile's reference is gone when the module dies, and `Weapon.Name` is null where the identifier is `Weapon.UID` (this also repaired `SHIPDIED`'s `lastWeapon`). Bulk cleanup at ship removal is deliberately not logged. Only deaths are logged, so the map joins with the design file, not with a per-hit trace |
 | M40 | MEASURED | **armour placement is a defence, and on this hull it is the cheapest one**: the chaser's 94 `SteelArmorSmall` sat amidships and aft (y12-24) while the bow face y0-4 carried lockers, guns and conduits and no armour, so the first `ArmoredMissile` volley reached the 4x4 reactor block without crossing armour. Moving the *same* 94 cells to a 2-deep bow wall plus a shell round the plant block - module count 203, cells 257 and cost 2083 unchanged - turns a 0-damage death into a kill | `LLM M10R Hellstorm PD4` (control) and `LLM M10R Hellstorm PD4 AF` vs `b3c6`, arena, 60 s, both seats, 4 control + 5 AF per seat | control dealt **0** in 4 of 4 and died at 87-92 % hull; AF dealt 26-41 k and killed `b3c6` 4 of 5, then 4 of 5 with the seats reversed | 18 | measured. Reactor losses did not stop (AF still lost 9 and 9 a run): the bow wall eats the first volley at 99 % hull instead of the plants eating it at 88 %, which buys the ~20 s needed to empty the magazines. 2 `Shield_1KW` in the armour's place (2083 -> 2114) did not hurt - 9/10 wins - but that is inside the seat floor at n=10, and both shields sat on the aft plant |
 | **M41** | packer seed | `mkdesign.py` with `seed` over 0-29 on `LLM M10R Hellstorm PD4 G` | `WARN unreachable` appears in 29 of 30 seeds (6-20 modules dark: engines and Hellstorms boxed in by armour); seed 12 places 191 modules, 31 conduits, 1,075 dps, no warning | layout | a build enters a corpus only from a seed that reports no dark module | open |
+| M42 | MEASURED | **the launcher line is the only one that improves with the hull**: at equal research rung the same-rung median L goes 1.37 (frigate) -> **0.00** (cruiser) for ordnance, against 0.27 -> 0.30 for the kinetic wall and 2.27 -> 6.07 for the beam gunline. The frigate rung is a coin flip - the brawler kills the launcher once before it closes, the launcher kills the brawler once from outside - and the cruiser rung is a shutout | six E1 designs, three strategies x two rungs, every ordered pair once (both seats), 60 s, plus `b2c5`/`b3c6` each way; `combat-data/e1-field.txt`, arena `arena-20261204-071817.json`, record `strategies/E1.md` | missile cruiser 4/4, L 0.00, zero damage taken in 2 of 4; kinetic cruiser 2/4 at 0.30; beam cruiser 0/4 at 6.07 and **0 damage** vs the missile cruiser at a closest approach of 10,532 (never inside its own 6,300); missile cruiser 0.00 W both seats vs `b2c5` | 4 per rung + 4 bench | measured, open on the next build: the frigate's loss is salvoes (6 launchers, 116 ordnance, 35 s), so the E2 trades launchers for lockers before it buys a longer missile. The beam line is dropped as a line; its 6,300 gun must close to 5,670 and cannot trade with 9,100-13,000 batteries |
 | **M42** | spec addressing | `arena.sh` on a spec of absolute `.design` paths against one of ship names | paths fail in 92-117 ms with `FileNotFoundException: Could not find ship '<path>.design.design'`; names fly 9 pairs in 1,938 ms | harness | spec entries are ship names, never paths; the same bug killed the 900-pair night pass | closed |
 | M43 | MEASURED | **carrier against carrier is attrition at this hull scale**: 110-112 of 112 flights a generation hit the clock with both hulls alive | `LLM Kestrel CV` v1-v3 vs all 28 stock Human carriers, 4 wings each; `/mnt/fire/sdrun-kestrel*` | 0 wins in 336 flights; dealt 120-220 k a flight against 0.9-1.2 M hulls | 336 | closed. W-L is not the carrier signal; read dealt/taken |
 | M44 | MEASURED | **the flank battery is the carrier's damage knob**: 12 x 1x3 `MicroTorpedo` in the former armour columns lift dealt 9.30 -> 13.68 M and losses 7 -> 2 on the same matrix | `LLM Kestrel CV` (v1) vs `LLM Kestrel CV2`, one knob, 112 flights each | ratio 0.56 -> 0.81. The same cells with `IonCannon1x3` fail Gate 1 (demand 2,438 against 1,240 flow, 51 % coverage) | 224 | closed |
