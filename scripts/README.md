@@ -8,3 +8,8 @@
 
 The game repository is https://github.com/TeamStarDrive/StarDrive; the runner it drives lives
 in `UnitTests` there and is not part of this repository.
+
+Telemetry is local-only. Arena JSON, per-flight `duel-*-hits.csv` / `*-samples.csv` /
+`*-pd.csv`, and `blackbox.log` are produced by the local StarDrive blackbox harness and are
+not shipped here. The scripts and specs in this repo are the portable part; running them
+requires a local StarDrive checkout + UnitTests runner (wine on Linux).

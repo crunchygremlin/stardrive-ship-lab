@@ -43,3 +43,10 @@ without its state (for example "the fleet makes 25 m/s") is only true while noth
   friendly projectors), the 1 s it costs, and why a fleet's last leg into a planet is sublight.
 - `m3-warp-power.md` - how far one jump goes: power duration x `MaxFTLSpeed`, checked against a flat
   10 km by the gate, so a long leg is flown in hops and the body widens at each one.
+- `m4-damage-map.md` - per-cell damage heatmap from arena hits: where a hull takes fire, which
+  modules are the kill zones, and how to spend armour cells to protect them (nose, Main
+  Engineering block, cockpit). Includes stance-observation notes (needs N>=3 seeds to promote).
+- `m5-combat-stance.md` - how a `CombatState` becomes `DesiredCombatRange`: the formula in
+  `Ship.cs`, the per-stance tactic overrides (AttackRuns replaces the avg-based field aim with
+  max x0.8), the multiple ranges that interact (field vs tactic vs spacer vs cooldown-derived),
+  and the per-stance movement character. Read before choosing a stance or a mixed-range gun set.

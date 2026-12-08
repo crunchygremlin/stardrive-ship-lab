@@ -138,13 +138,22 @@ Two rules that keep the numbers honest:
 
 ### 0.2 Where the data lands
 
-Runner (the only thing that flies):
+**Package vs local telemetry.** This repo (`stardrive-ship-lab`) is the downloadable package: it
+contains the skill, reference files, `scripts/` (tools + specs), and site pages. Combat telemetry
+— arena JSON, per-flight `duel-*-hits.csv` / `*-samples.csv` / `*-pd.csv`, and `blackbox.log` —
+is produced by the StarDrive blackbox test harness in Danny's local setup (the
+`/mnt/fire/StarDrive` checkout + UnitTests runner / wine). That telemetry is **not** shipped in
+this package. If you are running without that harness, use the reference files and scripts for
+design/build/analysis work and treat telemetry-dependent steps (arena runs, hit maps, blackbox
+loss reads) as requiring a local StarDrive harness; do not invent telemetry results.
+
+Runner (the only thing that flies, local harness):
 
 ```
 /mnt/fire/StarDrive/UnitTests/bin/Debug/_runner/run.sh        # check | arena
 ```
 
-Output directory — everything below is written here, nothing is written by the skill:
+Output directory — everything below is written by the local harness, nothing is written by the skill:
 
 | path | what it holds |
 |---|---|
@@ -747,6 +756,10 @@ lengthens a stance. Long-range offensive guns do — four `AF_Repeater` (4,600) 
 put the `AttackRuns` aim at 3,060 where a plasma-only hull aims at 900. **If a hull must close, either
 drop the long guns or use `ShortRange`.** Measured: same hull, `AttackRuns` closed to 5,705 against a
 kiter; `ShortRange` closed to 788.
+
+The full mechanism - including the field-vs-tactic range mismatch for `AttackRuns` (field aim
+avg x0.9, run aim max x0.8) and the cooldown-derived disengage threshold - is in
+`references/movement/m5-combat-stance.md`. Read it before choosing a stance on a mixed-range hull.
 
 ## 6. Point defence: one job, and it is not offence
 
