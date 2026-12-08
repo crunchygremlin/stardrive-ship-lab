@@ -131,3 +131,38 @@ file and SKILL.md §5 - a design tool that reported only `Ship.DesiredCombatRang
 the run aim) ever triggers on small hulls, and what it does to the disengage thresholds there.
 (3) Clean stance-only A/B (same guns, stance only) at N>=5 to decide whether AttackRuns' lower
 1v1 performance is stance or loadout - current evidence is confounded (B4a swapped guns).
+
+## Empirical stance A/B (2026-12-08)
+
+Clean isolators: identical hull + weapons, only `DefaultCombatState` differs. Flown in the local
+StarDrive harness (arena specs `arena-stance-ab.txt`, `arena-stance-brawler.txt`,
+`arena-stance-full.txt`). L = taken/dealt per fight, median over n; lower is better.
+
+| hull | weapons | Artillery L | AttackRuns L | verdict |
+|---|---|---|---|---|
+| LightCruiser | PhotonTurret3x3 + PolaronTurret4x4 + VulcanCannon (B4p) | ~0.01-0.18 (won 4/5) | ~40-98 (lost 5/5) | AttackRuns catastrophic |
+| Heavy Gunboat | ArmoredTurret x? (SC brawler) | lost 4/6 (AttackRuns won as defender 4/6) | won 2/3 as attacker | AttackRuns wins |
+| LightCruiser (FULL) | kinetic plate (max tech) | lost both seats | won both seats (~0.17, ~0.33) | AttackRuns wins |
+| LightCruiser (FULL) | energy plate (max tech) | ~0.98 (timeout) | ~0.98 / ~1.11 | toss-up |
+
+**Reading.** AttackRuns is not universally better or worse; its performance tracks the weapon's
+range/cooldown against the tactic's `max x0.8` aim and the `distanceBeforeFire` disengage test:
+
+- **Short-range / high-fire-rate weapons (brawler ArmoredTurret, kinetic) land inside the
+  `max x0.8` run aim, so the run closes, fires, and re-engages.** AttackRuns wins or ties.
+- **Long-range / long-cooldown weapons (PhotonTurret 4500+, Polaron) push the run aim
+  outward while the disengage test (`InterceptSpeed * cooldown > distance`) triggers early,
+  so the hull orbits at range and never commits.** Artillery, which holds at `max x0.9` with
+  no disengage, wins.
+- **Energy is marginal** because its turrets carry long cooldowns and high power draw, which
+  feeds the disengage test even though the range is moderate.
+
+This is the field/tactic mismatch from the trap section made measurable: the same hull+guns
+flip from "AttackRuns wins" to "AttackRuns loses" based only on whether the weapon's range
+and cooldown fit inside `WeaponsMaxRange * 0.8`. The fix is not a better AttackRuns hull; it
+is matching the weapon mix to the stance (short-range, fast-cycling guns for AttackRuns; long
+range for Artillery) - or picking `ShortRange`/`Artillery` when the guns are long.
+
+**Status update.** Open item (3) (clean stance-only A/B, confounded by gun swap) is now
+resolved for four (hull, weapon-family) cells; N is small (3-5 per cell) and the energy cell
+is a toss-up pending more seeds. Carrier and PD interactions with AttackRuns are untested.
