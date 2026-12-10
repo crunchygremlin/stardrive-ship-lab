@@ -1,0 +1,34 @@
+{
+  "name": "b1c2",
+  "hull": "Gunboat",
+  "stance": "ShortRange",
+  "defence": "shield",
+  "seed": 18,
+  "pile": [
+    [
+      "ArmoredTurret",
+      5
+    ],
+    [
+      "Shield_1KW",
+      2
+    ],
+    [
+      "Fusion Reactor",
+      2
+    ],
+    [
+      "Engine",
+      1
+    ],
+    [
+      "Cockpit",
+      1
+    ],
+    [
+      "SteelArmorSmall",
+      8
+    ]
+  ],
+  "family": "bred"
+}

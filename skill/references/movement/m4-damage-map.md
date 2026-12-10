@@ -96,6 +96,76 @@ Top damaged cells (raw damage):
 - Shield cell-level data: shields are per-ship, not per-cell. No cell-level shield
   map is possible without changing the shield model.
 
+## Placement knob: reading a map and moving one dial
+
+The map above is an arena/hits-CSV per-tick heatmap. The same file is the procedure for the
+fleet instrument, where there is no per-hit CSV: `MODULEDIED` gives one line per module lost,
+with its grid cell, so pooling the lines for one design over its flights gives a deaths-by-cell map
+the same way `moduleX/moduleY` does. The steps never change:
+
+1. Pool the deaths (arena: sum raw by cell; fleet: count `MODULEDIED` by cell). Kill by one name
+   the weapon/owner that opens the lane - fleet logs now carry `owner=` (the firing ship; a
+   `Projeto`/`Projectile` line's `by` is the object type, not a ship). If the deaths attribute to
+   several weapons or pool to zero, there is no map: do not place armour from a blank page.
+2. Name the kill chain, not just the hottest cell: which cells die first, in hull-% order, and
+   what is behind them. The spine/plant/command cells (`I`/`E`/`EC` restrictions) are usually the
+   chain's end and cannot take armour - the lever is the exposed cells **in front of and beside**
+   the chain that the hull's restrictions let you armour.
+3. Step **one** placement knob, cells swapped 1:1. The named dial is the composition on the
+   changeable cells, e.g. `edge_O_armor` = how many exposed `O`-restriction slots hold
+   `Crystal Armor Small` (7,600 hp, `Restrictions=O`) vs `OrdnanceLockerSmall` (500 hp, IO, 22 ord).
+   Record what the step trades (ord, mass, slots) - never report the step without its price.
+4. Re-fly the identical spec/seed/harness and re-pool. If the new pool is empty, there is nothing
+   to re-place: stop, record the row, and let n>=3 promote the sentence. If the chain moved,
+   that moved lane is the next one-knob step.
+
+Split of ownership (general vs content):
+
+- **This file is general.** How modules take damage (shield first, then armour/system by
+  `ShipModule` cell; death is module loss at `ShipDestroyThreshold`, M39), the instruments
+  (hits CSV `moduleX/moduleY`; `MODULEDIED` by cell + `owner=`/`weapon=`), and this loop are
+  game code/gameplay and do not change with the loaded content.
+- **Module availability and numbers are content data.** Which modules exist, their footprints,
+  `Restrictions`, HP, prices and tech gates live in the loaded content's resource directory
+  (`references/mods/<content>/` - vanilla is a content here, `UseVanilla*` decides what it
+  inherits). A placement step names the content modules it spends; if a mod lacks them, the
+  step is not legal there and must be restated from that content's numbers.
+
+Promotion follows the skill's matrix protocol (SKILL.md §0.1/§9.3/§11): one knob, both seats,
+n>=3 before a sentence in this file becomes a rule; a failed replication stays in this file with
+the observation attached. Measured rows are appended below; they are evidence, not laws, until the
+matrix row says so.
+
+### Fighter example: MicroTorpedo, `edge_O_armor` 0 -> 4 (measured, 1 seed)
+
+Designs: `FB Worker MicroTorpedo` (4x `MicroTorpedo` 1x3, the maximum disjoint pack on the
+Opteris Worker; 2x `NuclearReactorSmall`; cockpit/conduit/engine/warp/manoeuvre spine;
+1x `OrdnanceLocker` at (3,0); 8x `OrdnanceLockerSmall`) -> `FB Worker MicroTorpedo Mk2`.
+Carrier arm: `FB CV LongRange`, 180 s, seed 12345, `fleet=clear`, wing launched in both arms
+(`data/wmt_probe2/12345`, `data/wmt2_probe/12345`).
+
+Pooled baseline deaths across both 1-seed MT probes (16 fighter `MODULEDIED`, all
+`weapon=Hellstorm owner=LLM M10R Hellstorm PD4`): (3,0) big locker x3, (3,2) reactor x3,
+(5,1) torpedo anchor x2, (3,3) conduit x2, (4,2) reactor x2, (4,3) cockpit x2, (7,3) small
+locker x1, (4,5) manoeuvre x1. Kill chain: front locker -> both central reactors ->
+cockpit+conduit spine. The reactors/cockpit/conduit cells are `I`/`E` and cannot take Crystal
+(`Crystal Armor Small` is `Restrictions=O`); the changeable exposed cells are the `O` lockers.
+
+Step (one knob only): (0,3),(0,4),(7,3),(7,4) `OrdnanceLockerSmall` -> `Crystal Armor Small`.
+Everything else identical - same four torpedo anchors (1,2)(2,1)(5,1)(6,2), big locker, spine.
+Price: ord 342 -> 254 (~24 shots), mass 314 -> 338, STL 56.4 -> 52.4; power/flow unchanged.
+
+Probe result (owner-tagged log, same spec/seed): baseline 6 fighter `MODULEDIED` + 1 fighter
+`SHIPDIED` (died at 40.0% hull, `lastWeapon=Hellstorm attacker=LLM M10R Hellstorm PD4`),
+54 MicroTorpedo `MODULEDIED` credited to the fighter as `owner=`; Mk2 **0** fighter
+`MODULEDIED`, **0** fighter `SHIPDIED`, 62 credited. Fleet line moved the other way on kills
+this seed (defenders 24/36 left baseline vs 28/36 Mk2; escorts 6/10 hp 5.77 vs 8/10 hp 7.24).
+
+Read honestly: this is a 1-seed signal, not a rule (seed spread exceeds arm spread in this lab;
+the kills delta may be variance or fewer torpedo-seconds from lower ammo). The remaining lever
+if the front lane matters - swapping the (3,0) big locker for 2x Crystal on the (3,0)/(4,0) `O`
+row - costs ord 254 -> 168 and is **not** flown. Nothing to re-place from an empty pool.
+
 ## Stance observations (measured)
 
 From the same flights (B4p Flanker Artillery vs B4p AttackRun AttackRuns, both vs

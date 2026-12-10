@@ -5,7 +5,7 @@ scope: vanilla (every mod inherits the method, not these numbers)
 
 A **strategy** is one way of spending a hull's cells and one way of spending the research that
 unlocks them. It is a resource file, not a law: the method is
-`combat-data/skills/llm-ship-construction/SKILL.md`, and a strategy only says which clusters a line
+`/home/danny/Code/stardrive-ship-lab/skill/SKILL.md`, and a strategy only says which clusters a line
 buys, in what proportion, and why.
 
 This directory is the living register. Add a file when a new strategy is found; update the existing

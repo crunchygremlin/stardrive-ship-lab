@@ -1,0 +1,466 @@
+{
+ "round": "arena-20261128-074445.json",
+ "seat_elo": 393.0742934539304,
+ "designs": {
+  "TL Kinetic t100": {
+   "line": "Kinetic",
+   "research": 100.0,
+   "production": 288,
+   "era1": true,
+   "top_of": "budget 50",
+   "flights": 40,
+   "record": "20-0-4-16-0",
+   "rating": 70,
+   "se": 102.1,
+   "dealt": 28030.85435,
+   "taken": 24448.375645,
+   "per_1000": 97329.35538194445,
+   "koshare": 0.5,
+   "bellshare": 0.0,
+   "secs": 60.01592299999997,
+   "kos": 20,
+   "bells": 0,
+   "kills": 24,
+   "deck": [
+    [
+     "ArmoredTurret",
+     9
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     2
+    ],
+    [
+     "Internal Bulkhead",
+     16
+    ],
+    [
+     "NuclearReactorMed",
+     1
+    ],
+    [
+     "PowerConduit",
+     16
+    ]
+   ]
+  },
+  "TL Kinetic t360": {
+   "line": "Kinetic",
+   "research": 360.0,
+   "production": 296,
+   "era1": true,
+   "top_of": "budget 300",
+   "flights": 40,
+   "record": "13-0-9-18-0",
+   "rating": 54,
+   "se": 94.1,
+   "dealt": 28643.785875,
+   "taken": 24275.405707500002,
+   "per_1000": 96769.546875,
+   "koshare": 0.325,
+   "bellshare": 0.0,
+   "secs": 60.01592299999997,
+   "kos": 13,
+   "bells": 0,
+   "kills": 22,
+   "deck": [
+    [
+     "ArmoredTurret",
+     9
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     2
+    ],
+    [
+     "NuclearReactorMed",
+     1
+    ],
+    [
+     "PowerConduit",
+     16
+    ],
+    [
+     "SteelArmorSmall",
+     16
+    ]
+   ]
+  },
+  "b2c5": {
+   "line": "Kinetic",
+   "research": 810.0,
+   "production": 312,
+   "era1": true,
+   "top_of": "budget 500",
+   "flights": 40,
+   "record": "26-1-4-9-0",
+   "rating": -25,
+   "se": 97.2,
+   "dealt": 30009.61185000001,
+   "taken": 25705.241872500006,
+   "per_1000": 96184.65336538464,
+   "koshare": 0.65,
+   "bellshare": 0.025,
+   "secs": 60.01592299999997,
+   "kos": 26,
+   "bells": 1,
+   "kills": 30,
+   "deck": [
+    [
+     "ArmoredTurret",
+     9
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     2
+    ],
+    [
+     "Fusion Reactor",
+     1
+    ],
+    [
+     "PowerConduit",
+     16
+    ],
+    [
+     "SteelArmorSmall",
+     16
+    ]
+   ]
+  },
+  "TL Missile t100": {
+   "line": "Missile",
+   "research": 100.0,
+   "production": 288,
+   "era1": true,
+   "top_of": "budget 50",
+   "flights": 40,
+   "record": "18-0-8-14-0",
+   "rating": 156,
+   "se": 88.6,
+   "dealt": 30128.564649999997,
+   "taken": 26094.10656500001,
+   "per_1000": 104613.07170138886,
+   "koshare": 0.45,
+   "bellshare": 0.0,
+   "secs": 60.01592299999997,
+   "kos": 18,
+   "bells": 0,
+   "kills": 26,
+   "deck": [
+    [
+     "ArmoredTurret",
+     9
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     2
+    ],
+    [
+     "Internal Bulkhead",
+     16
+    ],
+    [
+     "NuclearReactorMed",
+     1
+    ],
+    [
+     "PowerConduit",
+     16
+    ]
+   ]
+  },
+  "TL Missile t360": {
+   "line": "Missile",
+   "research": 360.0,
+   "production": 296,
+   "era1": true,
+   "top_of": "budget 300",
+   "flights": 40,
+   "record": "16-0-6-18-0",
+   "rating": -103,
+   "se": 93.6,
+   "dealt": 29752.528675,
+   "taken": 22992.710329999998,
+   "per_1000": 100515.29957770271,
+   "koshare": 0.4,
+   "bellshare": 0.0,
+   "secs": 60.01592299999997,
+   "kos": 16,
+   "bells": 0,
+   "kills": 22,
+   "deck": [
+    [
+     "ArmoredTurret",
+     9
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     2
+    ],
+    [
+     "NuclearReactorMed",
+     1
+    ],
+    [
+     "PowerConduit",
+     16
+    ],
+    [
+     "SteelArmorSmall",
+     16
+    ]
+   ]
+  },
+  "TL Missile t810": {
+   "line": "Missile",
+   "research": 810.0,
+   "production": 312,
+   "era1": true,
+   "top_of": "budget 500",
+   "flights": 40,
+   "record": "21-0-5-14-0",
+   "rating": -43,
+   "se": 95.3,
+   "dealt": 30216.780049999994,
+   "taken": 26612.631284999992,
+   "per_1000": 96848.65400641023,
+   "koshare": 0.525,
+   "bellshare": 0.0,
+   "secs": 60.01592299999997,
+   "kos": 21,
+   "bells": 0,
+   "kills": 26,
+   "deck": [
+    [
+     "ArmoredTurret",
+     9
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     2
+    ],
+    [
+     "Fusion Reactor",
+     1
+    ],
+    [
+     "PowerConduit",
+     16
+    ],
+    [
+     "SteelArmorSmall",
+     16
+    ]
+   ]
+  },
+  "b3c6": {
+   "line": "Missile",
+   "research": 2410.0,
+   "production": 726,
+   "era1": false,
+   "top_of": "budget 1,650",
+   "flights": 40,
+   "record": "40-0-0-0-0",
+   "rating": 248,
+   "se": 177.5,
+   "dealt": 39992.31327500001,
+   "taken": 10282.207574999997,
+   "per_1000": 55085.830957300284,
+   "koshare": 1.0,
+   "bellshare": 0.0,
+   "secs": 60.01592299999997,
+   "kos": 40,
+   "bells": 0,
+   "kills": 40,
+   "deck": [
+    [
+     "ArmoredMissile",
+     9
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     2
+    ],
+    [
+     "Fusion Reactor",
+     1
+    ],
+    [
+     "PowerConduit",
+     16
+    ],
+    [
+     "SteelArmorSmall",
+     16
+    ]
+   ]
+  },
+  "TL Shielded t1840": {
+   "line": "Shielded",
+   "research": 1840.0,
+   "production": 301,
+   "era1": false,
+   "top_of": "budget 500",
+   "flights": 40,
+   "record": "11-1-5-23-0",
+   "rating": -19,
+   "se": 99.0,
+   "dealt": 23937.984775,
+   "taken": 43374.924524999995,
+   "per_1000": 79528.18862126247,
+   "koshare": 0.275,
+   "bellshare": 0.025,
+   "secs": 60.01592299999997,
+   "kos": 11,
+   "bells": 1,
+   "kills": 16,
+   "deck": [
+    [
+     "ArmoredTurret",
+     4
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     1
+    ],
+    [
+     "Fighter Shield",
+     2
+    ],
+    [
+     "Fusion Reactor",
+     2
+    ],
+    [
+     "PowerConduit",
+     14
+    ],
+    [
+     "SteelArmorSmall",
+     12
+    ]
+   ]
+  },
+  "H1 Gunboat shield brawl": {
+   "line": "Shielded",
+   "research": 2490.0,
+   "production": 275,
+   "era1": false,
+   "top_of": "budget 1,200",
+   "flights": 40,
+   "record": "18-1-2-19-0",
+   "rating": 1,
+   "se": 98.7,
+   "dealt": 23898.265884999997,
+   "taken": 41359.426025,
+   "per_1000": 86902.78503636362,
+   "koshare": 0.45,
+   "bellshare": 0.025,
+   "secs": 60.01592299999997,
+   "kos": 18,
+   "bells": 1,
+   "kills": 20,
+   "deck": [
+    [
+     "ArmoredTurret",
+     4
+    ],
+    [
+     "Cockpit",
+     1
+    ],
+    [
+     "Engine",
+     1
+    ],
+    [
+     "Fusion Reactor",
+     2
+    ],
+    [
+     "PowerConduit",
+     14
+    ],
+    [
+     "Shield_1KW",
+     2
+    ],
+    [
+     "SteelArmorSmall",
+     12
+    ]
+   ]
+  }
+ },
+ "lines": {
+  "Kinetic": {
+   "champion": "b2c5",
+   "best_rating": -25,
+   "first_good": "TL Kinetic t100",
+   "first_good_research": 100.0,
+   "completion": 810.0,
+   "next_gun": "FlakTurret",
+   "next_gun_research": 210.0,
+   "jump": -16,
+   "jump_from": "TL Kinetic t100",
+   "jump_to": "TL Kinetic t360"
+  },
+  "Missile": {
+   "champion": "b3c6",
+   "best_rating": 248,
+   "first_good": "b3c6",
+   "first_good_research": 2410.0,
+   "completion": 2410.0,
+   "next_gun": "LRMmk2",
+   "next_gun_research": 3250.0,
+   "jump": 291,
+   "jump_from": "TL Missile t810",
+   "jump_to": "b3c6"
+  },
+  "Shielded": {
+   "champion": "H1 Gunboat shield brawl",
+   "best_rating": 1,
+   "first_good": "TL Shielded t1840",
+   "first_good_research": 1840.0,
+   "completion": 2490.0,
+   "next_gun": "FlakTurret",
+   "next_gun_research": 210.0,
+   "jump": 20,
+   "jump_from": "TL Shielded t1840",
+   "jump_to": "H1 Gunboat shield brawl"
+  }
+ }
+}

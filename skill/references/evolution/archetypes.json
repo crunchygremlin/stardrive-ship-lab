@@ -1,0 +1,49 @@
+{
+  "rounds": ["arena-20261128-100510.json", "arena-20261128-100603.json",
+             "arena-20261128-100657.json", "arena-20261128-100723.json"],
+  "tool": "tools/rangecheck.py",
+  "hull": "Heavy Gunboat",
+  "tonnage_curve_fixed_tech": {
+    "research": 810,
+    "gun": "ArmoredTurret 9,100",
+    "stance": "ShortRange",
+    "rows": [
+      {"production": 145, "vs_missile_312": 0.08, "vs_b2c5": 0.11},
+      {"production": 164, "vs_missile_312": 0.17, "vs_b2c5": 0.21},
+      {"production": 206, "vs_missile_312": 0.28, "vs_b2c5": 0.36},
+      {"production": 250, "vs_missile_312": 0.67, "vs_b2c5": 0.55},
+      {"production": 288, "vs_missile_312": 0.94, "vs_b2c5": 0.81}
+    ],
+    "per_100_production": 0.5
+  },
+  "archetypes": [
+    {"name": "standoff", "parts": "9x ArmoredMissile 18000", "production": 726,
+     "vs_b3c6": null, "note": "champion; lands 100% of damage beyond 8000 in 24 of 25 fights"},
+    {"name": "alpha", "parts": "6x LRMmk1 13000, Artillery", "production": 309,
+     "vs_b3c6": 0.53, "vs_b2c5": "WIN, dealt 43328 took 0", "vs_t810": 2.34},
+    {"name": "brawler", "parts": "9x ArmoredTurret 9100", "production": 288,
+     "vs_b3c6": 0.00, "vs_b2c5": 0.81, "vs_t810": 0.94},
+    {"name": "glass", "parts": "8x ArmoredTurret, no armour", "production": 298,
+     "vs_b3c6": 0.28, "vs_b2c5": 0.49, "vs_t810": 0.59},
+    {"name": "tank", "parts": "2x ArmoredTurret, 3x Shield_1KW", "production": 282,
+     "vs_b3c6": 0.33, "vs_b2c5": 0.39, "vs_t810": "0.53, 60s draw"},
+    {"name": "saber_plasma", "parts": "3x PlasmaThrower 1000, AttackRuns", "production": 127,
+     "vs_b3c6": 0.00, "vs_b2c5": 0.19, "vs_t810": 0.08,
+     "closest_approach": 94, "plasma_median_fire_range": 442}
+  ],
+  "stances": [
+    {"stance": "Artillery", "fought_at": 6000, "vs_static": 1.00, "vs_b2c5": 0.48, "vs_b3c6": 0.18},
+    {"stance": "AttackRuns", "fought_at": 5975, "vs_static": 1.15, "vs_b2c5": 0.44, "vs_b3c6": 0.00},
+    {"stance": "BroadsideLeft", "fought_at": 6000, "vs_static": 1.12, "vs_b2c5": 0.38, "vs_b3c6": 0.00},
+    {"stance": "OrbitLeft", "fought_at": 5970, "vs_static": 1.20, "vs_b2c5": 0.38, "vs_b3c6": 0.00},
+    {"stance": "GuardMode", "fought_at": 5970, "vs_static": 1.19, "vs_b2c5": 0.36, "vs_b3c6": 0.00},
+    {"stance": "ShortRange", "fought_at": 6030, "vs_static": 0.69, "vs_b2c5": 0.34, "vs_b3c6": 0.00}
+  ],
+  "rules_measured": [
+    "DesiredCombatRange is computed from offensive weapons only; TruePD guns are excluded and never fire at ships",
+    "no stance holds its desired range: all six fought at about 0.73x of it",
+    "plasma under AttackRuns fired at a median 442 units, closest pass 94",
+    "against an 18,000-range standoff ship the closest approach was 9,244 and damage dealt was 0",
+    "any gun short enough to sit outside an artillery band cannot be brought into range from the 10,300 start in 60s (gate: NEVER-IN-RANGE)"
+  ]
+}

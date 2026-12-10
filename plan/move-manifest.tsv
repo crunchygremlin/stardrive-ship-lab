@@ -1,0 +1,18 @@
+# source	fire_path	dest	action	reason
+KNOWLEDGE	fire:combat-data/evolution/	ship:skill/references/evolution/	moved+symlink	findings/ledgers for breeding+era sweeps; data 320K travels with it
+KNOWLEDGE	fire:combat-data/nn/	ship:skill/references/nn/	moved+symlink	duel-graph research plan + JSON contract
+KNOWLEDGE	fire:combat-data/BOMBER-SCENARIOS.md	ship:skill/references/BOMBER-SCENARIOS.md	moved+symlink	scenario catalogue
+KNOWLEDGE	fire:combat-data/kestrel-report.md	ship:skill/references/kestrel-report.md	moved+symlink	sweep report
+KNOWLEDGE	fire:combat-data/kestrel5-report.md	ship:skill/references/kestrel5-report.md	moved+symlink	sweep report
+KNOWLEDGE	fire:combat-data/ANALYSIS-PROMPT.md	ship:skill/references/ANALYSIS-PROMPT.md	moved+symlink	analysis brief used by the NN work
+KNOWLEDGE	fire:combat-data/fleet-lab/README.md	ship:skill/references/fleet-lab-README.md	moved+symlink	fleet-lab knob register (45K)
+TOOL	fire:combat-data/tools/*.py *.sh (36)	ship:scripts/tools/	moved, left as symlink	code single-sourced; generated JSON lineage data stays in fire
+TOOL	fire:combat-data/fleet-lab/*.py run.sh (7)	ship:scripts/fleet-lab/	moved, left as symlink	ladder/score/billet/flank tools
+SKILL	fire:combat-data/skills/llm-ship-construction/	ship:skill/	replaced with symlink mirror(README stub)	canonical skill is ship-lab; fire path resolves same bytes
+LOG	fire:combat-data/arena-*.json,.csv	stay	-	flight/arena logs
+LOG	fire:combat-data/duel-*,planet-*,blackbox logs	stay	-	telemetry
+LOG	fire:combat-data/doc/*.txt,specs,arena-*.txt	stay	-	run specs (inputs)
+LOG	fire:combat-data/champions/*.design,*.json	stay	-	champion designs (game content outputs)
+LOG	fire:combat-data/{OVERNIGHT,STATUS,PLAIN-SUMMARY}-2026-11-28.md,STATE.html,PIPELINE.html	stay	-	session/status logs (open decision 3: keep as logs)
+LOG	fire:combat-data/fleet-lab/{data,specs,ladder.tsv,results.csv,cost.txt}	stay	-	fleet-lab run data
+SITE	fire:combat-data/site/ (177 files, 0 tracked)	stay	-	generated HTML; regenerate from ship-lab, do not hand-edit

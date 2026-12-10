@@ -16,15 +16,16 @@ It is the mod's single entry point; read it, then the one cluster file the brief
 
 ## Scope
 
-**Rebuild only races that can research ships.** The set is the 17 races with a hull reach in the tree,
-and it is exactly the crawl's set (`~/Code/STSA-Ship/specs/tech-crawl.md`, 99 designs). Four race files
+**Rebuild only races that can research ships.** The set is the races with a hull reach in the tree
+in v1.60.0017 (16 races); the 0014 crawl's 17-race / 99-design set is pre-0017 and must be re-flown
+before quoting (513 modules changed Cost/HP, see below). Four race files
 are out, and none of them gets a line:
 
 | race | why it is out |
 |---|---|
-| Remnant | the bench, not a line: it has hulls (480 and up) and its own 312 techs, but all 22 stock designs are broken and it flies against every rung instead of holding one (C8) |
-| Draugar | 16 designs but no hull any reach unlocks, so it cannot build one |
-| Revoran, Unknown | no designs, modules or hulls at all |
+| Remnant | the bench, not a line: it has hulls (480 and up) and its own techs, but all stock designs are broken and it flies against every rung instead of holding one (C9) |
+| Draugar | designs but no hull any reach unlocks, so it cannot build one |
+| Unknown | no designs, modules or hulls at all |
 
 Do not author a design for a race this scope excludes just to fill a table or a gap count.
 
@@ -34,9 +35,9 @@ Five, all content.
 
 | # | what STSA changes | flags and numbers | where |
 |---|---|---|---|
-| 1 | ships and techs are the mod's own | `UseVanillaShips: false`, `UseVanillaTechs: false`: 21 races, 352 hulls, 2,290 mod designs. Every hull gate and every `reach` is STSA's | `notes.md`, `ladder.md` |
-| 2 | modules, weapons, buildings and races are inherited | `UseVanillaModules/Weapons/Buildings/Races: true`: a plain vanilla UID is valid and its cells, dps, mass and cost are the skill's, but its unlocking tech is STSA's, so its `reach` is not | `notes.md`, `ladder.md` |
-| 3 | each people gets a prefixed variant beside the plain UID | `Kli_`, `Fed_`, `Car_`, `Vul_`, `Bor_`, `dom_`, `Rom_`: `SteelArmorSmall` 2,000 hp against `Vul_` 2,640 and `Fed_` 2,508. A design names the prefixed one | `ladder.md` |
+| 1 | ships and techs are the mod's own | `UseVanillaShips: false`, `UseVanillaTechs: false`: 16 races, 290 hulls, 1,979 mod + 1,916 vanilla-loadable designs (v1.60.0017). Every hull gate and every `reach` is STSA's | `notes.md`, `ladder.md` |
+| 2 | modules, weapons, buildings and races are inherited | `UseVanillaModules/Weapons/Buildings: true`, but `UseVanillaRaces: false` (0017 flipped this): a plain vanilla UID is valid and its cells, dps, mass and cost are the skill's, but its unlocking tech is STSA's, so its `reach` is not | `notes.md`, `ladder.md` |
+| 3 | each people gets a prefixed variant beside the plain UID | `Kli_`, `Fed_`, `Car_`, `Vul_`, `Bor_`, `dom_`, `Rom_`, `S8472_`: `SteelArmorSmall` 2,000 hp against `Vul_` 3,000 and `Fed_` 3,045; Klingon steel is 950 (Kli_Pla 1,045). A design names the prefixed one | `ladder.md` |
 | 4 | a tech row unlocks one module per people | `PhotonTorpedo_Mk1` hands each race a different module, so "a tech" is not one module and a rung is not one bill | `ladder.md`, each cluster |
 | 5 | the AI picker is off | `DisableShipPicker: true`: the AI fields its cheapest buildable ship, not its best, and that is what a design is measured against | `notes.md` |
 
@@ -46,18 +47,20 @@ Five, all content.
 `~/Code/STSA-Ship/stardrives/stardrive1/game/Mods/Star Trek/Globals.yaml`:
 
 ```
-grep -E 'UseVanilla|DisableShipPicker|ResearchCost|LineFocusing' \
+grep -E 'UseVanilla|DisableShipPicker|ResearchCost|LineFocusing|EnableHullPlates' \
   "$HOME/Code/STSA-Ship/stardrives/stardrive1/game/Mods/Star Trek/Globals.yaml"
 ```
 
 | flag | value | consequence |
 |---|---|---|
-| `UseVanillaShips` | false | every vanilla hull UID is invalid; only the 352 STSA hulls exist |
+| `UseVanillaShips` | false | every vanilla hull UID is invalid; only the 290 STSA hulls exist (0017) |
 | `UseVanillaTechs` | false | the tech tree is STSA's; every vanilla `reach` is wrong |
 | `UseVanillaModules` | true | plain vanilla module UIDs are valid; cells, dps, mass and cost are the skill's |
 | `UseVanillaWeapons` | true | same, for weapon-type data |
 | `UseVanillaBuildings` | true | planet and station buildings are vanilla's |
-| `UseVanillaRaces` | true | race files, defaults and traits are vanilla's |
+| `UseVanillaRaces` | false | race files, defaults and traits are the mod's (0017 changed from true) |
+| `EnableHullPlates` | true | hull plates enabled (0017) |
+| `MaxOpponents` | 10 | (0017; was 12) |
 | `DisableShipPicker` | true | the AI fields its cheapest buildable ship, not its best |
 | `ChangeResearchCostBasedOnSize` | true | a bigger hull costs more research, so a rung's price depends on the hull |
 | `EnableShipTechLineFocusing` | false | no line focusing; the cheapest design's bill drives research |
@@ -110,69 +113,73 @@ per map.
 
 ## Inventory
 
-Scan of 2026-12-03 (`docs/status.md`, `docs/roster.md`):
+Scan of 2026-12-08, v1.60.0017 (`docs/status.md`, `docs/roster.md`):
 
 | | |
 |---|---:|
-| races | 21 (18 with designs) |
-| hulls | 352 |
-| mod designs | 2,290 |
-| techs | 319 scanned, **312 real** (`notes.md`) |
-| clusters | 11 |
-| eras | 6 |
+| races | 16 |
+| hulls | 290 (291 files) |
+| mod designs | 1,979 (+1,916 vanilla) |
+| techs | 380 scanned, **368 runtime** (292 tree + 46 secret + 14 hidden + 16 free, `tech-line.py --switches`) |
+| clusters | 13 |
+| eras | 8 (`era_edges` [[0,9000],[9600,10570],[12000,12350],[13000,13000],[16000],[18000],[20000],[21000]]) |
 
-Era edges: E1 0-9,000 · E2 9,600-10,570 · E3 13,000 · E4 16,000 · E5 20,000 · E6 21,000.
+Era edges (0017, 8 eras): E1 0-9,000 · E2 9,600-10,570 · E3 12,000-12,350 · E4 13,000 · E5 16,000 · E6 18,000 · E7 20,000 · E8 21,000. (0014 had 6 eras to 21,000; era-band prose in `tech-strategies.md` predates this.)
 
-| cluster | races | designs | broken | foreign | file |
-|---|---|---:|---:|---:|---|
-| C1 Cordrazine | Cordrazine, Draylok, Human, Kulrathi, Opteris, Pollops, Ralyeh, Vulfen | 1,182 | 43 | 466 | `clusters/c1-cordrazine.md` |
-| C2 Corsair | Corsairs, Draugar | 29 | 25 | 28 | `clusters/c2-corsair.md` |
-| C3 Cardassia | Cardassia | 143 | 1 | 10 | `clusters/c3-cardassia.md` |
-| C4 dominion | Dominion | 121 | 1 | 6 | `clusters/c4-dominion.md` |
-| C5 FreeBorg | FreeBorg | 167 | 1 | 164 | `clusters/c5-freeborg.md` |
-| C6 Klingon | Klingon | 188 | 1 | 5 | `clusters/c6-klingon.md` |
-| C7 Corsair | Orion Syndicate | 24 | 9 | 14 | `clusters/c7-orion.md` |
-| C8 Remnant | Remnant | 22 | 22 | 0 | `clusters/c8-remnant.md` |
-| C9 Romulan | Romulan | 102 | 1 | 7 | `clusters/c9-romulan.md` |
-| C10 fed | StarFleet | 199 | 17 | 43 | `clusters/c10-fed.md` |
-| C11 vulcan | vulcan | 113 | 0 | 46 | `clusters/c11-vulcan.md` |
+Cluster numbering changed in 0017 (module-catalogue Jaccard re-scan); counts below are the 0017 scan.
+Per-cluster files `clusters/cN-*.md` still carry 0014 numbering/content — renumber/re-scan before quoting them.
 
-Mod-wide: 125 broken designs, 164 on another race's hull, 33 hulls with no unlocking tech, 9 dead
-modules, 0 missing race defaults. Detail in `notes.md`.
+| cluster | races | file (0014 numbering, stale) |
+|---|---|---|
+| C1 Cordrazine | Cordrazine, Human, Vulfen | `clusters/c1-cordrazine.md` |
+| C2 Cardassia | Cardassia | `clusters/c3-cardassia.md` |
+| C3 Corsair | Corsairs | `clusters/c2-corsair.md` (shared with Draugar in 0014) |
+| C4 dominion | Dominion | `clusters/c4-dominion.md` |
+| C5 Draugar | Draugar | `clusters/c2-corsair.md` |
+| C6 FreeBorg | FreeBorg | `clusters/c5-freeborg.md` |
+| C7 Klingon | Klingon | `clusters/c6-klingon.md` |
+| C8 Orion | Orion Syndicate | `clusters/c7-orion.md` |
+| C9 Remnant | Remnant | `clusters/c8-remnant.md` |
+| C10 Romulan | Romulan | `clusters/c9-romulan.md` |
+| C11 Species8472 | Species8472 | (new in 0017; no file yet) |
+| C12 fed | StarFleet | `clusters/c10-fed.md` |
+| C13 vulcan | vulcan | `clusters/c11-vulcan.md` |
 
-Designs by role, all designs including broken (`role_totals` in `docs/stsa-data.json`): corvette 473,
-frigate 377, station 291, cruiser 274, carrier 167, capital 118, fighter 115, platform 105,
-battleship 95, troop 70, freighter 69, scout 28, support 24, colony 21, bomber 19, supply 19,
-prototype 15, construction 9, ssp 1.
+Mod-wide (0017): 189 broken designs (68 over cells + 92 unbuildable for own race, 69 overlap on removed hulls), 243 on another race's hull, 33 hulls with no unlocking tech, 9 dead
+modules (unchanged set), 0 missing race defaults. Detail in `notes.md`.
+
+Designs by role, all designs including broken (`role_totals`, 0017): corvette 394, frigate 315,
+station 320, cruiser 235, capital 116, carrier 107, platform 140, battleship 81, fighter 93,
+troop 46, freighter 42, scout 22, support 15, colony 13, bomber 16, supply 9, prototype 10,
+construction 4, ssp 1.
+
+Roles array (0017): colony13 battleship81 capital116 freighter42 troop46 cruiser235 carrier107
+corvette394 frigate315 fighter93 station320 platform140 bomber16 scout22 supply9 construction4
+support15 prototype10 ssp1.
 
 ## Races
 
-| race | `ShipType` | cluster | designs | modules |
+| race | `ShipType` | cluster | designs (0017) | modules (0017) |
 |---|---|---|---:|---:|
-| Cardassia | `Cardassia` | C3 | 143 | 135 |
-| Cordrazine | `Cordrazine` | C1 | 140 | 147 |
-| Corsairs | `Corsair` | C2 | 13 | 86 |
-| Dominion | `dominion` | C4 | 121 | 132 |
-| Draugar | `Draug` | C2 | 16 | 87 |
-| Draylok | `Draylok` | C1 | 156 | 151 |
-| FreeBorg | `FreeBorg` | C5 | 167 | 157 |
-| Human | `Terran` | C1 | 268 | 194 |
-| Klingon | `Klingon` | C6 | 188 | 158 |
-| Kulrathi | `Kulrathi` | C1 | 227 | 163 |
-| Opteris | `Opteris` | C1 | 100 | 153 |
-| Orion Syndicate | `Corsair` | C7 | 24 | 94 |
-| Pollops | `Pollops` | C1 | 81 | 125 |
-| Ralyeh | `Ralyeh` | C1 | 135 | 141 |
-| Remnant | `Remnant` | C8 | 22 | 102 |
-| Romulan | `Romulan` | C9 | 102 | 144 |
-| StarFleet | `fed` | C10 | 199 | 168 |
-| Vulfen | `Vulfen` | C1 | 75 | 126 |
-| vulcan | `vulcan` | C11 | 113 | 125 |
-| Revoran | `Revoran` | - | 0 | 0 |
+| Cardassia | `Cardassia` | C2 | 164 | 144 |
+| Cordrazine | `Cordrazine` | C1 | 153 | 151 |
+| Corsairs | `Corsair` | C3 | 13 | 86 |
+| Dominion | `dominion` | C4 | 147 | 153 |
+| Draugar | `Draug` | C5 | 16 | 77 |
+| FreeBorg | `FreeBorg` | C6 | 192 | 170 |
+| Human | `Terran` | C1 | 374 | 210 |
+| Klingon | `Klingon` | C7 | 208 | 168 |
+| Orion Syndicate | `Corsair` | C8 | 42 | 106 |
+| Remnant | `Remnant` | C9 | 26 | 107 |
+| Romulan | `Romulan` | C10 | 124 | 157 |
+| Species8472 | `Species8472` | C11 | 77 | 102 |
+| StarFleet | `fed` | C12 | 223 | 185 |
+| Vulfen | `Vulfen` | C1 | 89 | 133 |
+| vulcan | `vulcan` | C13 | 131 | 135 |
 | Unknown | `Unknown` | - | 0 | 0 |
 
 A cluster is a **module catalogue**, not a hull family: hulls are gated per people by `UnlockedHull`
-`<ShipType>`. C1's eight races share `energy_torpedo_mk1` but not their chassis.
+`<ShipType>`. C1 (0017) is three races (Cordrazine, Human, Vulfen) sharing a catalogue but not chassis; 0014's C1 also held Draylok/Kulrathi/Opteris/Pollops/Ralyeh (removed in 0017).
 
 ## Files
 

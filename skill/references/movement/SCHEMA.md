@@ -5,7 +5,7 @@ scope: vanilla (a mod adds hull numbers, not these mechanics)
 
 A **movement file** is one mechanism of how a hull gets from A to B, read out of the checkout and
 quoted with its lines. It is a resource file, not a law: the method is
-`combat-data/skills/llm-ship-construction/SKILL.md`, and a movement file only says what the engine
+`/home/danny/Code/stardrive-ship-lab/skill/SKILL.md`, and a movement file only says what the engine
 does with a hull's engines, and what a design can do about it.
 
 This directory is the living register. Add a file when a new mechanism is read; update the existing
@@ -43,9 +43,11 @@ without its state (for example "the fleet makes 25 m/s") is only true while noth
   friendly projectors), the 1 s it costs, and why a fleet's last leg into a planet is sublight.
 - `m3-warp-power.md` - how far one jump goes: power duration x `MaxFTLSpeed`, checked against a flat
   10 km by the gate, so a long leg is flown in hops and the body widens at each one.
-- `m4-damage-map.md` - per-cell damage heatmap from arena hits: where a hull takes fire, which
-  modules are the kill zones, and how to spend armour cells to protect them (nose, Main
-  Engineering block, cockpit). Includes stance-observation notes (needs N>=3 seeds to promote).
+- `m4-damage-map.md` - per-cell damage heatmap (arena hits CSV or fleet `MODULEDIED` by cell):
+  where a hull takes fire, which modules are the kill zones, and how to spend armour cells to
+  protect them (nose, Main Engineering block, cockpit; fighter spine/edge-O case). Encodes the
+  placement knob (one lever per probe, restriction-aware) and a measured-row record; N>=3 to
+  promote a sentence, no deaths => no map => stop. Includes stance-observation notes.
 - `m5-combat-stance.md` - how a `CombatState` becomes `DesiredCombatRange`: the formula in
   `Ship.cs`, the per-stance tactic overrides (AttackRuns replaces the avg-based field aim with
   max x0.8), the multiple ranges that interact (field vs tactic vs spacer vs cooldown-derived),

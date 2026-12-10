@@ -1,0 +1,30 @@
+{
+  "name": "b2c4",
+  "hull": "Heavy Gunboat",
+  "stance": "Artillery",
+  "defence": "plate",
+  "pile": [
+    [
+      "Engine",
+      2
+    ],
+    [
+      "Fusion Reactor",
+      1
+    ],
+    [
+      "Cockpit",
+      1
+    ],
+    [
+      "SteelArmorSmall",
+      20
+    ],
+    [
+      "ArmoredMissile",
+      8
+    ]
+  ],
+  "seed": 7,
+  "family": "bred"
+}

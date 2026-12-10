@@ -15,6 +15,9 @@ the modules are the tree**. A plan written from hull rungs is a plan for a diffe
 
 ## ST1 - the hulls are cheap; the module signature is the cost
 
+> Dated: crawl numbers below are 0014. 0017 rebalances 513 modules (Cost/HP) and reorganises the
+> tree (368 runtime techs, 13 clusters, 8 eras); re-fly before quoting as current.
+
 - Every researchable hull unlocks inside E1: **304 of 318** unlocked hulls are E1 by unlock tech
   (cluster-board). What a design pays for is its modules' closures, not its chassis.
 - So "the next hull" is a small purchase and "the next weapon tier" is the large one. A line plan
@@ -40,9 +43,11 @@ the modules are the tree**. A plan written from hull rungs is a plan for a diffe
 
 ## ST4 - branch by module cluster, never by race
 
-- The scan clusters on the module UIDs a race's designs mount (Jaccard >= 0.5): **11 clusters**.
-  C1 serves eight races (Cordrazine, Draylok, Human, Kulrathi, Opteris, Pollops, Ralyeh, Vulfen), so
-  one design in C1 covers eight races' gap.
+- The scan clusters on the module UIDs a race's designs mount (Jaccard >= 0.5): **13 clusters** in
+  0017 (was 11 in 0014).
+  C1 (0017) serves three races (Cordrazine, Human, Vulfen), so
+  one design in C1 covers three races' gap. 0014's C1 eight-race membership (Draylok, Kulrathi,
+  Opteris, Pollops, Ralyeh since removed) is superseded.
 - C2 (Corsairs, Draugar) stops at E3 and 25 of its 29 designs are broken, C7 (Orion) 9 of 17: those
   are **content-policy** problems (which modules a pirate faction may mount), not design problems.
   Do not spend a build on a cluster whose catalogue is the defect.
@@ -77,8 +82,9 @@ the modules are the tree**. A plan written from hull rungs is a plan for a diffe
 ## ST8 - the race dial prices the same node differently
 
 - Cost/hp traits: StarFleet **+25% build / +45% module hp**, Cardassia **-25% / -25%**, FreeBorg
-  **-30% / +20%**, Klingon/Kulrathi/Dominion **-20% / +20%**, Vulfen **-20% / -20%**, the rest 0/0.
-- Plate is per people: StarFleet `Fed_` 2,508 hp, vulcan `Vul_` 2,640, generic 2,000, Cardassia
+  **-30% / +20%**, Klingon/Dominion **-20% / +20%**, Vulfen **-20% / -20%**, the rest 0/0.
+- Plate is per people (0017): StarFleet `Fed_` 3,045 hp, vulcan `Vul_` 3,000, generic 2,000,
+  Species8472 `S8472_` 3,000 (new), Cardassia
   `Car_` **756**. The same `ArmorTheory` 210 is a wall on a Vulcan hull and a placeholder on a
   Cardassian one.
 - A research plan is per race at the point of value, even when the node is shared.

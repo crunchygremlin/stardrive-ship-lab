@@ -1,0 +1,30 @@
+{
+  "name": "b2c3",
+  "hull": "Heavy Gunboat",
+  "stance": "ShortRange",
+  "defence": "plate",
+  "seed": 7,
+  "pile": [
+    [
+      "Fusion Reactor",
+      1
+    ],
+    [
+      "Engine",
+      1
+    ],
+    [
+      "Cockpit",
+      1
+    ],
+    [
+      "SteelArmorSmall",
+      26
+    ],
+    [
+      "ArmoredMissile",
+      8
+    ]
+  ],
+  "family": "bred"
+}

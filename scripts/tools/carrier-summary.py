@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a one-file HTML summary of a carrier arena corpus.
 
-  python3 combat-data/tools/carrier-summary.py [root] [out.html]
+  python3 /home/danny/Code/stardrive-ship-lab/scripts/tools/carrier-summary.py [root] [out.html]
 
 root is the fly-chunks.sh ROOT (contains inst*/combat-data/duel-*.json), default
 /mnt/fire/sdrun-carrier2. Every flight is read from its duck JSON; the wing is the
