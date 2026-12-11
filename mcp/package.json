@@ -1,0 +1,15 @@
+{
+  "name": "stardrive-ship-lab-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the StarDrive ship-lab skill: live search/read over skill/ and references/, no content copy.",
+  "bin": { "stardrive-ship-lab-mcp": "server.js" },
+  "main": "server.js",
+  "files": ["server.js", "catalog.js", "build-catalog.js", "README.md", "skill/**"],
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node server.js",
+    "catalog": "node build-catalog.js",
+    "test": "node test-client.js"
+  }
+}
