@@ -320,7 +320,7 @@ def main():
     ap.add_argument('--repo', required=True, help='install root, holds game/Content and game/Mods')
     ap.add_argument('--mod', default='Star Trek')
     ap.add_argument('--out', default='docs', help='where to write the reports')
-    ap.add_argument('--vanilla-repo', default='/mnt/fire/StarDrive',
+    ap.add_argument('--vanilla-repo', default=os.environ.get('STARDRIVE_VANILLA', '/mnt/fire/StarDrive'),
                     help='checkout holding the PRISTINE game/Content to merge the mod over')
     a = ap.parse_args()
 

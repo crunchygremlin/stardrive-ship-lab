@@ -12,8 +12,9 @@ fi
 jobs="${JOBS:-3}"
 limit="${SECONDS_LIMIT:-120}"
 gap="${START_GAP:-8}"
-dir=/mnt/fire/StarDrive/combat-data
-cd /mnt/fire/StarDrive/UnitTests/bin/Debug/_runner || exit 1
+stardrive_root=${STARDRIVE_ROOT:-/mnt/fire/StarDrive}
+dir=${STARDRIVE_COMBAT_DATA:-$stardrive_root/combat-data}
+cd "$stardrive_root/UnitTests/bin/Debug/_runner" || exit 1
 
 launch() { # a|b|tag
   local a="$1" b="$2" tag="$3"

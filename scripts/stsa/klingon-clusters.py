@@ -27,7 +27,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJECT = os.path.dirname(HERE)
 ERA_SCAN = os.path.join(os.path.dirname(PROJECT), 'era-explorer', 'era-scan.py')
-VANILLA = '/mnt/fire/StarDrive'
+VANILLA = os.environ.get('STARDRIVE_VANILLA', '/mnt/fire/StarDrive')
 
 # school key, display name, era-scan weapon family, one plain sentence for the page
 SCHOOLS = [

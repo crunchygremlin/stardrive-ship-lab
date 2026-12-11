@@ -41,7 +41,7 @@ def fly(tag, attackers, defenders, seed, seconds):
     knobs = f"escort={attackers};defend={defenders};seed={seed};fleet=clear;seconds={seconds}"
     open(spec, "w", encoding="utf-8").write(f"|bare|{seconds}||{tag}-{seed}|{knobs}\n")
     env = dict(os.environ, STARDRIVE_LOG_FILE=os.path.join(out, "blackbox.log"),
-               STARDRIVE_PLANET_DATA=out, WINEPREFIX="/mnt/fire/.wine-stardrive", WINEDEBUG="-all")
+               STARDRIVE_PLANET_DATA=out, WINEPREFIX=os.environ.get("STARDRIVE_WINEPREFIX", "/mnt/fire/.wine-stardrive"), WINEDEBUG="-all")
     cmd = ["wine", r"C:\Program Files\dotnet\dotnet.exe", "TestRunner.dll", "planet", spec]
     r = subprocess.run(cmd, cwd=BIN, env=env, capture_output=True, text=True, timeout=300)
     open(os.path.join(out, "console.log"), "w").write(r.stdout + r.stderr)

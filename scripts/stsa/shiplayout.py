@@ -41,7 +41,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.environ.get('STSA_SHIP_REPO') or (os.path.expanduser('~/Code/STSA-Ship') if os.path.isdir(os.path.expanduser('~/Code/STSA-Ship')) else os.path.dirname(HERE))
 INSTALL = os.path.join(REPO, "stardrives", "stardrive1", "game")
-PRISTINE = "/mnt/fire/StarDrive/game/Content"
+PRISTINE = os.environ.get("STARDRIVE_CONTENT", "/mnt/fire/StarDrive/game/Content")
 
 DEFAULTS = dict(ModName="Star Trek", Role="battleship", Style="Klingon",
                 DefaultAIState="DoNothing", DefaultCombatState="ShortRange",

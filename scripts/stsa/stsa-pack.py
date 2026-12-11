@@ -40,7 +40,7 @@ import xml.etree.ElementTree as ET
 
 DEFAULT_REPO = 'stardrives/stardrive1'
 DEFAULT_MOD = 'Star Trek'
-DEFAULT_VANILLA = '/mnt/fire/StarDrive'
+DEFAULT_VANILLA = os.environ.get('STARDRIVE_VANILLA', '/mnt/fire/StarDrive')
 
 
 def text(node, tag, default=''):

@@ -128,7 +128,7 @@ def load_cache(path, files):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--root', default='/mnt/fire/sdrun-run1')
+    ap.add_argument('--root', default=os.environ.get('STARDRIVE_RUN_ROOT', '/mnt/fire/sdrun-run1'))
     ap.add_argument('--out', default=os.path.join(DATA, 'dashboard.html'))
     ap.add_argument('--spec', default=os.path.join(DATA, 'arena-ai-first-run.txt'))
     ap.add_argument('--watch', type=float, default=0.0, help='seconds between rewrites (0 = once)')

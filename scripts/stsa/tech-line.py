@@ -46,7 +46,8 @@ ROLE_FLAGS = {'fighter': 'FighterModule', 'corvette': 'CorvetteModule',
               'station': 'StationModule', 'drone': 'DroneModule'}
 
 
-def default_view(install=None, vanilla='/mnt/fire/StarDrive'):
+def default_view(install=None, vanilla=None):
+    vanilla = vanilla or os.environ.get('STARDRIVE_VANILLA', '/mnt/fire/StarDrive')
     """A throwaway `<repo>/game/{Content,Mods}`: pristine Content, the install's Mods.
 
     The install's own Content is already patched by STSA, so reading it would count

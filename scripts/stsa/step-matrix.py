@@ -28,7 +28,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJECT = os.path.dirname(HERE)
 PACK = os.path.join(HERE, 'stsa-pack.py')
-VANILLA = '/mnt/fire/StarDrive'
+VANILLA = os.environ.get('STARDRIVE_VANILLA', '/mnt/fire/StarDrive')
 MOD = 'Star Trek'
 
 COMBAT = ('Turret', 'MainGun', 'MissileLauncher', 'Bomb')

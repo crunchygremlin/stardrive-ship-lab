@@ -41,7 +41,7 @@ import os
 import shutil
 import sys
 
-VANILLA = '/mnt/fire/StarDrive'
+VANILLA = os.environ.get('STARDRIVE_VANILLA', '/mnt/fire/StarDrive')
 # Content trees the mod adds to and the loader needs to reach the arena: the ships
 # themselves, and the two things that fail first once a mod race exists at all -
 # its race file and the diplomacy dialogs that file names.

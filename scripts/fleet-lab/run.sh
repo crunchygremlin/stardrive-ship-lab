@@ -11,7 +11,9 @@
 set -u
 
 here=$(cd "$(dirname "$0")" && pwd)
-cd /mnt/fire/StarDrive/UnitTests/bin/Debug || { echo "no UnitTests/bin/Debug — build first"; exit 1; }
+stardrive_root=${STARDRIVE_ROOT:-/mnt/fire/StarDrive}
+wineprefix=${STARDRIVE_WINEPREFIX:-/mnt/fire/.wine-stardrive}
+cd "$stardrive_root/UnitTests/bin/Debug" || { echo "no UnitTests/bin/Debug — build first"; exit 1; }
 
 seeds=${SEEDS:-"12345"}
 seconds=${DURATION:-120}
@@ -39,7 +41,7 @@ while IFS=$'\t' read -r rung attackers defenders extra; do
     timeout "$flight_timeout" env \
       STARDRIVE_LOG_FILE="$out/blackbox.log" \
       STARDRIVE_PLANET_DATA="$out" \
-      WINEPREFIX=/mnt/fire/.wine-stardrive WINEDEBUG=-all \
+      WINEPREFIX="$wineprefix" WINEDEBUG=-all \
       wine 'C:\Program Files\dotnet\dotnet.exe' TestRunner.dll planet "$specdir/$tag.txt" \
       > "$out/console.log" 2>&1
     rc=$?

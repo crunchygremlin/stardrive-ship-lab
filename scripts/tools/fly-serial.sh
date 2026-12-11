@@ -18,7 +18,7 @@ for f in "$out"/parts/p*; do
   b=$(basename "$f")
   n=$((n+1))
   STARDRIVE_LOG_FILE="$out/logs/$b.txt" NOBUILD=1 \
-    bash /home/danny/Code/stardrive-ship-lab/scripts/tools/arena.sh "$f" 60 > "$out/logs/$b.out" 2>&1
+    bash "$(cd "$(dirname "$0")" && pwd)/arena.sh" "$f" 60 > "$out/logs/$b.out" 2>&1
   rc=$?
   echo "$(date +%H:%M:%S) $b exit=$rc $(grep -hoE '^(PASS|FAIL)[^(]*' "$out/logs/$b.out" | head -1) [$n/$total]" >> "$out/logs/exits"
   grep -q '^PASS' "$out/logs/$b.out" && touch "$out/parts/$b.done"

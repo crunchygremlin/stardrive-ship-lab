@@ -81,7 +81,7 @@ def main():
     ap.add_argument("--race", default="Klingon")
     ap.add_argument("--install", default=os.path.join(
         REPO, "stardrives", "stardrive1", "game"))
-    ap.add_argument("--pristine", default="/mnt/fire/StarDrive/game/Content")
+    ap.add_argument("--pristine", default=os.environ.get("STARDRIVE_CONTENT", "/mnt/fire/StarDrive/game/Content"))
     ap.add_argument("--md", action="store_true", help="markdown table for the docs")
     a = ap.parse_args()
 

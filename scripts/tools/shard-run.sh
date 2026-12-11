@@ -11,13 +11,14 @@ set -u
 jobs="${JOBS:-0}"
 gap="${START_GAP:-8}"
 limit="${SECONDS_LIMIT:-90}"
-dir=/mnt/fire/StarDrive/combat-data
+stardrive_root=${STARDRIVE_ROOT:-/mnt/fire/StarDrive}
+dir=${STARDRIVE_COMBAT_DATA:-$stardrive_root/combat-data}
 
 specs=""
 for s in "$@"; do specs="$specs $(readlink -f "$s")"; done
 [ -z "$specs" ] && { echo "usage: shard-run.sh <spec...>"; exit 2; }
 
-cd /mnt/fire/StarDrive/UnitTests/bin/Debug/_runner || exit 1
+cd "$stardrive_root/UnitTests/bin/Debug/_runner" || exit 1
 
 tagof() { local t; t="$(basename "$1" .txt)"; echo "${t#spec-}"; }
 

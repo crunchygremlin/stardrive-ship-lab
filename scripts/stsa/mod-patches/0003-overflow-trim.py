@@ -19,7 +19,7 @@ import argparse, glob, os, sys, xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 MOD = os.path.join('Mods', 'Star Trek')
-VAN = '/mnt/fire/StarDrive/game/Content'
+VAN = os.environ.get('STARDRIVE_CONTENT', '/mnt/fire/StarDrive/game/Content')
 
 # name -> max cells to remove (None = trim exactly to hull limit)
 TARGETS = {

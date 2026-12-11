@@ -15,7 +15,7 @@ import os
 import statistics
 import sys
 
-root = sys.argv[1] if len(sys.argv) > 1 else "/mnt/fire/sdrun-carrier2"
+root = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("STARDRIVE_RUN_ROOT", "/mnt/fire/sdrun-carrier2")
 out = sys.argv[2] if len(sys.argv) > 2 else "combat-data/carrier-summary.html"
 
 files = sorted(glob.glob(os.path.join(root, "inst*", "combat-data", "duel-*.json")))

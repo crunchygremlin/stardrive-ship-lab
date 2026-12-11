@@ -9,10 +9,12 @@ if [ ! -r "$spec" ]; then
   exit 2
 fi
 
-cd /mnt/fire/StarDrive || exit 1
+stardrive_root=${STARDRIVE_ROOT:-/mnt/fire/StarDrive}
+dotnet_bin=${STARDRIVE_DOTNET:-/mnt/fire/.dotnet8/dotnet}
+cd "$stardrive_root" || exit 1
 if [ "${NOBUILD:-0}" != "1" ]; then
   echo "== build UnitTests"
-  /mnt/fire/.dotnet8/dotnet build UnitTests/SDUnitTests.csproj -p:EnableWindowsTargeting=true -v q --nologo || exit 1
+  "$dotnet_bin" build UnitTests/SDUnitTests.csproj -p:EnableWindowsTargeting=true -v q --nologo || exit 1
 fi
 
 cd UnitTests/bin/Debug/_runner || exit 1
