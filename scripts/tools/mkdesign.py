@@ -21,7 +21,7 @@ import os
 import random
 import sys
 
-ROOT = '/mnt/fire/StarDrive'
+ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
 CATALOG = os.path.join(ROOT, 'combat-data/catalog.txt')
 DESIGN_DIR = os.path.join(ROOT, 'game/Content/ShipDesigns/Prototypes')
 

@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-CONTENT = "/mnt/fire/StarDrive/game/Content"
+CONTENT = os.environ.get('STARDRIVE_CONTENT', "/mnt/fire/StarDrive/game/Content")
 MODS = os.path.join(CONTENT, "ShipModules")
 DESIGNS = os.path.join(CONTENT, "ShipDesigns", "Prototypes")
 HULLS = os.path.join(CONTENT, "Hulls")

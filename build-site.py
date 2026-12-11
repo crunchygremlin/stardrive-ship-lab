@@ -3,15 +3,17 @@
 
     python3 build-site.py --source /path/to/StarDrive --out /path/to/site
 
-Reads, from the game checkout:
+Reads:
 
-    combat-data/skills/llm-ship-construction/SKILL.md      -> skill/SKILL.md, skill.html
-    combat-data/skills/llm-ship-construction/references/    -> skill/references/
-    combat-data/STATE.html                                 -> state.html (body reused)
+    skill/SKILL.md, skill/references/   (this checkout)      -> skill/SKILL.md, skill.html
+    combat-data/STATE.html (game checkout, --source)      -> state.html (body reused)
     game/Content/ShipDesigns/Prototypes/LLM*.design         -> ships/*.design, ships.html
-    combat-data/tools/*.py, arena specs                     -> scripts/
+    combat-data/tools/*.py, arena specs (game checkout)    -> scripts/
 
-and writes the four pages next to this file. Edit the templates here, not the HTML.
+The skill-page generation reads the canonical skill from this checkout
+(`Path(__file__).parent / "skill"`), not from the game checkout's combat-data
+mirror. --source is still the StarDrive checkout for STATE.html, prototypes and
+scripts. Writes the pages next to this file by default. Edit templates here.
 """
 
 import argparse
@@ -564,12 +566,15 @@ about building ships in it, published from
 # --------------------------------------------------------------------------- skill
 
 def skill_page(src, out):
-    text = (src / "combat-data/skills/llm-ship-construction/SKILL.md").read_text(encoding="utf-8")
+    # Canonical skill lives in this checkout (skill/), not in the game checkout.
+    # `src` is kept for signature compatibility; it is no longer read here.
+    skill_root = pathlib.Path(__file__).resolve().parent / "skill"
+    text = (skill_root / "SKILL.md").read_text(encoding="utf-8")
     (out / "skill").mkdir(exist_ok=True)
     (out / "skill/SKILL.md").write_text(text, encoding="utf-8")
     # Every register travels with the skill: the mods, strategies, movement and fleet
     # directories are read from the same package, so a site copy without them routes to nothing.
-    refs = src / "combat-data/skills/llm-ship-construction/references"
+    refs = skill_root / "references"
     dest = out / "skill/references"
     shutil.rmtree(dest, ignore_errors=True)
     shutil.copytree(refs, dest, ignore=shutil.ignore_patterns("__pycache__"))
@@ -795,7 +800,7 @@ def main(argv=None):
     ships_count = len(list((src / "game/Content/ShipDesigns/Prototypes").glob("LLM*.design")))
     # Count every matrix row, including the bold ones (`| **M41** |`) the old pattern skipped, and
     # read the open count off the status column instead of hard-coding it in the prose.
-    matrix_rows = [ln for ln in (src / "combat-data/skills/llm-ship-construction/SKILL.md")
+    matrix_rows = [ln for ln in (here / "skill" / "SKILL.md")
                    .read_text().splitlines()
                    if re.match(r"^\| (?:\*\*)?M\d+", ln)]
     rows = len(matrix_rows)

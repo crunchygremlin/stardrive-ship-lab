@@ -9,9 +9,7 @@ import json
 import os
 import sys
 
-DATA = '/mnt/fire/StarDrive/combat-data'
-
-
+DATA = os.environ.get('STARDRIVE_DATA', '/mnt/fire/StarDrive/combat-data')
 def load(prefix):
     out = []
     for path in sorted(glob.glob(os.path.join(DATA, 'duel-' + prefix + '*.json'))):

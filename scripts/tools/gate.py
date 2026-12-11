@@ -20,7 +20,7 @@ import os
 import subprocess
 import sys
 
-ROOT = '/mnt/fire/StarDrive'
+ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
 DESIGNS = os.path.join(ROOT, 'game/Content/ShipDesigns/Prototypes')
 RUNNER = os.path.join(ROOT, 'UnitTests/bin/Debug/_runner')
 SPEC = '/tmp/gate-spec.txt'

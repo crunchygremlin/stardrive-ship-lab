@@ -18,7 +18,7 @@ import json
 import os
 import sys
 
-ROOT = '/mnt/fire/StarDrive'
+ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
 DATA = os.path.join(ROOT, 'combat-data')
 PROTO = os.path.join(ROOT, 'game', 'Content', 'ShipDesigns', 'Prototypes')
 sys.path.insert(0, os.path.join(DATA, 'tools'))

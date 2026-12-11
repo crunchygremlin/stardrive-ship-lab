@@ -26,7 +26,7 @@ import os
 import re
 import sys
 
-DATA = '/mnt/fire/StarDrive/combat-data'
+DATA = os.environ.get('STARDRIVE_DATA', '/mnt/fire/StarDrive/combat-data')
 LINE = re.compile(r'^(PASS|FAIL)\s+(.+?) vs (.+?) \[(.+?)\](?: #(\d+))?')
 
 

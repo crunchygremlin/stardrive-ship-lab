@@ -25,7 +25,7 @@ import os
 import subprocess
 import sys
 
-ROOT = '/mnt/fire/StarDrive'
+ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
 DATA = os.path.join(ROOT, 'combat-data')
 TOOLS = os.path.join(DATA, 'tools')
 sys.path.insert(0, TOOLS)

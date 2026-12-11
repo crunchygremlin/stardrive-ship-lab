@@ -8,10 +8,11 @@ cells that already form a solid square of that module. Rows are rewritten, never
 the chosen cells lose their rows and one sized row is appended for the turret, which is the
 same representation mkdesign.py writes for a 2x2 module.
 """
-import sys
+import os
+import os, sys
 import pathlib
 
-CAT = '/mnt/fire/StarDrive/combat-data/catalog.txt'
+CAT = os.environ.get('STARDRIVE_CAT', '/mnt/fire/StarDrive/combat-data/catalog.txt')
 src, dst, old_uid, n_s, new_uid = sys.argv[1:6]
 n = int(n_s)
 

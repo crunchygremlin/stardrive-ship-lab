@@ -20,7 +20,7 @@ import math
 import os
 import sys
 
-ROOT = '/mnt/fire/StarDrive'
+ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
 DATA = os.path.join(ROOT, 'combat-data')
 CATALOG = os.path.join(DATA, 'catalog.txt')
 DESIGNS = os.path.join(ROOT, 'game/Content/ShipDesigns')

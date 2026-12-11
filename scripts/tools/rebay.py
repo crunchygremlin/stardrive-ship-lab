@@ -6,8 +6,8 @@
 The new bay is placed at the old bay's top-left corner at its own size (from the catalogue);
 whatever the old footprint leaves uncovered becomes 1x1 filler, so the cell count is unchanged.
 """
-import sys, pathlib
-CAT = '/mnt/fire/StarDrive/combat-data/catalog.txt'
+import os, sys, pathlib
+CAT = os.environ.get('STARDRIVE_CAT', '/mnt/fire/StarDrive/combat-data/catalog.txt')
 src, dst, old_uid, new_uid = sys.argv[1:5]
 filler = sys.argv[5] if len(sys.argv) > 5 else None
 

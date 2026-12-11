@@ -37,7 +37,7 @@ import re
 import sys
 
 DATA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ROOT = '/mnt/fire/StarDrive'
+ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
 DESIGNS = os.path.join(ROOT, 'game/Content/ShipDesigns/Prototypes')
 EV = os.path.join(DATA, 'evolution')
 OLD_SCHEME = re.compile(r'^b[1-4]-\d+$')

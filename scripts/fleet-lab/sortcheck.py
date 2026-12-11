@@ -20,7 +20,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BIN = "/mnt/fire/StarDrive/UnitTests/bin/Debug"
+BIN = os.environ.get('STARDRIVE_BIN', "/mnt/fire/StarDrive/UnitTests/bin/Debug")
 DATA = os.path.join(HERE, "data")
 
 

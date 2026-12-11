@@ -9,7 +9,7 @@ base design, so a variant differs only in the part that changed.
 import os
 import sys
 
-ROOT = '/mnt/fire/StarDrive'
+ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
 DIR = os.path.join(ROOT, 'game/Content/ShipDesigns/Prototypes')
 
 

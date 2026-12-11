@@ -20,8 +20,8 @@ import re
 import time
 from collections import Counter, defaultdict
 
-DATA = '/mnt/fire/StarDrive/combat-data'
-PROTO = '/mnt/fire/StarDrive/game/Content/ShipDesigns/Prototypes'
+DATA = os.environ.get('STARDRIVE_DATA', '/mnt/fire/StarDrive/combat-data')
+PROTO = os.environ.get('STARDRIVE_PROTO', '/mnt/fire/StarDrive/game/Content/ShipDesigns/Prototypes')
 WEAPON_TYPES = {'MainGun', 'Turret', 'MissileLauncher', 'Bomb', 'Drone'}
 STANCE_WORDS = ('ShortRange', 'Artillery', 'AttackRuns')
 
