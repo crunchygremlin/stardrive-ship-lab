@@ -1,0 +1,34 @@
+{
+ "name": "LLM Ralyeh Inquisitor",
+ "hull": "Ralyeh/Inquisitor",
+ "role": "fighter",
+ "style": "Ralyeh",
+ "combatState": "AttackRuns",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "NuclearReactorSmall",
+   2
+  ],
+  [
+   "Engine",
+   2
+  ],
+  [
+   "HVVulcanCannon",
+   2
+  ],
+  [
+   "OrdnanceLockerSmall",
+   4
+  ],
+  [
+   "SteelArmorSmall",
+   20
+  ]
+ ]
+}

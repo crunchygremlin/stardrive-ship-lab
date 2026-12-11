@@ -1,0 +1,54 @@
+{
+ "name": "LLM Cordrazine Dodaving",
+ "hull": "Cordrazine/Dodaving",
+ "role": "battleship",
+ "style": "Cordrazine",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   4
+  ],
+  [
+   "FrigateEngine",
+   4
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   10
+  ],
+  [
+   "ArmoredMissile",
+   4
+  ],
+  [
+   "MicroTorpedo",
+   16
+  ],
+  [
+   "OrdnanceLockerSmall",
+   28
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
+  ],
+  [
+   "CompositeAlloys Small",
+   412
+  ],
+  [
+   "Internal Bulkhead",
+   82
+  ]
+ ]
+}

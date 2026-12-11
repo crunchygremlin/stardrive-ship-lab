@@ -1,0 +1,54 @@
+{
+ "name": "LLM Vulfen TypeXIII",
+ "hull": "Vulfen/Type XIII",
+ "role": "battleship",
+ "style": "Vulfen",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   4
+  ],
+  [
+   "FrigateEngine",
+   4
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   10
+  ],
+  [
+   "ArmoredMissile",
+   4
+  ],
+  [
+   "MicroTorpedo",
+   28
+  ],
+  [
+   "OrdnanceLockerSmall",
+   28
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
+  ],
+  [
+   "CompositeAlloys Small",
+   708
+  ],
+  [
+   "Internal Bulkhead",
+   141
+  ]
+ ]
+}

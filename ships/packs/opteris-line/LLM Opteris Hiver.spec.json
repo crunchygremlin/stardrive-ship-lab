@@ -1,0 +1,54 @@
+{
+ "name": "LLM Opteris Hiver",
+ "hull": "Opteris/Hiver",
+ "role": "battleship",
+ "style": "Opteris",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   4
+  ],
+  [
+   "FrigateEngine",
+   4
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   10
+  ],
+  [
+   "ArmoredMissile",
+   4
+  ],
+  [
+   "MicroTorpedo",
+   33
+  ],
+  [
+   "OrdnanceLockerSmall",
+   28
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
+  ],
+  [
+   "CompositeAlloys Small",
+   818
+  ],
+  [
+   "Internal Bulkhead",
+   163
+  ]
+ ]
+}

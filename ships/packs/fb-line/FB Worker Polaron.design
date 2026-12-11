@@ -1,0 +1,43 @@
+Version=1
+Name=FB Worker Polaron
+Hull=Opteris/Worker
+Role=corvette
+Style=Opteris
+Size=8,6
+GridCenter=4,3
+DefaultAIState=DoNothing
+DefaultCombatState=AttackRuns
+ShipCategory=Unclassified
+HangarDesignation=General
+IsShipyard=false
+IsOrbitalDefense=false
+IsCarrierOnly=true
+# Maps module UIDs to Index, first UID has index 0
+ModuleUIDs=PolaronTurret2x2;Crystal Armor Small;NuclearReactorSmall;Cockpit;PowerConduit;Engine;WarpEngine_1x1;Maneuvering_Thruster_1x1
+Modules=26
+3,0;0;2,2
+1,2;0;2,2
+3,2;2
+4,3;3
+4,2;4
+3,3;4
+3,4;5
+4,4;5
+3,5;6
+4,5;7
+2,1;1
+5,1;1
+6,2;1
+0,3;1
+7,3;1
+0,4;1
+1,4;1
+7,4;1
+5,2;1
+2,4;1
+2,5;1
+5,3;1
+5,4;1
+5,5;1
+6,3;1
+6,4;1

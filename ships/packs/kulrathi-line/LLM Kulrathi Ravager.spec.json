@@ -1,0 +1,54 @@
+{
+ "name": "LLM Kulrathi Ravager",
+ "hull": "Kulrathi/Ravager",
+ "role": "battleship",
+ "style": "Kulrathi",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   4
+  ],
+  [
+   "FrigateEngine",
+   4
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   10
+  ],
+  [
+   "ArmoredMissile",
+   4
+  ],
+  [
+   "MicroTorpedo",
+   36
+  ],
+  [
+   "OrdnanceLockerSmall",
+   28
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
+  ],
+  [
+   "CompositeAlloys Small",
+   898
+  ],
+  [
+   "Internal Bulkhead",
+   179
+  ]
+ ]
+}

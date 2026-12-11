@@ -1,0 +1,54 @@
+{
+ "name": "LLM Ralyeh Zion",
+ "hull": "Ralyeh/Zion",
+ "role": "frigate",
+ "style": "Ralyeh",
+ "combatState": "ShortRange",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "NuclearReactorMed",
+   2
+  ],
+  [
+   "FrigateEngine",
+   2
+  ],
+  [
+   "Engine",
+   2
+  ],
+  [
+   "MicroTorpedo",
+   4
+  ],
+  [
+   "IonCannon1x2",
+   2
+  ],
+  [
+   "ArmoredTurret",
+   2
+  ],
+  [
+   "OrdnanceLockerSmall",
+   10
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
+  ],
+  [
+   "CompositeAlloys Small",
+   80
+  ],
+  [
+   "Internal Bulkhead",
+   20
+  ]
+ ]
+}

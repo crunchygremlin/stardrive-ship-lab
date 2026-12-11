@@ -1,0 +1,58 @@
+{
+ "name": "LLM Opteris Chitin",
+ "hull": "Opteris/Chitin",
+ "role": "cruiser",
+ "style": "Opteris",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   3
+  ],
+  [
+   "FrigateEngine",
+   3
+  ],
+  [
+   "Engine",
+   2
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   6
+  ],
+  [
+   "ArmoredMissile",
+   2
+  ],
+  [
+   "MicroTorpedo",
+   6
+  ],
+  [
+   "OrdnanceLockerSmall",
+   16
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
+  ],
+  [
+   "CompositeAlloys Small",
+   277
+  ],
+  [
+   "Internal Bulkhead",
+   55
+  ]
+ ]
+}

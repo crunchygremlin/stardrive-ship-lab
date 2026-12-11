@@ -1,0 +1,54 @@
+{
+ "name": "LLM Pollops CorpseFlower",
+ "hull": "Pollops/Corpse Flower",
+ "role": "battleship",
+ "style": "Pollops",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   4
+  ],
+  [
+   "FrigateEngine",
+   4
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   10
+  ],
+  [
+   "ArmoredMissile",
+   4
+  ],
+  [
+   "MicroTorpedo",
+   22
+  ],
+  [
+   "OrdnanceLockerSmall",
+   28
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
+  ],
+  [
+   "CompositeAlloys Small",
+   548
+  ],
+  [
+   "Internal Bulkhead",
+   109
+  ]
+ ]
+}

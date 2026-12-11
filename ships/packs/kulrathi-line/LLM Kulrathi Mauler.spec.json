@@ -1,0 +1,58 @@
+{
+ "name": "LLM Kulrathi Mauler",
+ "hull": "Kulrathi/Mauler",
+ "role": "cruiser",
+ "style": "Kulrathi",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   3
+  ],
+  [
+   "FrigateEngine",
+   3
+  ],
+  [
+   "Engine",
+   2
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   10
+  ],
+  [
+   "ArmoredMissile",
+   2
+  ],
+  [
+   "MicroTorpedo",
+   2
+  ],
+  [
+   "OrdnanceLockerSmall",
+   16
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
+  ],
+  [
+   "CompositeAlloys Small",
+   240
+  ],
+  [
+   "Internal Bulkhead",
+   48
+  ]
+ ]
+}

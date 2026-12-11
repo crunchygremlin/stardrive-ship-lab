@@ -1,0 +1,54 @@
+{
+ "name": "LLM Vulfen TypeXIX",
+ "hull": "Vulfen/Type XIX",
+ "role": "capital",
+ "style": "Vulfen",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   6
+  ],
+  [
+   "FrigateEngine",
+   5
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   16
+  ],
+  [
+   "ArmoredMissile",
+   6
+  ],
+  [
+   "MicroTorpedo",
+   60
+  ],
+  [
+   "OrdnanceLockerSmall",
+   40
+  ],
+  [
+   "OrdnanceSupplyBay",
+   2
+  ],
+  [
+   "CompositeAlloys Small",
+   1495
+  ],
+  [
+   "Internal Bulkhead",
+   299
+  ]
+ ]
+}

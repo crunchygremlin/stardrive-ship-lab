@@ -1,0 +1,26 @@
+Version=1
+Name=FB Polaron Fighter
+Hull=Terran/Shuttle
+Role=fighter
+Style=Terran
+Size=4,4
+GridCenter=2,2
+DefaultAIState=DoNothing
+DefaultCombatState=AttackRuns
+ShipCategory=Unclassified
+HangarDesignation=General
+IsShipyard=false
+IsOrbitalDefense=false
+IsCarrierOnly=true
+# Maps module UIDs to Index, first UID has index 0
+ModuleUIDs=PolaronTurret2x2;Crystal Armor Small;NuclearReactorSmall;Cockpit;Engine;WarpEngine_1x1;Maneuvering_Thruster_1x1;PowerConduit
+Modules=9
+1,0;0;2,2
+0,2;1
+3,2;1
+1,2;2
+2,2;3
+1,3;5
+2,3;4
+0,3;6
+3,3;7

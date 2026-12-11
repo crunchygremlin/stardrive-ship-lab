@@ -1,0 +1,34 @@
+{
+ "hull": "Kulrathi/Fang",
+ "role": "fighter",
+ "style": "Kulrathi",
+ "combatState": "AttackRuns",
+ "strict": false,
+ "name": "LLM Kulrathi Fang",
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "NuclearReactorSmall",
+   2
+  ],
+  [
+   "CombatEngine_2x1",
+   1
+  ],
+  [
+   "HVVulcanCannon",
+   2
+  ],
+  [
+   "OrdnanceLockerSmall",
+   4
+  ],
+  [
+   "SteelArmorSmall",
+   20
+  ]
+ ]
+}

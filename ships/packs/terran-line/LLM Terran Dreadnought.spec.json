@@ -1,0 +1,54 @@
+{
+ "name": "LLM Terran Dreadnought",
+ "hull": "Terran/Dreadnought",
+ "role": "capital",
+ "style": "Terran",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   6
+  ],
+  [
+   "FrigateEngine",
+   5
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   16
+  ],
+  [
+   "ArmoredMissile",
+   6
+  ],
+  [
+   "MicroTorpedo",
+   69
+  ],
+  [
+   "OrdnanceLockerSmall",
+   40
+  ],
+  [
+   "OrdnanceSupplyBay",
+   2
+  ],
+  [
+   "CompositeAlloys Small",
+   1722
+  ],
+  [
+   "Internal Bulkhead",
+   344
+  ]
+ ]
+}

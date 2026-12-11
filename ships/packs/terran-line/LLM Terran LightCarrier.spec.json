@@ -1,0 +1,54 @@
+{
+ "name": "LLM Terran LightCarrier",
+ "hull": "Terran/LightCarrier",
+ "role": "carrier",
+ "style": "Terran",
+ "combatState": "Artillery",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   4
+  ],
+  [
+   "FrigateEngine",
+   3
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "Shield_10KW",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   6
+  ],
+  [
+   "MicroTorpedo",
+   12
+  ],
+  [
+   "Raider Bay",
+   4
+  ],
+  [
+   "OrdnanceLockerSmall",
+   30
+  ],
+  [
+   "CompositeAlloys Small",
+   200
+  ],
+  [
+   "Internal Bulkhead",
+   50
+  ]
+ ]
+}

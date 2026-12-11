@@ -1,0 +1,54 @@
+{
+ "name": "LLM Draylok Sentinel",
+ "hull": "Draylok/Sentinel",
+ "role": "capital",
+ "style": "Draylok",
+ "combatState": "BroadsideRight",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Fusion Reactor",
+   6
+  ],
+  [
+   "FrigateEngine",
+   5
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "ArmoredTurret",
+   16
+  ],
+  [
+   "ArmoredMissile",
+   6
+  ],
+  [
+   "MicroTorpedo",
+   127
+  ],
+  [
+   "OrdnanceLockerSmall",
+   40
+  ],
+  [
+   "OrdnanceSupplyBay",
+   2
+  ],
+  [
+   "CompositeAlloys Small",
+   3167
+  ],
+  [
+   "Internal Bulkhead",
+   633
+  ]
+ ]
+}

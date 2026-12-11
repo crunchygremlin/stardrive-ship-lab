@@ -1,0 +1,34 @@
+{
+ "name": "LLM Draugar DraugFighter",
+ "hull": "Draugar/Draug Fighter",
+ "role": "fighter",
+ "style": "Draugar",
+ "combatState": "AttackRuns",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "NuclearReactorSmall",
+   2
+  ],
+  [
+   "Engine",
+   2
+  ],
+  [
+   "HVVulcanCannon",
+   2
+  ],
+  [
+   "OrdnanceLockerSmall",
+   4
+  ],
+  [
+   "SteelArmorSmall",
+   20
+  ]
+ ]
+}

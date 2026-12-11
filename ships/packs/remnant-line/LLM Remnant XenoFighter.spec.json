@@ -1,0 +1,34 @@
+{
+ "name": "LLM Remnant XenoFighter",
+ "hull": "Remnant/XenoFighter",
+ "role": "fighter",
+ "style": "Remnant",
+ "combatState": "AttackRuns",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "NuclearReactorSmall",
+   2
+  ],
+  [
+   "Engine",
+   2
+  ],
+  [
+   "HVVulcanCannon",
+   2
+  ],
+  [
+   "OrdnanceLockerSmall",
+   4
+  ],
+  [
+   "SteelArmorSmall",
+   20
+  ]
+ ]
+}
