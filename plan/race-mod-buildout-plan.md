@@ -22,14 +22,51 @@ Pass 5  late roles + fleet support     (freighters, hangar ships, orbitals, the 
 Nothing skips a pass. A design that has not passed Pass 3 is not a product, whatever its
 Gate 1 numbers say (`ships/README.md`: validated starters ≠ selected finals).
 
-Every pass also carries its own **review sub-step** (marked `Review —` in each section
-below), inside the pass, before its results feed the next pass: re-read the pass's own
-output against its source, re-run the pass's instrument on the finished material, and
-write the corrections down in the pass's deliverable (a table cell, an evidence row, a
-reclassified verdict) — a review that only lives in chat did not happen. Pass 3 is the
-review flight proper; the sub-steps are what keep Passes 0–2 and 4–5 from handing
-Pass 3 unchecked inputs. No pass is exited until its review sub-step has run and its
-failures are logged.
+## 0. The loop per step — Plan / Execute / Review (formal gate)
+
+Every pass (and every mini-loop inside a pass) is three phases, in order. A phase is
+recorded in the pass's deliverable; a phase that lives only in chat did not happen.
+
+- **Plan** — before touching anything: freeze the inputs, write the method and
+  definitions the step will use, state the exit criteria, and name the evidence that
+  counts. Decide up front how a doubtful case is handled (a `?`/named-empty cell is a
+  legitimate output; filling it silently is not). The plan is the contract the review
+  checks against.
+- **Execute** — produce the artifact, with receipts: commands run, raw counts,
+  file:line anchors, and the generated intermediates named (or explicitly ephemeral).
+  The artifact is the deliverable, not a chat summary.
+- **Review** — an *independent* re-derivation by a **different method** than Execute
+  used (hand re-price vs script; raw-XML recount vs era JSON; a flown check vs a table
+  lookup; an independent inventory vs the one that was just built). Diff the
+  re-derivation against the artifact. Corrections are applied **in place** in the
+  deliverable, dated, with the cause named.
+
+Review is a gate with a verdict, not a courtesy re-read (a re-read by the same method
+that produced an error repeats it — Pass 0 proved this: the §7e stock count missed
+`Military/` subfolders and the self-review missed them too until a raw recount caught
+it). Verdict, recorded in the deliverable:
+
+- **pass** — the independent check reproduces the artifact (mismatches named and
+  resolved). The step may feed the next pass.
+- **bounce → Execute** — the artifact is wrong but the method/plan was right; fix the
+  artifact under the same plan, then re-review the fixed part.
+- **bounce → Plan** — the method itself was wrong or underspecified (the wrong thing
+  was counted / the wrong source was trusted); amend the plan/method first, then
+  re-execute, then re-review. No "fixed the cell" without fixing the method that made
+  the bad cell.
+
+No pass exits until its review verdict is `pass` and recorded. A bounced step does not
+feed the next pass. The `Review —` sub-step in each section below is this gate; the
+word "review" in a heading is not the verdict — the recorded pass/bounce is.
+
+**Granularity (where the loop runs):** at pass level for every pass, *and* as a
+mini-loop inside the build-heavy passes so errors are caught at the smallest loop that
+can see them — **per race** in Pass 2 (Gate-1/`check` + signature-vs-Pass-0 diff before
+the race is declared built) and **per design** in Pass 3 (the §9.2b read + both-seat
+n≥3 verdict before a variant is promoted or the next variant is attempted). Pass 3 is
+the review flight proper; its mini-loop is the flight protocol itself. Waiting for a
+pass-end review to catch a per-design or per-race error means spending flight/build
+cycles on wrong inputs.
 
 ## 1. Scope — the two contents, the races in each
 

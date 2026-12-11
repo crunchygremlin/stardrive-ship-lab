@@ -1,8 +1,11 @@
 # Pass 0 — vanilla tech analysis (per-race pricing table)
 
 Date: 2026-12-11. Owner: Danny. Pass: 0 of `race-mod-buildout-plan.md` §2 (vanilla content only).
-Status: TABLE WRITTEN + REVIEW SUB-STEP RUN (see §8; corrections C1/C-plan1-
-3 + C-shipyard applied in place). Next pass (Pass 1) not started.
+Status: TABLE WRITTEN + REVIEW RUN TWICE (see §8: first review 2026-12-11
+missed stock subfolders; independent re-review same day bounced Pass 0 →
+Execute/Plan on the §7e stock table; this revision applies the bounce fixes
+F1–F5 and records the second-review verdict in §8.7). Next pass (Pass 1)
+not started.
 
 Content = pristine vanilla tree at `/mnt/fire/StarDrive/game/Content` (`era-human.json`
 `content.mod == ''`, 190 techs / 190 reaches / 125 hulls / 199 modules; `erapool.py list`
@@ -59,7 +62,7 @@ was **not** extrapolated to other races.
 | Human (Terran) | 13 | fighter→capital, 8 hulls | **full line** | Titans 11,680 (Mil) |
 | Kulrathi | 12 | fighter→capital, 7 | **full line** | Titans 11,680 (Mil) |
 | Vulfen | 12 | fighter→capital, 7 | **full line** | Titans 11,680 (Mil) |
-| Opteris | 11 | fighter→capital, 6 | **full line** ⚠§7e | Titans 11,680 (Mil); no non-salvage support stock (§6) |
+| Opteris | 11 | fighter→capital, 6 | **full line** ⚠§7e-gap | Titans 11,680 (Mil); no non-salvage support *with supply/repair modules* (§6 — genuinely no §7e stock; see corrected §6) |
 | Cordrazine | 11 | fighter→capital, 6 | **full line** | Titans 11,880 |
 | Draylok | 11 | fighter→capital, 6 | **full line** | Titans 11,880 |
 | Pollops | 11 | fighter→capital, 6 | **full line** | Titans 11,880 |
@@ -70,7 +73,8 @@ was **not** extrapolated to other races.
 | Revoran | 0 | none | **out** | Race file exists (`Races/Revoran.xml`, ShipType Revoran) but 0 hulls, 0 designs. (Plan said "no race file" — corrected: file exists, content does not.) |
 | Unknown | 0 | none | **out** | 0 hulls/designs/modules |
 
-28 hulls mod-wide have no unlocking tech (listed in Review §8.3): all Draugar (5),
+29 hulls mod-wide have no unlocking tech (listed in Review §8.3; count
+corrected 28→29, F2): all Draugar (5),
 Corsair combat hulls (3: FlagShip, Station, HeavyFrigate — Asteroid Base unlocks
 at Corvettes), Remnant except Xeno Cruiser (8/9), Meteors platforms (7),
 Misc station/speeder stock (3: Misc/Station,
@@ -88,8 +92,8 @@ Titans 6,500. Reach = 0 / 200|0(Mil) / 680|480 / 1,880|1,680 / 5,380|5,180 / 11,
 FrigateConstruction also unlocks `Bridge`; Cruisers-era modules/CIC etc. are off this chain.
 
 Per race (hull | cells | hull reach | signature techs charged in bill | bill | marginal):
-signature kits — Terran [AdvKineticTurrets, MagneticTurrets]; Kulrathi [SpaceWeapons,
-AdvKineticTurrets]; Vulfen [SpaceWeapons, MagneticArtillery, SubspaceArtillery];
+signature kits — Terran [AdvancedKineticTurrets, MagneticTurrets]; Kulrathi [SpaceWeapons,
+AdvancedKineticTurrets]; Vulfen [SpaceWeapons, MagneticArtillery, SubspaceArtillery];
 Cordrazine [Disruptors, Polaron Cannons, MassivePolaronCannons] ⚠store-gate below cruiser; Draylok [Energy Cannons, Photon Cannons]; Opteris [Energy(root),
 Fusion Beam, Phasors]; Pollops [MissileTurret, Polaron Cannons] ⚠; Ralyeh [Energy,
 MagneticTurrets, HVTurrets]; Remnant [Siphon Beam, EMP Cannons] (researchable-kit
@@ -130,7 +134,7 @@ Militaristic-freebies (§0). Signature-relevant tiers per race (`?` = doubtful):
 | shell 50 | Corvettes 0, Frigate 480, Cruisers 1,680, Battleships 5,180, Titans 11,680 | 200 / 680 / 1,880 / 5,380 / 11,880 |
 | power 50 (Energy root) | Pulse Capacitors 1,000, FusionReactor 450, ExtremeFusionReactor 1,450, Amplifier 1,150 (Mil) / 1,500 (non-Mil: Fighter Shields 350 in chain), CombatReadiness 200 | same except Amplifier 1,500 |
 | beam 160 | LaserBeamTurrets **0**, Energy Cannons **0**, Fusion Beam 460, Phasors 1,660, Photon 1,640, Polaron 5,140, MassivePolaron 10,140 | LaserBeam 160, Energy Cannons 200, Fusion 620, Phasors 1,820, Photon 1,840, Polaron 5,340, MassivePolaron 10,340 |
-| kinetic 160 | KineticWeapons **0**, AdvKinetic 400, MagneticArty 530, MagneticTurrets 1,400, Subspace 1,830, HVTurrets 4,400 | 160 / 560 / 690 / 1,560 / 1,990 / 4,560 |
+| kinetic 160 | KineticWeapons **0**, AdvancedKinetic 400, MagneticArty 530, MagneticTurrets 1,400, Subspace 1,830, HVTurrets 4,400 | 160 / 560 / 690 / 1,560 / 1,990 / 4,560 |
 | drain 50 (support row) | Disruptors 440, Siphon 800, Tractor 750, EMP 1,500, MassiveDisruptors 1,440 | Disruptors 640, rest same (+200 where Energy Cannons in chain) |
 | defence 210 | ArmorTheory **0**, AdvMaterials 450, EnergyShielding 650 (Shield_1KW), HeavyShields 2,150 (Shield_10KW) | 210 / 660 / 1,000 / 2,500 |
 | pd 350/520 | FighterShields **0**, PointDefense 520, AntiFighterSystems 1,420, RapidFirePD 2,470, HeavyPD 2,620 | 350 / 520 / 1,420 / 2,470 / 2,620 (FighterShields not free; PointDefense chain via SpaceWeapons root — same 520) |
@@ -153,10 +157,10 @@ BlueLaser1x2; Ralyeh Inquisitor = Beam1x2; Remnant Xeno Fighter = DarkMatterCann
 DarkMatter + rockets (secret `?`).
 
 Mid/big tiers (stock salvage ships are the largest-hull flavour source):
-- **Terran**: AdvKineticTurret (400) → MagneticTurret_3x3 (1,400) → HVTurret_3x3 (4,400).
+- **Terran**: AdvancedKineticTurret (400) → MagneticTurret_3x3 (1,400) → HVTurret_3x3 (4,400).
 - **Kulrathi**: HVVulcan (SpaceWeapons) → missiles/LRM on Mauler salvage; kinetic line as Terran. Consistent (RACE-SCHEME `keep`).
 - **Vulfen**: HVVulcan → MassDriver2x4 (MagneticArtillery 530) → DualMassDriver_2x5 (SubspaceArtillery 1,830) on Type XIII salvage.
-- **Cordrazine**: DisruptorTurret3x3 (Disruptors 440 Mil / 640 non-Mil) on Storving → PolaronTurret2x2 (5,340 non-Mil) + PolaronTurret4x4 (MassivePolaronCannons 10,340) on Dodaving. ⚠ M23: Polaron 1,049 power/shot-class — big hulls/store only; fighter/corvette Polaron is a dead mount (Shuttle proof, RACE-SCHEME).
+- **Cordrazine**: DisruptorTurret3x3 (Disruptors 440 Mil / 640 non-Mil) on Storving → PolaronTurret2x2 (5,340 non-Mil) + PolaronTurret4x4 (MassivePolaronCannons 10,340) on Dodaving. ⚠ M23: PolaronCannon power 1,049/shot (era `weapons`, module draw 10; §8.7) — big hulls/store only; fighter/corvette Polaron is a dead mount (Shuttle proof, RACE-SCHEME).
 - **Draylok**: LaserTurret/LaserTurretHeavy (Energy Cannons) → PhotonTurret3x3 (Photon Cannons 1,640/1,840) on Bird of Prey.
 - **Opteris**: Beam1x2 → FusionTurret2x2 (Fusion Beam) on Chitin Mk2 → PhasorTurret2x2 (Phasors) on Chitin Mk3. Beam-close `AttackRuns` offsets Blind −20% targeting.
 - **Pollops**: MissileLauncher1x3 (MissileTheory 380) on Fern → PolaronTurret2x2 + LRMmk1 (MissileTurret 1,200) on Corpse Flower. ⚠ store-gate as Cordrazine.
@@ -183,8 +187,9 @@ Remnant/Corsairs/Draugar — no trait set (faction content).
 
 `BonusUnlocked Type=` race bonuses on shell techs (raw XML, §8.2): **Cordrazine** —
 Mass Reduction −0.03, Fuel Cell Upgrade +0.15, Power Flow Bonus on every shell tech
-(+0.07 at Battleships/Titans-era files, +0.10 at Corvettes — per-tech value varies,
-read per file in Pass 2); **Pollops** — Fuel Cell Upgrade +0.15, Power Flow Bonus
+(+0.10 at Corvettes and Titans; +0.07 at FrigateConstruction/Cruisers/Battleships
+— per-tech value varies, read per file in Pass 2; Titans value corrected F3,
+§8.7); **Pollops** — Fuel Cell Upgrade +0.15, Power Flow Bonus
 +0.08 on Corvettes/FrigateConstruction/Cruisers/Battleships/Titans, plus Smart
 Missiles flag (no Bonus value, BonusIndex 18074) at Battleships only
 (`Battleships.xml:42-53`, `Corvettes.xml:42-48`);
@@ -206,13 +211,13 @@ unless stated). `?` = doubtful/empty cell named, not filled.
 | Colony default | Colonization 0 (root) → `ColonyModule` | stock: HaulerSmall/Owl1/Tx Small/Kuma Sukoshi/Type WI/Creeper/Seeder/Vessel S — one per race, present | empire default present for every full race; Corsairs/Draugar/Remnant: **empty `?`** (no colony stock on reachable hulls) |
 | Construction default | Logistics 0 (root) → `ConstructionArray` | stock constructor per full race present (Terran Constructor etc.) | same empty cells as colony for Corsair/Draug/Remnant `?` |
 | Station S | SmallStations 1,600 / 1,600 (`ResearchArray`=Spaceport 200, `ProcessingUnit`=SmallStations) | own small station 356c every full race (Terran_Station_Small etc.) | cheapest-station-becomes-default law (§7c): one priced default per content (decision 5 `?`) |
-| Station line | Battle_Stations 3,600 / 3,600 | own line station 776–1,401c per full race; Corsair Asteroid Base 289c @Corvettes 200/0 `?` (station-role hull on a hull tech — reachable, but is it empire-buildable as a station? doubtful, flag for Pass 5) | |
+| Station line | Battle_Stations 3,600 / 3,600 | own line station 776–1,401c per full race; Corsair Asteroid Base 289c @Corvettes 200 `?` (station-role hull on a hull tech — reachable, but is it empire-buildable as a station? doubtful, flag for Pass 5) | |
 | Shipyard | Shipyards 600 (all races) → SmallStations; tech unlocks `Misc/Shipyards` hull (301c, IsShipyard=true) — raw XML `Shipyards.xml:25` (era `hulls` field omits no-ShipType entries — C-shipyard, §8.3) | shared/default content, not per-race | `IsShipyard` is a hull property (§7c); one shared shipyard hull for every race. No per-race shipyard hull exists — Pass 5 prices one default per content (decision 5 `?`). |
 | Platform | Platform Base 30c @StarshipConstruction 0 (shared) | Platforms/Platform Base | **Meteors A–G: no unlock tech `?`** — reachable platform = Platform Base only mod-wide; meteors are stock/defaults only. |
 | Fighter hangar | FighterTheory 960(Mil) / 1,160 → `FighterBay` | any hull ≥ bay share; carrier role >10% area (§7b) | Terran LightCarrier 420c @Cruisers is the stock carrier hull |
 | Raider hangar | BattleRaiders 3,210(Mil) / 3,410 → `Raider Bay` (15c) | | |
 | Troop hangar | ShipboardAssault 1,100 → `TroopAssaultBay` (+SustainedWarefare 1,850 barracks 6×3) | Pollops/Ralyeh PassengerBonus +2 | PD-gate ladder in tech-clusters.md (650/1,650/3,850) unchanged |
-| Supply (§7e slot) | Fleet Supply 500 → `OrdnanceSupplyBay` + `RepairDrone` | **non-salvage support stock in vanilla folders: none for any full race** — 35 stock `Role=support` designs (excl. Prototypes): 32 carry `SalvageUnit` (all full races), 2 are Corsair/Draug fighters on foreign/nounlock hulls (no supply modules), 1 `Remnant/Support Drone` carries `RepairDrone` on nounlock XenoGunship (bench only); `*-Supply` designs (Role=supply) carry `OrdnanceLocker(LockerSmall)` only, no supply bay/drone. | **Empty cell for every full race `?`**: the §7e slot must be *built* (Pass 5), priced here at Fleet Supply 500 (Mil & non-Mil alike; SalvageShips 880/1,080 is the salvage path and never fills the slot). Opteris is not special here — the plan's "Opteris has none" is true but universal in vanilla stock. Remnant Support Drone proves the module-on-support pattern exists in stock but on an unreachable hull `?`. |
+| Supply (§7e slot) | Fleet Supply 500 → `OrdnanceSupplyBay` + `RepairDrone` | **CORRECTED (F1/§8.7): 87 stock `Role=support` designs** (excl. `Prototypes/`, recursive incl. `Military/` subfolders; 2 root strays `test-siphon.design`/`TEST_Twin Salvage Ship.design` are pollution, classified in Pass 1). Race stock with supply/repair modules on reachable hulls: **Cordrazine** Kwark support mk1/mk2-a/mk2-b (Dodaving, bay+drone ×3), **Pollops** SunFlower mk1–mk4 + RaptorLake mk1-a/b (Corpse Flower/Chrysalis, bay+drone ×11), **Human** IronMaiden mk2 (LightCruiser, bay+drone), **Draylok** Vulture mk2–mk4 (Bird of Prey, drone ×11). **No bay/drone §7e stock:** Opteris (4 support files, all salvage), Kulrathi (5 non-salvage fighters, no modules), Vulfen (4 non-salvage, no modules), Ralyeh (3 non-salvage, no modules — the 1 `withSupplyOrRepair` hit is Salvage Mk3 also carrying a drone). Remnant Support Drone (RepairDrone, nounlock XenoGunship) = bench only. All `*-Supply` (Role=supply, 9 shuttles) carry `OrdnanceLocker` only, no bay/drone; 9 Mining Ships carry neither. | **Race-specific gap, not universal:** Pass 5 *refits existing support stock* for Cordrazine/Pollops/Human/Draylok and *builds* the §7e slot (Fleet Supply 500, Mil & non-Mil alike; SalvageShips 880/1,080 never fills it) for Opteris/Kulrathi/Vulfen/Ralyeh. Declared `Role=` ≠ derived role: stock labelled support must pass Gate-1 derived-role check in Pass 1 before counting as a filled slot (§7b area tests). |
 | Salvage (not §7e) | SalvageShips 880(Mil) / 1,080 → `SalvageUnit` | stock salvage ships per race (Mk1–Mk3) | salvager ⇒ `support` role derivation but `CanBuildSupportShips` excludes it — price separately, never as the slot |
 
 Decision-5 assumption (`?`): auxiliaries priced per-race above because hulls are
@@ -237,9 +242,12 @@ with secret-tech pricing (currently `None` reaches).
    (`Shipyards.xml:25`); era JSON omits it (no `<ShipType>`). Platform Base
    (30c) unlocks at StarshipConstruction (`StarshipConstruction.xml:144`);
    Meteors A–G stay nounlock/empty `?` (defaults may grant them, tech XML does not).
-6. §7e support stock — empty for every race (all stock support = salvage or cargo);
-   Pass 5 builds it at Fleet Supply 500. (Plan singled out Opteris; stock parse
-   shows the gap is universal.)
+6. §7e support stock — **corrected (F1, §8.7): race-specific, not universal.**
+   Cordrazine/Pollops/Human/Draylok have bay/drone support stock on reachable hulls
+   (Pass 5 refits); Opteris/Kulrathi/Vulfen/Ralyeh have none with the modules
+   (Pass 5 builds at Fleet Supply 500). The plan's original "Opteris has none" was
+   right about Opteris; C-plan3's universal version was the error (missed
+   `Military/` subfolders). Derived-role check still owed in Pass 1.
 7. Human Fusion Beam reach 460 (Mil) / 620 (non-Mil) — **resolved in Review §8.4**
    (closure {Energy, LaserBeamTurrets, Fusion Beam}; LaserBeamTurrets free for
    Militaristic) — no longer `?`.
@@ -270,7 +278,8 @@ Polaron Cannons = Photon chain + Polaron 3,500 = 5,140 / 5,340 ✓. MassivePolar
 +5,000 = 10,140 / 10,340 ✓. Fusion Beam resolved in §8.4 (closure
 {Energy, LaserBeamTurrets, Fusion Beam 460}: Mil 460 because LaserBeamTurrets is
 Militaristic-free; non-Mil 620 = 160+460) ✓.
-HVTurrets: MagneticTurrets 1,000 ← AdvKinetic 400 ← KineticWeapons 160(free Mil) +
+HVTurrets: MagneticTurrets 1,000 ← AdvancedKineticTurrets 400 ← KineticWeapons
+160(free Mil) +
 MagneticArtillery branch… Human reach 4,400 = 400+1,000+3,000 ✓.
 Every race's cheap sample = fighter/corvette rung (hull reach 0/200/0) and ceiling
 sample = Titans rung (11,680/11,880 hull reach) — both re-derived above from the
@@ -286,16 +295,18 @@ LaserBeamTurrets) and the C-plan corrections in §8.3.**
   unlocks at any tech; ceiling = Corvettes (Asteroid Base station). HeavyFrigate/
   CorsairFlagShip/CorsairStation are dead-by-research (flyable stock only).
 - C-plan2: Revoran *has* a race file; it has no hulls/designs. Out either way.
-- C-plan3: "Opteris has no §7e support" understates it — *no* full race has
-  non-salvage support stock (35 stock support designs: 32 salvage, 2 Corsair/Draug
-  fighters, 1 Remnant Support Drone with RepairDrone on unreachable XenoGunship;
-  all `*-Supply` = OrdnanceLocker only).
+- C-plan3: **SUPERSEDED by §8.7 (F1).** The claim below ("no full race has
+  non-salvage support stock") was wrong — it missed `Military/` subfolders.
+  Replacement: Cordrazine/Pollops/Human/Draylok *do* have bay/drone support stock;
+  Opteris/Kulrathi/Vulfen/Ralyeh do not. Retained here only as the record of the
+  first review's error.
 - C-tool: `erapool.py`/`techline.py` are Human-only; per-race reaches here are
   recomputed, not read from `era-human.json` (which would have silently given every
   race Militaristic-free Corvettes at 0).
-- C-hull: 28 hulls unreachable by research (§1) incl. spaced duplicates
+- C-hull: **29** hulls unreachable by research (§1; was 28, F2 — the §1
+  enumeration always summed to 29) incl. spaced duplicates
   `Terran/Heavy Gunboat`/`Light Carrier`/`Caravan` (no-space copies unlock;
-  duplicates dead).
+  era-naive count is 31 before adding back Shipyards/Platform Base).
 - C-shipyard: era `techs[].hulls` omits `Misc/Shipyards` (no `<ShipType>` in
   `Shipyards.xml:25`) — raw XML unlocks it at Shipyards 600. §6 corrected;
   platform cell (Platform Base, Meteors) stays nounlock/empty.
@@ -308,7 +319,12 @@ LaserBeamTurrets) and the C-plan corrections in §8.3.**
   values stand; the assumed parent was wrong, not the formula. *Residual `?`:
   none — formula reproduced shipped Human reach 460/620 exactly (190/190).*
 
-### 8.5 One rung flown-for-real (§10b step 4 — gate check, not a duel)
+### 8.5 One rung flown-for-real (§10b step 4) — CLAIM DOWNGRADED (F4, §8.7)
+What was run: `_runner run.sh check` (NOBUILD=1) judged two shipped vanilla
+rung designs in `Prototypes/`. This is a **Gate-1 check on prototype designs**, not
+the plan's "fly one rung for real": it proves the harness judges shipped-table rungs,
+it does not prove a stock rung flies (Pass 3 owns duel evidence). Recorded as such
+from §8.7 on; do not cite §8.5 as flight evidence.
 Harness reachable: `_runner run.sh check` (NOBUILD=1) judged two shipped vanilla
 rung designs in `Prototypes/`:
 - `LLM KIN R6 Cruiser` (Terran/LightCruiser @Cruisers 1,680): completion 87,
@@ -320,11 +336,9 @@ rung designs in `Prototypes/`:
 Both emit `CHECK-ERR … TotalHangarArea MissingFieldException` (SecondaryCarrier/
 DedicatedCarrier probes) — harness/reflection drift on the fire tree's dirty
 checkout, **not** a design verdict; logged, not counted. A duel flight was **not**
-run in this pass (Pass 0 is no-flights by plan; the gate check is the §10b
-"fly one rung for real" evidence that table rungs correspond to judgeable designs).
-Pass 3 owns duel evidence.
+run in this pass (Pass 0 is no-flights by plan).
 
-### 8.6 Verdict
+### 8.6 Verdict (first review, 2026-12-11 — SUPERSEDED by §8.7)
 Table reproduces shipped Human reaches exactly; per-race deltas are Militaristic-
 only and hand-verified at signature ceilings. Doubtful cells (§7) stay doubtful.
 Pass 0 exit criteria met for vanilla *except* decisions 4/5 (Remnant bench/line,
@@ -332,6 +346,66 @@ aux scope) which are Danny's — tables carry both readings flagged, neither cho
 silently. Ready for Pass 1 (skeleton audit) on Danny's go; Pass 2 builds must
 re-price mountable subsets per rung (⚠ store-gate) and must not quote Pass 0 bills
 as mountable bills.
+
+### 8.7 Independent re-review — BOUNCE → Execute/Plan, then re-review (2026-12-11, F1–F5)
+Plan amendment: `race-mod-buildout-plan.md` §0 now formalises Plan/Execute/Review as
+a gate (independent re-derivation by a different method; verdict pass / bounce→
+Execute / bounce→Plan; no pass feeds the next until verdict=pass). Pass 0 was the
+first step put through it. This section is that re-review: an independent
+recomputation from raw XML + era JSON, not a re-read of the first review.
+
+- **F1 (bounce → Plan+Execute, fixed): §7e stock.** First review's stock parse
+  was non-recursive and missed every `Military/` subfolder, so "35 / universal
+  empty" was an artefact of the method. Independent recursive recount
+  (`ShipDesigns/**/*.design`, excl. `Prototypes/`): **87** `Role=support`
+  (Cordazine 7, Corsair 2, Draug 1, Draylock 20, Human 8, Kulrathi 8, Opteris 4,
+  Pollops 19, Ralyeh 7, Remnant 1, Vulfar 8, root strays 2). With
+  `OrdnanceSupplyBay` and/or `RepairDrone` on reachable hulls: Cordrazine Kwark
+  ×3 (both), Pollops SunFlower/RaptorLake ×11 (both), Human IronMaiden ×1
+  (both), Draylok Vulture ×11 (drone only). None for Opteris/Kulrathi/Vulfen/
+  Ralyeh (declared-support fighters with no bay/drone, or salvage only).
+  Remnant Support Drone stays bench-only (nounlock hull). §6, §1 Opteris row,
+  §7.6 and C-plan3 corrected in place above; Pass 5 scope changes accordingly
+  (refit ×4 races, build ×4 races) — recorded as a consequence, not buried.
+  *Residual `?`: derived role (Gate-1 area tests) unproven for the stock; Pass 1
+  must Gate-1 the bay/drone designs before counting any slot filled.*
+- **F2 (bounce → Execute, fixed): nounlock count 28→29.** Independent raw-XML
+  `HullsUnlocked` scan (order-independent) = 29; §1's own enumeration always
+  summed to 29. Era-naive 31 = 29 + Shipyards + Platform Base. §1/§8.3 fixed.
+- **F3 (bounce → Execute, fixed): Cordrazine Titans Power Flow +0.07→+0.10.**
+  Raw XML: `Titans.xml` Cordrazine Power Flow Bonus 0.10 (value set: Corvettes
+  0.10, FrigateConstruction/Cruisers/Battleships 0.07, Titans 0.10). §5 fixed.
+- **F4 (bounce → Execute, fixed): §8.5 claim.** Gate-check on Prototypes was
+  presented as §10b "fly one rung for real" evidence. It is not (no duel, no
+  stock design). §8.5 header/body downgraded; Pass 3 owns flight evidence;
+  Pass 1's review owes either one stock-rung duel or an explicit "no flight
+  evidence yet" carry-forward. Harness was not re-run in this re-review.
+- **F5 (bounce → Execute, fixed): names/caveats.** `AdvKineticTurrets` →
+  `AdvancedKineticTurrets` (tech UID; module `AdvancedKineticTurret`) in §2/§3/
+  §4/§8.2; Corsair Asteroid Base "200/0" → 200 (Corsairs are non-Militaristic);
+  §8.2's "2 rungs/race hand-priced" is a shell-chain + signature-sample check,
+  not a per-race bill hand-derivation (the bills themselves reproduce exactly
+  by independent union-closure, F-pass below).
+- **F-pass (independent reproduction): reaches, bills, bonuses, traits.** Hidden-
+  aware closure reproduces Human 190/190 (naive closure = 5 SolarArrays
+  mismatches; `hidden_from NonCybernetic` handling required). All nine bill
+  ladders reproduce to the credit. ~50 cluster techs (Mil + non-Mil) match §3.
+  27 Type bonuses (Cordrazine 15 / Pollops 11 / Ralyeh 1) at the stated files.
+  Trait values match `RacialTraits.xml`; Militaristic = {Human, Kulrathi,
+  Vulfen, Opteris}, Cybernetic = {Opteris}. Hull counts/cells/station bands
+  match era data. Shipyards/Platform Base/Asteroid Base/Xeno Cruiser unlocks
+  confirmed in raw XML.
+- **F-new checks (previous review had not verified — now checked):** colony/construction
+  defaults exist for all 8 full races (8× `Role=colony` + `ColonyModule`, 8×
+  `Role=construction` + `ConstructionArray`, incl. Human on Misc/HaulerSmall) —
+  §6 stands; Draylok Smart `ResearchMod 0.2` confirmed (§5 stands); PolaronCannon
+  power 1,049/shot confirmed in era `weapons` (module `PolaronTurret2x2.xml`
+  draw 10) — §4's figure stands with provenance now stated.
+- **Verdict (second review): PASS with corrections applied.** §0–§5 pricing and
+  classifications stand (F2/F3/F5 one-line fixes in place). §6/§7.6 stand as
+  corrected by F1. Decisions 4/5 remain Danny's, flagged, unchosen. Pass 1 may
+  start on Danny's go; its Plan must include the Gate-1 derived-role check on
+  bay/drone stock and the §8.5 flight-evidence carry-forward above.
 
 ## Sources (file:line-ish anchors)
 - Tech costs/leads/unlocks: `game/Content/Technology/**/*.xml` (e.g.
@@ -344,6 +418,8 @@ as mountable bills.
 - Modules/techs: `era-human.json:module_layer` + `techs` (Human inventory; reaches
   recomputed per race, §0/§8.1).
 - Stock signatures: parsed `game/Content/ShipDesigns/<Human|Kulrathi|Vulfar|Cordazine|
-  Draylock|Opteris|Pollops|Ralyeh|Remnant|Corsair|Draug|Mandatory|Shared>/*.design`
-  (Hull= + ModuleUIDs= counts); scheme cross-check `ships/RACE-SCHEME.md`.
+  Draylock|Opteris|Pollops|Ralyeh|Remnant|Corsair|Draug|Mandatory|Shared>/**/*.design`
+  recursive (incl. `Military/` subfolders — F1; first parse was non-recursive),
+  excl. `Prototypes/`; (Hull= + ModuleUIDs= counts); scheme cross-check
+  `ships/RACE-SCHEME.md`. Support recount (F1): 87 `Role=support` recursive.
 - Clusters/laws: `skill/references/meta/tech-clusters.md`, plan §7 (§7a–§7e).
