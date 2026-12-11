@@ -24,10 +24,17 @@ Fire checkout = /mnt/fire/StarDrive (game repo, combat-data/ is logs).
    1015 extra files -> ship-lab/scripts/tools/ (30 shared identical, 0 conflicts).
 
 ## Phase A - Verify copies (no moves)
-- [ ] hash-compare every copied file fire vs ship-lab; list mismatches.
-- [ ] grep ship-lab skill for stale paths (combat-data/evolution, combat-data/tools,
+- [x] hash-compare every copied file fire vs ship-lab; list mismatches.
+      (2026-12-11: `scripts/tools/*.py` 30 = 30 fire vs ship-lab, contents identical -
+      `diff -rq` shows only `__pycache__/*.pyc` differing and fire-only non-.py extras
+      not copied here: `cv4.json`, `era1/`, `gen1-gen4/`, `lin-*/` dirs. No full-tree hash.)
+- [x] grep ship-lab skill for stale paths (combat-data/evolution, combat-data/tools,
       skills/llm-ship-construction) and list each hit with file:line. Do NOT rewrite yet.
-- [ ] confirm fire combat-data logs untouched (du -sh, git status --short in StarDrive).
+      (2026-12-11: 0 hits in `skill/**/*.md`. The wider `combat-data` prose count - 76 hits -
+      is a separate F10 sweep, not done here.)
+- [x] confirm fire combat-data logs untouched (du -sh, git status --short in StarDrive).
+      (2026-12-11: `du -sh /mnt/fire/StarDrive/combat-data` = 11G; `git -C
+      /mnt/fire/StarDrive status --short -- combat-data` clean. Logs untouched by the move.)
 
 ## Phase B - Classify remaining fire non-logs (table, then stop for review)
 Classify each as LOG (stay) / KNOWLEDGE (move) / TOOL (move) / SITE-OUTPUT (regenerate):
