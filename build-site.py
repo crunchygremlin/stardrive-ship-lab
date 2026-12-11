@@ -7,13 +7,22 @@ Reads:
 
     skill/SKILL.md, skill/references/   (this checkout)      -> skill/SKILL.md, skill.html
     combat-data/STATE.html (game checkout, --source)      -> state.html (body reused)
-    game/Content/ShipDesigns/Prototypes/LLM*.design         -> ships/*.design, ships.html
-    combat-data/tools/*.py, arena specs (game checkout)    -> scripts/
+    ships/*.design (this checkout, flat only)              -> ships.html
+    scripts/tools/*.py, scripts/specs/ (this checkout)     -> scripts/
+    skill/references/mods/stsa/records/{tech-crawl,crawl-ledger}.md,
+    crawl/designs/, crawl/specs/ (this checkout)           -> crawl.html, crawl/
 
 The skill-page generation reads the canonical skill from this checkout
 (`Path(__file__).parent / "skill"`), not from the game checkout's combat-data
-mirror. --source is still the StarDrive checkout for STATE.html, prototypes and
-scripts. Writes the pages next to this file by default. Edit templates here.
+mirror. --source is the StarDrive checkout, used only for STATE.html; it
+defaults to $STARDRIVE_ROOT, then /mnt/fire/StarDrive, and the build refuses
+to write anything if that file is missing. Ships, scripts and the crawl page
+are all read from this checkout (ships/*.design flat, scripts/, and the
+STSA records under skill/references/mods/stsa/records/ plus crawl/), so a
+default run no longer depends on the game checkout beyond STATE.html or on
+the deprecated ~/Code/STSA-Ship. Writes the pages next to this file by
+default, and in that in-place case never removes or overwrites a source tree
+that is its own destination. Edit templates here.
 """
 
 import argparse
@@ -102,6 +111,38 @@ hr{border:0;border-top:1px solid var(--line);margin:26px 0}
 
 def esc(text):
     return html.escape(text, quote=False)
+
+
+def _same(a, b):
+    try:
+        return pathlib.Path(a).resolve() == pathlib.Path(b).resolve()
+    except OSError:
+        return False
+
+
+def _copy_file(src, dst):
+    dst = pathlib.Path(dst)
+    if _same(src, dst):
+        return
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(src, dst)
+
+
+def _copy_tree(src, dst):
+    src, dst = pathlib.Path(src), pathlib.Path(dst)
+    if _same(src, dst) or not src.exists():
+        return
+    shutil.rmtree(dst, ignore_errors=True)
+    shutil.copytree(src, dst, ignore=shutil.ignore_patterns("__pycache__"))
+
+
+def _here():
+    return pathlib.Path(__file__).resolve().parent
+
+
+def matrix_rows(here):
+    ev = (here / "skill" / "references" / "meta" / "evidence.md").read_text(encoding="utf-8")
+    return [ln for ln in ev.splitlines() if re.match(r"^\| (?:\*\*)?M\d+", ln)]
 
 
 def inline(text):
@@ -368,9 +409,13 @@ def grid(uids, mods, hull):
 
 
 def ships_page(src, out):
-    designs = sorted((src / "game/Content/ShipDesigns/Prototypes").glob("LLM*.design"))
-    shutil.rmtree(out / "ships", ignore_errors=True)
-    (out / "ships").mkdir(parents=True)
+    # Flat ships/*.design in this checkout only (100 tracked); the game
+    # checkout's Prototypes glob also matches STSA-crawl designs (171) and
+    # would silently widen the page. Packs under ships/packs/ are not flat.
+    designs = sorted((_here() / "ships").glob("*.design"))
+    if not _same(out / "ships", _here() / "ships"):
+        shutil.rmtree(out / "ships", ignore_errors=True)
+    (out / "ships").mkdir(parents=True, exist_ok=True)
     rows, details = [], []
     for path in designs:
         kv, uids, mods = parse_design(path)
@@ -380,7 +425,7 @@ def ships_page(src, out):
         size = kv.get("Size", "?")
         used = sum(w * h for _, _, _, w, h in mods)
         sig, _ = signature(uids, mods)
-        shutil.copy2(path, out / "ships" / path.name)
+        _copy_file(path, out / "ships" / path.name)
         rows.append(
             '<tr><td><a href="ships/%s">%s</a></td><td class="sub">%s</td><td class="sub">%s</td>'
             '<td class="num">%d / %s</td><td class="sig">%s</td></tr>'
@@ -559,7 +604,7 @@ about building ships in it, published from
                       .format(rows=rows_count, won=rows_count - open_count),
                  facts="<span>race: <b>Human / Terran</b></span><span>era: <b>1,830</b></span>"
                        "<span>flights: <b>5,425</b></span><span>designs: <b>%d</b></span>"
-                       "<span>matrix: <b>%d rows</b></span><span>checked: <b>2026-11-28</b></span>"
+                       "<span>matrix: <b>%d rows</b></span><span>checked: <b>2026-12-11</b></span>"
                        % (ships_count, rows_count))
 
 
@@ -568,16 +613,16 @@ about building ships in it, published from
 def skill_page(src, out):
     # Canonical skill lives in this checkout (skill/), not in the game checkout.
     # `src` is kept for signature compatibility; it is no longer read here.
-    skill_root = pathlib.Path(__file__).resolve().parent / "skill"
+    skill_root = _here() / "skill"
     text = (skill_root / "SKILL.md").read_text(encoding="utf-8")
-    (out / "skill").mkdir(exist_ok=True)
-    (out / "skill/SKILL.md").write_text(text, encoding="utf-8")
+    (out / "skill").mkdir(parents=True, exist_ok=True)
+    if not _same(out / "skill/SKILL.md", skill_root / "SKILL.md"):
+        (out / "skill/SKILL.md").write_text(text, encoding="utf-8")
     # Every register travels with the skill: the mods, strategies, movement and fleet
     # directories are read from the same package, so a site copy without them routes to nothing.
     refs = skill_root / "references"
     dest = out / "skill/references"
-    shutil.rmtree(dest, ignore_errors=True)
-    shutil.copytree(refs, dest, ignore=shutil.ignore_patterns("__pycache__"))
+    _copy_tree(refs, dest)
     indexes = sorted((dest / "mods").glob("*/00-index.md"))
     sheet_links = ", ".join('<a href="skill/references/mods/%s/00-index.md">%s</a>'
                             % (i.parent.name, i.parent.name) for i in indexes) or "none"
@@ -587,7 +632,7 @@ def skill_page(src, out):
     entries = [e for e in toc if e[0] in (2, 3)][1:]
     aside = "<h2>On this page</h2>" + "".join(
         '<a class="l%d" href="#%s">%s</a>' % (lvl, hid, label) for lvl, label, hid in entries)
-    rows = len(re.findall(r"^\| (?:\*\*)?M\d+", text, re.M))
+    rows = len(matrix_rows(_here()))
     return shell("The skill", "skill.html", body,
                  lede="The construction procedure itself: the knobs and the instrument that reads each "
                       "one, the ten tech clusters, the frozen steps, and the learning matrix below them.",
@@ -600,25 +645,36 @@ def skill_page(src, out):
 
 # --------------------------------------------------------------------------- instrumentation
 
-def crawl_page(stsa, out):
-    """The tech crawl: method and results from the working repo, plus the raw ledger."""
-    doc = (stsa / "specs/tech-crawl.md").read_text(encoding="utf-8")
-    ledger = (stsa / "specs/crawl-ledger.md").read_text(encoding="utf-8")
-    designs = stsa / "designs/crawl"
+def crawl_page(out):
+    """The tech crawl, from this checkout only.
+
+    Canonical docs are skill/references/mods/stsa/records/{tech-crawl,
+    crawl-ledger}.md (crawl/specs/*.md are pointer stubs to them); designs,
+    specs and tech-crawl.py are the local crawl/ copies, verified identical
+    to the deprecated STSA-Ship originals. No path outside this repo is read.
+    """
+    here = _here()
+    records = here / "skill" / "references" / "mods" / "stsa" / "records"
+    doc = (records / "tech-crawl.md").read_text(encoding="utf-8")
+    ledger = (records / "crawl-ledger.md").read_text(encoding="utf-8")
+    designs = here / "crawl" / "designs"
     n_ships = len(list(designs.glob("*/*.design")))
     n_races = len(re.findall(r"^## (.+)$", ledger, re.M))
     rows = [ln for ln in ledger.splitlines() if re.match(r"^\| \d+", ln)]
     passes = sum(1 for ln in rows if ln.rstrip().endswith("| ok |"))
 
     dest = out / "crawl"
-    shutil.rmtree(dest, ignore_errors=True)
-    shutil.copytree(designs, dest / "designs")
-    (dest / "specs").mkdir(parents=True)
-    shutil.copy(stsa / "specs/tech-crawl.md", dest / "specs/tech-crawl.md")
-    shutil.copy(stsa / "specs/crawl-ledger.md", dest / "specs/crawl-ledger.md")
-    shutil.copy(stsa / "specs/crawl-all.txt", dest / "specs/crawl-all.txt")
-    shutil.copytree(stsa / "specs/crawl", dest / "specs/crawl")
-    shutil.copy(stsa / "tools/tech-crawl.py", dest / "tech-crawl.py")
+    _copy_tree(designs, dest / "designs")
+    (dest / "specs").mkdir(parents=True, exist_ok=True)
+    # In-place, dest/specs/*.md ARE the tracked pointer stubs in crawl/specs/;
+    # publishing the canonical records there would overwrite the stubs.
+    if not _same(dest / "specs" / "tech-crawl.md", here / "crawl" / "specs" / "tech-crawl.md"):
+        _copy_file(records / "tech-crawl.md", dest / "specs/tech-crawl.md")
+    if not _same(dest / "specs" / "crawl-ledger.md", here / "crawl" / "specs" / "crawl-ledger.md"):
+        _copy_file(records / "crawl-ledger.md", dest / "specs/crawl-ledger.md")
+    _copy_file(here / "crawl" / "specs" / "crawl-all.txt", dest / "specs/crawl-all.txt")
+    _copy_tree(here / "crawl" / "specs" / "crawl", dest / "specs/crawl")
+    _copy_file(here / "crawl" / "tech-crawl.py", dest / "tech-crawl.py")
 
     body, toc = markdown(doc)
     body = re.sub(r"^<h1[^>]*>.*?</h1>\s*", "", body, count=1, flags=re.S)
@@ -755,24 +811,36 @@ flips them on by subscribing in the test; the game itself never does.</p>
 # --------------------------------------------------------------------------- main
 
 def copy_scripts(src, out):
+    # Local scripts/ is canonical (env-var STARDRIVE_* roots); never copy the
+    # game checkout's combat-data/tools/*.py over it. In-place this is a no-op.
+    here = _here()
     tools = out / "scripts/tools"
     specs = out / "scripts/specs"
+    src_tools = here / "scripts" / "tools"
+    src_specs = here / "scripts" / "specs"
     for d in (tools, specs):
-        shutil.rmtree(d, ignore_errors=True)
-        d.mkdir(parents=True)
+        d.mkdir(parents=True, exist_ok=True)
+    if not _same(tools, src_tools):
+        shutil.rmtree(tools, ignore_errors=True)
+        tools.mkdir(parents=True, exist_ok=True)
     n_tools = 0
-    for p in sorted((src / "combat-data/tools").glob("*.py")):
-        shutil.copy2(p, tools / p.name)
+    for p in sorted(src_tools.glob("*.py")):
+        _copy_file(p, tools / p.name)
         n_tools += 1
+    if not _same(specs, src_specs):
+        # out-of-place build: publish the tracked specs (960K, all under caps)
+        shutil.rmtree(specs, ignore_errors=True)
+        specs.mkdir(parents=True, exist_ok=True)
     n_specs, budget = 0, 0
-    for p in sorted((src / "combat-data").glob("arena-*.txt")):
+    for p in sorted(src_specs.glob("*.txt")):
         if p.stat().st_size > 200_000 or budget + p.stat().st_size > 2_000_000:
             continue
-        shutil.copy2(p, specs / p.name)
+        _copy_file(p, specs / p.name)
         budget += p.stat().st_size
         n_specs += 1
-    shutil.copy2(src / "UnitTests/bin/Debug/_runner/run.sh", out / "scripts/run.sh")
-    (out / "scripts/README.md").write_text(
+    _copy_file(here / "scripts" / "run.sh", out / "scripts/run.sh")
+    if not _same(out / "scripts/README.md", here / "scripts" / "README.md"):
+        (out / "scripts/README.md").write_text(
         "# Scripts\n\n"
         "- `run.sh` — the arena wrapper: builds the test runner, then runs `check` or `arena` under Wine.\n"
         "- `tools/` — the design and analysis toolkit. The skill forbids using it to answer a question\n"
@@ -780,37 +848,47 @@ def copy_scripts(src, out):
         "- `specs/` — the arena specification for every run: one `design|opponent|tag` line per flight,\n"
         "  and the file name is the log name.\n\n"
         "The game repository is https://github.com/TeamStarDrive/StarDrive; the runner it drives lives\n"
-        "in `UnitTests` there and is not part of this repository.\n",
+        "in `UnitTests` there and is not part of this repository.\n\n"
+        "Telemetry is local-only. Arena JSON, per-flight `duel-*-hits.csv` / `*-samples.csv` /\n"
+        "`*-pd.csv`, and `blackbox.log` are produced by the local StarDrive blackbox harness and are\n"
+        "not shipped here. The scripts and specs in this repo are the portable part; running them\n"
+        "requires a local StarDrive checkout + UnitTests runner (wine on Linux).\n",
         encoding="utf-8")
     return n_tools, n_specs
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--source", default=None, help="the StarDrive checkout (default: two levels up)")
+    ap.add_argument("--source", default=None,
+                    help="the StarDrive checkout for combat-data/STATE.html "
+                         "(default: $STARDRIVE_ROOT, then /mnt/fire/StarDrive)")
     ap.add_argument("--out", default=str(pathlib.Path(__file__).resolve().parent))
-    ap.add_argument("--crawl", default=str(pathlib.Path(__file__).resolve().parent.parent / "STSA-Ship"),
-                    help="the working repo holding specs/tech-crawl.md and designs/crawl")
+    ap.add_argument("--crawl", default=None, help="(deprecated, ignored: the crawl page now reads this checkout)")
     args = ap.parse_args(argv)
     here = pathlib.Path(__file__).resolve().parent
-    src = pathlib.Path(args.source).resolve() if args.source else here.parent.parent
+    import os
+    _env_root = os.environ.get("STARDRIVE_ROOT")
+    src = pathlib.Path(args.source).resolve() if args.source else pathlib.Path(_env_root).resolve() if _env_root else pathlib.Path("/mnt/fire/StarDrive")
+    state_html = src / "combat-data" / "STATE.html"
+    if not state_html.is_file():
+        ap.error("--source checkout has no combat-data/STATE.html at %s "
+                 "(tried --source, $STARDRIVE_ROOT=%r, /mnt/fire/StarDrive); "
+                 "pass --source /path/to/StarDrive" % (state_html, _env_root))
     out = pathlib.Path(args.out).resolve()
     out.mkdir(parents=True, exist_ok=True)
 
-    ships_count = len(list((src / "game/Content/ShipDesigns/Prototypes").glob("LLM*.design")))
+    ships_count = len(list((here / "ships").glob("*.design")))
     # Count every matrix row, including the bold ones (`| **M41** |`) the old pattern skipped, and
     # read the open count off the status column instead of hard-coding it in the prose.
-    matrix_rows = [ln for ln in (here / "skill" / "SKILL.md")
-                   .read_text().splitlines()
-                   if re.match(r"^\| (?:\*\*)?M\d+", ln)]
-    rows = len(matrix_rows)
-    open_count = sum(1 for ln in matrix_rows
+    _mr = matrix_rows(here)
+    matrix_rows_list = _mr
+    rows = len(matrix_rows_list)
+    open_count = sum(1 for ln in matrix_rows_list
                      if ln.strip().strip("|").split("|")[-1].strip().lower().startswith("open"))
 
-    crawl = pathlib.Path(args.crawl).resolve()
-    ledger_text = (crawl / "specs/crawl-ledger.md").read_text(encoding="utf-8")
+    ledger_text = (here / "skill" / "references" / "mods" / "stsa" / "records" / "crawl-ledger.md").read_text(encoding="utf-8")
     crawl_races = len(re.findall(r"^## (.+)$", ledger_text, re.M))
-    crawl_ships = len(list((crawl / "designs/crawl").glob("*/*.design")))
+    crawl_ships = len(list((here / "crawl" / "designs").glob("*/*.design")))
 
     (out / "index.html").write_text(index_page(ships_count, rows, open_count,
                                                 crawl_races, crawl_ships), encoding="utf-8")
@@ -819,7 +897,7 @@ def main(argv=None):
     (out / "ships.html").write_text(ships_page(src, out), encoding="utf-8")
     (out / "data.html").write_text(data_page(out), encoding="utf-8")
     (out / "instrumentation.html").write_text(instrumentation_page(out), encoding="utf-8")
-    (out / "crawl.html").write_text(crawl_page(crawl, out), encoding="utf-8")
+    (out / "crawl.html").write_text(crawl_page(out), encoding="utf-8")
     n_tools, n_specs = copy_scripts(src, out)
     print("wrote index, state, skill, ships, data: %d designs, %d tools, %d specs, %d matrix rows"
           % (ships_count, n_tools, n_specs, rows))

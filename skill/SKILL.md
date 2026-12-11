@@ -50,7 +50,7 @@ every champion's module signature: `combat-data/STATE.html`, published as the si
 `https://crunchygremlin.github.io/stardrive-ship-lab/` - `state.html` for that page, `skill.html` for
 this file, `ships.html` for every design and its cell layout.
 
-## Progress to the net: **45 %** (2026-11-28)
+## Progress to the net: **48 %** (2026-12-11)
 
 Work-weighted readiness for the net described in `nn/SCHEMA.md` - what is built, what is not. It is not
 an instrument reading: it is the honest split between scaffolding and the two things a net cannot do
@@ -61,11 +61,11 @@ without, a labelled corpus and training code. Recompute it at the end of every r
 | replayable environment - arena, specs, caps, two seats, 5,335 flights on disk | 15 | done | 15 |
 | telemetry and the loss contract - csv/json, median, censoring, seat floor | 10 | done | 10 |
 | design -> vector, pool -> action (`nn/SCHEMA.md`, `tools/nnshape.py`) | 10 | shape written, no exported set | 4 |
-| labelled corpus - controlled pairs, both seats, n >= 3, all six axes | 25 | 38 rows, 15 open, ~2 reps each | 7 |
-| frozen strategy priors (§1–§10) | 15 | six axes, two of them rung'd | 7 |
+| labelled corpus - controlled pairs, both seats, n >= 3, all six axes | 25 | 62 matrix rows (`references/meta/evidence.md`), 16 OPEN; M47-M61 measured since 2026-11-28 (carriers, stations, civilian), still ~2 reps per cell | 9 |
+| frozen strategy priors (§1–§10) | 15 | §1-§10 plus §7b-§7e bodies in `references/operations/`; several axes still open (M11-M13, M16-M21) | 8 |
 | training code | 15 | none | 0 |
 | evaluation against a human-challenging set | 10 | 1 imported design, no gauntlet score | 2 |
-| **total** | 100 | | **45** |
+| **total** | 100 | | **48** |
 
 A closed cell on the six axes is worth 1–2 points of the corpus row. That row cannot pass ~15, and the
 two binary rows (training 15, evaluation 10) are worth 25 points between them and are worth **nothing**
@@ -1116,10 +1116,10 @@ on its own - this file (or its register `SCHEMA.md`) names it.
 | register | read it when | holds (shape) |
 |---|---|---|
 | `references/mods/<mod>/` | §10b checked a real mod folder - every build in that mod | the mod's own numbers only: `00-index.md` (flags, divergences, inventory, file map - the only entry point), `ladder.md`, `clusters/<id>-<slug>.md` (one per tech cluster), `tech-strategies.md`, `notes.md`, optional `records/<slug>.md` (migrated evidence/line plans/rig notes, kind `records` per SCHEMA); schema `SCHEMA.md`. Vanilla numbers a mod inherits are **not** copied here - the index names the flag. Scriptable/crawl helpers for a mod live in `scripts/<mod>/` (e.g. `scripts/stsa/`), not in `references/`. |
-| `references/strategies/` | authoring a vanilla line, or pricing a research order | one design strategy per file (`s<N>-<slug>.md`): primary/secondary/tertiary cluster, cell-ratio bands, ships, the bought-in research order; plus `E1.md` (field record) and `tech-strategies.md` (T1-T10); schema `SCHEMA.md` |
-| `references/movement/` | a hull has to arrive, warp, sit out a well, or hold a stance range | one engine mechanism per file (`m<N>-<slug>.md`): `engine`/`trigger`/`design`/`evidence` (file:line) /`open`; schema `SCHEMA.md` |
+| `references/strategies/` | authoring a vanilla line, or pricing a research order | one design strategy per file (`s<N>-<slug>.md`: `s1-kinetic-wall.md`, `s2-ordnance-standoff.md`, `s3-beam-gunline.md`): primary/secondary/tertiary cluster, cell-ratio bands, ships, the bought-in research order; plus `E1.md` (field record) and `tech-strategies.md` (T1-T10); schema `SCHEMA.md` |
+| `references/movement/` | a hull has to arrive, warp, sit out a well, or hold a stance range | one engine mechanism per file (`m<N>-<slug>.md`: `m1-warp-end.md`, `m2-planet-inhibition.md`, `m3-warp-power.md`, `m4-damage-map.md`, `m5-combat-stance.md`): `engine`/`trigger`/`design`/`evidence` (file:line) /`open`; schema `SCHEMA.md` |
 | `references/fleet/` | designing for a flank, a screen, the command ship, or a fleet fight | one grouping mechanism per file (`f<N>-<slug>.md`): sort, place, stamp, move - quoted with lines and flights; schema `SCHEMA.md` |
-| `references/evolution/` | running or reading a breeding/era sweep, or pricing a tech line by research order | archetypes, field, findings, kinetic walk, stances, techlines (one walk per axis) + their JSON ledgers (`archetypes.json`, `techlines.json`, `ledger.json`, `lessons.json`, `production.json`, `gauntlet.json`, `field.json`, `b1-b4/*.json`); no schema file yet - the `.md` files carry their own tables |
+| `references/evolution/` | running or reading a breeding/era sweep, or pricing a tech line by research order | archetypes (`ARCHETYPES.md`), field (`FIELD.md`), findings (`FINDINGS.md`), kinetic walk (`KINETIC-WALK.md`), stances (`STANCES.md`), techlines (`TECHLINES.md`) (one walk per axis) + their JSON ledgers (`archetypes.json`, `techlines.json`, `ledger.json`, `lessons.json`, `production.json`, `gauntlet.json`, `field.json`, `b1-b4/*.json`); no schema file yet - the `.md` files carry their own tables |
 | `references/meta/` | setting a knob, pricing research, updating claims at end of a run | `knobs.md` (dial -> instrument metadata), `tech-clusters.md` (ten clusters + research walk + gates), `evidence.md` (the learning matrix: claims, tiers, noise floor, ablation protocol), `training-logic.md` (§12 corpus rules) |
 | `references/operations/` | building a station, boarding ship, freighter, colony, construction or orbital hull | `stations-boarding.md` (§7c), `civilian-orbital.md` (§7d), `support-slot.md` (§7e) - job-specific bodies, not loaded for a fighting-hull build |
 | `references/nn/` | fitting or querying the design-duel graph (one node per prototype, edges per ordered matchup) | `RESEARCH-PLAN.md` (what the graph is for, flight budget) and `SCHEMA.md` (per-design/pool/lineage JSON shape - the contract for anything written there) |
