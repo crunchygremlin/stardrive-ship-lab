@@ -3,6 +3,8 @@
 kind: measured
 scope: vanilla (a mod adds hull numbers, not these mechanics)
 topic: damage-map
+review: by exception, never by calendar (see Review contract below)
+last-measured: 2026-12-09, seed 12345, 1-seed CV probe (N=1, see M61)
 
 ## Mechanism
 
@@ -85,6 +87,8 @@ Top damaged cells (raw damage):
 
 ## Open
 
+- `needs re-measure` - none known; add a line here whenever a dependency changes
+  (game build, content module stats, hull grid, instrument) per Review contract rule 3.
 - Single seed per stance (N=1). Need 5-7 seeds to confirm aspect bias and total
   damage differences (skill noise rule: 7 seeds).
 - Cockpit death threshold: one HVTurret hit (1330 raw) kills it (hp ~500 after
@@ -135,6 +139,32 @@ Promotion follows the skill's matrix protocol (SKILL.md §0.1/§9.3/§11): one k
 n>=3 before a sentence in this file becomes a rule; a failed replication stays in this file with
 the observation attached. Measured rows are appended below; they are evidence, not laws, until the
 matrix row says so.
+
+## Review contract (by exception - do this, don't schedule a review day)
+
+No calendar review, no "reviewed on" stamp to refresh. A claim in this file is trusted until one
+of three things happens, and then the claim itself is reopened - only that claim, not the file:
+
+1. **Promotion review.** Before any sentence here moves from evidence to rule (body/matrix), the
+author must check its contract line in the table below (`Evidence needed`) and tick every box:
+seed count met, both arms flown, instrument named (`owner=`/`weapon=` in the pooled log, or
+`moduleX/moduleY` in the hits CSV), price recorded. Miss one box = it stays evidence. No exceptions
+for a result that "looks obviously right".
+2. **Contradiction review.** Every flight of a design this file makes a claim about is a test of
+that claim. State the claim's prediction before flying (in the run notes), then compare. If the
+new pool contradicts it (deaths did not fall, kills moved the wrong way on >=2 seeds, chain did
+not move as predicted), demote the claim to the Open table below with the contradicting run
+attached - in the same session, before any new placement work on that hull.
+3. **Dependency review.** If the game build, the loaded content's module stats, the hull, or the
+instrument changes (e.g. `owner=` tag rebuilt, Crystal HP changed, hull grid re-authored), every
+claim resting on it gets `needs re-measure` in the Open table. Unrelated claims are untouched.
+
+Cheap spot-check (optional, only when already working in this area): re-fly the oldest cheap probe
+named in the Open table and tick/retract it. Never schedule it, never block other work on it.
+
+| Claim | Prediction to test | Evidence needed to promote | Reopen if | Status |
+|---|---|---|---|---|
+| Edge-O Crystal swap removes fighter module deaths (M61) | Fighter `MODULEDIED` = 0/pool shrinks on the swapped arm, same spec/seed | >=3 seeds, both arms, `owner=`-tagged pool, price (ord/mass) recorded | Pool empty-but-kills-down on >=2 seeds, or deaths persist on the edge lane | Measured N=1 (seed 12345). Open: 7-seed B6+CV matrix |
 
 ### Fighter example: MicroTorpedo, `edge_O_armor` 0 -> 4 (measured, 1 seed)
 

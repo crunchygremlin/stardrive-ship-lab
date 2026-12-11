@@ -46,7 +46,7 @@ heavy beam on the centreline with torpedoes as the signature and arc-widener. Po
 optional once the enemy mounts it.
 
 The line is the largest built one: 39 `.design` files in the root of `designs/`, plus the `e4/`
-variants, priced by `tools/line-groups.py`.
+variants, priced by `scripts/stsa/line-groups.py`.
 
 ## Gaps
 
@@ -55,4 +55,4 @@ ordnance) is mounted by zero designs; the BirdOfDeath line jumps E3 to E5 with n
 
 ## Printed by
 
-`python3 tools/tech-line.py --race Klingon` for rungs; `python3 tools/line-groups.py` for the line.
+`python3 scripts/stsa/tech-line.py --race Klingon` for rungs; `python3 scripts/stsa/line-groups.py` for the line.

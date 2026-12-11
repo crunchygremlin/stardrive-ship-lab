@@ -5,10 +5,10 @@ kind: tech-strategies
 id: -
 scope: whole mod
 
-Data only; the method is `../../../SKILL.md`. Sources: `~/Code/STSA-Ship/specs/tech-crawl.md`
-(17 races, 99 designs, 594 flights), `specs/crawl-ledger.md` (82 transitions),
-`specs/race-lines.md` (18 races, 52 designs, 256 flights), `specs/cluster-board.md`
-(2,099 designs, era census), `tools/line-groups.py` (research groups), `ladder.md` (race dials).
+Data only; the method is `../../../SKILL.md`. Sources (in `records/`, migrated 2026-12-10 from `~/Code/STSA-Ship`): `records/tech-crawl.md`
+(17 races, 99 designs, 594 flights), `records/crawl-ledger.md` (82 transitions),
+`records/race-lines.md` (18 races, 52 designs, 256 flights), `records/cluster-board.md`
+(2,099 designs, era census), `scripts/stsa/line-groups.py` (research groups), `ladder.md` (race dials).
 
 STSA spends research differently from vanilla in one decisive way: **the hulls are almost free and
 the modules are the tree**. A plan written from hull rungs is a plan for a different game.
@@ -91,7 +91,7 @@ the modules are the tree**. A plan written from hull rungs is a plan for a diffe
 
 ## ST9 - research groups are the ladder; only the marginal is paid
 
-- `tools/line-groups.py` prices each design by its **module-only** closure, hull separate, and prints
+- `scripts/stsa/line-groups.py` prices each design by its **module-only** closure, hull separate, and prints
   the marginals: `new mod` / `new hull` are the nodes no earlier group bought, plus a `dead` column
   for nodes no later design mounts. Labels are permanent (`G0`, `G10b`, ...).
 - Cutting rule: a step is cuttable only where no later design mounts the node. Otherwise the buy

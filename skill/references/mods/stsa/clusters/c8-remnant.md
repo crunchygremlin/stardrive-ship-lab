@@ -44,4 +44,4 @@ Every design is broken; no colonial, civilian or scout content. Do not build a R
 
 ## Printed by
 
-`docs/status.md` (broken list); `python3 tools/tech-line.py --race Remnant`.
+`docs/status.md` (0017 snapshot, in deprecated `~/Code/STSA-Ship`; numbers in `00-index.md`); `python3 scripts/stsa/tech-line.py --race Remnant`.

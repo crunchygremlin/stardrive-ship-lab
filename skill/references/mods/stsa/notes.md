@@ -89,5 +89,5 @@ unchanged at 9.
 - **Draugar has no hull at any rung** (three fighters on low techs, one flagship at `Titans`), and
   Remnant is the bench, not a line.
 - **No STSA packer.** `mkdesign.py` is hardcoded to the vanilla tree and has no STSA module footprints;
-  the race pass uses `tools/shiplayout.py` and `tools/race-fill.py`.
+  the race pass uses `scripts/stsa/shiplayout.py` and `scripts/stsa/race-fill.py`.
 - **Roles absent per cluster** are listed in each cluster file; mod-wide none are absent.

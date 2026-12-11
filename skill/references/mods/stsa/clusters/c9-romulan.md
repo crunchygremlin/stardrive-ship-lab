@@ -41,4 +41,4 @@ E6's three. Romulan is 102 designs with one built corvette line and no written t
 
 ## Printed by
 
-Scan for counts; `race-brief.py` for modules and hulls; `specs/race-lines.md` for the corvette rows.
+Scan for counts; `race-brief.py` for modules and hulls; `records/race-lines.md` for the corvette rows.

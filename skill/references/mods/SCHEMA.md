@@ -16,6 +16,7 @@ references/mods/
       c2-<slug>.md
       ...
     notes.md               # kind: notes - loading, dataset caveats, gaps
+    records/               # kind: records (optional) - migrated source evidence/line plans/rig notes
 ```
 
 ## Kinds

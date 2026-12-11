@@ -11,7 +11,7 @@ Data only; the method is `../../../SKILL.md`. Re-verified 2026-12-08 on STSA v1.
 ## Rungs
 
 Reach = root-cumulative research; real = the mod's own points. Klingon, via
-`python3 tools/tech-line.py --race Klingon`. Every race shares this skeleton except the trait-gated
+`python3 scripts/stsa/tech-line.py --race Klingon`. Every race shares this skeleton except the trait-gated
 start: 8 races start at 0, 7 at 100, Remnant's first combat hull is a 700 corvette, and five race files
 own none.
 
@@ -104,7 +104,7 @@ of 100.
 `rom/` 5, `cor/` 4, `e4/` 4, `c1/` 25, `dom/` 3, `borg/` 3, `orion/` 3, `wip/` 2. `docs/designs/` holds
 the 40 published ones the line pages quote.
 
-The era-2 corvette pass (`specs/race-lines.md`): 18 races, one hull each, three fits, **52 designs**,
+The era-2 corvette pass (`records/race-lines.md`): 18 races, one hull each, three fits, **52 designs**,
 256 bench flights at tags `<race>-`; rungs 480-700, bills 1,060-3,400, builds 543-2,283, **rung == hull
 rung** on all 52. Bench is `Support Drone` (winnable), `Captured Gunship` (10,000-range kiter) and
 `Ancient Frigate` (144 cells, rung 4,570, ceiling).
@@ -121,4 +121,4 @@ Newer rungs of record: `LLM-Hunter Lance mk1` (Human, 48 cells, rung 560, build 
 `LLM-Sovereign Vanguard mk1` (1,096 cells, build 8,350, rung 11,380, eight 3x8 heavy photon Mk2,
 70,637 dps) 4W 4D 2L at 90 s; `LLM-Akira Spear mk1` and `Lance mk1` (642 cells, rung 10,700), the
 Lance trading 51k bow dps for 31k at fwd45 and 10,000 range. Per-design rows:
-`specs/race-lines.md`; group prices: `tools/line-groups.py`.
+`records/race-lines.md`; group prices: `scripts/stsa/line-groups.py`.

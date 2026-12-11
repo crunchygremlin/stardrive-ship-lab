@@ -69,43 +69,45 @@ Loading and spawn rules: `notes.md`.
 
 ## Where the data lives
 
-The working copy is `~/Code/STSA-Ship`. `/mnt/fire/StarDrive` is the pristine vanilla checkout and is
+The working copy is `~/Code/STSA-Ship` (deprecated repo since 2026-12-10; knowledge and tools migrated here - see `records/` below and `scripts/stsa/`). `/mnt/fire/StarDrive` is the pristine vanilla checkout and is
 never modified. Modded installs live in `stardrives/stardriveN/` (gitignored); the committed product is
 `designs/`.
 
 | path | what it is |
 |---|---|
 | `docs/stsa-data.json` | merged dataset: designs, races, hulls, clusters, checks |
-| `docs/roster.md` | clusters x eras x roles, generated |
-| `docs/status.md` | broken ships, foreign hulls, dead modules, missing defaults |
+| `docs/roster.md` | clusters x eras x roles, generated (snapshot left in the deprecated repo; inventory below carries the 0017 numbers) |
+| `docs/status.md` | broken ships, foreign hulls, dead modules, missing defaults (snapshot left in the deprecated repo; inventory below carries the 0017 numbers) |
 | `docs/lines.html` | per-race line results and the damage exchange |
-| `specs/cluster-board.md` | what each cluster has, what is dead, what is next |
-| `specs/race-lines.md` | the era-2 corvette pass: 18 races, 52 designs, 256 flights |
-| `specs/tech-crawl.md` | the 17-race crawl: rules, bench, 99 designs, result table |
-| `specs/crawl-ledger.md` | the crawl rung by rung, 99 rows across 17 races |
-| `specs/*-line-plan.md` | per-race plans |
-| `specs/bench-races.txt` | the 256-line Remnant bench spec |
-| `specs/layouts/` | 95 `.layout` sources; `specs/matrix/` has 7 step specs |
-| `specs/instrumentation-knobs.md` | every harness knob, its default and what it allows |
-| `designs/` | the committed product, by race folder |
+| `records/cluster-board.md` | what each cluster has, what is dead, what is next |
+| `records/race-lines.md` | the era-2 corvette pass: 18 races, 52 designs, 256 flights |
+| `records/tech-crawl.md` | the 17-race crawl: rules, bench, 99 designs, result table |
+| `records/crawl-ledger.md` | the crawl rung by rung, 99 rows across 17 races |
+| `records/*-line-plan.md` | per-race plans |
+| `~/Code/STSA-Ship/specs/bench-races.txt` | the 256-line Remnant bench spec |
+| `~/Code/STSA-Ship/specs/layouts/` | 95 `.layout` sources; `~/Code/STSA-Ship/specs/matrix/` has 7 step specs (left in the deprecated repo) |
+| `records/instrumentation-knobs.md` | every harness knob, its default and what it allows |
+| `designs/` | the committed product, by race folder (left in the deprecated repo; not migrated) |
 | `docs/designs/` | 40 published designs |
 
+Commands run from the `stardrive-ship-lab` checkout root (the `scripts/stsa/` tools take the STSA working copy as `STSA_SHIP_REPO`, default `~/Code/STSA-Ship`):
+
 ```bash
-python3 tools/stsa-scan.py --repo stardrives/stardrive1 --mod "Star Trek" --out docs
-python3 tools/build-page.py                       # status page from stsa-data.json
-python3 tools/build-lines-page.py                 # lines.html
-python3 tools/tech-line.py --switches             # flags, gates, free set
-python3 tools/tech-line.py --races                # every race's first rung per role
-python3 tools/tech-line.py --race Klingon --fruit 900 --role frigate
-python3 tools/tech-walk.py --json specs/tech-walk.json      # 149 budget steps
-python3 tools/step-matrix.py --walk specs/tech-walk.json --steps 1-9
-python3 tools/race-brief.py --race Cardassia --json /tmp/car.json
-python3 tools/race-fill.py --all --dry            # the race-pass plan, no files
-python3 tools/design-bill.py designs/*.design --race StarFleet
-python3 tools/line-groups.py                      # research-cost groups
-python3 tools/aar.py <run-root> --race Klingon    # after-action, per opponent
-python3 tools/race-record.py                      # the race pass, rolled up
-bash tools/arena-parallel.sh specs/matrix/step-001.txt 32 60 4
+python3 scripts/stsa/stsa-scan.py --repo stardrives/stardrive1 --mod "Star Trek" --out docs
+python3 scripts/stsa/build-page.py                       # status page from stsa-data.json
+python3 scripts/stsa/build-lines-page.py                 # lines.html
+python3 scripts/stsa/tech-line.py --switches             # flags, gates, free set
+python3 scripts/stsa/tech-line.py --races                # every race's first rung per role
+python3 scripts/stsa/tech-line.py --race Klingon --fruit 900 --role frigate
+python3 scripts/stsa/tech-walk.py --json ~/Code/STSA-Ship/specs/tech-walk.json      # 149 budget steps
+python3 scripts/stsa/step-matrix.py --walk ~/Code/STSA-Ship/specs/tech-walk.json --steps 1-9
+python3 scripts/stsa/race-brief.py --race Cardassia --json /tmp/car.json
+python3 scripts/stsa/race-fill.py --all --dry            # the race-pass plan, no files
+python3 scripts/stsa/design-bill.py designs/*.design --race StarFleet
+python3 scripts/stsa/line-groups.py                      # research-cost groups
+python3 scripts/stsa/aar.py <run-root> --race Klingon    # after-action, per opponent
+python3 scripts/stsa/race-record.py                      # the race pass, rolled up
+bash scripts/stsa/arena-parallel.sh ~/Code/STSA-Ship/specs/matrix/step-001.txt 32 60 4
 ```
 
 Arena spec: one line per flight, `Attacker|Defender|tag[|wing]`, comments allowed, minimum two lines
@@ -200,3 +202,4 @@ A cluster is a **module catalogue**, not a hull family: hulls are gated per peop
 | `clusters/c11-vulcan.md` | cluster | C11 |
 | `tech-strategies.md` | tech-strategies | the mod's research strategies ST1-ST11, from the crawl and line logs |
 | `notes.md` | notes | loading, dataset caveats, dead content, what is missing |
+| `records/*.md` | records | full STSA-Ship knowledge migrated 2026-12-10 (crawl, line plans, orbital lines/doctrine, planet rig, instrumentation knobs, bridge/backfill rule in `line-variance.md`, E4 fill, feature request #568); designs/layouts left in the deprecated `~/Code/STSA-Ship` |
