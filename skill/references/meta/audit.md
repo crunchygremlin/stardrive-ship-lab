@@ -29,6 +29,7 @@ promotion, compaction, content change — never on a calendar.
 | B1 | every attempt row pairs with a runs/ ledger | audit.js | | |
 | B2 | failed probes stay OPEN (no row deleted; verdicts present) | audit.js | | |
 | B3 | lockbox has no sign-off queries from tuning runs | audit.js | | |
+| B4 | compaction reload path: sentinel + reload section in SKILL.md, sentinel pinned by test-lab-core.js (SPEC §9) | audit.js + `mcp/test-lab-core.js` | | |
 
 ## Log (append-only, one line per audit run)
 
@@ -36,3 +37,4 @@ promotion, compaction, content change — never on a calendar.
 |---|---|---|---|---|---|
 | 2026-12-12 | GREEN | 6/6 | 3/3 | — | first run, seeded with lab-core adoption |
 | 2026-12-12 | GREEN | 6/6 | 3/3 | — | audit.js |
+| 2026-12-12 | GREEN | 6/6 | 4/4 | — | audit.js |

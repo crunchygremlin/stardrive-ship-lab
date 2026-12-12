@@ -93,6 +93,12 @@ function checks() {
   const lock = exists(path.join(META, "lockbox.md")) ? read(path.join(META, "lockbox.md")) : "";
   const tuningHit = ledgers.some((f) => /lockbox/i.test(read(path.join(RUNS, f))) && /tuning.*scored|scored.*lockbox.*tun/i.test(read(path.join(RUNS, f))));
   push("B3", "B", lock.includes("Sign-off queries") && !tuningHit, "sign-off table present");
+  // B4 compaction reload path (lab-core SPEC §9): sentinel + reload section in SKILL.md,
+  // and the sentinel string pinned in the test so the pair cannot drift apart silently.
+  const hasSentinel = skill.includes("SENTINEL: SHIPLAB-MCP-v1") && skill.includes("Reload on compaction");
+  const testPath = path.join(__dirname, "test-lab-core.js");
+  const testPins = exists(testPath) && read(testPath).includes("SHIPLAB-MCP-v1");
+  push("B4", "B", hasSentinel && testPins, "sentinel+reload in SKILL.md, pinned in test-lab-core.js");
   return out;
 }
 

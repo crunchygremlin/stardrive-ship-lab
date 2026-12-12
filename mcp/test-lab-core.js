@@ -87,6 +87,8 @@ for (const needle of [
   "references/meta/attempt-index.md",
   "references/meta/lockbox.md",
   "references/meta/runs/<date>-<slug>.ledger.md",
+  "SENTINEL: SHIPLAB-MCP-v1",
+  "## Reload on compaction",
 ]) {
   ok(skill.includes(needle), `SKILL.md wires: ${needle.slice(0, 50)}`);
 }

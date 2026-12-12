@@ -27,7 +27,7 @@ ok(a.prevFailingFromLog("| 2026-01-01 | GREEN | 6/6 | 3/3 | — | note |").lengt
 // --- integration: live tree ---
 const res = a.checks();
 const byId = Object.fromEntries(res.map((r) => [r.id, r]));
-for (const id of ["A1", "A2", "A3", "A4", "A5", "A6", "B1", "B2", "B3"]) {
+for (const id of ["A1", "A2", "A3", "A4", "A5", "A6", "B1", "B2", "B3", "B4"]) {
   ok(byId[id] !== undefined, "check exists: " + id);
   ok(byId[id].ok === true, "live tree passes " + id + " (" + (byId[id] && byId[id].detail) + ")");
 }
