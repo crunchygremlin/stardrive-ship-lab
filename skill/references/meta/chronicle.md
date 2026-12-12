@@ -38,3 +38,4 @@ one imported champion (`Talon Slayer mk1`).
 - Attempts: `attempt-index.md` · Lockbox: `lockbox.md`
 - Evidence/claims: `evidence.md` · Runs: `runs/`
 - Entry point: `../../SKILL.md` (§10b routes to a mod's `00-index.md`)
+- Audit: `audit.md` — GREEN 2026-12-12 (A 6/6, B 3/3)
