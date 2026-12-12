@@ -38,3 +38,6 @@ promotion, compaction, content change — never on a calendar.
 | 2026-12-12 | GREEN | 6/6 | 3/3 | — | first run, seeded with lab-core adoption |
 | 2026-12-12 | GREEN | 6/6 | 3/3 | — | audit.js |
 | 2026-12-12 | GREEN | 6/6 | 4/4 | — | audit.js |
+| 2026-12-12 | GREEN | 6/6 | 4/4 | — | audit.js |
+| 2026-12-12 | GREEN | 6/6 | 4/4 | — | audit.js |
+| 2026-12-12 | RED | 6/6 | 3/4 | B2 | audit.js |
