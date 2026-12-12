@@ -35,8 +35,12 @@ This file is a learning procedure, used in this order:
 | stations / civilian bodies | §7c / §7d stubs -> `references/operations/` | job-specific bodies, loaded only for those builds |
 | the self-update | §11 | what you change in this file at the end of every run |
 | the learning matrix | `references/meta/evidence.md` (stub after the footer) | open questions, each with the flight that settles it |
+| the chronicle (Tier-0) | `references/meta/chronicle.md` | one-page current state — read first, before any register |
+| attempts + runs | `references/meta/attempt-index.md`, `references/meta/runs/*.ledger.md` | what changed and why, one row + one four-phase ledger per attempt (§11 step 6) |
 
 Nothing enters §1–§10 except through the matrix. Nothing leaves the matrix without a loss.
+
+**Load in tiers (lab-core SPEC §6) — splitting files saves nothing if every build loads everything.** T0: this file's routing + `references/meta/chronicle.md` (one page, current state). T1: the one section the brief names — via `shiplab_read` offset/limit or the catalog's `sections[]` offsets, not the whole file. T2: a whole large file or register, only when T1 contradicts itself or the question is register-wide. Beliefs live in `evidence.md`; changes live in `attempt-index.md` + `runs/` ledgers (§11) — do not merge the two tables.
 
 **No era cap.** Build from any hull and module the installed tree exposes. Freighters, stations and
 fighters are not duel hulls and do not belong on the combat ladder, but they are buildable designs with
@@ -1120,7 +1124,7 @@ on its own - this file (or its register `SCHEMA.md`) names it.
 | `references/movement/` | a hull has to arrive, warp, sit out a well, or hold a stance range | one engine mechanism per file (`m<N>-<slug>.md`: `m1-warp-end.md`, `m2-planet-inhibition.md`, `m3-warp-power.md`, `m4-damage-map.md`, `m5-combat-stance.md`): `engine`/`trigger`/`design`/`evidence` (file:line) /`open`; schema `SCHEMA.md` |
 | `references/fleet/` | designing for a flank, a screen, the command ship, or a fleet fight | one grouping mechanism per file (`f<N>-<slug>.md`): sort, place, stamp, move - quoted with lines and flights; schema `SCHEMA.md` |
 | `references/evolution/` | running or reading a breeding/era sweep, or pricing a tech line by research order | archetypes (`ARCHETYPES.md`), field (`FIELD.md`), findings (`FINDINGS.md`), kinetic walk (`KINETIC-WALK.md`), stances (`STANCES.md`), techlines (`TECHLINES.md`) (one walk per axis) + their JSON ledgers (`archetypes.json`, `techlines.json`, `ledger.json`, `lessons.json`, `production.json`, `gauntlet.json`, `field.json`, `b1-b4/*.json`); no schema file yet - the `.md` files carry their own tables |
-| `references/meta/` | setting a knob, pricing research, updating claims at end of a run | `knobs.md` (dial -> instrument metadata), `tech-clusters.md` (ten clusters + research walk + gates), `evidence.md` (the learning matrix: claims, tiers, noise floor, ablation protocol), `training-logic.md` (§12 corpus rules) |
+| `references/meta/` | setting a knob, pricing research, updating claims at end of a run | `knobs.md` (dial -> instrument metadata), `tech-clusters.md` (ten clusters + research walk + gates), `evidence.md` (the learning matrix: claims, tiers, noise floor, ablation protocol), `training-logic.md` (§12 corpus rules), `chronicle.md` (Tier-0 one-page state), `attempt-index.md` (what changed and why), `lockbox.md` (G6 champions, excluded from tuning), `runs/<date>-<slug>.ledger.md` (four-phase run ledgers) |
 | `references/operations/` | building a station, boarding ship, freighter, colony, construction or orbital hull | `stations-boarding.md` (§7c), `civilian-orbital.md` (§7d), `support-slot.md` (§7e) - job-specific bodies, not loaded for a fighting-hull build |
 | `references/nn/` | fitting or querying the design-duel graph (one node per prototype, edges per ordered matchup) | `RESEARCH-PLAN.md` (what the graph is for, flight budget) and `SCHEMA.md` (per-design/pool/lineage JSON shape - the contract for anything written there) |
 | `references/BOMBER-SCENARIOS.md`, `ANALYSIS-PROMPT.md`, `fleet-lab-README.md`, `kestrel-report.md` | bomber/planetary-attack builds, analysis prompt runs, fleet-lab harness use, kestrel carrier verdicts | standalone top-level references (no owning folder yet) - named here so the "only entry point" contract covers them; `BOMBER-SCENARIOS.md` is the bomber mechanism/procedure record (large) |
@@ -1189,6 +1193,8 @@ result is reported. The update is part of the run, not an optional tidy-up.
 4. **Recompute the header percentage** from the table at the top. A closed cell changes it; if the
    number did not move, say so and move on.
 5. **Update the header date**, and on a content change re-open every MEASURED cell whose trigger fired.
+6. **Append the attempt to the index and the run ledger** (`references/meta/attempt-index.md`, `references/meta/runs/<date>-<slug>.ledger.md`, four phases: numbers → hypotheses → execution → lesson). Beliefs go in the matrix (step 1); changes go here. A failed probe keeps its row, verdict OPEN. No ledger row, no reported result.
+7. **Refresh the chronicle if a standing lesson changed** (`references/meta/chronicle.md`, ≤ ~320 words, rewrite not append), and ghost-tag anything seeded or stale: `GHOST — unverified in this content`. The lockbox (`references/meta/lockbox.md`) is queried only at sign-off, never to tune.
 
 Never: hand-edit an `arena-*`/`duel-*` file, soften a claim to keep it, or write a step sentence the
 matrix cannot trace back to a file on disk.

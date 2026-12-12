@@ -59,6 +59,26 @@ function parseHeader(text) {
   return { title, ...meta, triggers };
 }
 
+// Retrieval pool (lab-core SPEC §6): T0 orientation, T1 named section/file, T2 whole register.
+function poolOf(rel) {
+  const p = rel.split(path.sep).join("/");
+  if (p === "SKILL.md" || /chronicle\.md$/.test(p)) return "T0";
+  if (/references\/meta\/(evidence|attempt-index|lockbox|training-logic)\.md$/.test(p)) return "T1";
+  if (/00-index\.md$/.test(p)) return "T1";
+  return "T2";
+}
+
+// Section offsets (## heading -> 1-based line) for T1 reads. Capped register map.
+function sectionsOf(text, cap) {
+  const out = [];
+  const lines = text.split(/\r?\n/);
+  for (let i = 0; i < lines.length && out.length < (cap || 40); i++) {
+    const m = lines[i].match(/^##\s+(.+)$/);
+    if (m) out.push({ heading: m[1].trim(), line: i + 1 });
+  }
+  return out;
+}
+
 function sectionOf(rel) {
   const parts = rel.split(path.sep);
   if (parts.length === 1) return "skill";
@@ -100,6 +120,8 @@ function buildCatalog(root = skillRoot()) {
       keywords: keywordsFor(rel, meta),
       bytes: buf.length,
       lines: text.split("\n").length,
+      pool: poolOf(rel),
+      sections: sectionsOf(text),
     });
   }
   return { root, entries, hash: h.digest("hex").slice(0, 16), count: entries.length };

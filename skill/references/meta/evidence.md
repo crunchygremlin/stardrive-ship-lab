@@ -38,7 +38,8 @@ into the procedure. The vocabulary is useful where it touches data and misleadin
   A step with no falsifier cannot be re-opened, so it is quietly wrong forever.
 
 So the ledger is what gets written down: three tiers, one claim per row, each row reproducible from its
-spec.
+spec. (Changes — what was tried and why — are a different table: `attempt-index.md`, fed by
+`runs/<date>-<slug>.ledger.md`; this file records beliefs, that one records attempts.)
 
 ### Tiers
 

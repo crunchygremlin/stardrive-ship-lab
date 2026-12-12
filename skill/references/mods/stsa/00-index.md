@@ -143,7 +143,7 @@ Per-cluster files `clusters/cN-*.md` still carry 0014 numbering/content — renu
 | C8 Orion | Orion Syndicate | `clusters/c7-orion.md` |
 | C9 Remnant | Remnant | `clusters/c8-remnant.md` |
 | C10 Romulan | Romulan | `clusters/c9-romulan.md` |
-| C11 Species8472 | Species8472 | (new in 0017; no file yet) |
+| C11 Species8472 | Species8472 | `clusters/c11-species8472.md` |
 | C12 fed | StarFleet | `clusters/c10-fed.md` |
 | C13 vulcan | vulcan | `clusters/c11-vulcan.md` |
 
@@ -199,7 +199,8 @@ A cluster is a **module catalogue**, not a hull family: hulls are gated per peop
 | `clusters/c8-remnant.md` | cluster | C8, the bench |
 | `clusters/c9-romulan.md` | cluster | C9 |
 | `clusters/c10-fed.md` | cluster | C10, StarFleet |
-| `clusters/c11-vulcan.md` | cluster | C11 |
+| `clusters/c11-vulcan.md` | cluster | C11 in 0014 numbering (0017 C13), stale |
+| `clusters/c11-species8472.md` | cluster | C11 in 0017 numbering, Species8472 (written 2026-12-11) |
 | `tech-strategies.md` | tech-strategies | the mod's research strategies ST1-ST11, from the crawl and line logs |
 | `notes.md` | notes | loading, dataset caveats, dead content, what is missing |
 | `records/*.md` | records | full STSA-Ship knowledge migrated 2026-12-10 (crawl, line plans, orbital lines/doctrine, planet rig, instrumentation knobs, bridge/backfill rule in `line-variance.md`, E4 fill, feature request #568); designs/layouts left in the deprecated `~/Code/STSA-Ship` |
