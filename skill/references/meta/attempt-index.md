@@ -15,6 +15,6 @@ scope: whole skill — one row per attempt; failed probes stay OPEN
 | 2026-12-12 | no standing audit → two-pass audit register + `mcp/audit.js` | event-triggered A/B audit with RED deep-eval trigger (SPEC §8) | gaps found ad hoc (calendar review would miss) | n/a (process) | first run GREEN A:6/6 B:3/3; A4 caught 2 prose citations | OPEN — overturned if next real gap surfaces outside an audit run | `runs/2026-12-12-audit.ledger.md` |
 | 2026-12-12 | compaction reload only in shiplab (SENTINEL `SHIPLAB-MCP-v1`) → hub + SPEC | add hub `HUB-COMPACT-v1` sentinel+reload, SPEC §9, audit B4 | compacted session won't keep acting on stale memory if sentinel is gone | n/a (process) | hub AGENTS.md + SPEC §9 + B4 check added; verified by audit GREEN and test suites | OPEN — overturned if a compaction occurs and the reload is not actually followed / misses a needed artefact | `runs/2026-12-12-hub-compaction.ledger.md` |
 
-| 2026-12-12 | `ships/LLM-8472 Venom mk1.design` | S8472_Frigate hull | Gate1 PASS worst Major (replaced generic laser with DisruptorBeamMk1) | `skill/references/meta/runs/2026-12-12-species8472-functional-set.ledger.md` |
+| 2026-12-12 | `ships/LLM-8472 Venom mk1.design` | S8472_Frigate hull | Gate1 PASS worst Major (keeps) replaced generic laser | `skill/references/meta/runs/2026-12-12-species8472-functional-set.ledger.md` |
 Rules: `unrecorded` is honest; failed probes stay OPEN; a claim-id
 hypothesis links both ways with `evidence.md`.
