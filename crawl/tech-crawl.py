@@ -28,15 +28,18 @@ import argparse
 import glob
 import importlib.util
 import json
+import math
 import os
 import re
 import shutil
 import subprocess
 import sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(HERE)
-INSTALLS = sorted(glob.glob(os.path.join(REPO, "stardrives", "stardrive[0-9]*")))
+HERE = os.path.dirname(os.path.abspath(__file__))          # crawl/
+SCRIPTS = os.path.join(os.path.dirname(HERE), "scripts", "stsa")
+REPO = HERE                                                # crawl/ holds designs/ + specs/
+SHIP_REPO = os.environ.get('STSA_SHIP_REPO') or os.path.expanduser('~/Code/STSA-Ship')
+INSTALLS = sorted(glob.glob(os.path.join(SHIP_REPO, "stardrives", "stardrive[0-9]*")))
 BENCH = ("Support Drone", "Medium Ancient Bomber", "Ancient Frigate")
 COMBAT = ("corvette", "frigate", "gunboat", "destroyer", "cruiser",
           "battleship", "capital", "carrier")
@@ -50,9 +53,9 @@ def _load(path, name):
     return mod
 
 
-rf = _load(os.path.join(HERE, "race-fill.py"), "race_fill")
+rf = _load(os.path.join(SCRIPTS, "race-fill.py"), "race_fill")
 S = rf.S
-aar = _load(os.path.join(HERE, "aar.py"), "aar")
+aar = _load(os.path.join(SCRIPTS, "aar.py"), "aar")
 
 
 BRIEF = {}
@@ -149,6 +152,21 @@ def best_pd(data, reach, board):
     return max(rows, key=lambda r: r.get("dps") or 0)["uid"] if rows else None
 
 
+def best_plant(data, reach, board):
+    """The race's own biggest core this rung can buy.
+
+    The filler plant (a 1x1 `NuclearReactorSmall`) lights guns but cannot feed
+    them: FreeBorg's 4,096-cell Cube reported 33 % coverage and a Critical
+    `PowerBudget` with 84 of them aboard.  A block core is the module the
+    power law asks for (store before flow, and enough flow for the guns), so
+    it is placed as its own module, not as filler.
+    """
+    rows = [r for r in data.get("plants") or []
+            if (r.get("reach") or 0) <= reach and r.get("uid") in board.mods
+            and board.cands(r["uid"], "bow")]
+    return max(rows, key=lambda r: r.get("flow_cell") or 0) if rows else None
+
+
 def best_plate(data, reach, lean):
     rows = [p for p in data.get("plates") or []
             if p["cells"] == 1 and (p.get("reach") or 0) <= reach]
@@ -203,6 +221,15 @@ def fit(race, reach, hull, role, cells):
             break
     if not board:
         sys.exit("%s: no live gun fits %s" % (race, hull))
+    core = best_plant(data, reach, board)
+    plant = core["uid"] if core else None
+    if core:
+        # Demand is the guns: the yard charges every mount at its average fire rate
+        # on top of idle draw, and a FreeBorg capital's 100-120 guns ask for 250-300
+        # flow each.  A plant count sized to the hull instead (1 per 350 cells) left
+        # the Sphere at 53 % and the Pyramid at 66 % - `PowerBudget` Major on both.
+        want = placed * 300.0 * 1.15
+        board.place_n(plant, max(1, int(math.ceil(want / core["flow"]))), "bow")
     pd = best_pd(data, reach, board)
     if pd:
         board.place_n(pd, max(1, cells // 90), "bow")
@@ -215,12 +242,14 @@ def fit(race, reach, hull, role, cells):
     command = rf.command_module(board, board.mods)
     if command:
         board.place_one(command, "aft")
+        if cells >= 700:            # `BackUpCommand` Major without a second bridge
+            board.place_one(command, "bow")
     lean = rf.STEEL.get(race, "SteelArmorSmall")
     plate = best_plate(data, reach, lean)
     return dict(race=race, reach=reach, hull=hull, role=role, cells=cells,
                 gun=gun["uid"], gun_stats=gun, pd=pd, shield=shield,
-                engine=engine, plate=plate, command=command, board=board,
-                guns=placed)
+                engine=engine, plate=plate, plant=plant, command=command,
+                board=board, guns=placed)
 
 
 def design_name(race, hull, reach):
@@ -229,32 +258,50 @@ def design_name(race, hull, reach):
 
 def build_one(plan):
     name = design_name(plan["race"], plan["hull"], plan["reach"])
+    out = os.path.join(REPO, "designs", slug(plan["race"]), name + ".design")
+    before = open(out, "rb").read() if os.path.exists(out) else None
     board = plan["board"]
     text = rf.layout_text(name, plan["race"], plan["hull"], plan["role"], 1,
                           plan["gun"], None, plan["engine"], plan["shield"],
                           plan["plate"], plan["command"], board)
-    # race-fill has no PD slot in its legend, so a PD block falls back to the gun
-    # letter and its 1x1 span contradicts a 2x2 gun.  Give it its own letter.
-    pd = plan.get("pd")
-    if pd:
-        text = text.replace("legend:\n", "legend:\nd %s\n" % pd, 1)
-        for (uid, x, y) in board.place:
-            if uid != pd:
-                continue
-            m = board.mods[uid]
-            old = "g %d-%d %d-%d" % (x, x + m["x"] - 1, y, y + m["y"] - 1)
-            text = text.replace(old, old.replace("g ", "d ", 1), 1)
+    # race-fill has no PD or block-core slot in its legend, so those blocks fall
+    # back to the gun letter and their span contradicts the gun's.  Give each its
+    # own letter, matched on the block's own coordinates so a same-size gun at
+    # another cell is never relabelled.
+    for letter, uid in (("d", plan.get("pd")), ("z", plan.get("plant"))):
+        if not uid:
+            continue
+        text = text.replace("legend:\n", "legend:\n%s %s\n" % (letter, uid), 1)
+        m = board.mods[uid]
+        coords = {"%d-%d %d-%d" % (x, x + m["x"] - 1, y, y + m["y"] - 1)
+                  for (u, x, y) in board.place if u == uid}
+        out = []
+        for ln in text.split("\n"):
+            head, _, rest = ln.partition(" ")
+            if head == "g" and rest in coords:
+                ln = "%s %s" % (letter, rest)
+            out.append(ln)
+        text = "\n".join(out)
     text = text.replace("evolution 1 of 3", "tech-crawl rung %d" % int(plan["reach"]))
     stance = "Artillery" if (plan["gun_stats"].get("range") or 0) >= 9000 else "ShortRange"
     text = text.replace("Combat: ShortRange", "Combat: %s" % stance)
-    out_dir = os.path.join(REPO, "designs", "crawl", slug(plan["race"]))
+    out_dir = os.path.join(REPO, "designs", slug(plan["race"]))
     os.makedirs(out_dir, exist_ok=True)
     lay = os.path.join(REPO, "specs", "layouts", "crawl-" + slug(name) + ".layout")
+    os.makedirs(os.path.dirname(lay), exist_ok=True)
     with open(lay, "w", encoding="utf-8") as fh:
         fh.write(text)
     out = os.path.join(out_dir, name + ".design")
     S.build(lay, out)
-    return name, out
+    # A build overwrites a committed design in place, so say which ones moved.
+    # (mosan: p_mxmm6htr_ce578e)
+    if before is None:
+        how = "new"
+    elif before == open(out, "rb").read():
+        how = "same"
+    else:
+        how = "CHANGED"
+    return name, out, how
 
 
 def install(paths):
@@ -282,7 +329,7 @@ def spec(races_):
         lines = ["# %s - tech crawl, fixed Remnant bench, both seats" % race]
         for reach, hull, role, cells in rungs(brief(race)):
             name = design_name(race, hull, reach)
-            if not os.path.exists(os.path.join(REPO, "designs", "crawl",
+            if not os.path.exists(os.path.join(REPO, "designs",
                                                slug(race), name + ".design")):
                 continue
             tag = "crawl-%s-%d" % (slug(race), int(reach))
@@ -299,7 +346,7 @@ def spec(races_):
     print("all: %d flights -> %s" % (len(all_lines), allpath))
 
 
-def score(races_):
+def score(races_, out_path=None):
     """Aggregate every crawl duel by design, then order it by race's rung.
 
     Full runs write one duel JSON per flight with the per-weapon ledger, the hull's
@@ -414,7 +461,8 @@ def score(races_):
                        % (reach, name, r["n"], r["dealt"], r["taken"], share, ex, hp, verdict))
             prev = dict(dealt=r["dealt"], taken=r["taken"], share=share)
         out.append("")
-    path = os.path.join(REPO, "specs", "crawl-ledger.md")
+    path = out_path or os.path.join(REPO, "specs", "crawl-ledger.md")
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     open(path, "w", encoding="utf-8").write("\n".join(out) + "\n")
     print("wrote %s (%d designs)" % (path, len(rows)))
 
@@ -428,6 +476,7 @@ def main():
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--races", help="comma separated")
     ap.add_argument("--clean", action="store_true")
+    ap.add_argument("--out", help="ledger path (default specs/crawl-ledger.md)")
     a = ap.parse_args()
     if a.clean:
         clean()
@@ -451,19 +500,20 @@ def main():
             prev = None
             for reach, hull, role, cells in rungs(data):
                 p = fit(race, reach, hull, role, cells)
-                key = (p["hull"], p["gun"], p["shield"], p["plate"], p["engine"])
+                key = (p["hull"], p["gun"], p["shield"], p["plate"],
+                       p["engine"], p["plant"])
                 if key == prev:          # the end rung bought no better module
                     continue
                 prev = key
-                name, out = build_one(p)
+                name, out, how = build_one(p)
                 made.append(out)
-                print("built %s  (%d x %s)" % (name, p["guns"], p["gun"]))
+                print("built %s  (%d x %s, %s)" % (name, p["guns"], p["gun"], how))
         install(made)
         print("installed %d designs into %d installs" % (len(made), len(INSTALLS)))
     if a.spec:
         spec(chosen or races())
     if a.score:
-        score(chosen or races())
+        score(chosen or races(), a.out)
     return 0
 
 

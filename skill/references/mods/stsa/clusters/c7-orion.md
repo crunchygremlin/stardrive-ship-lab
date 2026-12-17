@@ -1,44 +1,16 @@
-# STSA / C7 Orion - cluster
+# skill/references/mods/stsa/clusters/c7-orion.md — stored as Mosan graph nodes
 
-mod: Star Trek: Shattered Alliance
-kind: cluster
-id: C7
-scope: Orion Syndicate
+This file is stored as Mosan nodes made by an LLM plan. It is a pointer stub. Read the nodes for the content.
 
-Data only; the method is `../../../../SKILL.md`.
+- project: shiplab
+- file node: n_mxok27j1_a69534
+- sha256: d7910d0b97eec117b2bab0f3cdce855a77d74d081cf4e7b45ad3e51ec36987b9
+- nodes: 6 (file coverage 99.2%)
+- original backup: .nodify-backup/2026-12-15T10-25-10-795Z/c7-orion.md.orig.bak
 
-## Numbers
-
-| | |
-|---|---:|
-| designs | 24 |
-| broken | 9 |
-| on another race's hull | 14 |
-| by era (E1..E6) | 16 · 0 · 2 · 0 · 4 · 2 |
-| roles present | 5 of 19 |
-| race | Orion Syndicate (`ShipType Corsair`), 94 modules |
-
-Absent roles: battleship, bomber, capital, colony, construction, corvette, cruiser, freighter,
-platform, scout, ssp, supply, support, troop.
-
-## Catalogue
-
-Shares `ShipType Corsair` with C2, so `Style=Corsair` is ambiguous and the scan is first-match-wins -
-do not read this design count as authoritative. The same hull patch gives it
-`Corsair/HeavyFrigate` at 480; the best gun at that rung is `auto_turets_mk1` (75 dps/cell, 5,000,
-180°). No unique module family of its own.
-
-## Theme
-
-Pirate content fix first, layout second - identical to C2. `LLM-Ledger Corsair` mk1-mk3 flew the
-corvette pass at rung 480: 0.16x / 0.39x / 0.54x, all losses, the 5,000-range turret never bearing on
-the 10,000-range Gunship.
-
-## Gaps
-
-Nine broken designs, 14 foreign, five roles ever covered, and no era between E2 and E4. A pirate line
-for Orion is the same tech-file fix plus its own chassis.
-
-## Printed by
-
-`docs/status.md`; `python3 tools/race-brief.py --race "Orion Syndicate" --json`.
+- node: n_mxok27im_367696 — C7 cluster identity and scope (cluster-scope)
+- node: n_mxok27it_9382d5 — C7 Numbers (inventory)
+- node: n_mxok27iv_66c92b — C7 Catalogue (observation)
+- node: n_mxok27iw_0611c2 — C7 Theme (theme)
+- node: n_mxok27iy_2e63a4 — C7 Gaps (gaps)
+- node: n_mxok27iz_e23a1d — C7 Printed by (tool)

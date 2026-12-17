@@ -1,0 +1,119 @@
+Cardassia        r0      Cardassia/Car_Janissary      44 cells  LLM-Sabre Janissary r0
+Cardassia        r380    Cardassia/Car_Vasad         216 cells  LLM-Sabre Vasad r380
+Cardassia        r1280   Cardassia/Car_Makur         390 cells  LLM-Sabre Makur r1280
+Cardassia        r4780   Cardassia/Car_Loknar        449 cells  LLM-Sabre Loknar r4780
+Cardassia        r6600   Cardassia/Car_Kulinor       460 cells  LLM-Sabre Kulinor r6600
+Cardassia        r11280  Cardassia/Car_Hutet         978 cells  LLM-Sabre Hutet r11280
+Cardassia        r14781  Cardassia/Car_Brinok       1000 cells  LLM-Sabre Brinok r14781
+Cardassia        r23781  Cardassia/Car_Tonga        1126 cells  LLM-Sabre Tonga r23781
+Cardassia        r28350  Cardassia/Car_Tonga        1126 cells  LLM-Sabre Tonga r28350
+  dropped 6 unlit engine stub(s)
+crawl-llm-sabre-janissary-r0.layout -> LLM-Sabre Janissary r0
+  Cardassia/Car_Janissary: 8x12, 44 hull cells
+  26 placements, 38/44 = 86% fill, thrust 25,400
+  filler: Car_SteelArmorSmall x12, NuclearReactorSmall x3, Engine x6
+  plumbing: none
+  errors: 0
+  weapons:
+    FlakTurret                           382 dps  x4   arc  90  rng 4500
+    total 382 dps
+    coverage: bow 0.4k  fwd45 0.4k  beam 0.0k  aft135 0.0k  stern 0.0k
+  wrote /home/danny/Code/stardrive-ship-lab/crawl/designs/cardassia/LLM-Sabre Janissary r0.design
+built LLM-Sabre Janissary r0  (4 x FlakTurret)
+  dropped 9 unlit engine stub(s)
+crawl-llm-sabre-vasad-r380.layout -> LLM-Sabre Vasad r380
+  Cardassia/Car_Vasad: 14x37, 216 hull cells
+  115 placements, 207/216 = 96% fill, thrust 466,500
+  filler: Car_SteelArmorSmall x68, Engine x12, NuclearReactorSmall x12
+  plumbing: none
+  errors: 0
+  weapons:
+    auto_turets_mk1                    2,539 dps  x8   arc 180  rng 5000
+    total 2,539 dps
+    coverage: bow 2.5k  fwd45 2.5k  beam 2.5k  aft135 0.0k  stern 0.0k
+  wrote /home/danny/Code/stardrive-ship-lab/crawl/designs/cardassia/LLM-Sabre Vasad r380.design
+built LLM-Sabre Vasad r380  (8 x auto_turets_mk1)
+  dropped 12 unlit engine stub(s)
+crawl-llm-sabre-makur-r1280.layout -> LLM-Sabre Makur r1280
+  Cardassia/Car_Makur: 30x33, 390 hull cells
+  235 placements, 378/390 = 97% fill, thrust 863,200
+  filler: Car_SteelArmorSmall x123, NuclearReactorSmall x21, Engine x20
+  plumbing: none
+  errors: 0
+  weapons:
+    Car_PhotonTorpedoMk1             102,000 dps  x34  arc  90  rng 5000
+    LaserCannon                            3 dps  x4   arc  90  rng 3200
+    total 102,003 dps
+    coverage: bow 102.0k  fwd45 102.0k  beam 0.0k  aft135 0.0k  stern 0.0k
+  wrote /home/danny/Code/stardrive-ship-lab/crawl/designs/cardassia/LLM-Sabre Makur r1280.design
+built LLM-Sabre Makur r1280  (34 x Car_PhotonTorpedoMk1)
+  dropped 11 unlit engine stub(s)
+crawl-llm-sabre-loknar-r4780.layout -> LLM-Sabre Loknar r4780
+  Cardassia/Car_Loknar: 22x30, 448 hull cells
+  231 placements, 437/448 = 98% fill, thrust 1,949,700
+  filler: Car_CompositeAlloys_Small x74, Engine x34, NuclearReactorSmall x19
+  plumbing: none
+  errors: 0
+  weapons:
+    Car_PhotonTorpedoMk2             115,143 dps  x26  arc  90  rng 7100
+    EnergyPDHeavy                        120 dps  x4   arc 120  rng 4000
+    total 115,263 dps
+    coverage: bow 115.3k  fwd45 115.3k  beam 0.0k  aft135 0.0k  stern 0.0k
+  wrote /home/danny/Code/stardrive-ship-lab/crawl/designs/cardassia/LLM-Sabre Loknar r4780.design
+built LLM-Sabre Loknar r4780  (26 x Car_PhotonTorpedoMk2)
+  dropped 8 unlit engine stub(s)
+crawl-llm-sabre-kulinor-r6600.layout -> LLM-Sabre Kulinor r6600
+  Cardassia/Car_Kulinor: 24x39, 460 hull cells
+  252 placements, 452/460 = 98% fill, thrust 1,426,200
+  filler: Car_CompositeAlloys_Small x120, NuclearReactorSmall x33, Engine x18
+  plumbing: none
+  errors: 0
+  weapons:
+    Car_PhotonTorpedoMk3             160,000 dps  x14  arc 180  rng 12000
+    EnergyPDHeavy                        150 dps  x5   arc 120  rng 4000
+    total 160,150 dps
+    coverage: bow 160.2k  fwd45 160.2k  beam 160.0k  aft135 0.0k  stern 0.0k
+  wrote /home/danny/Code/stardrive-ship-lab/crawl/designs/cardassia/LLM-Sabre Kulinor r6600.design
+built LLM-Sabre Kulinor r6600  (14 x Car_PhotonTorpedoMk3)
+  dropped 60 unlit engine stub(s)
+crawl-llm-sabre-hutet-r11280.layout -> LLM-Sabre Hutet r11280
+  Cardassia/Car_Hutet: 52x60, 978 hull cells
+  502 placements, 918/978 = 94% fill, thrust 1,099,200
+  filler: Car_Crystal_Armor_Small x278, NuclearReactorSmall x75, Engine x76
+  plumbing: none
+  errors: 0
+  weapons:
+    Car_PhotonTorpedoMk3             388,571 dps  x34  arc 180  rng 12000
+    EnergyPDHeavy                        300 dps  x10  arc 120  rng 4000
+    total 388,871 dps
+    coverage: bow 388.9k  fwd45 388.9k  beam 388.6k  aft135 0.0k  stern 0.0k
+  wrote /home/danny/Code/stardrive-ship-lab/crawl/designs/cardassia/LLM-Sabre Hutet r11280.design
+built LLM-Sabre Hutet r11280  (34 x Car_PhotonTorpedoMk3)
+crawl-llm-sabre-brinok-r14781.layout -> LLM-Sabre Brinok r14781
+  Cardassia/Car_Brinok: 46x44, 1000 hull cells
+  558 placements, 1000/1000 = 100% fill, thrust 2,249,200
+  filler: Car_Crystal_Armor_Small x225, NuclearReactorSmall x120, Engine x36
+  plumbing: none
+  errors: 0
+  weapons:
+    Car_PhotonTorpedoMk3             388,571 dps  x34  arc 180  rng 12000
+    EnergyPDHeavy                        330 dps  x11  arc 120  rng 4000
+    total 388,901 dps
+    coverage: bow 388.9k  fwd45 388.9k  beam 388.6k  aft135 0.0k  stern 0.0k
+  wrote /home/danny/Code/stardrive-ship-lab/crawl/designs/cardassia/LLM-Sabre Brinok r14781.design
+built LLM-Sabre Brinok r14781  (34 x Car_PhotonTorpedoMk3)
+  dropped 69 unlit engine stub(s)
+crawl-llm-sabre-tonga-r23781.layout -> LLM-Sabre Tonga r23781
+  Cardassia/Car_Tonga: 38x50, 1126 hull cells
+  546 placements, 1057/1126 = 94% fill, thrust 3,162,500
+  filler: Car_ablative_ship_armor_Small x245, NuclearReactorSmall x58, Engine x124
+  plumbing: none
+  errors: 0
+  weapons:
+    Car_PhotonTorpedoMk3             445,714 dps  x39  arc 180  rng 12000
+    EnergyPDHeavy                        360 dps  x12  arc 120  rng 4000
+    total 446,074 dps
+    coverage: bow 446.1k  fwd45 446.1k  beam 445.7k  aft135 0.0k  stern 0.0k
+  wrote /home/danny/Code/stardrive-ship-lab/crawl/designs/cardassia/LLM-Sabre Tonga r23781.design
+built LLM-Sabre Tonga r23781  (39 x Car_PhotonTorpedoMk3)
+installed 8 designs into 4 installs

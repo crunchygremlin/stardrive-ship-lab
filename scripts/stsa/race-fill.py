@@ -45,7 +45,7 @@ FILL_ENGINE = "Engine"
 STEEL = {"Klingon": "Kli_SteelArmorSmall", "Romulan": "Rom_SteelArmorSmall",
          "FreeBorg": "Bor_SteelArmorSmall", "Cardassia": "Car_SteelArmorSmall",
          "vulcan": "Vul_SteelArmorSmall", "Dominion": "Dom_SteelArmorSmall",
-         "StarFleet": "Fed_SteelArmorSmall"}
+         "StarFleet": "Fed_SteelArmorSmall", "Species8472": "S8472_SteelArmorSmall"}
 
 # designs/ root is the Klingon line; every other race gets a folder.
 FOLDER = {"Cordrazine": "c1", "Draylok": "c1", "Human": "c1", "Kulrathi": "c1",
@@ -53,7 +53,7 @@ FOLDER = {"Cordrazine": "c1", "Draylok": "c1", "Human": "c1", "Kulrathi": "c1",
           "Corsairs": "cor", "Draugar": "cor", "Cardassia": "car",
           "Dominion": "dom", "FreeBorg": "borg", "Klingon": "",
           "Orion Syndicate": "orion", "Romulan": "rom", "StarFleet": "fed",
-          "vulcan": "vul"}
+          "vulcan": "vul", "Species8472": "s8472"}
 
 # One word per race; the hull name supplies the other half of the ship name.
 WORD = {"Cordrazine": "Ward", "Draylok": "Talon", "Human": "Charger",
@@ -61,7 +61,8 @@ WORD = {"Cordrazine": "Ward", "Draylok": "Talon", "Human": "Charger",
         "Ralyeh": "Psalm", "Vulfen": "Fang", "Corsairs": "Wake",
         "Draugar": "Barrow", "Cardassia": "Sabre", "Dominion": "Chain",
         "FreeBorg": "Node", "Klingon": "Blade", "Orion Syndicate": "Ledger",
-        "Romulan": "Talon", "StarFleet": "Sabre", "vulcan": "Sehlat"}
+        "Romulan": "Talon", "StarFleet": "Sabre", "vulcan": "Sehlat",
+        "Species8472": "Undine"}
 
 # The era-2 corvette, one per race: the hull a race can field once its first
 # weapon family is open (rung 480-700).  One hull per race, so the three

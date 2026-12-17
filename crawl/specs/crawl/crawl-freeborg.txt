@@ -41,3 +41,9 @@ LLM-Node Cube r23881|Medium Ancient Bomber|crawl-freeborg-23881
 Medium Ancient Bomber|LLM-Node Cube r23881|crawl-freeborg-23881
 LLM-Node Cube r23881|Ancient Frigate|crawl-freeborg-23881
 Ancient Frigate|LLM-Node Cube r23881|crawl-freeborg-23881
+LLM-Node Cube r28350|Support Drone|crawl-freeborg-28350
+Support Drone|LLM-Node Cube r28350|crawl-freeborg-28350
+LLM-Node Cube r28350|Medium Ancient Bomber|crawl-freeborg-28350
+Medium Ancient Bomber|LLM-Node Cube r28350|crawl-freeborg-28350
+LLM-Node Cube r28350|Ancient Frigate|crawl-freeborg-28350
+Ancient Frigate|LLM-Node Cube r28350|crawl-freeborg-28350

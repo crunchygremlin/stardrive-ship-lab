@@ -1,3 +1,6 @@
 
 __pycache__/
 *.pyc
+.nodify-backup/
+.mosan/*.db-wal
+.mosan/*.db-shm

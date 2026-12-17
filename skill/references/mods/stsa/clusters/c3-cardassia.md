@@ -1,53 +1,17 @@
-# STSA / C3 Cardassia - cluster
+# skill/references/mods/stsa/clusters/c3-cardassia.md — stored as Mosan graph nodes
 
-mod: Star Trek: Shattered Alliance
-kind: cluster
-id: C3
-scope: Cardassia
+This file is stored as Mosan nodes made by an LLM plan. It is a pointer stub. Read the nodes for the content.
 
-Data only; the method is `../../../../SKILL.md`.
+- project: shiplab
+- file node: n_mxojvzb0_350a88
+- sha256: 1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7
+- nodes: 7 (file coverage 99.6%)
+- original backup: .nodify-backup/2026-12-15T10-20-20-205Z/c3-cardassia.md.orig.bak
 
-## Numbers
-
-| | |
-|---|---:|
-| designs | 143 |
-| broken | 1 |
-| on another race's hull | 10 |
-| by era (E1..E6) | 95 · 14 · 6 · 2 · 24 · 2 |
-| roles present | 12 of 19 |
-| race | Cardassia (`ShipType Cardassia`), 135 modules |
-
-Absent roles: battleship, colony, construction, platform, prototype, ssp, supply.
-
-## Catalogue
-
-Torpedoes first: `Car_PhotonTorpedoMk1` 560, Mk2 2x3 5,273, `Car_HeavyPhotonTorpedoMk1/2`,
-`torpedo_bomb_mk1` 2x5 11,250. Disruptors second: `Car_DisruptorCannonMk1-3` and the 3x8
-`Car_DisruptorBeamMk3`. Free `LaserBeamTurret2x2` as filler. Race shields: `Car_frigate_shealds`,
-`Car_advanced_crusier_sheaild`, `Car_ArmoredShield4x4`, `Car_CanopyShield`.
-
-**The generic plates are dead here; the race's own is not.** `SteelArmorSmall`,
-`PlaSteelArmorSmall` and `CompositeAlloys` are DEAD for Cardassia, but `Car_SteelArmorSmall` is live at
-**reach 0** from free `ArmorTheory` (`race-brief.py --race Cardassia`). Ceramic (1,550) is the first
-upgrade. `PowerSolar` on the Dagger is a power decision, not a plate shortage.
-
-`Hull:` takes the HullName tag (`Cardassia/Car_Kimal`, not `Cardassian/Car_Kimal`); the wrong path
-compiles and then the game refuses it.
-
-## Theme
-
-The gunboat that arrives with more tubes than it should. Forced Labour (-25 % build, -25 % module hp)
-plus a free corvette hull: more hulls, leaner. Militaristic + Eagle Eyed, so massed 45-degree torpedoes
-land at bills where a beam ship would miss. `ShortRange` on tubes, `Artillery` from the 90/180° heavy
-battery. `LLM-Kimal Javelin mk1` (rung 560, 100 cells, 14,289 dps in six tubes) went 8-0 in four
-matchups; the corvette pass is `LLM-Sabre Kimal` mk1-mk3 at rung 600, exchange 1.95x / 3.30x / 3.85x.
-
-## Gaps
-
-No battleship at any era and no colony, construction, platform, supply or prototype design; E4 has no
-combat ship.
-
-## Printed by
-
-`python3 tools/race-brief.py --race Cardassia --json` for the live plate and hulls; scan for counts.
+- node: n_mxojvzan_061629 — C3 Cardassia cluster identity and scope (cluster-scope)
+- node: n_mxojvzas_b9eb41 — C3 inventory totals and race line (inventory)
+- node: n_mxojvzat_6a8b96 — C3 catalogue: torpedoes, disruptors, shields, armour, hull path (observation)
+- node: n_mxojvzav_a39df1 — C3 theme and Kimal/Sabre line (theme)
+- node: n_mxojvzaw_2d6f85 — C3 crawl 2026-12-13 v1.60.0018 (8 rungs) (result)
+- node: n_mxojvzay_f82950 — C3 gaps (gaps)
+- node: n_mxojvzaz_886220 — C3 printed by (tool)

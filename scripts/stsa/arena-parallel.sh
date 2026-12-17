@@ -19,8 +19,9 @@ chunk=${2:-100}
 seconds=${3:-60}
 installs=${4:-4}
 here=$(dirname "$(readlink -f "$0")")
-project=$(dirname "$here")
-root=$project/stardrives
+# agents/stsa/ moved one level down from tools/, so the repo root is two up.
+project=$(dirname "$(dirname "$here")")
+root=${STSA_SHIP_REPO:-$HOME/Code/STSA-Ship}/stardrives
 
 parts=${PARTS:-/tmp/stsa-parts}
 rm -rf "$parts"; mkdir -p "$parts"

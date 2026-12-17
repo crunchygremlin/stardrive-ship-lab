@@ -30,8 +30,9 @@ import tempfile
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROJECT = os.path.dirname(HERE)
-ERA_SCAN = os.path.join(os.path.dirname(PROJECT), 'era-explorer', 'era-scan.py')
+PROJECT = os.path.dirname(os.path.dirname(HERE))      # repo root, not scripts/
+SHIP_REPO = os.environ.get('STSA_SHIP_REPO') or os.path.expanduser('~/Code/STSA-Ship')
+ERA_SCAN = os.environ.get('ERA_SCAN') or os.path.expanduser('~/Code/era-explorer/era-scan.py')
 
 COMBAT = ('Turret', 'MainGun', 'MissileLauncher', 'Bomb')
 SHIP_ROLES = ('corvette', 'frigate', 'cruiser', 'battleship', 'capital', 'fighter')
@@ -53,12 +54,19 @@ def default_view(install=None, vanilla=None):
     The install's own Content is already patched by STSA, so reading it would count
     every mod file twice. This is the view the skill's commands assume.
     """
-    install = install or os.path.join(PROJECT, 'stardrives', 'stardrive1')
+    install = install or os.path.join(SHIP_REPO, 'stardrives', 'stardrive1')
+    # Callers pass either the install root or its game/ dir; normalise to game/.
+    game = (install if os.path.basename(os.path.normpath(install)) == 'game'
+            else os.path.join(install, 'game'))
     view = os.path.join(tempfile.gettempdir(), 'stsa-view')
     os.makedirs(os.path.join(view, 'game'), exist_ok=True)
     for name, target in (('Content', os.path.join(vanilla, 'game', 'Content')),
-                         ('Mods', os.path.join(install, 'game', 'Mods'))):
+                         ('Mods', os.path.join(game, 'Mods'))):
         link = os.path.join(view, 'game', name)
+        # A stale view (install moved, or /tmp cleared onto an old target) must be
+        # repointed, not kept: lexists() alone leaves the tool reading a dead tree.
+        if os.path.lexists(link) and os.path.realpath(link) != os.path.realpath(target):
+            os.unlink(link)
         if not os.path.lexists(link):
             os.symlink(target, link)
     return view

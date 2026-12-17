@@ -1,0 +1,609 @@
+{
+  "project": "shiplab",
+  "root": "/home/danny/Code/stardrive-ship-lab",
+  "file": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+  "model": "Glyph Cluster (Freebuff, LLM plan)",
+  "nodes": [
+    {
+      "key": "identity",
+      "title": "C1 cluster identity and scope",
+      "kind": "cluster-scope",
+      "text": "# STSA / C1 Cordrazine - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C1\nscope: Cordrazine, Draylok, Human, Kulrathi, Opteris, Pollops, Ralyeh, Vulfen\n\nData only; the method is `../../../../SKILL.md`. Flags and the rung ladder: `../00-index.md`,\n`../ladder.md`.",
+      "concept": "concept:cluster:C1",
+      "tags": [
+        "cluster",
+        "scope"
+      ],
+      "edges": [
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/mods/stsa/ladder.md"
+        }
+      ]
+    },
+    {
+      "key": "inventory",
+      "title": "C1 inventory totals",
+      "kind": "inventory",
+      "text": "## Numbers\n\n`docs/roster.md` and `docs/status.md`, scan 2026-12-03.\n\n| | |\n|---|---:|\n| designs | 1,182 |\n| broken | 43 |\n| on another race's hull | 466 |\n| by era (E1..E6) | 793 · 85 · 36 · 11 · 168 · 89 |\n| roles present | 19 of 19 |\n| races | 8 |",
+      "concept": "concept:cluster:C1",
+      "tags": [
+        "inventory",
+        "counts"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "race-counts",
+      "title": "C1 race design and module counts",
+      "kind": "race-counts",
+      "text": "| race | `ShipType` | designs | modules |\n|---|---|---:|---:|\n| Cordrazine | `Cordrazine` | 140 | 147 |\n| Draylok | `Draylok` | 156 | 151 |\n| Human | `Terran` | 268 | 194 |\n| Kulrathi | `Kulrathi` | 227 | 163 |\n| Opteris | `Opteris` | 100 | 153 |\n| Pollops | `Pollops` | 81 | 125 |\n| Ralyeh | `Ralyeh` | 135 | 141 |\n| Vulfen | `Vulfen` | 75 | 126 |",
+      "concept": "concept:cluster:C1",
+      "tags": [
+        "inventory",
+        "races"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-table-intro",
+      "title": "Cheapest hull table intro",
+      "kind": "table-intro",
+      "text": ".\n\nCheapest hull per rung, cells in brackets (`race-brief.py`):\n\n| race | corvette | frigate | cruiser | battleship | capital |\n|---|---|---|---|---|---|",
+      "concept": "concept:cluster:C1",
+      "tags": [
+        "hull",
+        "table"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "dial-intro",
+      "title": "Dial paragraph intro",
+      "kind": "dial-intro",
+      "text": "Dial separates them, not design: ",
+      "concept": "concept:cluster:C1",
+      "tags": [
+        "dial"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "weapon-torp-mk1",
+      "title": "Shared weapon energy_torpedo_mk1",
+      "kind": "weapon",
+      "text": "`energy_torpedo_mk1` (1x3, 45°, **875 dps/cell**, 5,000, by 700 or 600 Militaristic)",
+      "concept": "concept:weapon:energy_torpedo_mk1",
+      "tags": [
+        "weapon",
+        "shared",
+        "torpedo"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "weapon-torp-mk2",
+      "title": "Shared weapon energy_torpedo_mk2",
+      "kind": "weapon",
+      "text": "`energy_torpedo_mk2` (2x4, 727/cell, 8,000, by 2,600-2,700)",
+      "concept": "concept:weapon:energy_torpedo_mk2",
+      "tags": [
+        "weapon",
+        "shared",
+        "torpedo"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "weapon-phased-cannon",
+      "title": "Shared weapon phased_cannon",
+      "kind": "weapon",
+      "text": "`phased_cannon` (2x2, 180°, 72/cell,\n4,000, by 150)",
+      "concept": "concept:weapon:phased_cannon",
+      "tags": [
+        "weapon",
+        "shared",
+        "flank"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "placement",
+          "dst": "concept:placement:flank"
+        }
+      ]
+    },
+    {
+      "key": "weapon-auto-turets",
+      "title": "Shared weapon auto_turets_mk1",
+      "kind": "weapon",
+      "text": "`auto_turets_mk1` (2x4, 180°, 75/cell, 5,000) on the flanks",
+      "concept": "concept:weapon:auto_turets_mk1",
+      "tags": [
+        "weapon",
+        "shared",
+        "flank"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "placement",
+          "dst": "concept:placement:flank"
+        }
+      ]
+    },
+    {
+      "key": "weapon-phasor",
+      "title": "Shared weapon particalPhasor_beam_mk1",
+      "kind": "weapon",
+      "text": "the 15°\n`particalPhasor_beam_mk1` (1x3, 80/cell, 6,000) as a bow gun",
+      "concept": "concept:weapon:particalPhasor_beam_mk1",
+      "tags": [
+        "weapon",
+        "shared",
+        "bow"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "placement",
+          "dst": "concept:placement:bow"
+        }
+      ]
+    },
+    {
+      "key": "weapon-plasma",
+      "title": "Shared weapons Plasma_Thrower_Red/Purple",
+      "kind": "weapon",
+      "text": "`Plasma_Thrower_Red`/`Purple` as the\nknife fight",
+      "concept": "concept:weapon:Plasma_Thrower",
+      "tags": [
+        "weapon",
+        "shared",
+        "knife-fight"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "defence-armour",
+      "title": "Shared defence ablative_ship_armor_Small",
+      "kind": "defence",
+      "text": "`ablative_ship_armor_Small` (16,469 hp/cell at 19,330)",
+      "concept": "concept:defence:ablative_ship_armor_Small",
+      "tags": [
+        "defence",
+        "shared",
+        "armour"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "defence-shields",
+      "title": "Shared defence advanced_CanopyShields",
+      "kind": "defence",
+      "text": "`advanced_CanopyShields`\n(14,000 shield/cell at 18,200)",
+      "concept": "concept:defence:advanced_CanopyShields",
+      "tags": [
+        "defence",
+        "shared",
+        "shields"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-cordrazine",
+      "title": "Cheapest Cordrazine hulls by rung",
+      "kind": "cheapest-hull-row",
+      "text": "| Cordrazine | 100 Litving 36 | 480 Metving 88 | 1,380 Storving 214 | 4,880 Dodaving 422 | 11,380 Mordaving 971 |",
+      "concept": "concept:race:Cordrazine",
+      "tags": [
+        "hull",
+        "cheapest",
+        "rung"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-draylok",
+      "title": "Cheapest Draylok hulls by rung",
+      "kind": "cheapest-hull-row",
+      "text": "| Draylok | 100 Crescent 40 | 480 Scythe 96 | 1,380 Bird of Prey 388 | 4,880 Warbird 1,154 | 11,380 Sentinel 2,576 |",
+      "concept": "concept:race:Draylok",
+      "tags": [
+        "hull",
+        "cheapest",
+        "rung"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-human",
+      "title": "Cheapest Human hulls by rung",
+      "kind": "cheapest-hull-row",
+      "text": "| Human | 0 Hunter 48 | 380 HeavyGunboat 98 | 1,280 LightCarrier 420 | 4,780 Battleship 780 | 11,280 Dreadnought 1,376 |",
+      "concept": "concept:race:Terran",
+      "tags": [
+        "hull",
+        "cheapest",
+        "rung"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-kulrathi",
+      "title": "Cheapest Kulrathi hulls by rung",
+      "kind": "cheapest-hull-row",
+      "text": "| Kulrathi | 0 Razor 40 | 380 Claw 170 | 1,280 Mauler 336 | 4,780 Ravager 900 | 11,280 Yamamoto 1,616 |",
+      "concept": "concept:race:Kulrathi",
+      "tags": [
+        "hull",
+        "cheapest",
+        "rung"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-opteris",
+      "title": "Cheapest Opteris hulls by rung",
+      "kind": "cheapest-hull-row",
+      "text": "| Opteris | 0 Worker 40 | 380 Soldier 104 | 1,280 Chitin 388 | 4,780 Hiver 818 | 11,280 Queen 1,686 |",
+      "concept": "concept:race:Opteris",
+      "tags": [
+        "hull",
+        "cheapest",
+        "rung"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-pollops",
+      "title": "Cheapest Pollops hulls by rung",
+      "kind": "cheapest-hull-row",
+      "text": "| Pollops | 100 Thicket 26 | 480 Fern 92 | 1,380 Chrysalis 242 | 4,880 Corpse Flower 592 | 11,380 Entangler 1,621 |",
+      "concept": "concept:race:Pollops",
+      "tags": [
+        "hull",
+        "cheapest",
+        "rung"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-ralyeh",
+      "title": "Cheapest Ralyeh hulls by rung",
+      "kind": "cheapest-hull-row",
+      "text": "| Ralyeh | 100 Missionary 18 | 480 Zion 66 | 1,380 Acolyte 268 | 4,880 Sceptre 447 | 11,380 Godcaller 1,202 |",
+      "concept": "concept:race:Ralyeh",
+      "tags": [
+        "hull",
+        "cheapest",
+        "rung"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "hull-vulfen",
+      "title": "Cheapest Vulfen hulls by rung",
+      "kind": "cheapest-hull-row",
+      "text": "| Vulfen | 0 Type III 28 | 380 Type VII 142 | 1,280 Type X1 320 | 4,780 Type XIII 708 | 11,280 Type XIX1 1,411 |",
+      "concept": "concept:race:Vulfen",
+      "tags": [
+        "hull",
+        "cheapest",
+        "rung"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "theme-pattern",
+      "title": "C1 tactical pattern",
+      "kind": "theme",
+      "text": "Torpedoes on the centreline, cannons on the flanks, the lance on the bow; `ShortRange` while the\nbattery is inside 5,000, `Artillery` once the mk2 and plasma arrive.",
+      "concept": "concept:cluster:C1",
+      "tags": [
+        "theme",
+        "tactics"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "uses_tactic",
+          "dst": "concept:tactic:ShortRange"
+        },
+        {
+          "rel": "uses_tactic",
+          "dst": "concept:tactic:Artillery"
+        }
+      ]
+    },
+    {
+      "key": "dial-vulfen",
+      "title": "Vulfen dial effect",
+      "kind": "dial",
+      "text": "Vulfen assault (-20 % cost, +0.2 aim, -20 % module hp)",
+      "concept": "concept:race:Vulfen",
+      "tags": [
+        "dial",
+        "race"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "dial-kulrathi",
+      "title": "Kulrathi dial effect",
+      "kind": "dial",
+      "text": "Kulrathi\nhouse (-20 %/+20 %)",
+      "concept": "concept:race:Kulrathi",
+      "tags": [
+        "dial",
+        "race"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "dial-human",
+      "title": "Human dial effect",
+      "kind": "dial",
+      "text": "Human plain Militaristic",
+      "concept": "concept:race:Terran",
+      "tags": [
+        "dial",
+        "race"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "dial-opteris",
+      "title": "Opteris dial effect",
+      "kind": "dial",
+      "text": "Opteris `Blind` (-0.2 aim, so a `Bridge` +6\n`TargetAccuracy` is worth most there)",
+      "concept": "concept:race:Opteris",
+      "tags": [
+        "dial",
+        "race",
+        "aim"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "countered_by",
+          "dst": "concept:module:Bridge"
+        }
+      ]
+    },
+    {
+      "key": "dial-cordrazine-ralyeh",
+      "title": "Cordrazine and Ralyeh dial effect",
+      "kind": "dial",
+      "text": "Cordrazine and Ralyeh +20 % hp but start at 100",
+      "concept": "concept:race:Cordrazine",
+      "tags": [
+        "dial",
+        "race"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:race:Ralyeh"
+        }
+      ]
+    },
+    {
+      "key": "dial-draylok-pollops",
+      "title": "Draylok and Pollops dial effect",
+      "kind": "dial",
+      "text": "Draylok -20 %\ncost, Pollops no dial at all",
+      "concept": "concept:race:Draylok",
+      "tags": [
+        "dial",
+        "race"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:race:Pollops"
+        }
+      ]
+    },
+    {
+      "key": "first-ship",
+      "title": "First ship of record LLM-Hunter Lance mk1",
+      "kind": "ship-record",
+      "text": "First ship of record: `LLM-Hunter Lance mk1` (Human, 48 cells, rung 560, build 436) 2W 0D 2L after the\nengine swap, tube lands 186,733 raw on the drone and cannot return fire from the 10,000-range gunship.",
+      "concept": "concept:ship:LLM-Hunter Lance mk1",
+      "tags": [
+        "ship",
+        "record"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:race:Terran"
+        }
+      ]
+    },
+    {
+      "key": "gaps",
+      "title": "C1 gaps",
+      "kind": "gaps",
+      "text": "466 designs sit on another race's hull, the largest foreign share in the mod; 43 are broken. Roles are\nall present. The corvette pass covered all eight races at rungs 600-700 with three fits each.",
+      "concept": "concept:cluster:C1",
+      "tags": [
+        "gaps"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "tool-scan",
+      "title": "Tool for inventory: stsa-scan.py",
+      "kind": "tool",
+      "text": "`python3 tools/stsa-scan.py --repo stardrives/stardrive1 --mod \"Star Trek\" --out docs` for the\ninventory",
+      "concept": "concept:tool:stsa-scan.py",
+      "tags": [
+        "tool"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "key": "tool-race-brief",
+      "title": "Tool for hulls and dials: race-brief.py",
+      "kind": "tool",
+      "text": "`python3 tools/race-brief.py --race <race> --json` for the hulls and dials.",
+      "concept": "concept:tool:race-brief.py",
+      "tags": [
+        "tool"
+      ],
+      "edges": [
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    }
+  ]
+}

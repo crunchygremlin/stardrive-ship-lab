@@ -1,0 +1,37 @@
+# Species8472 - tech crawl, fixed Remnant bench, both seats
+LLM-Undine S8472 Raider r0|Support Drone|crawl-species8472-0
+Support Drone|LLM-Undine S8472 Raider r0|crawl-species8472-0
+LLM-Undine S8472 Raider r0|Medium Ancient Bomber|crawl-species8472-0
+Medium Ancient Bomber|LLM-Undine S8472 Raider r0|crawl-species8472-0
+LLM-Undine S8472 Raider r0|Ancient Frigate|crawl-species8472-0
+Ancient Frigate|LLM-Undine S8472 Raider r0|crawl-species8472-0
+LLM-Undine S8472 Frigate r380|Support Drone|crawl-species8472-380
+Support Drone|LLM-Undine S8472 Frigate r380|crawl-species8472-380
+LLM-Undine S8472 Frigate r380|Medium Ancient Bomber|crawl-species8472-380
+Medium Ancient Bomber|LLM-Undine S8472 Frigate r380|crawl-species8472-380
+LLM-Undine S8472 Frigate r380|Ancient Frigate|crawl-species8472-380
+Ancient Frigate|LLM-Undine S8472 Frigate r380|crawl-species8472-380
+LLM-Undine S8472 Cruiser r1280|Support Drone|crawl-species8472-1280
+Support Drone|LLM-Undine S8472 Cruiser r1280|crawl-species8472-1280
+LLM-Undine S8472 Cruiser r1280|Medium Ancient Bomber|crawl-species8472-1280
+Medium Ancient Bomber|LLM-Undine S8472 Cruiser r1280|crawl-species8472-1280
+LLM-Undine S8472 Cruiser r1280|Ancient Frigate|crawl-species8472-1280
+Ancient Frigate|LLM-Undine S8472 Cruiser r1280|crawl-species8472-1280
+LLM-Undine S8472 Battleship r4780|Support Drone|crawl-species8472-4780
+Support Drone|LLM-Undine S8472 Battleship r4780|crawl-species8472-4780
+LLM-Undine S8472 Battleship r4780|Medium Ancient Bomber|crawl-species8472-4780
+Medium Ancient Bomber|LLM-Undine S8472 Battleship r4780|crawl-species8472-4780
+LLM-Undine S8472 Battleship r4780|Ancient Frigate|crawl-species8472-4780
+Ancient Frigate|LLM-Undine S8472 Battleship r4780|crawl-species8472-4780
+LLM-Undine S8472 Titan r14781|Support Drone|crawl-species8472-14781
+Support Drone|LLM-Undine S8472 Titan r14781|crawl-species8472-14781
+LLM-Undine S8472 Titan r14781|Medium Ancient Bomber|crawl-species8472-14781
+Medium Ancient Bomber|LLM-Undine S8472 Titan r14781|crawl-species8472-14781
+LLM-Undine S8472 Titan r14781|Ancient Frigate|crawl-species8472-14781
+Ancient Frigate|LLM-Undine S8472 Titan r14781|crawl-species8472-14781
+LLM-Undine S8472 Titan r28350|Support Drone|crawl-species8472-28350
+Support Drone|LLM-Undine S8472 Titan r28350|crawl-species8472-28350
+LLM-Undine S8472 Titan r28350|Medium Ancient Bomber|crawl-species8472-28350
+Medium Ancient Bomber|LLM-Undine S8472 Titan r28350|crawl-species8472-28350
+LLM-Undine S8472 Titan r28350|Ancient Frigate|crawl-species8472-28350
+Ancient Frigate|LLM-Undine S8472 Titan r28350|crawl-species8472-28350

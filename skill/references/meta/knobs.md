@@ -1,46 +1,34 @@
-# Knobs - every dial you can set, and the instrument that reads it back
+# skill/references/meta/knobs.md — stored as Mosan graph nodes
 
-kind: metadata
-topic: knobs
-scope: general (vanilla mechanisms; a mod adds its own dials in its resource directory)
-source: extracted verbatim from `../../SKILL.md` on 2026-12-10 (slim-pass); `SKILL.md` is the router and keeps a stub here. Edit this file, not a copy in SKILL.md.
+This file is stored as Mosan nodes made by an LLM plan. It is a pointer stub. Read the nodes for the content.
 
-Damage dealt and damage taken are **not knobs**. They are the scoreboard, and they sit downstream of
-every dial below. A result that names a scoreboard number and no dial has no cause in it and cannot be
-reproduced; a probe that moves two dials at once is measured against nothing.
+- project: shiplab
+- file node: n_mxok4af3_505aba
+- sha256: c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77
+- nodes: 24 (file coverage 99.4%)
+- original backup: .nodify-backup/2026-12-15T10-26-47-826Z/knobs.md.orig.bak
 
-| # | knob | what you set, in the file | the instrument that reads it back | row |
-|---|---|---|---|---|
-| 1 | hull | `Hull=` - cells, role, mass headroom | `slots`, `mass`, completion %, REACH gap | §10 |
-| 2 | gun rung | weapon module x count | `gunRange`, samples `desiredRange`, hits csv `weapon` | §3.1, M5 |
-| 3 | burst store | reactors (~100 store each) + `CombatEngine_2x1` (2,000) | `powerStore` vs `energyPerShot`; `OneTimeFireEfficiency`, `LowBurstPowerTime` | §3.2, M23 |
-| 4 | continuous flow | `Fusion Reactor` count (310/s each) | `recharge` vs `consumed`; `LowWeaponPowerTime` | §3.2, M19 |
-| 5 | defence split | shield cells vs armour cells | json `ShieldAbsorbed` / `ArmorAbsorbed` / `SystemAbsorbed` per weapon | §4.2, M6, M18 |
-| 6 | facing | where the wall and the guns sit in x | hits csv `defense` per row | §4.3, M7 |
-| 7 | engines | engine module x count | `MaxSTLSpeed`, REACH close time, samples `a_speed` | §4.4, M17 |
-| 8 | conduit topology | which cells are `PowerConduit` | `weaponTime` - a consumer with no producer never fires | §7 |
-| 9 | stance | `DefaultCombatState` | samples `desiredRange`, closest approach | §4.1, §5 |
-| 10 | ordnance depth | lockers vs launchers | `ordMax`, `ammoTime`, hit rows after the magazine empties | §3.2, M20 |
-| 11 | shield stripping | `SiphonBeamTurret2x2` x count | victim `shieldPowerAfter` falling ~12/tick while `raw` stays 0 | M22 |
-| 12 | enemy power | `IonBeamTurret2x2` (`PowerDamage`) | victim power store, then its `LowWeaponPowerTime` | M24 |
-| 13 | enemy systems | `EMPTurret2x2` (`EMPDamage` > `EmpTolerance`) | module shutdown; armour only, never through shields (`ShipModule.cs:963`) | M25 |
-| 14 | enemy position | tractor / repulsion beams | samples `distance` over time | M26 |
-| 15 | interception | PD modules | missile rows that stop landing - currently invisible, M9 | M9 |
-| 16 | wing (hangar ship) | hangar slot `hangarShipUID`; `STARDRIVE_COMBAT_WING` or the 4th spec field | json `Carriers[].Hangars[].Launched[]` damage/hits | §7b |
-| 17 | carrier sensor range | `Sensor1x2` / `Sensor2x2` count | json `AttackerSensor`; launch radius = sensor radius | §7b |
-| 18 | station stance | `DefaultCombatState` in the `.design` (station hull has 0 thrust) | json `DefaultCombatState`/`CombatState`; samples `combatState`, `desiredRange` | §7c |
-| 19 | troop bay + barracks | `TroopAssaultBay` count; barracks `TroopsSupplied` | snapshot `TroopBays`/`TroopCount`/`MechanicalBoardingDefense`; json `TroopLandings`, `Boardings` | §7c |
-| 20 | cargo share | hold modules x cells against the hull's surface | derived `Role` and `CargoSpaceMax` in the spawn snapshot | §7d |
-| 21 | orbital slot | station vs platform role; `IsShipyard` hull | colony screen orbital count (27 / 3), `GetMaintenanceCost` | §7d |
-| 22 | module placement (damage map) | which cells carry armour vs store/reactor/gun, within slot `Restrictions` | `MODULEDIED` pooled by cell (fleet) or hits-csv by `moduleX/moduleY` (arena); re-probe deaths/hull% | m4, M39, M40 |
-
-Two rules the table encodes:
-
-* **One knob, one instrument.** If you cannot name the column that reads a dial back, you cannot claim
-  the dial - you can only describe the fight.
-* **Store before flow, flow before guns** (M23). A hull whose store is smaller than one shot has zero
-  dps whatever the reactor arithmetic says, and the yard says so before you spend a flight on it.
-
-Knobs 1-10 are cell-for-cell trades: every one is bought by giving up cells of something else, so a
-knob is only ever worth its opportunity cost. Knobs 11-15 are the drain family - they spend cells on
-denying the enemy rather than damaging him, and 11 is the only one with a measured answer so far.
+- node: n_mxok4adx_368dc1 — Knobs intro and table header (dial-intro)
+- node: n_mxok4ae0_7b57de — Knob 1: hull (knob)
+- node: n_mxok4ae2_98a9bd — Knob 2: gun rung (knob)
+- node: n_mxok4ae3_adf687 — Knob 3: burst store (knob)
+- node: n_mxok4ae5_e3eb2b — Knob 4: continuous flow (knob)
+- node: n_mxok4ae6_fcc2ad — Knob 5: defence split (knob)
+- node: n_mxok4ae8_9f50da — Knob 6: facing (knob)
+- node: n_mxok4ae9_cf9860 — Knob 7: engines (knob)
+- node: n_mxok4aea_7e2aa1 — Knob 8: conduit topology (knob)
+- node: n_mxok4aec_dfd9a4 — Knob 9: stance (knob)
+- node: n_mxok4aed_471858 — Knob 10: ordnance depth (knob)
+- node: n_mxok4aee_486020 — Knob 11: shield stripping (knob)
+- node: n_mxok4aeg_cc0f4e — Knob 12: enemy power (knob)
+- node: n_mxok4aeh_2d7d59 — Knob 13: enemy systems (knob)
+- node: n_mxok4aej_15b9ff — Knob 14: enemy position (knob)
+- node: n_mxok4ael_f3fd7f — Knob 15: interception (knob)
+- node: n_mxok4aem_e35969 — Knob 16: wing (hangar ship) (knob)
+- node: n_mxok4aeo_6298bb — Knob 17: carrier sensor range (knob)
+- node: n_mxok4aet_7ef2c4 — Knob 18: station stance (knob)
+- node: n_mxok4aew_4d11da — Knob 19: troop bay + barracks (knob)
+- node: n_mxok4aey_8a0954 — Knob 20: cargo share (knob)
+- node: n_mxok4aez_9d9802 — Knob 21: orbital slot (knob)
+- node: n_mxok4af0_ba090d — Knob 22: module placement (damage map) (knob)
+- node: n_mxok4af2_b43f24 — Knobs rules: one knob one instrument; store before flow before guns (dial-intro)
