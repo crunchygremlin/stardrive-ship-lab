@@ -45,7 +45,7 @@ const CONTRACT =
   "Usage contract: status first and after compaction; before a long run write step in one line with mosan_state; " +
   "state after each finished step; note for a kept fact, choice or wall; save a note by default, skip only secrets, raw logs or one-off debug chatter with no choice kept; if you state a fact or a choice in your final answer, save a Mosan note for it first; a kept choice includes keeping a default, for example keeping CRLF line ends, or a repeat count or timing bound; end order: closeout, then review, then a notes sweep (list facts and kept choices in your final-answer draft, save a note for each kept choice with no note), then mosan_propose if the review found a skill/rule change, then a final mosan_state as the last call; log after a run you will report; " +
   "read and propose before a skill/rule edit; before you edit PLAN.md or any skill, rule or instruction file, even in the middle of the work, read past proposals for that file/target (mosan_read kind=proposal, file or target), then call mosan_propose first; closeout before every final answer, even when no file changed (text then says what you checked); " +
-  "skill-update contract: the model writes the real rule/change into the skill or plan and adds the proposal ref id on that rule, for example [p_...]: <rule>. The proposal stores the full record: reason, evidence, change, check, result, files and target. A rejected proposal writes nothing to the skill. Before a new change, read old proposals for the same file/target to avoid loops; " +
+  "skill-update contract: the model writes the real rule/change into the skill or plan and adds the proposal ref id on that rule, for example (mosan: p_...). The proposal stores the full record: reason, evidence, change, check, result, files and target. A rejected proposal writes nothing to the skill. Before a new change, read old proposals for the same file/target to avoid loops; " +
   "that last state text (last_result) names each proposal id and its status (applied, rejected, or deferred), or says none found; do not end a turn on a review result; review is also the place for helped/blocked/better; " +
   "wrong-project guard: a write to a project whose root does not contain server_cwd is refused; set confirm_root:true only when the user asked you to switch projects; " +
   "for each cause in the last review, file one mosan_propose with from_review set to that review note id; " +
@@ -103,6 +103,7 @@ const TOOLS = [
             goal: { type: "string" },
             blocked: {},
             meta: { type: "object" },
+            final: { type: "boolean" },
           },
         },
       },
@@ -124,6 +125,7 @@ const TOOLS = [
                 tags: { type: "array", items: { type: "string" } },
         meta: { type: "object", description: "Optional small structured fields." },
         model: { type: "string", description: "Model name that made this note. Optional; the server fills it from the session or MOSAN_MODEL when you omit it." },
+        confirm_root: { type: ["boolean", "string"], description: "Set true only when the user asked you to switch projects. Allows a write when server_cwd is not under the project root." },
       },
       required: ["project", "text"],
     },
@@ -142,6 +144,7 @@ const TOOLS = [
         tags: { type: "array", items: { type: "string" } },
         meta: { type: "object", description: "Small structured metrics (counts, scores, ids)." },
         model: { type: "string", description: "Model name that made this log. Optional; the server fills it from the session or MOSAN_MODEL when you omit it." },
+        confirm_root: { type: ["boolean", "string"], description: "Set true only when the user asked you to switch projects. Allows a write when server_cwd is not under the project root." },
       },
       required: ["project", "text"],
     },
@@ -192,6 +195,7 @@ const TOOLS = [
         tags: { type: "array", items: { type: "string" } },
         meta: { type: "object", description: "Optional small structured fields." },
         model: { type: "string", description: "Model name that made this closeout note. Optional; the server fills it from the session or MOSAN_MODEL when you omit it." },
+        confirm_root: { type: ["boolean", "string"], description: "Set true only when the user asked you to switch projects. Allows a write when server_cwd is not under the project root." },
       },
       required: ["project", "text"],
     },
@@ -213,6 +217,7 @@ const TOOLS = [
         tags: { type: "array", items: { type: "string" } },
         meta: { type: "object", description: "Optional small structured fields." },
         model: { type: "string", description: "Model name that made this review note. Optional; the server fills it from the session or MOSAN_MODEL when you omit it." },
+        confirm_root: { type: ["boolean", "string"], description: "Set true only when the user asked you to switch projects. Allows a write when server_cwd is not under the project root." },
       },
       required: ["project"],
     },
@@ -220,7 +225,7 @@ const TOOLS = [
   {
         name: "mosan_propose",
     description:
-      "You are about to edit PLAN.md, a skill, rule or instruction file, even in the middle of the work. First read past proposals for the same file/target (mosan_read kind='proposal', file or target). Then call this to record target, reason, evidence note ids and the proposed change. When the proposal answers a cause in a review, set from_review to that review note id: one proposal per cause, and the server counts them against the causes in that review. The model makes the real skill/plan edit. Put the rule/change in the skill and add the proposal ref id on that rule, for example: [p_...]: <rule>. Keep the full reason, evidence, check and result here in the proposal, not copied into the skill. If you reject the proposal, write nothing to the skill. After your check, update status to checked, applied or rejected with the result. If you cannot settle a review cause this turn, file it deferred instead of rejected: status deferred, from_review set, defer_reason saying why it stays open, defer_until saying when or what closes it. A deferred proposal counts for its cause and does not block the final state, and it shows in status open_deferred until you apply or reject it later. After the last proposal, the next call must be a final mosan_state; its last_result names each proposal id and its status (applied, rejected, or deferred), or says none found.",
+      "You are about to edit PLAN.md, a skill, rule or instruction file, even in the middle of the work. First read past proposals for the same file/target (mosan_read kind='proposal', file or target). Then call this to record target, reason, evidence note ids and the proposed change. When the proposal answers a cause in a review, set from_review to that review note id: one proposal per cause, and the server counts them against the causes in that review. The model makes the real skill/plan edit. Put the rule/change in the skill and add the proposal ref id on that rule, for example: (mosan: p_...). Keep the full reason, evidence, check and result here in the proposal, not copied into the skill. If you reject the proposal, write nothing to the skill. After your check, update status to checked, applied or rejected with the result. If you cannot settle a review cause this turn, file it deferred instead of rejected: status deferred, from_review set, defer_reason saying why it stays open, defer_until saying when or what closes it. A deferred proposal counts for its cause and does not block the final state, and it shows in status open_deferred until you apply or reject it later. After the last proposal, the next call must be a final mosan_state; its last_result names each proposal id and its status (applied, rejected, or deferred), or says none found.",
     inputSchema: {
       type: "object",
       properties: {
@@ -462,10 +467,11 @@ function handleProject(args) {
 
 function handleState(args) {
   if (!args.project) return err("project is required");
-  const slug = store.slugOf(args.project);
-  store.ensureProject(args.project);
   const guard = rootGuardError(args.project, args.confirm_root ?? (args.patch && args.patch.confirm_root));
   if (guard) return err(guard);
+  if (!store.getProject(args.project)) return err("Project not registered: " + args.project + ". Register it with mosan_project first.");
+  const slug = store.slugOf(args.project);
+  store.ensureProject(args.project);
   if (args.patch && typeof args.patch === "object") {
     if (isFinalStatePatch(args.patch)) {
       const open = allWarnings(slug);
@@ -603,7 +609,7 @@ function reviewProposalWarnings(slug) {
   const needed = reviewCauseCount(rev);
   if (!needed) return warnings;
   const proposals = (store.listProposals(slug, { limit: 200 }).proposals || []);
-  const linkedCount = proposals.filter((p) => p.from_review === rev.id).length;
+  const linkedCount = proposals.filter((p) => p.from_review === rev.id && (p.status === "applied" || p.status === "rejected" || p.status === "deferred")).length;
   const legacyCount = proposals.filter((p) => Array.isArray(p.evidence) && p.evidence.includes(rev.id)).length;
   if (linkedCount >= needed) return warnings;
   // Back-compat: proposals filed before from_review existed satisfy the count via evidence.
@@ -615,19 +621,22 @@ function reviewProposalWarnings(slug) {
 function planEditWarnings(slug) {
   const warnings = [];
   const notes = (store.readNotes(slug, { limit: 200 }).notes || []).slice().reverse();
-  let hit = null;
+  const proposals = (store.listProposals(slug, { limit: 200 }).proposals || []);
+  const matching = [];
   for (const n of notes) {
     if (n.kind === "review" || n.kind === "closeout") continue;
     const t = String(n.text || "");
-    const fileHit = /(PLAN\.md|plan file|skill file|rule file|AGENTS\.md|instruction file)/i.test(t);
+    const files = Array.isArray(n.files) ? n.files : [];
+    const fileHitText = /(PLAN\.md|plan file|skill file|rule file|AGENTS\.md|instruction file)/i.test(t);
+    const fileHitFiles = files.some((f) => /(PLAN\.md|AGENTS\.md|skill|rule file|instruction)/i.test(String(f)));
     const verbHit = /\b(fixed|edited|rewrote|changed|updated)\b/i.test(t);
-    if (fileHit && verbHit) hit = n;
+    if ((fileHitText || fileHitFiles) && verbHit) matching.push(n);
   }
-  if (!hit) return warnings;
-  const proposals = (store.listProposals(slug, { limit: 200 }).proposals || []);
-  const covered = proposals.some((p) => String(p.ts || "") >= String(hit.ts || "") || String(p.updated || "") >= String(hit.ts || ""));
-  if (!covered) {
-    warnings.push("Note " + hit.id + " says a plan/skill/rule file was edited, but no mosan_propose came after it. Call mosan_propose before you edit PLAN.md or any skill/rule file; the file gets only one short sentence plus a (mosan: proposal_id) pointer.");
+  for (const hit of matching) {
+    const covered = proposals.some((p) => String(p.ts || "") >= String(hit.ts || "") || String(p.updated || "") >= String(hit.ts || ""));
+    if (!covered) {
+      warnings.push("Note " + hit.id + " says a plan/skill/rule file was edited, but no mosan_propose came after it. Call mosan_propose before you edit PLAN.md or any skill/rule file; the file gets only one short sentence plus a (mosan: proposal_id) pointer.");
+    }
   }
   return warnings;
 }
@@ -690,6 +699,7 @@ function handleCloseout(args) {
   if (!text) return err("text is required");
   const guard = rootGuardError(args.project, args.confirm_root);
   if (guard) return err(guard);
+  if (!store.getProject(args.project)) return err("Project not registered: " + args.project + ". Register it with mosan_project first.");
   const slug = store.slugOf(args.project);
   store.ensureProject(args.project);
 
