@@ -1,15 +1,19 @@
 {
   "name": "stardrive-ship-lab-mcp",
-  "version": "0.1.0",
-  "description": "MCP server for the StarDrive ship-lab skill: live search/read over skill/ and references/, no content copy.",
+  "version": "0.3.0",
+  "description": "MCP server for the StarDrive ship lab: reads and writes the ship-lab Mosan graph (project shiplab). No content files. Graph test suite in test-graph.js (mosan: p_mxrb6gr4_dbdd8e).",
   "bin": { "stardrive-ship-lab-mcp": "server.js" },
   "main": "server.js",
-  "files": ["server.js", "catalog.js", "build-catalog.js", "README.md", "skill/**"],
-  "engines": { "node": ">=18" },
+  "files": ["server.js", "shiplab-nodes.js", "mosan/**", "README.md"],
+  "engines": { "node": ">=22" },
   "license": "UNLICENSED",
   "scripts": {
     "start": "node server.js",
-    "catalog": "node build-catalog.js",
-    "test": "node test-client.js"
+    "test": "node test-client.js",
+    "test:lab-core": "node test-lab-core.js",
+    "test:audit": "node test-audit.js",
+    "test:graph": "node test-graph.js",
+    "test:all": "node test-lab-core.js && node test-audit.js && node test-graph.js && node test-client.js",
+    "audit": "node audit.js"
   }
 }

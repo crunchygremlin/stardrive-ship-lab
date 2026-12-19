@@ -427,7 +427,10 @@ const GRAPH_COLORS = {
   rule: '#7ee787', 'design-state': '#9ee0e0', result: '#ffb86c', knob: '#ff9ad5',
   weapon: '#ff8a65', defence: '#81c784', inventory: '#4dd0e1', theme: '#f48fb1',
   tool: '#b39ddb', gaps: '#ef9a9a', 'cluster-scope': '#a5d6a7', observation: '#90caf9',
-  log: '#ffcc80', note: '#cfd8dc', closeout: '#b0bec5', lesson: '#c5e1a5', proposal: '#ce93d8'
+  log: '#ffcc80', note: '#cfd8dc', closeout: '#b0bec5', lesson: '#c5e1a5', proposal: '#ce93d8',
+  matrix: '#ffab91', 'matrix-row': '#ffab91', 'table-row': '#ffe082', 'table-intro': '#d7ccc8',
+  'skill-map': '#80cbc4', 'progress-row': '#c5e1a5', goal: '#a5d6a7', procedure: '#90caf9',
+  command: '#bcaaa4', query: '#80deea', stance: '#f0b67f', audit: '#9fa8da', chronicle: '#a1887f'
 };
 const GRAPH_PALETTE = ['#4fc3f7','#ba68c8','#aed581','#ffd54f','#4db6ac','#e57373','#90a4ae','#f06292'];
 

@@ -11,7 +11,7 @@ there to be flown, but the game tree is never the only copy.
 
 | kind | home | tracked? |
 |---|---|---|
-| **Skill / tools / references** | `skill/`, `scripts/` in ship-lab | yes |
+| **MCP / Mosan / tools** | `mcp/`, `.mosan/`, `scripts/` in ship-lab | yes |
 | **Ship packs (final products)** | `ships/<pack>/` in ship-lab | yes — a pack is the shippable product |
 | **Working designs** (being flown/prototyped) | `game/Content/ShipDesigns/Prototypes/` (game tree, loaded by the engine), mirrored into ship-lab `ships/` when promoted | working copy only; canonical copy is the pack |
 | **Evolution intermediates** (knob designs, screening sweeps, lineage piles) | run output under `combat-data/` (logs) | **no** — never packed, however good one looks |
@@ -31,12 +31,13 @@ there to be flown, but the game tree is never the only copy.
   is the current pack store, pre-pack-taxonomy. New packs go in `ships/<pack-name>/`;
   the flat files are grandfathered and get grouped when their pack is named.
 
-## Where things actually are today (2026-12-09)
+## Where things actually are today (2026-12-18)
 
-- Skill canonical: `stardrive-ship-lab/skill/SKILL.md` (+ `references/`).
-  The fire path `combat-data/skills/llm-ship-construction/` is a symlink stub.
-- MCP server: `stardrive-ship-lab/mcp/` (zero-dependency stdio server, live-reads `skill/`).
-  Content edits are visible without restart; server-code edits need a client restart. See `mcp/README.md`.
+- Skill / Mosan: the old skill file is archived at `stardrive-ship-lab/archive/SKILL.md.2026-12-18`.
+  Skill content and references live in the Mosan graph (`stardrive-ship-lab/.mosan/mosan.db`,
+  project `shiplab`). The old fire path `combat-data/skills/llm-ship-construction/` is removed.
+- MCP server: `stardrive-ship-lab/mcp/` (zero-dependency stdio server, reads Mosan live).
+  DB edits are visible without restart; server-code edits need a client restart. See `mcp/README.md`.
 - Tools canonical: `stardrive-ship-lab/scripts/tools/` and `scripts/fleet-lab/`.
   The three tracked `.sh` wrappers in fire are symlinks to them.
 - Designs: 100 tracked flat in ship-lab `ships/` (+ 70 in `ships/packs/`, + 99
@@ -45,12 +46,14 @@ there to be flown, but the game tree is never the only copy.
   untracked `FB*` latest-run designs, of which 3 are tracked).
 - Evolution piles (`combat-data/evolution/b1..b4/*.json`, pools, gen logs):
   run output in fire, gitignored, deliberately not in either repo. The
-  evolution *code and method docs* are in ship-lab `skill/references/evolution/`.
+  evolution *code and method docs* are in ship-lab Mosan nodes under
+  `references/evolution/...`.
 - Flight logs, arena/duel JSON: `combat-data/` only, by design.
 
 ## For the next agent (DeepSeek and friends)
 
-1. Write new skill/tool/reference material into this repo, not into fire.
+1. Write new build knowledge into the ship-lab Mosan graph (through the shiplab MCP tools or the
+   tools in `mcp/`), and new tools into `scripts/` in this repo, not into fire.
 2. To fly a design, copy it into `Prototypes/`; to keep it, promote it into a
    pack under `ships/`.
 3. Do not create a new canonical home. If a file must exist in fire to run,

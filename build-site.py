@@ -5,23 +5,20 @@
 
 Reads:
 
-    skill/SKILL.md, skill/references/   (this checkout)      -> skill/SKILL.md, skill.html
+    .mosan/mosan.db (this checkout, project shiplab)      -> skill.html counts, crawl.html counts
     combat-data/STATE.html (game checkout, --source)      -> state.html (body reused)
     ships/*.design (this checkout, flat only)              -> ships.html
     scripts/tools/*.py, scripts/specs/ (this checkout)     -> scripts/
-    skill/references/mods/stsa/records/{tech-crawl,crawl-ledger}.md,
     crawl/designs/, crawl/specs/ (this checkout)           -> crawl.html, crawl/
 
-The skill-page generation reads the canonical skill from this checkout
-(`Path(__file__).parent / "skill"`), not from the game checkout's combat-data
-mirror. --source is the StarDrive checkout, used only for STATE.html; it
-defaults to $STARDRIVE_ROOT, then /mnt/fire/StarDrive, and the build refuses
-to write anything if that file is missing. Ships, scripts and the crawl page
-are all read from this checkout (ships/*.design flat, scripts/, and the
-STSA records under skill/references/mods/stsa/records/ plus crawl/), so a
-default run no longer depends on the game checkout beyond STATE.html or on
-the deprecated ~/Code/STSA-Ship. Writes the pages next to this file by
-default, and in that in-place case never removes or overwrites a source tree
+The skill and the STSA crawl records live in the ship-lab Mosan database
+(`.mosan/mosan.db`, project `shiplab`) and are served by the ship-lab MCP server;
+no skill or reference file is read here. --source is the StarDrive checkout, used
+only for STATE.html; it defaults to $STARDRIVE_ROOT, then /mnt/fire/StarDrive, and
+the build refuses to write anything if that file is missing. Ships, scripts and
+the crawl designs/specs are read from this checkout, so a default run does not
+depend on the game checkout beyond STATE.html. Writes the pages next to this file
+by default, and in that in-place case never removes or overwrites a source tree
 that is its own destination. Edit templates here.
 """
 
@@ -30,6 +27,7 @@ import html
 import pathlib
 import re
 import shutil
+import sqlite3
 import sys
 
 PAGES = [
@@ -140,9 +138,50 @@ def _here():
     return pathlib.Path(__file__).resolve().parent
 
 
+MOSAN_PROJECT = "shiplab"
+MOSAN_CRAWL_LEDGER = "references/mods/stsa/records/crawl-ledger.md"
+
+
+def _mosan_db(here):
+    return here / ".mosan" / "mosan.db"
+
+
 def matrix_rows(here):
-    ev = (here / "skill" / "references" / "meta" / "evidence.md").read_text(encoding="utf-8")
-    return [ln for ln in ev.splitlines() if re.match(r"^\| (?:\*\*)?M\d+", ln)]
+    """The evidence-matrix rows, read as Mosan nodes (references/meta/evidence.md)."""
+    db = _mosan_db(here)
+    if not db.is_file():
+        return []
+    con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+    try:
+        texts = [r[0] or "" for r in con.execute(
+            "SELECT text FROM nodes WHERE project=? AND kind='matrix-row'", (MOSAN_PROJECT,))]
+    finally:
+        con.close()
+    return [ln for ln in texts if re.match(r"^\| (?:\*\*)?M\d+", ln)]
+
+
+def crawl_stats(here):
+    """Race count and ledger rows, read as Mosan nodes (not the removed references)."""
+    db = _mosan_db(here)
+    if not db.is_file():
+        return 0, []
+    con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+    try:
+        races = con.execute(
+            "SELECT COUNT(*) FROM nodes n JOIN edges e ON e.project=n.project AND e.src=n.id "
+            "JOIN nodes f ON f.project=n.project AND f.id=e.dst "
+            "WHERE n.project=? AND e.rel='in_file' AND n.kind='table-intro' "
+            "AND f.kind='resource-file-graph' AND json_extract(f.body,'$.meta.path')=? "
+            "AND n.text LIKE '## %'", (MOSAN_PROJECT, MOSAN_CRAWL_LEDGER)).fetchone()[0]
+        texts = [r[0] or "" for r in con.execute(
+            "SELECT n.text FROM nodes n JOIN edges e ON e.project=n.project AND e.src=n.id "
+            "JOIN nodes f ON f.project=n.project AND f.id=e.dst "
+            "WHERE n.project=? AND e.rel='in_file' AND n.kind='table-row' "
+            "AND f.kind='resource-file-graph' AND json_extract(f.body,'$.meta.path')=?",
+            (MOSAN_PROJECT, MOSAN_CRAWL_LEDGER))]
+    finally:
+        con.close()
+    return races, [ln for ln in texts if re.match(r"^\| \d+", ln)]
 
 
 def inline(text):
@@ -544,8 +583,8 @@ def index_page(ships_count, rows_count, open_count, crawl_races=17, crawl_ships=
 <div class="grid">
  <a class="card" href="state.html"><b>State</b><span>Readiness, the champions by module signature, and
  the frontier the era line really falls on.</span></a>
- <a class="card" href="skill.html"><b>The skill</b><span>The whole construction procedure: knobs, tech
- clusters, the ten steps, and the matrix of what is still unearned.</span></a>
+ <a class="card" href="skill.html"><b>The skill</b><span>The construction procedure now lives in
+ the ship-lab Mosan graph and MCP server; this page gives the route.</span></a>
  <a class="card" href="ships.html"><b>{ships_count} ships</b><span>Every hand-authored design, its
  signature and its cell layout.</span></a>
  <a class="card" href="data.html"><b>Data</b><span>What 5,425 flights weigh, and what fits on
@@ -611,92 +650,68 @@ about building ships in it, published from
 # --------------------------------------------------------------------------- skill
 
 def skill_page(src, out):
-    # Canonical skill lives in this checkout (skill/), not in the game checkout.
-    # `src` is kept for signature compatibility; it is no longer read here.
-    skill_root = _here() / "skill"
-    text = (skill_root / "SKILL.md").read_text(encoding="utf-8")
-    (out / "skill").mkdir(parents=True, exist_ok=True)
-    if not _same(out / "skill/SKILL.md", skill_root / "SKILL.md"):
-        (out / "skill/SKILL.md").write_text(text, encoding="utf-8")
-    # Every register travels with the skill: the mods, strategies, movement and fleet
-    # directories are read from the same package, so a site copy without them routes to nothing.
-    refs = skill_root / "references"
-    dest = out / "skill/references"
-    _copy_tree(refs, dest)
-    indexes = sorted((dest / "mods").glob("*/00-index.md"))
-    sheet_links = ", ".join('<a href="skill/references/mods/%s/00-index.md">%s</a>'
-                            % (i.parent.name, i.parent.name) for i in indexes) or "none"
-    body, toc = markdown(text)
-    # the h1 becomes the page header, so drop the duplicate from the body
-    body = re.sub(r"^<h1[^>]*>.*?</h1>\s*", "", body, count=1, flags=re.S)
-    entries = [e for e in toc if e[0] in (2, 3)][1:]
-    aside = "<h2>On this page</h2>" + "".join(
-        '<a class="l%d" href="#%s">%s</a>' % (lvl, hid, label) for lvl, label, hid in entries)
+    # The skill is in Mosan now; no skill file is read or copied.
+    del src, out
     rows = len(matrix_rows(_here()))
+    body = """
+<h2>The skill is in Mosan</h2>
+<p>The construction procedure, the reference files and the fleet-design guide now live as linked
+nodes in the ship-lab Mosan database (<code>.mosan/mosan.db</code>, project <code>shiplab</code>).
+The <code>stardrive-ship-lab</code> MCP server serves them live through <code>shiplab_status</code>
+and <code>shiplab_query</code>.</p>
+<p>The old skill file is archived at <code>archive/SKILL.md.2026-12-18</code>. No reference file remains
+in the working tree. Start a build with <code>shiplab_status</code>, call
+<code>shiplab_mod_detect</code> before reading any number, then query rules, gotchas and the hull,
+cluster or module you are building.</p>
+"""
+    aside = ('<h2>Route</h2><p class="note">shiplab_status &rarr; shiplab_mod_detect &rarr; '
+             'shiplab_query</p>')
     return shell("The skill", "skill.html", body,
-                 lede="The construction procedure itself: the knobs and the instrument that reads each "
-                      "one, the ten tech clusters, the frozen steps, and the learning matrix below them.",
-                 facts="<span>sections: <b>&sect;0&ndash;&sect;11</b></span><span>matrix: <b>%d rows</b></span>"
-                       "<span>era: <b>1,830</b></span><span>updated: <b>every run</b></span>"
-                       '<span>raw: <b><a href="skill/SKILL.md">SKILL.md</a></b></span>'
-                       '<span>mod resources: <b>%s</b></span>' % (rows, sheet_links),
+                 lede="The construction procedure is now read from the ship-lab Mosan graph by the MCP server.",
+                 facts="<span>matrix: <b>%d rows</b></span><span>source: <b>shiplab Mosan</b></span>"
+                       "<span>archive: <b>archive/SKILL.md.2026-12-18</b></span>" % rows,
                  aside=aside)
 
 
 # --------------------------------------------------------------------------- instrumentation
 
 def crawl_page(out):
-    """The tech crawl, from this checkout only.
-
-    Canonical docs are skill/references/mods/stsa/records/{tech-crawl,
-    crawl-ledger}.md (crawl/specs/*.md are pointer stubs to them); designs,
-    specs and tech-crawl.py are the local crawl/ copies, verified identical
-    to the deprecated STSA-Ship originals. No path outside this repo is read.
-    """
+    """The tech crawl: designs and specs from crawl/; the crawl records live in Mosan."""
     here = _here()
-    records = here / "skill" / "references" / "mods" / "stsa" / "records"
-    doc = (records / "tech-crawl.md").read_text(encoding="utf-8")
-    ledger = (records / "crawl-ledger.md").read_text(encoding="utf-8")
     designs = here / "crawl" / "designs"
     n_ships = len(list(designs.glob("*/*.design")))
-    n_races = len(re.findall(r"^## (.+)$", ledger, re.M))
-    rows = [ln for ln in ledger.splitlines() if re.match(r"^\| \d+", ln)]
+    n_races, rows = crawl_stats(here)
     passes = sum(1 for ln in rows if ln.rstrip().endswith("| ok |"))
 
     dest = out / "crawl"
     _copy_tree(designs, dest / "designs")
     (dest / "specs").mkdir(parents=True, exist_ok=True)
-    # In-place, dest/specs/*.md ARE the tracked pointer stubs in crawl/specs/;
-    # publishing the canonical records there would overwrite the stubs.
-    if not _same(dest / "specs" / "tech-crawl.md", here / "crawl" / "specs" / "tech-crawl.md"):
-        _copy_file(records / "tech-crawl.md", dest / "specs/tech-crawl.md")
-    if not _same(dest / "specs" / "crawl-ledger.md", here / "crawl" / "specs" / "crawl-ledger.md"):
-        _copy_file(records / "crawl-ledger.md", dest / "specs/crawl-ledger.md")
+    for name in ("tech-crawl.md", "crawl-ledger.md"):
+        src = here / "crawl" / "specs" / name
+        if src.is_file() and not _same(dest / "specs" / name, src):
+            _copy_file(src, dest / "specs" / name)
     _copy_file(here / "crawl" / "specs" / "crawl-all.txt", dest / "specs/crawl-all.txt")
     _copy_tree(here / "crawl" / "specs" / "crawl", dest / "specs/crawl")
     _copy_file(here / "crawl" / "tech-crawl.py", dest / "tech-crawl.py")
 
-    body, toc = markdown(doc)
-    body = re.sub(r"^<h1[^>]*>.*?</h1>\s*", "", body, count=1, flags=re.S)
-    lbody, _ = markdown(ledger)
-    lbody = re.sub(r"^<h1[^>]*>.*?</h1>\s*", "", lbody, count=1, flags=re.S)
-    body = (body + '<h2 id="ledger">The ledger</h2>\n<p class="note">Six flights per design, '
-            'both seats, 60 s. Verdicts compare each rung with the one below it.</p>\n' + lbody)
-    entries = [(2, "The ledger", "ledger")] + [e for e in toc if e[0] == 2]
-    aside = "<h2>On this page</h2>" + "".join(
-        '<a class="l%d" href="#%s">%s</a>' % (lvl, hid, label) for lvl, label, hid in entries)
-    aside += ('<h2>Raw</h2><a href="crawl/specs/crawl-ledger.md">ledger (md)</a>'
-              '<a href="crawl/specs/tech-crawl.md">campaign notes</a>'
-              '<a href="crawl/specs/crawl-all.txt">594-flight spec</a>'
-              '<a href="crawl/tech-crawl.py">tech-crawl.py</a>')
+    body = """
+<h2>Crawl records moved to Mosan</h2>
+<p>The tech-crawl notes and the damage ledger now live in the ship-lab Mosan database. Query them
+with the <code>stardrive-ship-lab</code> MCP server under
+<code>file=references/mods/stsa/records/tech-crawl.md</code> and
+<code>file=references/mods/stsa/records/crawl-ledger.md</code>.</p>
+<p>The designs and specs on this page are copied from <code>crawl/</code> in the ship-lab repository.</p>
+"""
+    aside = ('<h2>Raw files</h2><a href="crawl/specs/crawl-all.txt">crawl-all.txt</a>'
+             '<a href="crawl/tech-crawl.py">tech-crawl.py</a>')
     return shell("Tech crawl", "crawl.html", body,
                  lede="Every researchable race, one design per hull rung, up to the end of its tech "
-                      "tree and flown against the same Remnant bench. The curve is the point: each "
-                      "rung should deal no less damage and lose no more of its hull than the one below.",
+                      "tree and flown against the same Remnant bench. The records are in Mosan; the "
+                      "designs and specs are here.",
                  facts="<span>races: <b>%d</b></span><span>designs: <b>%d</b></span>"
                        "<span>flights: <b>%d</b></span><span>transitions passing: <b>%d / %d</b></span>"
                        "<span>window: <b>60 s</b></span>"
-                       % (n_races, n_ships, len(rows) * 6, passes, len(rows) - n_races),
+                       % (n_races, n_ships, len(rows) * 6, passes, max(len(rows) - n_races, 0)),
                  aside=aside)
 
 
@@ -886,8 +901,7 @@ def main(argv=None):
     open_count = sum(1 for ln in matrix_rows_list
                      if ln.strip().strip("|").split("|")[-1].strip().lower().startswith("open"))
 
-    ledger_text = (here / "skill" / "references" / "mods" / "stsa" / "records" / "crawl-ledger.md").read_text(encoding="utf-8")
-    crawl_races = len(re.findall(r"^## (.+)$", ledger_text, re.M))
+    crawl_races, _ = crawl_stats(here)
     crawl_ships = len(list((here / "crawl" / "designs").glob("*/*.design")))
 
     (out / "index.html").write_text(index_page(ships_count, rows, open_count,

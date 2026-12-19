@@ -1,28 +1,71 @@
 #!/usr/bin/env node
 // server.js — stardrive-ship-lab MCP server (zero dependencies, stdio JSON-RPC 2.0).
 //
-// Design rule that makes development painless: this file is *transport only*.
-// It never caches content. Every tools/call re-reads the skill tree from disk
-// (catalog.js::buildCatalog), so editing a resource file is picked up live —
-// no model restart. A restart is needed only when server.js/catalog.js change.
+// Transport only. Every read and write goes to the ship-lab Mosan DB through
+// shiplab-nodes.js and mosan/store.js. No skill file is read. Every tools/list
+// is rebuilt live from the DB, so new kinds/tags/concepts appear without a
+// server restart. Server-code edits need a client restart.
 //
 // Logs go to stderr; stdout is the JSON-RPC stream. Do not print to stdout.
 
+"use strict";
+
 const fs = require("fs");
+const os = require("os");
 const path = require("path");
 const readline = require("readline");
-const { SENTINEL, skillRoot, buildCatalog, searchCatalog } = require("./catalog");
 const nodesDb = require("./shiplab-nodes");
 const store = require("./mosan/store");
 
-
 const PROTOCOL_VERSION = "2024-11-05";
-const SERVER_INFO = { name: "stardrive-ship-lab", version: "0.2.0" };
-const ROOT = skillRoot();
+const SERVER_INFO = { name: "stardrive-ship-lab", version: "0.3.0" };
+const SENTINEL = "SHIPLAB-MCP-v1";
+const DEFAULT_GAME_DIR = "/mnt/fire/StarDrive/game";
+
+// Decision history is part of the route: read kind=decision before a build and save one decision note per build choice (mosan: p_mxua7k9g_c22ff1).
+// The shipbuild process lives in the hub node (tag shipbuild-process) and its step nodes, not in this route (mosan: p_mxueq6ka_5776c0).
+const ROUTE = [
+  "1. Call shiplab_status first.",
+  "2. Call shiplab_mod_detect before reading any number.",
+  "3. Read the shipbuild process: shiplab_query tag=shipbuild-process (the hub), then shiplab_query related_to=<hub id> depth=2 limit=50. Follow the steps in order; the process is nodes, not this text.",
+  "4. Query the hull, cluster or module you work on; read kind=rule, kind=gotcha and kind=decision, or call shiplab_step_check step=<slug>.",
+  "5. Save each discovery and build decision with shiplab_rule, shiplab_note (kind=decision: the choice, why, the rejected option), shiplab_check_log or shiplab_state; attach it to a step with step=<slug> or edges=[{rel,dst}].",
+  "6. Change the process by adding nodes and edges: new step = shiplab_note kind=procedure with tag step:<slug> and a part_of edge to the hub; connect existing nodes with shiplab_link; replace a node with a new node that supersedes it.",
+  "7. End with the lab closeout and review notes.",
+].join(" ");
+
+const RELOAD_RULE =
+  "Reload rule: if " + SENTINEL + " is absent from your context, the context was compacted. " +
+  "Call shiplab_status again to get the sentinel, route, state and live schema.";
+
+const NODE_RULE =
+  "Node rule: save one idea, one command or one query per node; link each new node to its step or related nodes (edges=[{rel,dst}] or step=<slug>). The shipbuild process is nodes: read the hub with shiplab_query tag=shipbuild-process, and change it by adding nodes and edges, not by editing the server.";
+
+const EDGE_SCHEMA = {
+  type: "array",
+  items: {
+    type: "object",
+    properties: { rel: { type: "string" }, dst: { type: "string" } },
+    required: ["rel", "dst"],
+  },
+  description: "Edges to add: [{rel, dst}]. dst is a node id or concept:* (e.g. part_of a step node id, about concept:process:shipbuild). A new concept:family:leaf in dst seeds that concept.",
+};
+const STEP_SCHEMA = {
+  type: "string",
+  description: "Step slug or name (e.g. 'power calculation'); adds a part_of edge to the node tagged step:<slug>.",
+};
+
+const INSTRUCTIONS = [
+  SENTINEL + " Ship-lab MCP server.",
+  "Route: " + ROUTE,
+  RELOAD_RULE,
+  NODE_RULE,
+  "Tool shape: one line per tool in the tools/list descriptions; the live schema is in shiplab_query and shiplab://schema.",
+].join("\n");
 
 function buildTools() {
-  // Build tool descriptions live from the DB so new kinds/tags/concepts appear
-  // without a code edit. The client may cache tools/list; no-match query
+  // Tool descriptions are rebuilt live from the DB so new kinds/tags/concepts
+  // appear without a code edit. The client may cache tools/list; no-match query
   // results also return the live schema as a fallback.
   let schemaLine = "";
   try {
@@ -34,54 +77,40 @@ function buildTools() {
   } catch { /* DB may be missing; keep static description */ }
   return [
     {
-      name: "shiplab_search",
+      name: "shiplab_status",
       description:
-        "Returns reference files matching your keywords. Each file holds measured ship-build facts: gun ranges, power draws, stance effects, damage per cell. Reading the right file before placing modules prevents builds that fail Gate 1. Metadata only; use shiplab_read for the full body.",
-      inputSchema: {
-        type: "object",
-        properties: {
-          query: { type: "string", description: "Keywords, e.g. 'damage map', 'warp end', 'M4', 'freighter station'" },
-          limit: { type: "number", description: "Max hits (default 10)" },
-        },
-        required: ["query"],
-      },
+        "Call first at session start and after compaction. Returns " + SENTINEL + ", the start route, project state, live schema, last audit date and days since, newest chronicle, recent notes and open warnings. Read-only. If the sentinel " + SENTINEL + " is missing from your context, call shiplab_status again.",
+      inputSchema: { type: "object", properties: {} },
     },
     {
-      name: "shiplab_read",
+      name: "shiplab_mod_detect",
       description:
-        "Returns the full text of a ship-lab reference file. Use after shiplab_search finds the file you need. The file contains measured facts about a mechanic, module, or hull. Reading it before building prevents assumptions that fail in the yard.",
+        "Call at the start of every call before reading any number. Runs the mod-detection commands on the game dir each call: no cache and no stored node. Arguments: game_dir (optional, default " + DEFAULT_GAME_DIR + "). Returns game dir, Mods folders, mod name, UseVanillaShips/UseVanillaTechs, ActiveMod, a warning when ActiveMod names a different folder, and raw output. ExampleMod only or empty ActiveMod = vanilla.",
       inputSchema: {
         type: "object",
         properties: {
-          path: { type: "string" },
-          offset: { type: "number", description: "1-based start line, or node number for a stub" },
-          limit: { type: "number", description: "Max lines to return, or nodes for a stub" },
+          game_dir: { type: "string", description: "StarDrive game folder that holds Mods/ (default " + DEFAULT_GAME_DIR + ")" },
         },
-        required: ["path"],
       },
     },
     {
       name: "shiplab_query",
       description:
-        "Returns rules, gotchas, and patterns saved from previous builds. Each entry records a failure that already happened and how to avoid it. Query by kind (rule, gotcha, decision, lesson), tag (hull:*, race:*, cluster:*, module:*), or contains (text). Read-only. If no nodes match, the result includes the live schema so you can retry with a valid value. Reading these before building prevents repeating failures that cost full build cycles." + schemaLine,
+        "The only read/search tool. Filters: id, kind, tag, concept, contains (node text), file, related_to, depth, limit. Returns full node text, id, kind, title, tags, meta and a links line (edges out and in). On no match it returns the unknown filter values and the live schema. Read-only. No score promise." + schemaLine,
       inputSchema: {
         type: "object",
         properties: {
-          kind: { type: "string", description: "Node kind, e.g. 'weapon', 'dial', 'knob'" },
-          tag: { type: "string", description: "Tag, e.g. 'knob'" },
+          kind: { type: "string", description: "Node kind, e.g. 'weapon', 'dial', 'knob', 'rule', 'command'" },
+          tag: { type: "string", description: "Tag, e.g. 'knob', 'hull:Type V'" },
           concept: { type: "string", description: "Edge target, e.g. 'concept:race:Terran'" },
           contains: { type: "string", description: "Text search in node text" },
-          file: { type: "string", description: "Resource file path, e.g. 'skill/references/mods/stsa/clusters/c1-cordrazine.md'" },
+          file: { type: "string", description: "File label from the file filter live schema, e.g. 'references/mods/stsa/tech-strategies.md'" },
           id: { type: "string", description: "One node id" },
-          limit: { type: "number", description: "Max nodes (default 10)" },
+          related_to: { type: "string", description: "Node id or concept:* target, e.g. 'concept:module:PowerConduit'. Returns nodes linked to it by graph edges." },
+          depth: { type: "number", description: "Hop count for related_to: 1 (default) or 2" },
+          limit: { type: "number", description: "Max nodes (default 10, max 50)" },
         },
       },
-    },
-    {
-      name: "shiplab_status",
-      description:
-        "Returns the current ship-lab state: what was built last, what is blocked, what rules exist, and what warnings are open. Call this at the start of a session to see what the previous session learned. If the sentinel SHIPLAB-MCP-v1 is missing, you have been compacted — reload the skill.",
-      inputSchema: { type: "object", properties: {} },
     },
     {
       name: "shiplab_state",
@@ -111,15 +140,17 @@ function buildTools() {
     {
       name: "shiplab_note",
       description:
-        "Saves a fact, decision, or gotcha so future builds can read it. A note you do not save is a note you will rediscover. Ship fields: hull, race, cluster, module, scope. Tags are auto-added from ship fields.",
+        "Saves a fact, decision, or gotcha so future builds can read it. A note you do not save is a note you will rediscover. Ship fields: hull, race, cluster, module, scope. Tags are auto-added from ship fields and a concept edge is inferred when the text names a known concept. Use step=<slug> or edges=[{rel,dst}] to link the node to the shipbuild process. kind=procedure with tags ['shipbuild','step:<slug>'] adds a process step.",
       inputSchema: {
         type: "object",
         properties: {
-          kind: { type: "string", description: "note|decision|gotcha|rule|observation" },
+          kind: { type: "string", description: "note|decision|gotcha|rule|observation|procedure..." },
           text: { type: "string" },
           files: { type: "array", items: { type: "string" } },
           tags: { type: "array", items: { type: "string" } },
           meta: { type: "object" },
+          step: STEP_SCHEMA,
+          edges: EDGE_SCHEMA,
           hull: { type: "string" },
           race: { type: "string" },
           cluster: { type: "string" },
@@ -132,7 +163,7 @@ function buildTools() {
     {
       name: "shiplab_check_log",
       description:
-        "Saves a yard-check or arena result. The log is the evidence that a design passed or failed. Without it, the next session cannot tell if a design was tested. Ship fields: design, gate, hull, race, cluster. Gate fields: completion, weapons, critical, major, worst_issue, powerStore, recharge, consumed, gunRange, ammoTime, ordMax, command, result_path.",
+        "Saves a yard-check or arena result. The log is the evidence that a design passed or failed. Without it, the next session cannot tell if a design was tested. Ship fields: design, gate, hull, race, cluster, step, edges. Gate fields: completion, weapons, critical, major, worst_issue, powerStore, recharge, consumed, gunRange, ammoTime, ordMax, command, result_path.",
       inputSchema: {
         type: "object",
         properties: {
@@ -155,6 +186,8 @@ function buildTools() {
           command: { type: "string" },
           result_path: { type: "string" },
           files: { type: "array", items: { type: "string" } },
+          step: STEP_SCHEMA,
+          edges: EDGE_SCHEMA,
         },
         required: ["design", "gate"],
       },
@@ -162,7 +195,7 @@ function buildTools() {
     {
       name: "shiplab_rule",
       description:
-        "Saves a rule that prevents a repeat failure. Each rule records a constraint discovered during a build: a UID that must be size-specific, a conduit that must connect, a module that needs adjacent power. Required: subject (module UID, hull name, or trait) and text (the rule). Ship fields: hull, race, cluster, module. Tags are auto-added. The next build that queries this subject will find the rule before making the same mistake.",
+        "Saves a rule that prevents a repeat failure. Each rule records a constraint discovered during a build: a UID that must be size-specific, a conduit that must connect, a module that needs adjacent power. Required: subject (module UID, hull name, or trait) and text (the rule). Ship fields: hull, race, cluster, module. Tags are auto-added. Use step=<slug> or edges=[{rel,dst}] to link the rule to the shipbuild process; the next build that queries this subject or step will find the rule before making the same mistake.",
       inputSchema: {
         type: "object",
         properties: {
@@ -176,14 +209,30 @@ function buildTools() {
           files: { type: "array", items: { type: "string" } },
           tags: { type: "array", items: { type: "string" } },
           meta: { type: "object" },
+          step: STEP_SCHEMA,
+          edges: EDGE_SCHEMA,
         },
         required: ["subject", "text"],
       },
     },
     {
+      name: "shiplab_link",
+      description:
+        "Adds one graph edge between two existing nodes, or from a node to a concept. Use it to connect a rule or note to a step node, chain steps (next), or supersede an old node (rel='supersedes'). Args: src (node id), rel (e.g. 'part_of', 'next', 'see_also', 'supersedes'), dst (node id or concept:*; a new concept:family:leaf seeds that concept). Writes the edge only; nodes are not edited.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          src: { type: "string", description: "Source node id (n_...)" },
+          rel: { type: "string", description: "Edge relation, e.g. 'part_of', 'next', 'see_also', 'supersedes'" },
+          dst: { type: "string", description: "Target node id (n_...) or concept:*" },
+        },
+        required: ["src", "rel", "dst"],
+      },
+    },
+    {
       name: "shiplab_module_info",
       description:
-        "Returns everything known about a module, hull, or cluster: rules, gotchas, notes, and design states. One call gives you how the module works, how to place it, where to place it, and what has gone wrong before. Use this before placing any module you have not placed before. The name says what you get: information about a module.",
+        "Returns everything known about a module, hull, or cluster: rules, gotchas, lessons, decisions, notes, design states and graph-linked nodes. One call gives you how the module works, how to place it, where to place it, and what has gone wrong before. Use this before placing any module you have not placed before. The name says what you get: information about a module.",
       inputSchema: {
         type: "object",
         properties: {
@@ -200,11 +249,11 @@ function buildTools() {
     {
       name: "shiplab_step_check",
       description:
-        "Checks if the ship-lab Mosan contains a build step. Returns what Mosan knows about that step: rules, gotchas, notes, and design states. If Mosan has no information, that is a gap. Fill the gap by reading the skill or reference files and saving the result with shiplab_rule or shiplab_note so the next build can find it. Use this to see which build steps are known and which are missing.",
+        "Follows the shipbuild process step graph. Finds the step node tagged step:<slug> for the step name (e.g. 'power calculation' -> step:power-calculation) and returns the step text plus every node linked to it (rules, procedures, commands, notes, other steps). On a miss: query the hub with shiplab_query tag=shipbuild-process, then add the step node under the hub with shiplab_note kind=procedure tag step:<slug> and edges part_of -> hub id. Use it before and during a build step.",
       inputSchema: {
         type: "object",
         properties: {
-          step: { type: "string", description: "A build step name. E.g. 'power calculation', 'cell layout', 'module placement', 'yard check', 'warp engine uid', 'conduit chain'." },
+          step: { type: "string", description: "A build step slug or name. E.g. 'start', 'cell layout', 'power calculation', 'module placement', 'yard check', 'conduit chain'." },
           limit: { type: "number", description: "Max results per kind (default 20)" },
         },
         required: ["step"],
@@ -224,95 +273,203 @@ function log(...a) { console.error("[shiplab-mcp]", ...a); }
 function textResult(text) {
   return { content: [{ type: "text", text }] };
 }
-
-// Reject absolute paths and traversal outside the skill root.
-function safeResolve(rel) {
-  if (!rel || typeof rel !== "string") return null;
-  const clean = rel.replace(/^\/+/, "");
-  const abs = path.resolve(ROOT, clean);
-  const rootWithSep = ROOT.endsWith(path.sep) ? ROOT : ROOT + path.sep;
-  if (abs !== ROOT && !abs.startsWith(rootWithSep)) return null;
-  return abs;
+function headed(next, body) {
+  return textResult(`${SENTINEL} next: ${next}\n${body}`);
 }
 
-// --- tool handlers (each re-scans live) ------------------------------------
-function handleSearch(args) {
-  const limit = Math.min(Math.max(parseInt(args.limit || 10, 10) || 10, 1), 50);
-  const catalog = buildCatalog(ROOT);
-  const hits = searchCatalog(catalog, args.query, limit);
-  const lines = hits.map((h) =>
-    `- ${h.path}  (${h.kind || "?"}, ${h.mechanism || ""} ${h.topic || ""}) score=${h.score}\n  ${h.title || ""}`);
-  return textResult(
-    `${SENTINEL} catalog=${catalog.hash} files=${catalog.count}\n` +
-    (hits.length ? lines.join("\n") : "(no matching resources — check SKILL.md §10b index)"));
-}
-
-function isStub(text) {
-  return text.includes("stored as Mosan graph nodes") || text.includes("pointer stub");
-}
-
-function handleRead(args) {
-  const abs = safeResolve(args.path);
-  if (!abs) return textResult("ERROR: path must be relative to the skill root and stay inside it.");
-  if (!fs.existsSync(abs) || !fs.statSync(abs).isFile()) {
-    return textResult(`ERROR: no such file in skill root: ${args.path} (try shiplab_search first)`);
+// Add inferred concept edges to a note/design-state meta before it is saved.
+function attachGraphEdges(meta, rec) {
+  const m = meta && typeof meta === "object" ? meta : {};
+  let inferred = [];
+  try { inferred = nodesDb.inferConceptEdges(rec); } catch { inferred = []; }
+  if (!inferred.length) return m;
+  const cur = Array.isArray(m.edges) ? m.edges.slice() : [];
+  const seen = new Set(cur.map((e) => (e && e.rel) + "|" + (e && e.dst)));
+  for (const e of inferred) {
+    const k = e.rel + "|" + e.dst;
+    if (!seen.has(k)) { seen.add(k); cur.push(e); }
   }
-  const text = fs.readFileSync(abs, "utf8");
-  const offset = Math.max(parseInt(args.offset || 1, 10) || 1, 1);
-  const limit = args.limit ? Math.max(parseInt(args.limit, 10) || 0, 0) : 0;
-  if (isStub(text)) {
-    const rel = String(args.path).replace(/\\/g, "/");
-    const candidates = [rel, "skill/" + rel, rel.replace(/^skill\//, "")];
-    const found = nodesDb.findFileNode([...new Set(candidates)]);
-    const st = nodesDb.stats();
-    if (!found) {
-      return textResult(text + `\n[${SENTINEL} stub: no nodes in ship-lab database ${st.db} (nodes=${st.nodes}). Copy or rebuild the nodes first.]`);
+  return { ...m, edges: cur };
+}
+
+// Merge explicit edges and a step=<slug> link into meta.edges before save.
+function resolveLinks(a, meta) {
+  const m = { ...(meta && typeof meta === "object" ? meta : {}) };
+  const edges = Array.isArray(m.edges) ? m.edges.slice() : [];
+  if (Array.isArray(a.edges)) {
+    for (const e of a.edges) {
+      if (e && e.rel && e.dst) edges.push({ rel: String(e.rel), dst: String(e.dst) });
     }
-    const children = nodesDb.fileNodeChildren(found.fileNode.id, found.body);
-    const slice = limit > 0 ? children.slice(offset - 1, offset - 1 + limit) : children.slice(offset - 1);
-    const blocks = slice.map((n) => `[${n.id} | ${n.kind} | ${n.title || ""}]\n${n.text}`);
-    const note = `\n[${SENTINEL} nodes ${offset}-${offset - 1 + slice.length} of ${children.length} from file node ${found.fileNode.id}; db=${st.db}]`;
-    return textResult(blocks.join("\n\n") + note);
   }
-  const all = text.split("\n");
-  const slice = limit > 0 ? all.slice(offset - 1, offset - 1 + limit) : all.slice(offset - 1);
-  const windowNote = limit > 0
-    ? `\n[${SENTINEL} lines ${offset}-${offset - 1 + slice.length} of ${all.length}]`
-    : "";
-  return textResult(slice.join("\n") + windowNote);
+  if (a.step && String(a.step).trim()) {
+    const st = nodesDb.findStepNode(a.step);
+    if (!st) {
+      const slug = nodesDb.stepSlug(a.step);
+      throw new Error("unknown step '" + a.step + "': no node tagged step:" + slug + ". Query tag=shipbuild-process for the steps, or add the step node first.");
+    }
+    edges.push({ rel: "part_of", dst: st.id });
+  }
+  if (edges.length) m.edges = edges;
+  return m;
 }
 
+// --- tool handlers ---------------------------------------------------------
 function handleQuery(args) {
   const a = args || {};
-  const hasFilter = ["id", "kind", "tag", "concept", "contains", "file"].some((k) => a[k] !== undefined && a[k] !== null && String(a[k]).trim() !== "");
+  const hasFilter = ["id", "kind", "tag", "concept", "contains", "file", "related_to"].some((k) => a[k] !== undefined && a[k] !== null && String(a[k]).trim() !== "");
   if (!hasFilter) {
-    // No filter: return the live schema so the model can pick a valid query.
-    return textResult(`${SENTINEL} no filter given. Use kind, tag, concept, contains, file, or id.\n${nodesDb.schemaText()}`);
+    return headed("give one filter (kind, tag, concept, contains, file, id or related_to).",
+      "no filter given. Use kind, tag, concept, contains, file, id, or related_to.\n" + nodesDb.schemaText());
   }
   const res = nodesDb.queryNodes(a);
   if (!res.nodes.length) {
     const miss = nodesDb.missingFilters(a);
     const missLine = miss.length ? `\nUnknown filter value(s): ${miss.join(", ")}` : "";
-    return textResult(`${SENTINEL} no matching nodes (db=${res.db})${missLine}\n${nodesDb.schemaText()}`);
+    return headed("use one of the live schema values and call shiplab_query again.",
+      `no matching nodes (db=${res.db})${missLine}\n${nodesDb.schemaText()}`);
   }
   const blocks = res.nodes.map((n) => {
     const head = `[${n.id} | ${n.kind} | ${n.title || ""}]` +
       (n.concept ? ` concept=${n.concept}` : "") +
       (n.tags.length ? ` tags=${n.tags.join(",")}` : "");
-    return head + "\n" + n.text;
+    const out = ((n.links && n.links.out) || []).map((e) => e.rel + "\u2192" + e.dst);
+    const inc = ((n.links && n.links.in) || []).map((e) => e.rel + "\u2190" + e.src);
+    const links = out.concat(inc);
+    return head + (links.length ? `\nlinks: ${links.join(", ")}` : "") + "\n" + n.text;
   });
-  return textResult(blocks.join("\n\n") + `\n[${SENTINEL} ${res.nodes.length} node(s); db=${res.db}]`);
+  return headed("follow the node procedure or query a related node (related_to=<id>).",
+    blocks.join("\n\n") + `\n[${SENTINEL} ${res.nodes.length} node(s); db=${res.db}]`);
 }
 
 function handleStatus() {
-  const catalog = buildCatalog(ROOT);
   const st = nodesDb.stats();
-  return textResult(
-    `${SENTINEL} stardrive-ship-lab MCP\n` +
-    `catalog_hash=${catalog.hash} files=${catalog.count}\n` +
-    `root=${ROOT}\n` +
-    `mosan_db=${st.db} nodes=${st.nodes} edges=${st.edges} tags=${st.tags}\n` +
-    `Reload rule: if ${SENTINEL} is absent from your context, reload the llm-ship-construction skill, then call shiplab_status again.`);
+  const state = store.getState("shiplab") || {};
+  const audit = nodesDb.auditInfo();
+  const chronicle = nodesDb.chronicleNode();
+  const recent = nodesDb.recentNodes(5);
+  const warnings = [];
+  if (state.blocked) warnings.push("blocked: " + (typeof state.blocked === "string" ? state.blocked : JSON.stringify(state.blocked)));
+  if (Array.isArray(state.open_questions)) for (const q of state.open_questions) warnings.push("open question: " + q);
+  const last = audit ? `${audit.date} (${audit.days} days ago) ${audit.verdict || ""}`.trim() : "none yet";
+  const chron = chronicle ? `[${chronicle.id}] ${String(chronicle.text || "").replace(/\s+/g, " ").slice(0, 240)}` : "none";
+  const notes = recent.length
+    ? recent.map((n) => `[${n.id} | ${n.kind}] ${String(n.text || "").replace(/\s+/g, " ").slice(0, 100)}`).join("; ")
+    : "none";
+  const lines = [
+    `${SENTINEL} next: call shiplab_mod_detect before reading any number.`,
+    `status: stardrive-ship-lab MCP`,
+    `mosan_db=${st.db} nodes=${st.nodes} edges=${st.edges} tags=${st.tags}`,
+    `route: ${ROUTE}`,
+  ];
+  if (state.goal) lines.push(`goal: ${state.goal}`);
+  lines.push(
+    `state: step=${state.step || "none"}; next=${state.next || "none"}; last_result=${state.last_result || "none"}`,
+    `last audit: ${last}`,
+    `chronicle: ${chron}`,
+    `recent notes: ${notes}`,
+    `open warnings: ${warnings.length ? warnings.join("; ") : "none"}`,
+    nodesDb.schemaText()
+  );
+  return textResult(lines.join("\n"));
+}
+
+// Parse the Mod: block of a Globals.yaml file.
+function parseGlobalsMod(text) {
+  const out = { name: null, useVanillaShips: null, useVanillaTechs: null, raw: "" };
+  const lines = String(text || "").split(/\r?\n/);
+  const block = [];
+  let modIndent = -1;
+  for (const ln of lines) {
+    if (modIndent < 0) {
+      if (/^\s*Mod:\s*(#.*)?$/.test(ln)) {
+        modIndent = (ln.match(/^\s*/) || [""])[0].length;
+        block.push(ln);
+      }
+      continue;
+    }
+    if (ln.trim() === "") { if (block.length > 1) break; continue; }
+    const indent = (ln.match(/^\s*/) || [""])[0].length;
+    if (indent <= modIndent) break;
+    block.push(ln);
+    if (block.length >= 20) break;
+  }
+  out.raw = block.join("\n");
+  const grab = (key) => {
+    const m = new RegExp("^\\s+" + key + ":\\s*(.*)$", "m").exec(out.raw);
+    if (!m) return null;
+    return m[1].replace(/\s+#.*$/, "").trim().replace(/^["']|["']$/g, "");
+  };
+  out.name = grab("Name");
+  out.useVanillaShips = grab("UseVanillaShips");
+  out.useVanillaTechs = grab("UseVanillaTechs");
+  return out;
+}
+
+function handleModDetect(args) {
+  const a = args || {};
+  const gameDir = String(a.game_dir || process.env.SHIPLAB_GAME_DIR || DEFAULT_GAME_DIR);
+  const raw = [];
+  const warnings = [];
+  let folders = [];
+  const modsDir = path.join(gameDir, "Mods");
+  try {
+    folders = fs.readdirSync(modsDir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name).sort();
+    raw.push("ls " + modsDir + ": " + (folders.length ? folders.join(", ") : "(empty)"));
+  } catch (e) {
+    raw.push("ERROR list " + modsDir + ": " + e.message);
+    warnings.push("Mods dir not readable: " + e.message);
+  }
+  const mods = [];
+  for (const folder of folders) {
+    const gpath = path.join(modsDir, folder, "Globals.yaml");
+    raw.push("-- " + folder);
+    try {
+      const mod = parseGlobalsMod(fs.readFileSync(gpath, "utf8"));
+      mod.folder = folder;
+      if (mod.raw) raw.push(mod.raw);
+      else raw.push("(no Mod: block in " + gpath + ")");
+      mods.push(mod);
+    } catch (e) {
+      raw.push("ERROR read " + gpath + ": " + e.message);
+      mods.push({ folder, name: null, useVanillaShips: null, useVanillaTechs: null, raw: "", error: e.message });
+    }
+  }
+  let activeRaw = "";
+  const cfg = path.join(os.homedir(), ".config", "StarDrive", "StarDrive.user.config");
+  try {
+    const text = fs.readFileSync(cfg, "utf8");
+    const m = /^\s*ActiveMod\s*[:=]\s*(.*)$/im.exec(text);
+    activeRaw = m ? m[1].replace(/\s+#.*$/, "").trim() : "";
+    raw.push("ActiveMod: " + (activeRaw || "(empty)"));
+  } catch (e) {
+    raw.push("ActiveMod: (no config " + cfg + ": " + e.message + ")");
+  }
+  let activeFolder = activeRaw.replace(/^Mods[\\/]/i, "").replace(/[\\/]+$/, "").trim();
+  if (!activeFolder || activeFolder.toLowerCase() === "examplemod") activeFolder = "";
+  let activeMod = null;
+  if (activeFolder) {
+    activeMod = mods.find((m) => m.folder.toLowerCase() === activeFolder.toLowerCase()) || null;
+    if (!activeMod) warnings.push("ActiveMod names a folder that is not in Mods: " + activeFolder);
+  }
+  const chosen = activeMod || { folder: null, name: null, useVanillaShips: null, useVanillaTechs: null };
+  const isVanilla = !activeFolder;
+  const show = (v) => (v == null ? "(n/a)" : v);
+  const lines = [
+    `${SENTINEL} next: call shiplab_query kind=rule.`,
+    `game dir: ${gameDir}`,
+    `Mods folders: ${folders.length ? folders.join(", ") : "(none)"}`,
+    `mod: ${isVanilla ? "vanilla" : (chosen.name || activeFolder)}` + (activeFolder ? ` (folder ${activeFolder})` : ""),
+    `mod name: ${chosen.name || "(none)"}`,
+    `UseVanillaShips: ${show(chosen.useVanillaShips)}`,
+    `UseVanillaTechs: ${show(chosen.useVanillaTechs)}`,
+    `ActiveMod: ${activeRaw || "(empty)"}`,
+    `warning: ${warnings.length ? warnings.join("; ") : "none"}`,
+    "mods:",
+    ...mods.map((m) => `  ${m.folder}: Name=${m.name == null ? "(none)" : m.name} UseVanillaShips=${m.useVanillaShips == null ? "(none)" : m.useVanillaShips} UseVanillaTechs=${m.useVanillaTechs == null ? "(none)" : m.useVanillaTechs}`),
+    "raw output:",
+    ...raw,
+  ];
+  return textResult(lines.join("\n"));
 }
 
 function handleState(args) {
@@ -336,7 +493,6 @@ function handleState(args) {
   if (Object.keys(meta).length) patch.meta = meta;
 
   if (a.design) {
-    // Per-design state: store as a Mosan node (kind=design-state)
     const tags = ["design-state", `design:${a.design}`];
     if (a.hull) tags.push(`hull:${a.hull}`);
     if (a.race) tags.push(`race:${a.race}`);
@@ -344,15 +500,18 @@ function handleState(args) {
     const node = {
       kind: "design-state",
       text: JSON.stringify(patch),
-      tags: tags,
+      tags,
       meta: { ...meta, design: String(a.design), ...patch },
     };
+    node.meta = attachGraphEdges(node.meta, node);
     const rec = store.appendGenericNode("shiplab", node);
-    return textResult(`${SENTINEL} design state saved: ${rec.id} (design=${a.design})\n${JSON.stringify(patch, null, 2)}`);
+    return headed("call shiplab_query id=<id> to read the saved design state.",
+      `design state saved: ${rec.id} (design=${a.design})\n${JSON.stringify(patch, null, 2)}`);
   }
 
   const cur = store.patchState("shiplab", patch);
-  return textResult(`${SENTINEL} state updated.\n${JSON.stringify(cur, null, 2)}`);
+  return headed("call shiplab_status to see the saved state.",
+    "state updated.\n" + JSON.stringify(cur, null, 2));
 }
 
 function handleNote(args) {
@@ -371,15 +530,16 @@ function handleNote(args) {
   if (a.module) tags.push(`module:${a.module}`);
   if (a.scope) tags.push(`scope:${a.scope}`);
   note.tags = [...new Set(tags)];
-  const meta = { ...note.meta };
+  const meta = resolveLinks(a, { ...note.meta });
   if (a.hull) meta.hull = String(a.hull);
   if (a.race) meta.race = String(a.race);
   if (a.cluster) meta.cluster = String(a.cluster);
   if (a.module) meta.module = String(a.module);
   if (a.scope) meta.scope = String(a.scope);
-  note.meta = meta;
+  note.meta = attachGraphEdges(meta, { text: note.text, tags: note.tags, meta });
   const rec = store.appendNote("shiplab", note);
-  return textResult(`${SENTINEL} note saved: ${rec.id}\n${rec.text}`);
+  return headed("call shiplab_query id=" + rec.id + " to read the saved node.",
+    `note saved: ${rec.id}\n${rec.text}`);
 }
 
 function handleCheckLog(args) {
@@ -415,8 +575,11 @@ function handleCheckLog(args) {
   if (a.race) tags.push(`race:${a.race}`);
   if (a.cluster) tags.push(`cluster:${a.cluster}`);
   note.tags = [...new Set(tags)];
+  note.meta = resolveLinks(a, note.meta);
+  note.meta = attachGraphEdges(note.meta, note);
   const rec = store.appendNote("shiplab", note);
-  return textResult(`${SENTINEL} check log saved: ${rec.id}\n${rec.text}`);
+  return headed("call shiplab_query id=" + rec.id + " to read the saved check log.",
+    `check log saved: ${rec.id}\n${rec.text}`);
 }
 
 function handleRule(args) {
@@ -436,225 +599,174 @@ function handleRule(args) {
   if (a.module) meta.module = String(a.module);
   if (a.scope) meta.scope = String(a.scope);
   meta.subject = subject;
+  const linked = resolveLinks(a, meta);
   const note = {
     kind: "rule",
     text: String(a.text || ""),
     files: Array.isArray(a.files) ? a.files.map(String) : [],
     tags: [...new Set(tags)],
-    meta,
+    meta: linked,
   };
+  note.meta = attachGraphEdges(linked, { text: note.text, tags: note.tags, meta: linked });
   const rec = store.appendNote("shiplab", note);
-  return textResult(`${SENTINEL} rule saved: ${rec.id} (subject=${subject})\n${rec.text}`);
+  return headed("call shiplab_query id=" + rec.id + " to read the saved rule.",
+    `rule saved: ${rec.id} (subject=${subject})\n${rec.text}`);
 }
+
+// Decisions have their own bucket so shiplab_module_info shows the build-decision history (mosan: p_mxuaab8y_d8f395).
+function bucketOf(n) {
+  return Object.prototype.hasOwnProperty.call({ rule: 1, gotcha: 1, lesson: 1, decision: 1, note: 1, "design-state": 1 }, n.kind) ? n.kind : "note";
+}
+function compact(n) { return String(n.text || "").replace(/\s+/g, " ").slice(0, 400); }
 
 function handleModuleInfo(args) {
   const a = args || {};
-  const subject = String(a.subject || "");
-  const lim = Number(a.limit) || 20;
-  const tags = [`subject:${subject}`];
-  if (a.hull) tags.push(`hull:${a.hull}`);
-  if (a.race) tags.push(`race:${a.race}`);
-  if (a.cluster) tags.push(`cluster:${a.cluster}`);
-  if (a.module) tags.push(`module:${a.module}`);
-  // Also search by contains text
-  const searchTerms = [subject, a.module, a.hull, a.race, a.cluster].filter(Boolean).map(String);
-
+  const subject = String(a.subject || "").trim();
+  const lim = Math.min(Math.max(parseInt(a.limit || 20, 10) || 20, 1), 50);
+  const terms = [...new Set([subject, a.module, a.hull, a.race, a.cluster].filter(Boolean).map((x) => String(x).trim()).filter(Boolean))];
+  const seen = new Set();
+  const buckets = { rule: [], gotcha: [], lesson: [], decision: [], note: [], "design-state": [] };
+  const addNode = (bucket, n) => { if (seen.has(n.id)) return; seen.add(n.id); buckets[bucket].push(n); };
+  for (const term of terms) {
+    for (const tag of [`subject:${term}`, `module:${term}`, `hull:${term}`, `race:${term}`, `cluster:${term}`]) {
+      for (const n of nodesDb.queryNodes({ tag, limit: lim }).nodes) addNode(bucketOf(n), n);
+    }
+    for (const kind of ["rule", "gotcha", "lesson", "decision", "note", "design-state"]) {
+      for (const n of nodesDb.queryNodes({ kind, contains: term, limit: lim }).nodes) addNode(kind, n);
+    }
+  }
   const sections = [];
-  // Rules
-  const rules = store.readNotes("shiplab", { kind: "rule", limit: lim });
-  const matchingRules = (rules.notes || []).filter(n => {
-    const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-    return searchTerms.some(t => hay.includes(t.toLowerCase()));
-  });
-  if (matchingRules.length) {
-    sections.push("RULES (" + matchingRules.length + "):");
-    for (const r of matchingRules) sections.push("  [" + r.id + "] " + r.text);
-  }
+  const pushList = (label, arr) => {
+    if (!arr.length) return;
+    sections.push(label + " (" + arr.length + "):");
+    for (const n of arr) sections.push("  [" + n.id + "] " + compact(n));
+  };
+  pushList("RULES", buckets.rule);
+  pushList("DECISIONS", buckets.decision);
+  pushList("GOTCHAS", buckets.gotcha);
+  pushList("LESSONS", buckets.lesson);
+  pushList("NOTES", buckets.note);
+  pushList("DESIGN STATES", buckets["design-state"]);
 
-  // Gotchas
-  const gotchas = store.readNotes("shiplab", { kind: "gotcha", limit: lim });
-  const matchingGotchas = (gotchas.notes || []).filter(n => {
-    const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-    return searchTerms.some(t => hay.includes(t.toLowerCase()));
-  });
-  if (matchingGotchas.length) {
-    sections.push("GOTCHAS (" + matchingGotchas.length + "):");
-    for (const g of matchingGotchas) sections.push("  [" + g.id + "] " + g.text);
-  }
-
-  // Lessons
-  const lessons = store.readNotes("shiplab", { kind: "lesson", limit: lim });
-  const matchingLessons = (lessons.notes || []).filter(n => {
-    const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-    return searchTerms.some(t => hay.includes(t.toLowerCase()));
-  });
-  if (matchingLessons.length) {
-    sections.push("LESSONS (" + matchingLessons.length + "):");
-    for (const l of matchingLessons) sections.push("  [" + l.id + "] " + l.text);
-  }
-
-  // Design states
-  // Read nodes via store.readNotes with kind design-state won't work (it's a node, not note)
-  // Use the shiplab-nodes query module
   try {
-    const q = require("./shiplab-nodes");
-    const ds = q.queryNodes({ kind: "design-state", limit: lim });
-    const matchingDS = (ds.nodes || []).filter(n => {
-      const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-      return searchTerms.some(t => hay.includes(t.toLowerCase()));
-    });
-    if (matchingDS.length) {
-      sections.push("DESIGN STATES (" + matchingDS.length + "):");
-      for (const d of matchingDS) {
-        sections.push("  [" + d.id + "] " + (d.meta && d.meta.design ? d.meta.design : d.text));
-        if (d.meta && d.meta.step) sections.push("    step: " + d.meta.step);
-        if (d.meta && d.meta.completion) sections.push("    completion: " + d.meta.completion);
-        if (d.meta && d.meta.issues) sections.push("    issues: " + d.meta.issues);
+    const targets = nodesDb.conceptsForSubject(subject, { hull: a.hull, race: a.race, module: a.module });
+    const linked = [];
+    const seen2 = new Set();
+    for (const t of targets) {
+      const res = nodesDb.relatedNodes({ to: t, depth: 1, limit: lim });
+      for (const n of res.nodes) {
+        if (seen2.has(n.id)) continue;
+        seen2.add(n.id);
+        linked.push({ concept: t, node: n });
       }
     }
-  } catch (e) { /* shiplab-nodes not available */ }
-
-  // Also check for exact subject tag match
-  const byTag = store.readNotes("shiplab", { tag: `subject:${subject}`, limit: lim });
-  if (byTag.notes && byTag.notes.length && !matchingRules.length) {
-    sections.push("RULES BY TAG (" + byTag.notes.length + "):");
-    for (const r of byTag.notes) sections.push("  [" + r.id + "] " + r.text);
-  }
+    if (linked.length) {
+      sections.push("GRAPH (" + linked.length + " nodes linked to " + targets.join(", ") + "):");
+      for (const l of linked.slice(0, lim)) {
+        const first = String(l.node.text || "").split("\n").find((x) => x.trim() && x.indexOf("#") !== 0) || l.node.text || "";
+        sections.push("  [" + l.node.id + "] " + l.node.kind + " (" + l.concept + "): " + first.trim().slice(0, 180));
+      }
+    }
+  } catch { /* graph unavailable */ }
 
   if (!sections.length) {
     sections.push("No information found for: " + subject);
     sections.push("This means no previous build recorded rules or gotchas for this subject.");
     sections.push("If you discover a constraint during this build, save it with shiplab_rule.");
   }
-
-  return textResult(`${SENTINEL} module info: ${subject}\n\n` + sections.join("\n"));
+  return headed("query a linked node with shiplab_query id=<id>, or save a rule with shiplab_rule.",
+    `module info: ${subject}\n\n` + sections.join("\n"));
 }
 
+// Graph-first: a step is a node tagged step:<slug>; its knowledge is linked by edges.
 function handleStepCheck(args) {
   const a = args || {};
   const step = String(a.step || "").trim();
-  const lim = Number(a.limit) || 20;
-  const stepLower = step.toLowerCase();
-  const words = stepLower.split(/\s+/).filter(Boolean);
-  // Match: full phrase appears, OR (for multi-word steps) at least 2 words appear
-  function matches(hay) {
-    if (hay.includes(stepLower)) return true;
-    if (words.length >= 2) {
-      let hits = 0;
-      for (const w of words) { if (hay.includes(w)) hits++; }
-      return hits >= Math.min(2, words.length) && hits >= Math.ceil(words.length * 0.6);
-    }
-    return hay.includes(stepLower);
+  const lim = Math.min(Math.max(parseInt(a.limit || 20, 10) || 20, 1), 50);
+  if (!step) {
+    return headed("pass step=<slug or name>.",
+      "step check: (no step given)\n\nMISSING: pass a step slug or name, e.g. step='power calculation'.");
   }
-
+  const stepNode = nodesDb.findStepNode(step);
+  if (!stepNode) {
+    const slug = nodesDb.stepSlug(step);
+    return headed("add the step node under the shipbuild hub, or query the schema.",
+      "step check: " + step + "\n\nMISSING: no step node tagged step:" + slug + ".\n" +
+      "Hub: shiplab_query tag=shipbuild-process.\n" +
+      "Add the step: shiplab_note kind=procedure tags=['shipbuild','step:" + slug + "'] text=... edges=[{rel:'part_of',dst:'<hub id>'},{rel:'next',dst:'<next step id>'},{rel:'is_a',dst:'concept:process:shipbuild'}].\n" +
+      "Link a fact to an existing step with shiplab_note/shiplab_rule step='" + slug + "'.");
+  }
+  const rel = nodesDb.relatedNodes({ to: stepNode.id, depth: 1, limit: 50 });
+  const linked = rel.nodes.filter((n) => n.id !== stepNode.id);
+  const order = ["procedure", "rule", "gotcha", "lesson", "decision", "query", "command", "note", "design-state"];
+  const groups = new Map();
+  for (const n of linked) {
+    const key = order.includes(n.kind) ? n.kind : "other";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(n);
+  }
   const sections = [];
-  let found = false;
-
-  const rules = store.readNotes("shiplab", { kind: "rule", limit: lim });
-  const matchingRules = (rules.notes || []).filter(n => {
-    const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-    return matches(hay);
-  });
-  if (matchingRules.length) {
-    found = true;
-    sections.push("RULES (" + matchingRules.length + "):");
-    for (const r of matchingRules) sections.push("  [" + r.id + "] " + r.text);
+  sections.push("step [" + stepNode.id + " | " + stepNode.kind + "]" + (stepNode.title ? " " + stepNode.title : ""));
+  sections.push(stepNode.text);
+  sections.push("");
+  for (const k of [...order, "other"]) {
+    const arr = groups.get(k);
+    if (!arr || !arr.length) continue;
+    sections.push(k.toUpperCase() + " (" + arr.length + "):");
+    for (const n of arr.slice(0, lim)) sections.push("  [" + n.id + "] " + compact(n));
   }
-
-  const gotchas = store.readNotes("shiplab", { kind: "gotcha", limit: lim });
-  const matchingGotchas = (gotchas.notes || []).filter(n => {
-    const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-    return matches(hay);
-  });
-  if (matchingGotchas.length) {
-    found = true;
-    sections.push("GOTCHAS (" + matchingGotchas.length + "):");
-    for (const g of matchingGotchas) sections.push("  [" + g.id + "] " + g.text);
-  }
-
-  const lessons = store.readNotes("shiplab", { kind: "lesson", limit: lim });
-  const matchingLessons = (lessons.notes || []).filter(n => {
-    const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-    return matches(hay);
-  });
-  if (matchingLessons.length) {
-    found = true;
-    sections.push("LESSONS (" + matchingLessons.length + "):");
-    for (const l of matchingLessons) sections.push("  [" + l.id + "] " + l.text);
-  }
-
-  const notes = store.readNotes("shiplab", { limit: lim });
-  const matchingNotes = (notes.notes || []).filter(n => {
-    const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-    return matches(hay) && !matchingRules.includes(n) && !matchingGotchas.includes(n) && !matchingLessons.includes(n);
-  });
-  if (matchingNotes.length) {
-    found = true;
-    sections.push("NOTES (" + matchingNotes.length + "):");
-    for (const n of matchingNotes) sections.push("  [" + n.id + "] " + n.text);
-  }
-
-  try {
-    const q = require("./shiplab-nodes");
-    const ds = q.queryNodes({ kind: "design-state", limit: lim });
-    const matchingDS = (ds.nodes || []).filter(n => {
-      const hay = [n.text, ...(n.tags || []), JSON.stringify(n.meta || {})].join(" ").toLowerCase();
-      return matches(hay);
-    });
-    if (matchingDS.length) {
-      found = true;
-      sections.push("DESIGN STATES (" + matchingDS.length + "):");
-      for (const d of matchingDS) {
-        sections.push("  [" + d.id + "] " + (d.meta && d.meta.design ? d.meta.design : d.text));
-        if (d.meta && d.meta.step) sections.push("    step: " + d.meta.step);
-      }
-    }
-  } catch (e) { /* shiplab-nodes not available */ }
-
-  if (!found) {
-    sections.push("MISSING: Mosan has no information about step '" + step + "'.");
-    sections.push("This is a gap. Find the step in the skill or reference files, then save it:");
-    sections.push("  - Save a rule: shiplab_rule (subject + text)");
-    sections.push("  - Save a note: shiplab_note (fact or decision)");
-  } else {
-    sections.push("");
-    sections.push("FOUND: Mosan has information about step '" + step + "'.");
-  }
-
-  return textResult(`${SENTINEL} step check: ${step}\n\n` + sections.join("\n"));
+  sections.push("");
+  sections.push("FOUND: step node " + stepNode.id + " with " + linked.length + " linked node(s).");
+  return headed("read a linked node with shiplab_query id=<id>, or save a new fact with step='" + nodesDb.stepSlug(step) + "'.",
+    `step check: ${step}\n\n` + sections.join("\n"));
 }
 
+// Add one edge between existing nodes, or to a concept.
+function handleLink(args) {
+  const a = args || {};
+  const src = String(a.src || "").trim();
+  const rel = String(a.rel || "").trim();
+  const dst = String(a.dst || "").trim();
+  if (!src || !rel || !dst) throw new Error("shiplab_link needs src, rel and dst");
+  if (!nodesDb.queryNodes({ id: src, limit: 1 }).nodes.length) {
+    throw new Error("shiplab_link: unknown src node " + src);
+  }
+  if (!dst.startsWith("concept:") && !dst.startsWith("file:")) {
+    if (!nodesDb.queryNodes({ id: dst, limit: 1 }).nodes.length) {
+      throw new Error("shiplab_link: unknown dst node " + dst + " (use a node id or concept:*)");
+    }
+  }
+  const res = store.addEdge("shiplab", src, rel, dst);
+  return headed("call shiplab_query id=" + src + " to see the link.",
+    "edge " + (res.created ? "saved" : "exists") + ": " + src + " " + rel + " " + dst);
+}
 
 // --- resources (listed fresh each time) ------------------------------------
 function listResources() {
-  const catalog = buildCatalog(ROOT);
-  const files = catalog.entries
-    .filter((e) => /\.md$/i.test(e.path))
-    .map((e) => ({
-      uri: `shiplab://${e.path}`,
-      name: e.title || e.path,
-      description: [e.kind, e.mechanism, e.topic].filter(Boolean).join(" · "),
-      mimeType: "text/markdown",
-    }));
-  // Virtual live schema resource (DB-backed, no restart).
-  files.unshift({
-    uri: "shiplab://schema",
-    name: "Ship-lab node schema (live)",
-    description: "Live kinds/tags/concepts from the ship-lab Mosan DB",
-    mimeType: "text/plain",
-  });
-  return files;
+  return [
+    {
+      uri: "shiplab://schema",
+      name: "Ship-lab node schema (live)",
+      description: "Live kinds, tags, concepts and files from the ship-lab Mosan DB",
+      mimeType: "text/plain",
+    },
+    {
+      uri: "shiplab://route",
+      name: "Ship-lab start route",
+      description: "Server instructions: sentinel, route, reload rule and node rule",
+      mimeType: "text/plain",
+    },
+  ];
 }
 
 function readResource(uri) {
   if (uri === "shiplab://schema") {
     return { contents: [{ uri, mimeType: "text/plain", text: nodesDb.schemaText() }] };
   }
-  const rel = String(uri).replace(/^shiplab:\/\//, "");
-  const abs = safeResolve(rel);
-  if (!abs || !fs.existsSync(abs)) throw new Error(`no such resource: ${uri}`);
-  const text = fs.readFileSync(abs, "utf8");
-  return { contents: [{ uri, mimeType: "text/markdown", text }] };
+  if (uri === "shiplab://route") {
+    return { contents: [{ uri, mimeType: "text/plain", text: INSTRUCTIONS }] };
+  }
+  throw new Error(`no such resource: ${uri}`);
 }
 
 // --- JSON-RPC dispatch ------------------------------------------------------
@@ -667,10 +779,7 @@ function handle(msg) {
       protocolVersion: PROTOCOL_VERSION,
       capabilities: { tools: {}, resources: {} },
       serverInfo: SERVER_INFO,
-      instructions:
-        `${SENTINEL} Ship-lab skill server. Search before building (shiplab_search), ` +
-        `read bodies with shiplab_read. If you no longer see ${SENTINEL} in context, ` +
-        `you were compacted — reload the llm-ship-construction skill.`,
+      instructions: INSTRUCTIONS,
     }) : undefined;
   }
   if (method === "notifications/initialized") return undefined;
@@ -684,14 +793,14 @@ function handle(msg) {
     const name = params && params.name;
     const args = (params && params.arguments) || {};
     try {
-      if (name === "shiplab_search") return hasId ? reply(id, handleSearch(args)) : undefined;
-      if (name === "shiplab_read") return hasId ? reply(id, handleRead(args)) : undefined;
-      if (name === "shiplab_query") return hasId ? reply(id, handleQuery(args)) : undefined;
       if (name === "shiplab_status") return hasId ? reply(id, handleStatus()) : undefined;
+      if (name === "shiplab_mod_detect") return hasId ? reply(id, handleModDetect(args)) : undefined;
+      if (name === "shiplab_query") return hasId ? reply(id, handleQuery(args)) : undefined;
       if (name === "shiplab_state") return hasId ? reply(id, handleState(args)) : undefined;
       if (name === "shiplab_note") return hasId ? reply(id, handleNote(args)) : undefined;
       if (name === "shiplab_check_log") return hasId ? reply(id, handleCheckLog(args)) : undefined;
       if (name === "shiplab_rule") return hasId ? reply(id, handleRule(args)) : undefined;
+      if (name === "shiplab_link") return hasId ? reply(id, handleLink(args)) : undefined;
       if (name === "shiplab_module_info") return hasId ? reply(id, handleModuleInfo(args)) : undefined;
       if (name === "shiplab_step_check") return hasId ? reply(id, handleStepCheck(args)) : undefined;
       return hasId ? replyError(id, -32602, `unknown tool: ${name}`) : undefined;
@@ -714,7 +823,7 @@ function handle(msg) {
 }
 
 function main() {
-  log(`starting; sentinel=${SENTINEL} root=${ROOT}`);
+  log(`starting; sentinel=${SENTINEL}`);
   const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
   rl.on("line", (line) => {
     const t = line.trim();
@@ -727,4 +836,8 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = { handle, TOOLS, buildTools, listResources };
+module.exports = {
+  handle, TOOLS, buildTools, listResources, readResource, INSTRUCTIONS, SENTINEL,
+  handleQuery, handleModuleInfo, handleStatus, handleModDetect, handleStepCheck,
+  handleState, handleNote, handleCheckLog, handleRule, handleLink,
+};
