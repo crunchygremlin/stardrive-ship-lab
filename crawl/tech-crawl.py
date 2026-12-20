@@ -21,8 +21,10 @@ against the previous rung of the same race.
     STARDRIVE_COMBAT_LITE=1 bash tools/arena-parallel.sh specs/crawl-all.txt 100 60 4
     python3 tools/tech-crawl.py --score
 
-Designs live in `designs/crawl/<race>/` and are copied into every install's
-`Mods/Star Trek/ShipDesigns/Crawl/`, which is where the arena loads them from.
+Designs live in `content/stsa/<race>/<techcluster>/designs/ships/` (the
+ship-lab content tree; moved there 2026-12-20) and are copied into every
+install's `Mods/Star Trek/ShipDesigns/Crawl/`, which is where the arena loads
+them from.
 """
 import argparse
 import glob
@@ -37,7 +39,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))          # crawl/
 SCRIPTS = os.path.join(os.path.dirname(HERE), "scripts", "stsa")
-REPO = HERE                                                # crawl/ holds designs/ + specs/
+ROOT = os.path.dirname(HERE)                               # ship-lab repo root
+REPO = HERE                                                # crawl/ holds specs/; designs are in ROOT/content/stsa/
 SHIP_REPO = os.environ.get('STSA_SHIP_REPO') or os.path.expanduser('~/Code/STSA-Ship')
 INSTALLS = sorted(glob.glob(os.path.join(SHIP_REPO, "stardrives", "stardrive[0-9]*")))
 BENCH = ("Support Drone", "Medium Ancient Bomber", "Ancient Frigate")
@@ -70,6 +73,22 @@ def brief(race):
 
 def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+# STSA tech cluster per race (shiplab rule n_mxvicjtp_ee2a0f): designs live at
+# ROOT/content/stsa/<race>/<cluster>/designs/ships/<name>.design
+# Recorded in shiplab Mosan node n_mxvgpgkj_603569 (mosan: p_mxvgpnkp_370a74).
+CLUSTER = {"Cordrazine": "c1", "Draylok": "c1", "Human": "c1", "Kulrathi": "c1",
+           "Opteris": "c1", "Pollops": "c1", "Ralyeh": "c1", "Vulfen": "c1",
+           "Corsairs": "c2", "Draugar": "c2", "Cardassia": "c3",
+           "Dominion": "c4", "FreeBorg": "c5", "Klingon": "c6",
+           "Orion Syndicate": "c7", "Remnant": "c8", "Romulan": "c9",
+           "StarFleet": "c10", "vulcan": "c11", "Species8472": "c11"}
+
+
+def design_dir(race):
+    return os.path.join(ROOT, "content", "stsa", slug(race), CLUSTER[race],
+                        "designs", "ships")
 
 
 def races():
@@ -258,7 +277,7 @@ def design_name(race, hull, reach):
 
 def build_one(plan):
     name = design_name(plan["race"], plan["hull"], plan["reach"])
-    out = os.path.join(REPO, "designs", slug(plan["race"]), name + ".design")
+    out = os.path.join(design_dir(plan["race"]), name + ".design")
     before = open(out, "rb").read() if os.path.exists(out) else None
     board = plan["board"]
     text = rf.layout_text(name, plan["race"], plan["hull"], plan["role"], 1,
@@ -285,7 +304,7 @@ def build_one(plan):
     text = text.replace("evolution 1 of 3", "tech-crawl rung %d" % int(plan["reach"]))
     stance = "Artillery" if (plan["gun_stats"].get("range") or 0) >= 9000 else "ShortRange"
     text = text.replace("Combat: ShortRange", "Combat: %s" % stance)
-    out_dir = os.path.join(REPO, "designs", slug(plan["race"]))
+    out_dir = design_dir(plan["race"])
     os.makedirs(out_dir, exist_ok=True)
     lay = os.path.join(REPO, "specs", "layouts", "crawl-" + slug(name) + ".layout")
     os.makedirs(os.path.dirname(lay), exist_ok=True)
@@ -313,7 +332,13 @@ def install(paths):
 
 
 def clean():
-    shutil.rmtree(os.path.join(REPO, "designs", "crawl"), ignore_errors=True)
+    # Remove only the crawl designs (named from the rungs), never the other
+    # designs that share the content tree.
+    for race in races():
+        for reach, hull, role, cells in rungs(brief(race)):
+            p = os.path.join(design_dir(race), design_name(race, hull, reach) + ".design")
+            if os.path.exists(p):
+                os.remove(p)
     for inst in INSTALLS:
         shutil.rmtree(os.path.join(inst, "game", "Mods", "Star Trek", "ShipDesigns", "Crawl"),
                       ignore_errors=True)
@@ -329,8 +354,7 @@ def spec(races_):
         lines = ["# %s - tech crawl, fixed Remnant bench, both seats" % race]
         for reach, hull, role, cells in rungs(brief(race)):
             name = design_name(race, hull, reach)
-            if not os.path.exists(os.path.join(REPO, "designs",
-                                               slug(race), name + ".design")):
+            if not os.path.exists(os.path.join(design_dir(race), name + ".design")):
                 continue
             tag = "crawl-%s-%d" % (slug(race), int(reach))
             for opp in BENCH:

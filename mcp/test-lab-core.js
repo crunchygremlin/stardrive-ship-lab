@@ -78,9 +78,10 @@ ok(nodesDb.queryNodes({ kind: "rule", limit: 50 }).nodes.length > 0, "rule query
 // --- MCP details are the entry point and the rules ---
 const tools = server.buildTools();
 const names = tools.map((t) => t.name).sort();
-const want = ["shiplab_check_log", "shiplab_link", "shiplab_mod_detect", "shiplab_module_info", "shiplab_note", "shiplab_query", "shiplab_rule", "shiplab_state", "shiplab_status", "shiplab_step_check"];
-ok(JSON.stringify(names) === JSON.stringify(want), "exactly 10 tools, no shiplab_search or shiplab_read");
+const want = ["shiplab_check_log", "shiplab_link", "shiplab_mod_detect", "shiplab_module_info", "shiplab_note", "shiplab_plan", "shiplab_query", "shiplab_rule", "shiplab_state", "shiplab_status", "shiplab_step_check"];
+ok(JSON.stringify(names) === JSON.stringify(want), "exactly 11 tools, no shiplab_search or shiplab_read");
 ok(tools.every((t) => t.description && t.description.length > 20), "every tool has a description");
+ok(["shiplab_note", "shiplab_rule", "shiplab_check_log", "shiplab_state"].every((n) => /one idea/i.test(tools.find((t) => t.name === n).description)), "node creation tools carry the node rule");
 const statusTool = tools.find((t) => t.name === "shiplab_status");
 ok(statusTool.description.includes(SENTINEL), "shiplab_status description pins the sentinel");
 const qTool = tools.find((t) => t.name === "shiplab_query");
@@ -90,6 +91,13 @@ ok(server.INSTRUCTIONS.includes("shiplab_status") && server.INSTRUCTIONS.include
 ok(server.INSTRUCTIONS.includes("shipbuild-process"), "initialize instructions point at the shipbuild hub node");
 ok(/Reload rule/i.test(server.INSTRUCTIONS) && /compacted/i.test(server.INSTRUCTIONS), "initialize instructions carry the reload rule");
 ok(/one idea/i.test(server.INSTRUCTIONS), "initialize instructions carry the node rule");
+ok(/one idea/i.test(server.handleStatus().content[0].text), "shiplab_status route repeats the node rule");
+ok(/during the work/i.test(server.handleStatus().content[0].text), "shiplab_status route says to save nodes during the work");
+ok(/wing it/i.test(server.handleStatus().content[0].text) && /wip/i.test(server.handleStatus().content[0].text), "shiplab_status route carries search-first and wing-it wip rule");
+ok(/wing it/i.test(tools.find((t) => t.name === "shiplab_note").description) && /wip/i.test(tools.find((t) => t.name === "shiplab_note").description), "shiplab_note carries the wing-it wip rule");
+const planTool = tools.find((t) => t.name === "shiplab_plan");
+ok(planTool.description.includes("live Mosan log") && planTool.description.includes("q=query") && planTool.description.includes("last 3 logs"), "shiplab_plan describes the live log, IDs and 3-log keep");
+ok(server.INSTRUCTIONS.includes("shiplab_plan") && server.INSTRUCTIONS.includes("live log"), "initialize instructions carry shiplab_plan and the live log");
 
 const uris = server.listResources().map((r) => r.uri).sort();
 ok(JSON.stringify(uris) === JSON.stringify(["shiplab://route", "shiplab://schema"]), "resources are shiplab://route and shiplab://schema only");
@@ -102,6 +110,7 @@ ok(schemaText.includes("kinds:") && schemaText.includes("knob"), "shiplab://sche
 // --- server handlers (read-only) ---
 const statusText = server.handleStatus().content[0].text;
 ok(statusText.startsWith(SENTINEL), "status response starts with the sentinel");
+ok(statusText.includes("live log:") && statusText.includes("current.md"), "status names the live log path");
 ok(/nodes=\d+ edges=\d+ tags=\d+/.test(statusText), "status reports DB counts");
 ok(/last audit/i.test(statusText) && statusText.includes("schema (live"), "status returns the last audit line and the live schema");
 const qtext = server.handleQuery({ kind: "rule", limit: 3 }).content[0].text;

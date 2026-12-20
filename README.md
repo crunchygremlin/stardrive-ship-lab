@@ -4,7 +4,7 @@ A lab for building StarDrive ships by hand: ship designs and packs, the
 tools that check and fly them, and the measured results behind each design.
 
 Live site: https://crunchygremlin.github.io/stardrive-ship-lab/ — state,
-ships, data, fleet tests and the tech crawl.
+ships, viewer, data, fleet tests and the tech crawl.
 
 Every design is authored as a `.design` file, checked in the shipyard
 (Gate 1), flown in an instrumented arena, and kept only when the numbers
@@ -13,14 +13,33 @@ served by an MCP server.
 
 ## What is here
 
-- `ships/` — final ship packs and designs. Copy a pack into the game's
-  `game/Content/ShipDesigns/` folder to use it. See `ships/README.md`.
-  - `ships/packs/` — starter lines per race (and `fb-line`).
-  - `ships/vulfen-all-hulls/` — vanilla Vulfen: all 10 researchable hulls
-    (7 combat hulls + 3 freighters), Gate 1 clean. See its `README.md`.
-  - `ships/*.design` — the flat LLM-authored design set.
-- `crawl/` — tech crawl: one design per hull rung for each researchable
-  race, flown against the Remnant; plus its specs and tool.
+- `content/` — every ship design, one `.design` per ship:
+  `content/<content>/<race>/<cluster|role>/designs/ships/`.
+  - `<content>` is the loaded content: `vanilla`, or the mod folder (`stsa`).
+  - `<race>` is the race folder (`human`, `vulfen`, `starfleet`, ...).
+  - `<cluster|role>` is a vanilla tech cluster (`beam, defence, drain,
+    engines, kinetic, ordnance, pd, power, relic, shell`; human also uses the
+    utility clusters `carrier, bomber, support`), an STSA cluster id
+    (`c1`..`c11`), or — for a race line that has no tech cluster — a generic
+    hull role folder (`fighter, corvette, frigate, cruiser, battleship,
+    capital, freighter`), the `cordrazine/freighter` pattern.
+  - 305 designs (2026-12-20): 111 in `content/stsa/`, 194 in
+    `content/vanilla/`. Manifest: `plan/content-reorg-manifest.tsv`.
+  - Design headers carry `Cluster=`, `ClassChampion=`, `ShipPackReady=`,
+    `Evolutions=` and optional `FleetPosition=` (`Rear`, `Screen`, `Center`,
+    `Left`, `Right`, `Flank`, `Any`) and `Intention=` (one line); the game
+    parser ignores unknown header keys. Sources and counts are in
+    `ships/README.md` and `ships/EVOLUTIONS.md`.
+  - `scripts/tools/tag-designs.py` sets local KDE/Dolphin file tags
+    (`user.xdg.tags` xattr) per design; tags are local, not in git.
+  - `viewer.html` (built by `build-site.py`) has a left library tree built
+    from the content directories and design metadata, and a right pane that
+    draws the selected design: race banner, module layout, metadata and
+    shipyard stats. Race banners are in `assets/races/`.
+- `ships/` — pack READMEs, pile specs (`*.spec.json`), `RACE-SCHEME.md` and
+  the vulfen-all-hulls README. See `ships/README.md`.
+- `crawl/` — the tech-crawl tool and its specs (the crawl designs are in
+  `content/stsa/<race>/c1..c11/designs/ships/`).
 - `scripts/` — tools, arena specs and fleet lab. `scripts/tools/` holds the
   design and analysis tools (`verify.py`, `rangecheck.py`, `gate.py`,
   `mkdesign.py`, ...); `scripts/fleet-lab/` builds and scores fleet tests;
@@ -48,7 +67,7 @@ served by an MCP server.
    >= 75, at least one weapon, gun range > 0, no Major/Critical issue and
    no never-in-range weapon.
 3. Copy the design into the game tree to fly it; promote only final
-   designs into a pack under `ships/`.
+   designs into `content/<content>/<race>/<cluster|role>/designs/ships/`.
 4. Record checks, design states and rules in Mosan (`.mosan/mosan.db`).
 5. Flight tests run in the local StarDrive arena (UnitTests runner under
    Wine). Logs and telemetry stay local; only the tools and specs are here.

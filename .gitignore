@@ -4,3 +4,4 @@ __pycache__/
 .nodify-backup/
 .mosan/*.db-wal
 .mosan/*.db-shm
+.mosan/live/

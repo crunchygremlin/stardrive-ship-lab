@@ -114,13 +114,13 @@ async function main() {
 
     const tools = await request(child, "tools/list", {});
     const names = tools.tools.map((t) => t.name).sort();
-    const want = ["shiplab_check_log", "shiplab_link", "shiplab_mod_detect", "shiplab_module_info", "shiplab_note", "shiplab_query", "shiplab_rule", "shiplab_state", "shiplab_status", "shiplab_step_check"];
-    assert(JSON.stringify(names) === JSON.stringify(want), "tools must be the 10 Mosan tools: " + names.join(","));
+    const want = ["shiplab_check_log", "shiplab_link", "shiplab_mod_detect", "shiplab_module_info", "shiplab_note", "shiplab_plan", "shiplab_query", "shiplab_rule", "shiplab_state", "shiplab_status", "shiplab_step_check"];
+    assert(JSON.stringify(names) === JSON.stringify(want), "tools must be the 11 Mosan tools: " + names.join(","));
     const qDesc = tools.tools.find((t) => t.name === "shiplab_query").description;
     assert(qDesc.includes("Live schema:") && qDesc.includes("knob"), "dynamic schema in shiplab_query description");
     const sDesc = tools.tools.find((t) => t.name === "shiplab_status").description;
     assert(sDesc.includes(SENTINEL), "sentinel in shiplab_status description");
-    console.log("ok tools/list (10 tools, live schema)");
+    console.log("ok tools/list (11 tools, live schema)");
 
     const statusText = await call(child, "shiplab_status");
     assert(/nodes=\d+ edges=\d+ tags=\d+/.test(statusText), "status returns DB counts");
@@ -192,6 +192,54 @@ async function main() {
     const routeRead = await request(child, "resources/read", { uri: "shiplab://route" });
     assert(routeRead.contents[0].text.includes(SENTINEL) && routeRead.contents[0].text.includes("shiplab_mod_detect"), "route resource has the route");
     console.log("ok shiplab://schema and shiplab://route");
+
+    // live log: typed IDs, current plan at the bottom, refs marked
+    const planRes = await call(child, "shiplab_plan", { text: "1. Query knobs [q1].\n2. Save a note [nw1] and a rule [rw1].", refs: ["q1", "nw1"] });
+    assert(/plan saved: pl1/.test(planRes) && planRes.includes("refs: q1, nw1"), "plan saved with refs: " + planRes.slice(0, 200));
+    const liveDir = path.join(tmpRoot, "live");
+    const readLive = (f) => fs.readFileSync(path.join(liveDir, f), "utf8");
+    const live1 = readLive("current.md");
+    assert(live1.startsWith("# Live Mosan log"), "live log has a header");
+    assert(live1.includes("### st1 — shiplab_status"), "status call logged as st1");
+    assert(live1.includes("### q1 — shiplab_query") && live1.includes("_(used in pl1)_"), "query q1 logged and marked used in pl1");
+    assert(live1.includes("### nr1 — shiplab_query id="), "query by id logged as note read nr1");
+    assert(live1.includes("### nw1 — shiplab_note") && live1.includes("### rw1 — shiplab_rule") && live1.includes("### lw1 — shiplab_link"), "writes logged as nw1, rw1, lw1");
+    assert(live1.includes("## Call log") && live1.includes("## Current plan") && live1.indexOf("## Current plan") > live1.indexOf("## Call log"), "current plan is at the bottom");
+    assert(live1.includes("_pl1 | updated ") && live1.includes("refs: q1, nw1") && live1.includes("1. Query knobs [q1]."), "plan section carries pl1, refs and text");
+    const planRes2 = await call(child, "shiplab_plan", { text: "2. Check the step graph [sc1].", refs: ["sc1", "zz9"] });
+    assert(/plan saved: pl2/.test(planRes2) && planRes2.includes("unknown refs") && planRes2.includes("zz9"), "plan warns on unknown refs: " + planRes2.slice(0, 220));
+    const live2 = readLive("current.md");
+    assert(live2.includes("_pl2 | updated ") && live2.includes("_(used in pl2)_"), "plan update rewrites the plan and marks its refs");
+    assert(!live2.includes("### q1 — shiplab_query") || !live2.includes("### q1 — shiplab_query") || !/### q1 .*_used in pl2_/.test(live2), "old plan refs are not marked in the new plan");
+    console.log("ok live log + shiplab_plan");
+
+    // rotation: a new server session moves current -> prev-1 -> prev-2 and keeps 3 logs
+    const firstLog = readLive("current.md");
+    child.kill();
+    await new Promise((r) => setTimeout(r, 120));
+    const c2 = start();
+    await request(c2, "initialize", { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "test", version: "0" } });
+    assert(readLive("prev-1.md") === firstLog, "new session rotates the old log to prev-1");
+    assert(!fs.existsSync(path.join(liveDir, "prev-2.md")), "prev-2 does not exist before a third log");
+    assert(readLive("current.md").includes("# Live Mosan log") && !readLive("current.md").includes("### q1 — shiplab_query"), "new session starts a fresh current.md");
+    await call(c2, "shiplab_status");
+    const secondLog = readLive("current.md");
+    assert(secondLog.includes("### st1 — shiplab_status"), "new session log records its own st1");
+    c2.kill();
+    await new Promise((r) => setTimeout(r, 120));
+    const c3 = start();
+    await request(c3, "initialize", { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "test", version: "0" } });
+    assert(fs.existsSync(path.join(liveDir, "prev-2.md")) && readLive("prev-2.md") === firstLog, "third session keeps prev-2");
+    c3.kill();
+    await new Promise((r) => setTimeout(r, 120));
+    const c4 = start();
+    await request(c4, "initialize", { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "test", version: "0" } });
+    const mdFiles = fs.readdirSync(liveDir).filter((f) => f.endsWith(".md")).sort();
+    assert(mdFiles.join(",") === "current.md,prev-1.md,prev-2.md", "live dir keeps exactly 3 logs: " + mdFiles.join(","));
+    assert(readLive("prev-2.md") === secondLog, "fourth session overwrites the oldest log");
+    console.log("ok live log rotation (last 3 kept)");
+    c4.kill();
+    await new Promise((r) => setTimeout(r, 80));
 
     console.log("\nALL PASS");
     child.kill();

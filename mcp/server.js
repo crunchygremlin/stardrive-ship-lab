@@ -16,6 +16,10 @@ const path = require("path");
 const readline = require("readline");
 const nodesDb = require("./shiplab-nodes");
 const store = require("./mosan/store");
+const liveLog = require("./live-log");
+
+// Live log instance for the running stdio server; null when required as a module.
+let live = null;
 
 const PROTOCOL_VERSION = "2024-11-05";
 const SERVER_INFO = { name: "stardrive-ship-lab", version: "0.3.0" };
@@ -28,8 +32,8 @@ const ROUTE = [
   "1. Call shiplab_status first.",
   "2. Call shiplab_mod_detect before reading any number.",
   "3. Read the shipbuild process: shiplab_query tag=shipbuild-process (the hub), then shiplab_query related_to=<hub id> depth=2 limit=50. Follow the steps in order; the process is nodes, not this text.",
-  "4. Query the hull, cluster or module you work on; read kind=rule, kind=gotcha and kind=decision, or call shiplab_step_check step=<slug>.",
-  "5. Save each discovery and build decision with shiplab_rule, shiplab_note (kind=decision: the choice, why, the rejected option), shiplab_check_log or shiplab_state; attach it to a step with step=<slug> or edges=[{rel,dst}].",
+  "4. Search Mosan first before you wing a decision: query the hull, cluster or module you work on and read kind=rule, kind=gotcha and kind=decision, or call shiplab_step_check step=<slug>. Tool descriptions are the hard rules; nodes are working suggestions/WIP. If no node covers the case and you wing it, save a node tagged wip with what you did and the result, linked to the step.",
+  "5. Save each discovery and build decision with shiplab_rule, shiplab_note (kind=decision: the choice, why, the rejected option), shiplab_check_log or shiplab_state as soon as it is kept, during the work; NODE RULE: one idea, one command, one concept or one query per node - split a multi-point rule into separate nodes; attach each node to a step with step=<slug> or edges=[{rel,dst}]. Keep the live plan current with shiplab_plan at the start and whenever the plan changes: write the plan steps and name the Mosan information used or added (live log IDs like q1, nr1 or nw1, and node IDs n_...), and pass refs=[...] so the log marks those entries. Every shiplab call is recorded in the live log (.mosan/live/current.md; watch with tail -f; last 3 logs kept).",
   "6. Change the process by adding nodes and edges: new step = shiplab_note kind=procedure with tag step:<slug> and a part_of edge to the hub; connect existing nodes with shiplab_link; replace a node with a new node that supersedes it.",
   "7. End with the lab closeout and review notes.",
 ].join(" ");
@@ -39,7 +43,7 @@ const RELOAD_RULE =
   "Call shiplab_status again to get the sentinel, route, state and live schema.";
 
 const NODE_RULE =
-  "Node rule: save one idea, one command or one query per node; link each new node to its step or related nodes (edges=[{rel,dst}] or step=<slug>). The shipbuild process is nodes: read the hub with shiplab_query tag=shipbuild-process, and change it by adding nodes and edges, not by editing the server.";
+  "Node rule: save one idea, one command, one concept or one query per node; split a multi-point rule into separate nodes and link each new node to its step or related nodes (edges=[{rel,dst}] or step=<slug>). Save each node during the work as soon as the fact or decision is kept; do not wait for closeout or review. Search Mosan first; if you wing a decision (no node covers it), save a node tagged wip with what you did and the result so the next build can improve it. Tool descriptions are the hard rules; nodes are working suggestions/WIP. The shipbuild process is nodes: read the hub with shiplab_query tag=shipbuild-process, and change it by adding nodes and edges, not by editing the server.";
 
 const EDGE_SCHEMA = {
   type: "array",
@@ -75,7 +79,7 @@ function buildTools() {
       " tags=[" + sc.tags.join(", ") + "]" +
       " concepts=[" + sc.concepts.join(", ") + "].";
   } catch { /* DB may be missing; keep static description */ }
-  return [
+  const tools = [
     {
       name: "shiplab_status",
       description:
@@ -96,7 +100,7 @@ function buildTools() {
     {
       name: "shiplab_query",
       description:
-        "The only read/search tool. Filters: id, kind, tag, concept, contains (node text), file, related_to, depth, limit. Returns full node text, id, kind, title, tags, meta and a links line (edges out and in). On no match it returns the unknown filter values and the live schema. Read-only. No score promise." + schemaLine,
+        "Search Mosan first before you wing a decision. The only read/search tool. Filters: id, kind, tag, concept, contains (node text), file, related_to, depth, limit. Returns full node text, id, kind, title, tags, meta and a links line (edges out and in). On no match it returns the unknown filter values and the live schema. Read-only. No score promise." + schemaLine,
       inputSchema: {
         type: "object",
         properties: {
@@ -115,7 +119,7 @@ function buildTools() {
     {
       name: "shiplab_state",
       description:
-        "Saves your current build state so the next session can resume. Without this, the next session starts blind and repeats work. Fields: step, next, last_result, active_files, invariants, open_questions, goal, blocked, meta. Ship fields: hull, race, cluster, design_name, gate. Use design arg for per-design state.",
+        "Saves your current build state so the next session can resume. Without this, the next session starts blind and repeats work. NODE RULE: one idea, one command, one concept or one query per node; a design-state node holds one design's state only, so keep rules and notes in their own nodes. Fields: step, next, last_result, active_files, invariants, open_questions, goal, blocked, meta. Ship fields: hull, race, cluster, design_name, gate. Use design arg for per-design state.",
       inputSchema: {
         type: "object",
         properties: {
@@ -140,12 +144,12 @@ function buildTools() {
     {
       name: "shiplab_note",
       description:
-        "Saves a fact, decision, or gotcha so future builds can read it. A note you do not save is a note you will rediscover. Ship fields: hull, race, cluster, module, scope. Tags are auto-added from ship fields and a concept edge is inferred when the text names a known concept. Use step=<slug> or edges=[{rel,dst}] to link the node to the shipbuild process. kind=procedure with tags ['shipbuild','step:<slug>'] adds a process step.",
+        "NODE RULE: one idea, one command, one concept or one query per node; split a multi-point note into separate nodes and link them with edges. Save the node during the work as soon as the fact or decision is kept; do not wait for closeout or review. If you wing it (no node or tool rule covers the case), add tag 'wip' and what you learned so the next build can improve it. Saves a fact, decision, or gotcha so future builds can read it. A note you do not save is a note you will rediscover. Ship fields: hull, race, cluster, module, scope. Tags are auto-added from ship fields and a concept edge is inferred when the text names a known concept. Use step=<slug> or edges=[{rel,dst}] to link the node to the shipbuild process. kind=procedure with tags ['shipbuild','step:<slug>'] adds a process step.",
       inputSchema: {
         type: "object",
         properties: {
           kind: { type: "string", description: "note|decision|gotcha|rule|observation|procedure..." },
-          text: { type: "string" },
+          text: { type: "string", description: "Node text: one idea, one command, one concept or one query." },
           files: { type: "array", items: { type: "string" } },
           tags: { type: "array", items: { type: "string" } },
           meta: { type: "object" },
@@ -163,7 +167,7 @@ function buildTools() {
     {
       name: "shiplab_check_log",
       description:
-        "Saves a yard-check or arena result. The log is the evidence that a design passed or failed. Without it, the next session cannot tell if a design was tested. Ship fields: design, gate, hull, race, cluster, step, edges. Gate fields: completion, weapons, critical, major, worst_issue, powerStore, recharge, consumed, gunRange, ammoTime, ordMax, command, result_path.",
+        "NODE RULE: one idea, one command, one concept or one query per node; a check log holds one check result (one design, one gate). Saves a yard-check or arena result. The log is the evidence that a design passed or failed. Without it, the next session cannot tell if a design was tested. Ship fields: design, gate, hull, race, cluster, step, edges. Gate fields: completion, weapons, critical, major, worst_issue, powerStore, recharge, consumed, gunRange, ammoTime, ordMax, command, result_path.",
       inputSchema: {
         type: "object",
         properties: {
@@ -195,12 +199,12 @@ function buildTools() {
     {
       name: "shiplab_rule",
       description:
-        "Saves a rule that prevents a repeat failure. Each rule records a constraint discovered during a build: a UID that must be size-specific, a conduit that must connect, a module that needs adjacent power. Required: subject (module UID, hull name, or trait) and text (the rule). Ship fields: hull, race, cluster, module. Tags are auto-added. Use step=<slug> or edges=[{rel,dst}] to link the rule to the shipbuild process; the next build that queries this subject or step will find the rule before making the same mistake.",
+        "NODE RULE: one rule (one idea) per node; split a multi-point rule into separate rule nodes and link them to its step. Save the node during the work as soon as the rule is confirmed; do not wait for closeout or review. For a first guess, save a note tagged wip instead until the rule is confirmed. Saves a rule that prevents a repeat failure. Each rule records a constraint discovered during a build: a UID that must be size-specific, a conduit that must connect, a module that needs adjacent power. Required: subject (module UID, hull name, or trait) and text (the rule). Ship fields: hull, race, cluster, module. Tags are auto-added. Use step=<slug> or edges=[{rel,dst}] to link the rule to the shipbuild process; the next build that queries this subject or step will find the rule before making the same mistake.",
       inputSchema: {
         type: "object",
         properties: {
           subject: { type: "string", description: "What the rule is about: module UID, hull name, trait name, or 'global'." },
-          text: { type: "string", description: "The rule text." },
+          text: { type: "string", description: "The rule text: one idea only." },
           hull: { type: "string" },
           race: { type: "string" },
           cluster: { type: "string" },
@@ -259,7 +263,21 @@ function buildTools() {
         required: ["step"],
       },
     },
+    {
+      name: "shiplab_plan",
+      description:
+        "Describe the current LLM plan in the live Mosan log so a watcher can follow the process live. Call it at the start and whenever the plan changes, during the work. Writes the plan at the bottom of the live log (.mosan/live/current.md; watch with tail -f; the last 3 logs are kept and the oldest is overwritten). In the plan text, reference the Mosan information you used or added: the live log IDs (q=query, nr=note read, nw=note write, rw=rule write, lw=link write, cw=check log write, sw=state write, st=status, md=mod detect, mi=module info, sc=step check, pl=plan) and the Mosan node IDs (n_...). Pass refs=[...] so the log marks the entries the plan uses. Every shiplab tool call is recorded in the live log with a typed ID.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          text: { type: "string", description: "The current plan in Markdown. One step per line; name the log IDs and Mosan node IDs each step used or added." },
+          refs: { type: "array", items: { type: "string" }, description: "Live log entry IDs the plan uses, e.g. ['q1','nr2','nw1']. The log marks each entry as used in this plan." },
+        },
+        required: ["text"],
+      },
+    },
   ];
+  return tools;
 }
 
 const TOOLS = buildTools();
@@ -359,6 +377,7 @@ function handleStatus() {
     `${SENTINEL} next: call shiplab_mod_detect before reading any number.`,
     `status: stardrive-ship-lab MCP`,
     `mosan_db=${st.db} nodes=${st.nodes} edges=${st.edges} tags=${st.tags}`,
+    `live log: ${path.join(store.dataRoot(), "live", "current.md")} (watch: tail -f; last 3 logs kept)`,
     `route: ${ROUTE}`,
   ];
   if (state.goal) lines.push(`goal: ${state.goal}`);
@@ -721,6 +740,25 @@ function handleStepCheck(args) {
     `step check: ${step}\n\n` + sections.join("\n"));
 }
 
+// Write the current LLM plan at the bottom of the live log.
+function handlePlan(args) {
+  const a = args || {};
+  const text = String(a.text || "").trim();
+  if (!text) {
+    if (live) live.record("shiplab_plan", a, "", "text is required");
+    return headed("pass text=<current plan>.", "plan not saved: text is required.");
+  }
+  if (!live) {
+    return headed("call shiplab_plan from the running server.", "plan not saved: live log is not active in this process.");
+  }
+  const res = live.setPlan({ text, refs: a.refs });
+  const lines = [`plan saved: ${res.id} (written at the bottom of the live log)`];
+  if (res.refs.length) lines.push("refs: " + res.refs.join(", "));
+  if (res.unknown.length) lines.push("unknown refs (not in the live log yet): " + res.unknown.join(", "));
+  lines.push("live log: " + live.file);
+  return headed("continue the work; call shiplab_plan again when the plan changes.", lines.join("\n"));
+}
+
 // Add one edge between existing nodes, or to a concept.
 function handleLink(args) {
   const a = args || {};
@@ -792,20 +830,31 @@ function handle(msg) {
   if (method === "tools/call") {
     const name = params && params.name;
     const args = (params && params.arguments) || {};
+    let result = null;
     try {
-      if (name === "shiplab_status") return hasId ? reply(id, handleStatus()) : undefined;
-      if (name === "shiplab_mod_detect") return hasId ? reply(id, handleModDetect(args)) : undefined;
-      if (name === "shiplab_query") return hasId ? reply(id, handleQuery(args)) : undefined;
-      if (name === "shiplab_state") return hasId ? reply(id, handleState(args)) : undefined;
-      if (name === "shiplab_note") return hasId ? reply(id, handleNote(args)) : undefined;
-      if (name === "shiplab_check_log") return hasId ? reply(id, handleCheckLog(args)) : undefined;
-      if (name === "shiplab_rule") return hasId ? reply(id, handleRule(args)) : undefined;
-      if (name === "shiplab_link") return hasId ? reply(id, handleLink(args)) : undefined;
-      if (name === "shiplab_module_info") return hasId ? reply(id, handleModuleInfo(args)) : undefined;
-      if (name === "shiplab_step_check") return hasId ? reply(id, handleStepCheck(args)) : undefined;
-      return hasId ? replyError(id, -32602, `unknown tool: ${name}`) : undefined;
+      if (name === "shiplab_status") result = handleStatus();
+      else if (name === "shiplab_mod_detect") result = handleModDetect(args);
+      else if (name === "shiplab_query") result = handleQuery(args);
+      else if (name === "shiplab_state") result = handleState(args);
+      else if (name === "shiplab_note") result = handleNote(args);
+      else if (name === "shiplab_check_log") result = handleCheckLog(args);
+      else if (name === "shiplab_rule") result = handleRule(args);
+      else if (name === "shiplab_link") result = handleLink(args);
+      else if (name === "shiplab_module_info") result = handleModuleInfo(args);
+      else if (name === "shiplab_step_check") result = handleStepCheck(args);
+      else if (name === "shiplab_plan") result = handlePlan(args); // records its own entry
+      else {
+        if (live) live.record(name, args, "", "unknown tool: " + name);
+        return hasId ? replyError(id, -32602, `unknown tool: ${name}`) : undefined;
+      }
+      if (live && name !== "shiplab_plan") {
+        const t = result && result.content && result.content[0] ? result.content[0].text : "";
+        live.record(name, args, t, null);
+      }
+      return hasId ? reply(id, result) : undefined;
     } catch (e) {
       log("tool error", name, e.message);
+      if (live && name !== "shiplab_plan") live.record(name, args, "", e.message);
       return hasId ? replyError(id, -32603, e.message) : undefined;
     }
   }
@@ -823,6 +872,17 @@ function handle(msg) {
 }
 
 function main() {
+  try {
+    live = liveLog.createLiveLog({
+      dir: path.join(store.dataRoot(), "live"),
+      server: `${SERVER_INFO.name} ${SERVER_INFO.version}`,
+      db: store.dbPath(),
+    });
+    log(`live log: ${live.file}`);
+  } catch (e) {
+    log("live log disabled:", e.message);
+    live = null;
+  }
   log(`starting; sentinel=${SENTINEL}`);
   const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
   rl.on("line", (line) => {
@@ -839,5 +899,5 @@ if (require.main === module) main();
 module.exports = {
   handle, TOOLS, buildTools, listResources, readResource, INSTRUCTIONS, SENTINEL,
   handleQuery, handleModuleInfo, handleStatus, handleModDetect, handleStepCheck,
-  handleState, handleNote, handleCheckLog, handleRule, handleLink,
+  handleState, handleNote, handleCheckLog, handleRule, handleLink, handlePlan,
 };

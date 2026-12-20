@@ -5,7 +5,7 @@ the ship-lab knowledge, procedures and state from the ship-lab Mosan DB
 (`.mosan/mosan.db`, project `shiplab`). It reads no skill file and holds no copy
 of the content. Every tool call reads the DB live.
 
-## Tools (10)
+## Tools (11)
 
 | tool | purpose |
 |---|---|
@@ -19,6 +19,11 @@ of the content. Every tool call reads the DB live.
 | `shiplab_link` | Add one edge between existing nodes, or a node and a concept (`src`, `rel`, `dst`). A new `concept:family:leaf` in `dst` seeds that concept. |
 | `shiplab_module_info` | Rules, decisions, gotchas, lessons, notes, design states and graph nodes for a subject. Decisions show in their own DECISIONS section (mosan: p_mxuaab8y_d8f395). |
 | `shiplab_step_check` | Graph-first step lookup: find the node tagged `step:<slug>` and return its text and every linked node; on a miss, add the step under the shipbuild hub or link the missing fact with `step=<slug>`. |
+| `shiplab_plan` | Describe the current LLM plan in the live log: `text` (Markdown plan that names the Mosan log IDs and node IDs it used or added) and optional `refs` (live log IDs the plan uses). The plan is written at the bottom of the live log and its refs are marked in the call list. |
+
+**Node rule:** every created node holds one idea, one command, one concept or one query. Split a multi-point rule into separate nodes and link each node to its step or a related node. The node-creation tool descriptions repeat this rule.
+
+**Search first, learn from winging it:** search Mosan before a decision. Tool descriptions and the route are the hard rules; nodes are working suggestions/WIP until confirmed. When you wing a decision because no node covers it, save a node tagged `wip` linked to the step, with what you did and the result, so the next build can improve it.
 
 ## Shipbuild process graph
 
@@ -37,6 +42,27 @@ The build process is a node graph, not route text (mosan: p_mxueq6ka_5776c0):
 
 Resources: `shiplab://schema` (live kinds/tags/concepts/files) and
 `shiplab://route` (same text as the server instructions). No file resources.
+
+## Live log
+
+Each running server session writes a Markdown log of every shiplab tool call to
+`.mosan/live/current.md` (folded into `MOSAN_ROOT` in tests). It is gitignored.
+Watch it live with:
+
+```bash
+tail -f .mosan/live/current.md
+```
+
+The log keeps the last 3 sessions: `current.md`, `prev-1.md` and `prev-2.md`.
+On a new server start, `current.md` moves to `prev-1.md`, `prev-1.md` moves to
+`prev-2.md`, and the old `prev-2.md` is overwritten.
+
+Each call gets a typed ID: `q1` query, `nr1` note read (query by id), `nw1` note
+write, `rw1` rule write, `lw1` link write, `cw1` check log write, `sw1` state
+write, `st1` status, `md1` mod detect, `mi1` module info, `sc1` step check,
+`pl1` plan. The current plan (set with `shiplab_plan`) is always at the bottom
+of the file and names the log IDs and Mosan node IDs it used or added; entries
+it references are marked `(used in plN)`.
 
 **Sentinel:** every tool response starts with `SHIPLAB-MCP-v1`. If the string is
 missing from your context, call `shiplab_status` again.
@@ -75,6 +101,7 @@ node mcp/test-client.js        # black-box stdio test of all tools (temp DB)
 ```
 mcp/
   server.js         # stdio JSON-RPC MCP server (transport only)
+  live-log.js       # live Markdown log of tool calls + current plan (last 3 sessions)
   shiplab-nodes.js  # read-only Mosan queries for the ship lab
   audit.js          # Mosan audit + coverage gate + audit node writer
   skill-extract.js  # doc -> small Mosan nodes (used by the rebuild and the gate)

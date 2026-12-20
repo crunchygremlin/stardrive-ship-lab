@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the ship lab site: index, state, skill, ships, data.
+"""Build the ship lab site: index, state, skill, ships, viewer, data.
 
     python3 build-site.py --source /path/to/StarDrive --out /path/to/site
 
@@ -7,9 +7,12 @@ Reads:
 
     .mosan/mosan.db (this checkout, project shiplab)      -> skill.html counts, crawl.html counts
     combat-data/STATE.html (game checkout, --source)      -> state.html (body reused)
-    ships/*.design (this checkout, flat only)              -> ships.html
+    content/vanilla/*/*/designs/ships/*.design (this checkout) -> ships.html, viewer.html, content/
+    content/stsa/*/*/designs/ships/*.design (this checkout)    -> viewer.html, crawl.html, crawl/
+    assets/races/*.png (this checkout)                      -> assets/races/ (race banners)
+    combat-data/catalog.txt (game checkout, --source, optional) -> viewer.html shipyard stats
     scripts/tools/*.py, scripts/specs/ (this checkout)     -> scripts/
-    crawl/designs/, crawl/specs/ (this checkout)           -> crawl.html, crawl/
+    crawl/specs/ (this checkout)                           -> crawl/
 
 The skill and the STSA crawl records live in the ship-lab Mosan database
 (`.mosan/mosan.db`, project `shiplab`) and are served by the ship-lab MCP server;
@@ -17,13 +20,16 @@ no skill or reference file is read here. --source is the StarDrive checkout, use
 only for STATE.html; it defaults to $STARDRIVE_ROOT, then /mnt/fire/StarDrive, and
 the build refuses to write anything if that file is missing. Ships, scripts and
 the crawl designs/specs are read from this checkout, so a default run does not
-depend on the game checkout beyond STATE.html. Writes the pages next to this file
+depend on the game checkout beyond STATE.html. The content-tree paths (vanilla
+for ships.html, stsa for crawl.html) are recorded in the shiplab Mosan node
+n_mxvgpgkj_603569 (mosan: p_mxvgpnkp_370a74). Writes the pages next to this file
 by default, and in that in-place case never removes or overwrites a source tree
 that is its own destination. Edit templates here.
 """
 
 import argparse
 import html
+import json
 import pathlib
 import re
 import shutil
@@ -35,6 +41,7 @@ PAGES = [
     ("state.html", "State"),
     ("skill.html", "Skill"),
     ("ships.html", "Ships"),
+    ("viewer.html", "Viewer"),
     ("data.html", "Data"),
     ("instrumentation.html", "Instrumentation"),
     ("carriers.html", "Carriers"),
@@ -64,6 +71,7 @@ p.lede{color:var(--dim);max-width:82ch;margin:0 0 12px}
 p{margin:0 0 10px}
 .shell{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;max-width:1240px;
 margin:0 auto;padding:8px 28px 70px;align-items:start}
+.shell.wide{grid-template-columns:minmax(0,1fr)}
 @media(max-width:920px){.shell{grid-template-columns:1fr;gap:26px}}
 main{min-width:0}
 h2{font-size:12.5px;margin:30px 0 10px;color:#c9d1d9;text-transform:uppercase;letter-spacing:1.2px;
@@ -104,6 +112,74 @@ summary b{color:var(--ink);font-weight:normal}
 margin-top:34px;padding-top:10px}
 blockquote{margin:0 0 12px;padding:2px 0 2px 14px;border-left:2px solid var(--line);color:var(--dim)}
 hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* ship viewer */
+.vlayout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start;margin-top:12px}
+.vlib{position:sticky;top:56px;max-height:calc(100vh - 76px);display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.vlib-top{padding:10px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.vlib-top input[type=search]{width:100%;background:#12151a;color:var(--ink);border:1px solid #3a424e;border-radius:6px;padding:6px 8px;font:12.5px ui-monospace,monospace}
+.vtoggles{display:flex;flex-wrap:wrap;gap:4px 12px;font:12px ui-monospace,monospace;color:#c9d1d9}
+.vtoggles label{display:inline-flex;align-items:center;gap:4px;cursor:pointer}
+.vcount{font:11.5px ui-monospace,monospace;color:var(--dim)}
+.vlib-tree{overflow:auto;padding:6px 8px 14px;font:12.5px ui-monospace,monospace}
+.vgroup{border-bottom:0;padding:0}
+.vgroup>summary{list-style:none;cursor:pointer;padding:3px 4px;border-radius:5px;color:#c9d1d9;display:flex;justify-content:space-between;gap:8px}
+.vgroup>summary::-webkit-details-marker{display:none}
+.vgroup>summary:hover{background:#232a34}
+.vgroup>summary .cnt{color:var(--dim);font-size:11px}
+.vgroup>summary .ar{display:inline-block;width:10px;color:var(--dim)}
+.vgroup>summary .ar::before{content:'▸'}
+.vgroup[open]>summary .ar::before{content:'▾'}
+.vkids{padding-left:10px}
+.vship{display:flex;gap:5px;align-items:center;width:100%;text-align:left;background:none;border:0;color:#c9d1d9;font:inherit;padding:3px 6px;border-radius:5px;cursor:pointer}
+.vship:hover{background:#232a34;color:var(--ink)}
+.vship.on{background:#2a261b;color:var(--gold)}
+.vship .nm{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.vbadge{font-size:10px;border:1px solid #3a424e;border-radius:999px;padding:0 5px;color:var(--dim);flex:0 0 auto;line-height:1.5}
+.vbadge.champ{color:var(--gold);border-color:#6b5a2b}
+.vbadge.pack{color:var(--ok);border-color:#365c2d}
+.vbadge.evo{color:#8fd3e6;border-color:#2f5d6b}
+.vempty{color:var(--dim);padding:12px 4px}
+@media(max-width:920px){.vlayout{grid-template-columns:1fr}.vlib{position:static;max-height:56vh}}
+.vcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.vhead{display:flex;gap:12px;align-items:stretch;border-bottom:1px solid var(--line);padding:10px 12px;flex-wrap:wrap}
+.vbanner{flex:0 0 132px;min-height:48px;border-radius:6px;overflow:hidden;background:#0e1116;border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.vbanner img{display:block;width:100%;height:auto}
+.emblem{width:100%;height:100%;min-height:48px;display:flex;align-items:center;justify-content:center;font:600 20px ui-monospace,monospace;letter-spacing:2px;color:#fff;background:linear-gradient(135deg,hsl(var(--h) 42% 32%),hsl(var(--h) 48% 18%))}
+.vtitle{flex:1 1 260px;min-width:0}
+.vtitle h2{margin:0 0 4px;font:16px/1.3 Georgia,serif;letter-spacing:0;text-transform:none;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font:11px ui-monospace,monospace;border:1px solid #3a424e;border-radius:999px;padding:1px 8px;color:#c9d1d9;background:#171b21}
+.chip.fleet{border-color:#6b5a2b;color:var(--gold)}
+.chip.role{border-color:#2f5d6b;color:#8fd3e6}
+.chip.cluster{border-color:#5b4a7a;color:#c9b3f0}
+.chip.pack{border-color:#365c2d;color:var(--ok)}
+.chip.champ{border-color:#6b5a2b;color:var(--gold)}
+.vmeta{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:5px 12px;margin:8px 0 0;font:11px ui-monospace,monospace}
+.vmeta div{display:flex;flex-direction:column;min-width:0}
+.vmeta span{color:var(--dim);text-transform:uppercase;letter-spacing:.5px;font-size:9.5px}
+.vmeta b{color:#d7dee6;font-weight:normal;overflow-wrap:anywhere}
+.vmeta b.yes{color:var(--ok)}
+.vmeta b.no{color:var(--dim)}
+.intent{margin:6px 0 0;font-style:italic;color:#c9d1d9;font-size:13px}
+.vbody{display:flex;gap:14px;padding:12px;align-items:flex-start;flex-wrap:wrap}
+.vgrid{flex:1 1 320px;min-width:0;max-width:600px;background:#0f1216;border:1px solid var(--line);border-radius:6px;padding:8px}
+.vgrid svg{display:block;width:100%;height:auto;shape-rendering:crispEdges}
+.vside{flex:1 1 190px;min-width:0;font:11.5px/1.55 ui-monospace,monospace;color:#c9d1d9}
+.vside h4{margin:0 0 4px;font:11px ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--dim)}
+.vside h4 .sub{text-transform:none;letter-spacing:0;font-size:10px}
+.vside .legend{display:flex;flex-wrap:wrap;gap:3px 10px;margin:0 0 8px}
+.vside .legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.modlist{list-style:none;margin:0;padding:0;columns:2;column-gap:12px}
+.modlist li{margin:0 0 1px;break-inside:avoid;overflow-wrap:anywhere}
+.modlist b{color:var(--gold);font-weight:normal}
+.modlist .sub{font-size:10.5px}
+.vfoot{border-top:1px solid var(--line);padding:9px 12px 10px;background:#171b21}
+.vstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 14px;font:11px ui-monospace,monospace}
+.vstats div{display:flex;flex-direction:column}
+.vstats span{color:var(--dim);text-transform:uppercase;letter-spacing:.6px;font-size:10px}
+.vstats b{color:#d7dee6;font-weight:normal}
+.vpath{margin-top:8px;font:11px ui-monospace,monospace;overflow-wrap:anywhere}
+.vnote{color:var(--warn);font:11px ui-monospace,monospace;margin-top:6px}
 """
 
 
@@ -352,7 +428,7 @@ def markdown(text):
     return "\n".join(out), toc
 
 
-def shell(title, active, body, lede="", facts="", aside=""):
+def shell(title, active, body, lede="", facts="", aside="", wide=False):
     nav = "".join(
         '<a class="btn%s" href="%s">%s</a>' % (" on" if href == active else "", href, label)
         for href, label in PAGES
@@ -365,8 +441,8 @@ def shell(title, active, body, lede="", facts="", aside=""):
     if facts:
         head += '<div class="facts">%s</div>' % facts
     head += "</div>"
-    inner = head + '<div class="shell"><main>%s</main>%s</div>' % (
-        body, '<aside>%s</aside>' % aside if aside else "")
+    inner = head + '<div class="shell%s"><main>%s</main>%s</div>' % (
+        " wide" if wide else "", body, '<aside>%s</aside>' % aside if aside else "")
     return ("<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
             "<title>%s &mdash; StarDrive ship lab</title><style>%s</style></head><body>"
@@ -448,13 +524,10 @@ def grid(uids, mods, hull):
 
 
 def ships_page(src, out):
-    # Flat ships/*.design in this checkout only (100 tracked); the game
-    # checkout's Prototypes glob also matches STSA-crawl designs (171) and
-    # would silently widen the page. Packs under ships/packs/ are not flat.
-    designs = sorted((_here() / "ships").glob("*.design"))
-    if not _same(out / "ships", _here() / "ships"):
-        shutil.rmtree(out / "ships", ignore_errors=True)
-    (out / "ships").mkdir(parents=True, exist_ok=True)
+    # The vanilla content tree only: content/vanilla/<race>/<cluster>/designs/ships/.
+    # The STSA crawl designs are on crawl.html.
+    root = _here()
+    designs = sorted((root / "content" / "vanilla").glob("*/*/designs/ships/*.design"))
     rows, details = [], []
     for path in designs:
         kv, uids, mods = parse_design(path)
@@ -464,11 +537,12 @@ def ships_page(src, out):
         size = kv.get("Size", "?")
         used = sum(w * h for _, _, _, w, h in mods)
         sig, _ = signature(uids, mods)
-        _copy_file(path, out / "ships" / path.name)
+        rel = path.relative_to(root)
+        _copy_file(path, out / rel)
         rows.append(
-            '<tr><td><a href="ships/%s">%s</a></td><td class="sub">%s</td><td class="sub">%s</td>'
+            '<tr><td><a href="%s">%s</a></td><td class="sub">%s</td><td class="sub">%s</td>'
             '<td class="num">%d / %s</td><td class="sig">%s</td></tr>'
-            % (esc(path.name.replace(" ", "%20")), esc(name), esc(hull.split("/")[-1]),
+            % (esc(rel.as_posix().replace(" ", "%20")), esc(name), esc(hull.split("/")[-1]),
                esc(stance), used, esc(size), sig))
         art, legend = grid(uids, mods, "Size=" + size)
         details.append(
@@ -476,8 +550,10 @@ def ships_page(src, out):
             '<pre>%s</pre><p class="legend">%s</p><p class="legend">%s</p></details>'
             % (esc(name), esc(hull.split("/")[-1]), esc(stance), used, art, legend,
                " ".join("<code>%s</code>" % esc(u) for u in uids)))
-    body = ("<h2>The %d hand-built designs</h2>"
-            '<p class="note">Every one is a <code>.design</code> authored by hand, not generated. '
+    body = ("<h2>The %d vanilla designs</h2>"
+            '<p class="note">Every one is a <code>.design</code> file under '
+            "<code>content/vanilla/&lt;race&gt;/&lt;cluster|role&gt;/designs/ships/</code>. "
+            "The drawn layouts, race banners and shipyard stats are on <a href=\"viewer.html\">the viewer</a>. "
             "The signature is modules &times; cells, read from the placement lines; the hull column is "
             "the hull family, so <code>Heavy Gunboat</code> is 6&times;18 and 94 usable cells.</p>"
             "<table><thead><tr><th>design</th><th>hull</th><th>stance</th><th>cells</th>"
@@ -486,11 +562,381 @@ def ships_page(src, out):
     body += "<h2>Layouts</h2><p class=note>One cell per character, the left edge is the bow; the letter " \
             "key is under each grid.</p>" + "".join(details)
     return shell("Ships", "ships.html", body,
-                 lede="%d hand-authored hulls, with the one thing that matters: what is bolted on, and "
+                 lede="%d vanilla designs, with the one thing that matters: what is bolted on, and "
                       "how many cells it costs. The champion subset is on the state page; this is the "
-                      "whole workshop." % len(designs),
+                      "whole content tree." % len(designs),
                  facts="<span>designs: <b>%d</b></span><span>hull: <b>Heavy Gunboat 6&times;18</b></span>"
-                       "<span>era: <b>1,830</b></span><span>authored: <b>hand, no script</b></span>" % len(designs))
+                       "<span>era: <b>1,830</b></span><span>tree: <b>content/vanilla</b></span>" % len(designs))
+
+
+# --------------------------------------------------------------------------- viewer
+
+VIEWER_ROLE_FOLDERS = {"fighter", "corvette", "frigate", "cruiser", "battleship", "capital", "freighter"}
+VIEWER_TYPE_CLASS = {
+    "PowerPlant": "power", "FuelCell": "power", "PowerConduit": "conduit",
+    "Engine": "engine", "Turret": "weapon", "MainGun": "weapon",
+    "MissileLauncher": "weapon", "Weapon": "weapon", "Bomb": "weapon",
+    "Armor": "armor", "Command": "command", "Shield": "shield",
+    "Storage": "storage", "Hangar": "hangar", "Drone": "hangar",
+    "Troop": "hangar", "Sensors": "special", "Special": "special",
+}
+VIEWER_RACE_LABELS = {"human": "Human / Terran", "species8472": "Species 8472",
+                      "orion-syndicate": "Orion Syndicate", "freeborg": "FreeBorg"}
+
+
+def read_catalog(src):
+    """Read MODULE and HULL rows from the game's combat-data/catalog.txt (optional)."""
+    mods, hulls = {}, {}
+    path = pathlib.Path(src) / "combat-data" / "catalog.txt"
+    if not path.is_file():
+        return mods, hulls
+    for line in path.open(encoding="utf-8", errors="replace"):
+        p = line.rstrip("\r\n").split("|")
+        try:
+            if p[0] == "MODULE" and len(p) >= 30:
+                mods[p[1]] = {
+                    "type": p[2], "cost": float(p[5]), "mass": float(p[6]),
+                    "hp": float(p[7]), "power": float(p[8]), "flow": float(p[10]),
+                    "store": float(p[11]), "shield": float(p[12]), "dps": float(p[24]),
+                    "range": float(p[25]), "ordfire": float(p[28]),
+                }
+            elif p[0] == "HULL" and len(p) >= 7:
+                hulls[p[1]] = {"name": p[2], "role": p[3], "race": p[4],
+                               "size": p[5], "slots": int(p[6])}
+        except (ValueError, IndexError):
+            continue
+    return mods, hulls
+
+
+def module_class(uid, catalog):
+    m = catalog.get(uid)
+    if m:
+        return VIEWER_TYPE_CLASS.get(m["type"], "special")
+    u = uid.lower()
+    if "conduit" in u:
+        return "conduit"
+    if any(k in u for k in ("armor", "armour", "alloy", "plasteel", "bulkhead")):
+        return "armor"
+    if "shield" in u or "sheald" in u:
+        return "shield"
+    if "engine" in u or "warp" in u or "thruster" in u:
+        return "engine"
+    if any(k in u for k in ("reactor", "warpcore", "core", "battery", "cell", "amplifier")):
+        return "power"
+    if any(k in u for k in ("turret", "turet", "cannon", "beam", "laser", "phasor", "disruptor",
+                            "railgun", "missile", "torpedo", "lrm", "srm", "rocket", "plasma",
+                            "pulse", "flak", "weapon")):
+        return "weapon"
+    if "cockpit" in u or "bridge" in u or "command" in u:
+        return "command"
+    if any(k in u for k in ("bay", "hangar", "fighter", "drone")):
+        return "hangar"
+    if any(k in u for k in ("locker", "cargo", "hold", "deck", "container", "fabricator",
+                            "supply", "storage", "tank")):
+        return "storage"
+    return "special"
+
+
+def _round_stat(v):
+    return int(round(v)) if abs(v - round(v)) < 0.05 else round(v, 1)
+
+
+def viewer_data(here, src):
+    catalog, hulls = read_catalog(src)
+    races = {}
+    designs = []
+    for content in ("vanilla", "stsa"):
+        base = here / "content" / content
+        if not base.is_dir():
+            continue
+        for race_dir in sorted(p for p in base.iterdir() if p.is_dir()):
+            race = race_dir.name
+            if race not in races:
+                banner = here / "assets" / "races" / (race + ".png")
+                label = VIEWER_RACE_LABELS.get(race, race.replace("-", " ").title())
+                races[race] = {"label": label,
+                               "banner": ("assets/races/%s.png" % race) if banner.is_file() else None}
+        for path in sorted(base.glob("*/*/designs/ships/*.design")):
+            rel = path.relative_to(base).parts
+            race, folder = rel[0], rel[1]
+            if content == "stsa":
+                folder_kind = "cluster"
+            elif race == "human":
+                folder_kind = "cluster"
+            else:
+                folder_kind = "role" if folder in VIEWER_ROLE_FOLDERS else "cluster"
+            kv, uids, mods = parse_design(path)
+            name = kv.get("Name", path.stem)
+            hull = kv.get("Hull", "?")
+            m = re.search(r"(\d+)\s*,\s*(\d+)", kv.get("Size", ""))
+            wide, tall = (int(m.group(1)), int(m.group(2))) if m else (6, 18)
+            counts = {}
+            for x, y, uid, w, h in mods:
+                uname = uids[uid] if uid < len(uids) else "uid%d" % uid
+                c = counts.get(uname)
+                counts[uname] = (c[0] + 1, c[1] + w * h) if c else (1, w * h)
+            cells = sum(w * h for _, _, _, w, h in mods)
+            classes = {str(i): module_class(u, catalog) for i, u in enumerate(uids) if u in counts}
+            hp = shield = store = flow = draw = dps = ordnance = cost = mass = 0.0
+            weapons = 0
+            max_range = 0.0
+            missing = 0
+            for uname, (cnt, _c) in counts.items():
+                md = catalog.get(uname)
+                if not md:
+                    missing += 1
+                    continue
+                hp += md["hp"] * cnt
+                shield += md["shield"] * cnt
+                store += md["store"] * cnt
+                flow += md["flow"] * cnt
+                draw += md["power"] * cnt
+                cost += md["cost"] * cnt
+                mass += md["mass"] * cnt
+                if md["dps"] > 0:
+                    weapons += cnt
+                    dps += md["dps"] * cnt
+                    ordnance += md["ordfire"] * cnt
+                    max_range = max(max_range, md["range"])
+            hinfo = hulls.get(hull)
+            slots = hinfo["slots"] if hinfo else None
+            completion = round(100.0 * cells / slots) if slots else None
+            have = bool(catalog) and missing == 0 and bool(mods)
+            stats = {
+                "cells": cells, "slots": slots, "completion": completion,
+                "modules": len(mods), "distinct": len(counts), "catalog": have,
+                "hp": _round_stat(hp) if have else None,
+                "shield": _round_stat(shield) if have else None,
+                "store": _round_stat(store) if have else None,
+                "flow": _round_stat(flow) if have else None,
+                "draw": _round_stat(draw) if have else None,
+                "weapons": weapons if have else None,
+                "dps": _round_stat(dps) if have else None,
+                "max_range": _round_stat(max_range) if have else None,
+                "ordnance": _round_stat(ordnance) if have else None,
+                "cost": _round_stat(cost) if have else None,
+                "mass": _round_stat(mass) if have else None,
+            }
+            rinfo = races[race]
+            try:
+                evolutions = int(kv.get("Evolutions", "0"))
+            except ValueError:
+                evolutions = 0
+            designs.append({
+                "name": name, "path": path.relative_to(here).as_posix(),
+                "content": content, "race": race, "race_label": rinfo["label"],
+                "banner": rinfo["banner"], "folder": folder, "folder_kind": folder_kind,
+                "cluster": kv.get("Cluster", folder),
+                "champion": kv.get("ClassChampion", "False").strip().lower() == "true",
+                "pack_ready": kv.get("ShipPackReady", "False").strip().lower() == "true",
+                "evolutions": evolutions,
+                "role": kv.get("Role", ""), "stance": kv.get("DefaultCombatState", ""),
+                "fleet": kv.get("FleetPosition", ""), "intent": kv.get("Intention", ""),
+                "category": kv.get("ShipCategory", ""), "hull": hull,
+                "size": [wide, tall], "uids": uids,
+                "mods": [[x, y, uid, w, h] for x, y, uid, w, h in mods],
+                "counts": [[u, c[0], c[1]] for u, c in sorted(
+                    counts.items(), key=lambda it: (-it[1][1], it[0]))],
+                "classes": classes, "stats": stats,
+            })
+    return {"designs": designs, "races": races}
+
+
+VIEWER_JS = r"""
+const D = __DATA__;
+const COLOURS = {power:'#c08a12',conduit:'#4a4f57',engine:'#2f6fb3',weapon:'#b3402f',armor:'#7b8794',shield:'#1f8fa8',command:'#2f8f5b',storage:'#7a4fa3',hangar:'#9b6b2f',special:'#6b7280'};
+const CLASS_LABELS = {power:'power',conduit:'conduit',engine:'engine',weapon:'weapon',armor:'armour',shield:'shield',command:'command',storage:'storage',hangar:'hangar',special:'other'};
+const CLASS_ORDER = ['power','conduit','engine','weapon','armor','shield','command','storage','hangar','special'];
+const CONTENT_LABELS = {vanilla:'Vanilla', stsa:'STSA'};
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function fmt(v){ if (v == null) return '—'; const a = Math.abs(v); if (a >= 1000000) return (v/1000000).toFixed(2)+'M'; if (a >= 10000) return (v/1000).toFixed(1)+'k'; return Number.isInteger(v) ? String(v) : String(+v.toFixed(1)); }
+function hue(s){ let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return h; }
+let selected = null;
+function byPath(path){
+  for (const d of D.designs) if (d.path === path) return d;
+  return null;
+}
+function badgeHTML(d){
+  let b = '';
+  if (d.champion) b += '<span class="vbadge champ" title="ClassChampion=True">★</span>';
+  if (d.pack_ready) b += '<span class="vbadge pack" title="ShipPackReady=True">pack</span>';
+  if (d.evolutions) b += '<span class="vbadge evo" title="Evolutions">e' + d.evolutions + '</span>';
+  return b;
+}
+function treeHTML(list, expandAll){
+  const sel = byPath(selected);
+  const out = [];
+  for (const c of ['vanilla', 'stsa']){
+    const cds = list.filter(d => d.content === c);
+    if (!cds.length) continue;
+    const races = [...new Set(cds.map(d => d.race))].sort((a, b) => D.races[a].label.localeCompare(D.races[b].label));
+    out.push('<details class="vgroup" open><summary><span><span class="ar"></span>' + esc(CONTENT_LABELS[c] || c) + '</span><span class="cnt">' + cds.length + '</span></summary><div class="vkids">');
+    for (const r of races){
+      const rds = cds.filter(d => d.race === r);
+      const folders = [...new Set(rds.map(d => d.folder))].sort((a, b) => a.localeCompare(b));
+      const openRace = expandAll || (sel && sel.content === c && sel.race === r);
+      out.push('<details class="vgroup"' + (openRace ? ' open' : '') + '><summary><span><span class="ar"></span>' + esc(D.races[r].label) + '</span><span class="cnt">' + rds.length + '</span></summary><div class="vkids">');
+      for (const f of folders){
+        const fds = rds.filter(d => d.folder === f).sort((a, b) => a.name.localeCompare(b.name));
+        const kind = fds[0].folder_kind;
+        const openFolder = expandAll || (sel && sel.content === c && sel.race === r && sel.folder === f);
+        out.push('<details class="vgroup"' + (openFolder ? ' open' : '') + '><summary><span><span class="ar"></span>' + esc(f) + ' <span class="cnt">' + esc(kind) + '</span></span><span class="cnt">' + fds.length + '</span></summary><div class="vkids">');
+        for (const d of fds){
+          out.push('<button type="button" class="vship' + (selected === d.path ? ' on' : '') + '" data-path="' + esc(d.path) + '"><span class="nm">' + esc(d.name) + '</span>' + badgeHTML(d) + '</button>');
+        }
+        out.push('</div></details>');
+      }
+      out.push('</div></details>');
+    }
+    out.push('</div></details>');
+  }
+  return out.join('') || '<div class="vempty">No designs match.</div>';
+}
+function selectDesign(path){
+  const d = byPath(path);
+  if (!d) return;
+  selected = path;
+  document.querySelectorAll('#vlib .vship').forEach(b => {
+    const on = b.dataset.path === path;
+    b.classList.toggle('on', on);
+    if (on){
+      let el = b.parentElement;
+      while (el && el.id !== 'vlib'){
+        if (el.tagName === 'DETAILS') el.open = true;
+        el = el.parentElement;
+      }
+    }
+  });
+  $('vdetail').innerHTML = card(d);
+  try { history.replaceState(null, '', '#' + encodeURIComponent(d.name)); } catch (e) {}
+}
+function card(d){
+  const W = d.size[0], H = d.size[1];
+  let rects = '';
+  for (const m of d.mods){
+    const x = m[0], y = m[1], uid = m[2], w = m[3], h = m[4];
+    const name = d.uids[uid] || ('uid' + uid);
+    const cls = d.classes[String(uid)] || 'special';
+    rects += '<rect x="' + (x + 0.07) + '" y="' + (y + 0.07) + '" width="' + Math.max(0.08, w - 0.14) + '" height="' + Math.max(0.08, h - 0.14) + '" fill="' + (COLOURS[cls] || COLOURS.special) + '"><title>' + esc(name) + ' @ ' + x + ',' + y + ' (' + w + '×' + h + ')</title></rect>';
+  }
+  const seen = [...new Set(d.mods.map(m => d.classes[String(m[2])] || 'special'))];
+  seen.sort((a, b) => CLASS_ORDER.indexOf(a) - CLASS_ORDER.indexOf(b));
+  const legend = seen.map(c => '<span><i style="background:' + (COLOURS[c] || COLOURS.special) + '"></i>' + (CLASS_LABELS[c] || c) + '</span>').join('');
+  const mods = d.counts.map(c => '<li><b>' + c[1] + '×</b> ' + esc(c[0]) + ' <span class="sub">' + c[2] + 'c</span></li>').join('');
+  let chips = '<span class="chip">' + esc(d.content) + '</span><span class="chip">' + esc(d.race_label) + '</span>';
+  chips += '<span class="chip ' + d.folder_kind + '">' + d.folder_kind + ' ' + esc(d.folder) + '</span>';
+  if (d.role && !(d.folder_kind === 'role' && d.folder === d.role)) chips += '<span class="chip">' + esc(d.role) + '</span>';
+  if (d.stance) chips += '<span class="chip">' + esc(d.stance) + '</span>';
+  if (d.fleet) chips += '<span class="chip fleet">fleet ' + esc(d.fleet) + '</span>';
+  if (d.champion) chips += '<span class="chip champ">★ class champion</span>';
+  if (d.pack_ready) chips += '<span class="chip pack">ship pack ready</span>';
+  const meta = '<div class="vmeta">'
+    + '<div><span>Cluster</span><b>' + esc(d.cluster || '—') + '</b></div>'
+    + '<div><span>Class champion</span><b class="' + (d.champion ? 'yes' : 'no') + '">' + (d.champion ? 'True' : 'False') + '</b></div>'
+    + '<div><span>Ship pack ready</span><b class="' + (d.pack_ready ? 'yes' : 'no') + '">' + (d.pack_ready ? 'True' : 'False') + '</b></div>'
+    + '<div><span>Evolutions</span><b>' + d.evolutions + '</b></div>'
+    + '<div><span>Fleet position</span><b>' + esc(d.fleet || '—') + '</b></div>'
+    + '</div>';
+  const s = d.stats;
+  const cellsVal = s.slots ? (s.cells + ' / ' + s.slots + ' (' + s.completion + '%)') : (s.cells + ' cells');
+  let st = '<div><span>cells used</span><b>' + esc(cellsVal) + '</b></div><div><span>modules</span><b>' + s.modules + ' placed · ' + s.distinct + ' types</b></div>';
+  if (s.catalog){
+    st += '<div><span>power</span><b>store ' + fmt(s.store) + ' · flow ' + fmt(s.flow) + ' · draw ' + fmt(s.draw) + '</b></div>';
+    st += '<div><span>weapons</span><b>' + s.weapons + ' mounts · ' + fmt(s.dps) + ' dps · ' + fmt(s.max_range) + ' range</b></div>';
+    st += '<div><span>ordnance</span><b>' + fmt(s.ordnance) + ' / shot</b></div>';
+    st += '<div><span>defence</span><b>hull ' + fmt(s.hp) + ' · shield ' + fmt(s.shield) + '</b></div>';
+    st += '<div><span>cost / mass</span><b>' + fmt(s.cost) + ' / ' + fmt(s.mass) + '</b></div>';
+  }
+  const note = s.catalog ? '' : '<div class="vnote">No game catalog entry for some modules here, so power, weapon and defence totals are not shown.</div>';
+  const initials = d.race_label.replace(/[^A-Za-z0-9]+/g, ' ').trim().split(/\s+/).map(x => x[0]).join('').slice(0, 3).toUpperCase();
+  const banner = d.banner ? '<img src="' + esc(d.banner) + '" alt="' + esc(d.race_label) + ' banner" loading="lazy">' : '<div class="emblem" style="--h:' + hue(d.race) + '">' + esc(initials) + '</div>';
+  const href = d.path.split('/').map(encodeURIComponent).join('/');
+  return '<article class="vcard">'
+    + '<header class="vhead"><div class="vbanner">' + banner + '</div><div class="vtitle"><h2>' + esc(d.name) + '</h2><div class="chips">' + chips + '</div>' + meta
+    + (d.intent ? '<p class="intent">' + esc(d.intent) + '</p>' : '') + '</div></header>'
+    + '<div class="vbody"><div class="vgrid"><svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" aria-label="' + esc(d.name) + ' module layout">' + rects + '</svg></div>'
+    + '<div class="vside"><h4>layout <span class="sub">left edge = bow · ' + W + '×' + H + '</span></h4><div class="legend">' + legend + '</div><h4>modules</h4><ul class="modlist">' + mods + '</ul></div></div>'
+    + '<footer class="vfoot"><div class="vstats">' + st + '</div>' + note + '<div class="vpath"><a href="' + esc(href) + '">' + esc(d.path) + '</a></div></footer>'
+    + '</article>';
+}
+function render(){
+  const q = $('f-q').value.trim().toLowerCase();
+  const ch = $('f-champ').checked;
+  const pk = $('f-pack').checked;
+  const out = D.designs.filter(d => {
+    if (ch && !d.champion) return false;
+    if (pk && !d.pack_ready) return false;
+    if (q){
+      const hay = [d.name, d.hull, d.race_label, d.race, d.content, d.folder, d.folder_kind, d.cluster, d.role, d.stance, d.fleet, d.intent, d.path, d.uids.join(' ')].join(' ').toLowerCase();
+      if (!q.split(/\s+/).every(t => hay.includes(t))) return false;
+    }
+    return true;
+  });
+  $('vcount').textContent = out.length + ' of ' + D.designs.length + ' designs';
+  if (!out.length){
+    selected = null;
+    $('vlib').innerHTML = '<div class="vempty">No designs match.</div>';
+    $('vdetail').innerHTML = '<div class="vempty">No design selected.</div>';
+    return;
+  }
+  if (!selected || !out.some(d => d.path === selected)) selected = out[0].path;
+  const filtered = !!(q || ch || pk);
+  $('vlib').innerHTML = treeHTML(out, filtered);
+  const d = byPath(selected);
+  $('vdetail').innerHTML = card(d);
+  try { history.replaceState(null, '', '#' + encodeURIComponent(d.name)); } catch (e) {}
+}
+(function(){
+  $('vlib').addEventListener('click', ev => {
+    const b = ev.target.closest('.vship');
+    if (b) selectDesign(b.dataset.path);
+  });
+  let t;
+  $('f-q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(render, 120); });
+  $('f-champ').addEventListener('change', render);
+  $('f-pack').addEventListener('change', render);
+  const h = (() => { try { return decodeURIComponent(location.hash.slice(1)); } catch (e) { return ''; } })();
+  const initial = D.designs.find(d => d.name === h);
+  if (initial) selected = initial.path;
+  render();
+})();
+"""
+
+
+def viewer_page(here, src):
+    data = viewer_data(here, src)
+    js = VIEWER_JS.replace("__DATA__", json.dumps(data, separators=(",", ":")).replace("</", "<\\/"))
+    banners = sum(1 for r in data["races"].values() if r["banner"])
+    n = len(data["designs"])
+    champions = sum(1 for d in data["designs"] if d["champion"])
+    pack_ready = sum(1 for d in data["designs"] if d["pack_ready"])
+    body = (
+        '<div class="vlayout">'
+        '<aside class="vlib">'
+        '<div class="vlib-top">'
+        '<input id="f-q" type="search" placeholder="Search designs...">'
+        '<div class="vtoggles">'
+        '<label><input type="checkbox" id="f-champ"> <span>Class champions</span></label>'
+        '<label><input type="checkbox" id="f-pack"> <span>Ship pack ready</span></label>'
+        '</div>'
+        '<div id="vcount" class="vcount"></div>'
+        '</div>'
+        '<div id="vlib" class="vlib-tree"></div>'
+        '</aside>'
+        '<section id="vdetail" class="vdetail"></section>'
+        '</div>'
+        '<script>' + js + '</script>'
+    )
+    return shell("Ship viewer", "viewer.html", body,
+                 lede="Left: a library tree built from the content directories and each design's header "
+                      "(Cluster, ClassChampion, ShipPackReady, Evolutions). Right: the selected ship's layout "
+                      "(one square per cell, left edge is the bow, colour is the module class), module list, "
+                      "shipyard totals and a link to the .design file. Hover a cell for the module UID.",
+                 facts="<span>designs: <b>%d</b></span><span>ship pack ready: <b>%d</b></span>"
+                       "<span>class champions: <b>%d</b></span><span>race banners: <b>%d</b></span>"
+                       "<span>source: <b>content/</b></span>"
+                       % (n, pack_ready, champions, banners), wide=True)
 
 
 # --------------------------------------------------------------------------- state
@@ -578,7 +1024,7 @@ matters.</p>
 
 # --------------------------------------------------------------------------- index
 
-def index_page(ships_count, rows_count, open_count, crawl_races=17, crawl_ships=99):
+def index_page(ships_count, rows_count, open_count, crawl_races=18, crawl_ships=111):
     body = f"""
 <div class="grid">
  <a class="card" href="state.html"><b>State</b><span>Readiness, the champions by module signature, and
@@ -587,6 +1033,8 @@ def index_page(ships_count, rows_count, open_count, crawl_races=17, crawl_ships=
  the ship-lab Mosan graph and MCP server; this page gives the route.</span></a>
  <a class="card" href="ships.html"><b>{ships_count} ships</b><span>Every hand-authored design, its
  signature and its cell layout.</span></a>
+ <a class="card" href="viewer.html"><b>Ship viewer</b><span>Every design drawn cell by cell: race
+ banner, module colours, intention and shipyard stats.</span></a>
  <a class="card" href="data.html"><b>Data</b><span>What 5,425 flights weigh, and what fits on
  GitHub.</span></a>
  <a class="card" href="instrumentation.html"><b>Instrumentation</b><span>The three damage hooks and
@@ -676,15 +1124,15 @@ cluster or module you are building.</p>
 # --------------------------------------------------------------------------- instrumentation
 
 def crawl_page(out):
-    """The tech crawl: designs and specs from crawl/; the crawl records live in Mosan."""
+    """The tech crawl: designs from content/stsa/, specs from crawl/; the crawl records live in Mosan."""
     here = _here()
-    designs = here / "crawl" / "designs"
-    n_ships = len(list(designs.glob("*/*.design")))
+    designs = here / "content" / "stsa"
+    n_ships = len(list(designs.glob("*/*/designs/ships/*.design")))
     n_races, rows = crawl_stats(here)
     passes = sum(1 for ln in rows if ln.rstrip().endswith("| ok |"))
 
     dest = out / "crawl"
-    _copy_tree(designs, dest / "designs")
+    _copy_tree(designs, out / "content" / "stsa")
     (dest / "specs").mkdir(parents=True, exist_ok=True)
     for name in ("tech-crawl.md", "crawl-ledger.md"):
         src = here / "crawl" / "specs" / name
@@ -700,7 +1148,7 @@ def crawl_page(out):
 with the <code>stardrive-ship-lab</code> MCP server under
 <code>file=references/mods/stsa/records/tech-crawl.md</code> and
 <code>file=references/mods/stsa/records/crawl-ledger.md</code>.</p>
-<p>The designs and specs on this page are copied from <code>crawl/</code> in the ship-lab repository.</p>
+<p>The designs and specs on this page are copied from <code>content/stsa/</code> and <code>crawl/</code> in the ship-lab repository.</p>
 """
     aside = ('<h2>Raw files</h2><a href="crawl/specs/crawl-all.txt">crawl-all.txt</a>'
              '<a href="crawl/tech-crawl.py">tech-crawl.py</a>')
@@ -892,7 +1340,7 @@ def main(argv=None):
     out = pathlib.Path(args.out).resolve()
     out.mkdir(parents=True, exist_ok=True)
 
-    ships_count = len(list((here / "ships").glob("*.design")))
+    ships_count = len(list((here / "content" / "vanilla").glob("*/*/designs/ships/*.design")))
     # Count every matrix row, including the bold ones (`| **M41** |`) the old pattern skipped, and
     # read the open count off the status column instead of hard-coding it in the prose.
     _mr = matrix_rows(here)
@@ -902,18 +1350,20 @@ def main(argv=None):
                      if ln.strip().strip("|").split("|")[-1].strip().lower().startswith("open"))
 
     crawl_races, _ = crawl_stats(here)
-    crawl_ships = len(list((here / "crawl" / "designs").glob("*/*.design")))
+    crawl_ships = len(list((here / "content" / "stsa").glob("*/*/designs/ships/*.design")))
 
     (out / "index.html").write_text(index_page(ships_count, rows, open_count,
                                                 crawl_races, crawl_ships), encoding="utf-8")
     (out / "state.html").write_text(state_page(src, out), encoding="utf-8")
     (out / "skill.html").write_text(skill_page(src, out), encoding="utf-8")
     (out / "ships.html").write_text(ships_page(src, out), encoding="utf-8")
+    _copy_tree(here / "assets", out / "assets")
+    (out / "viewer.html").write_text(viewer_page(here, src), encoding="utf-8")
     (out / "data.html").write_text(data_page(out), encoding="utf-8")
     (out / "instrumentation.html").write_text(instrumentation_page(out), encoding="utf-8")
     (out / "crawl.html").write_text(crawl_page(out), encoding="utf-8")
     n_tools, n_specs = copy_scripts(src, out)
-    print("wrote index, state, skill, ships, data: %d designs, %d tools, %d specs, %d matrix rows"
+    print("wrote index, state, skill, ships, viewer, data: %d designs, %d tools, %d specs, %d matrix rows"
           % (ships_count, n_tools, n_specs, rows))
     return 0
 

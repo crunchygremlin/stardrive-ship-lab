@@ -1,5 +1,7 @@
 # Pack: FB line (finals)
 
+> The designs are in `content/vanilla/human/{kinetic,beam,carrier,ordnance}/designs/ships/` and the Opteris `Worker` hulls in `content/vanilla/opteris/{ordnance,beam}/designs/ships/` (moved 2026-12-20; see `ships/README.md`). This folder keeps the README.
+
 The current fleet line, promoted to a shippable pack. Canonical copies here in
 the ship-lab; the game loads working copies from
 `game/Content/ShipDesigns/Prototypes/`.

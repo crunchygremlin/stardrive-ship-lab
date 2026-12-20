@@ -1,0 +1,307 @@
+old_path	new_path	content	race	cluster	cluster_source	design
+crawl/designs/cardassia/LLM-Sabre Brinok r14781.design	content/stsa/cardassia/c3/designs/ships/LLM-Sabre Brinok r14781.design	stsa	cardassia	c3	stsa cluster c3	LLM-Sabre Brinok r14781
+crawl/designs/cardassia/LLM-Sabre Hutet r11280.design	content/stsa/cardassia/c3/designs/ships/LLM-Sabre Hutet r11280.design	stsa	cardassia	c3	stsa cluster c3	LLM-Sabre Hutet r11280
+crawl/designs/cardassia/LLM-Sabre Janissary r0.design	content/stsa/cardassia/c3/designs/ships/LLM-Sabre Janissary r0.design	stsa	cardassia	c3	stsa cluster c3	LLM-Sabre Janissary r0
+crawl/designs/cardassia/LLM-Sabre Kulinor r6600.design	content/stsa/cardassia/c3/designs/ships/LLM-Sabre Kulinor r6600.design	stsa	cardassia	c3	stsa cluster c3	LLM-Sabre Kulinor r6600
+crawl/designs/cardassia/LLM-Sabre Loknar r4780.design	content/stsa/cardassia/c3/designs/ships/LLM-Sabre Loknar r4780.design	stsa	cardassia	c3	stsa cluster c3	LLM-Sabre Loknar r4780
+crawl/designs/cardassia/LLM-Sabre Makur r1280.design	content/stsa/cardassia/c3/designs/ships/LLM-Sabre Makur r1280.design	stsa	cardassia	c3	stsa cluster c3	LLM-Sabre Makur r1280
+crawl/designs/cardassia/LLM-Sabre Tonga r23781.design	content/stsa/cardassia/c3/designs/ships/LLM-Sabre Tonga r23781.design	stsa	cardassia	c3	stsa cluster c3	LLM-Sabre Tonga r23781
+crawl/designs/cardassia/LLM-Sabre Vasad r380.design	content/stsa/cardassia/c3/designs/ships/LLM-Sabre Vasad r380.design	stsa	cardassia	c3	stsa cluster c3	LLM-Sabre Vasad r380
+crawl/designs/cordrazine/LLM-Ward Dodaving r4880.design	content/stsa/cordrazine/c1/designs/ships/LLM-Ward Dodaving r4880.design	stsa	cordrazine	c1	stsa cluster c1	LLM-Ward Dodaving r4880
+crawl/designs/cordrazine/LLM-Ward Litving r100.design	content/stsa/cordrazine/c1/designs/ships/LLM-Ward Litving r100.design	stsa	cordrazine	c1	stsa cluster c1	LLM-Ward Litving r100
+crawl/designs/cordrazine/LLM-Ward Metving r480.design	content/stsa/cordrazine/c1/designs/ships/LLM-Ward Metving r480.design	stsa	cordrazine	c1	stsa cluster c1	LLM-Ward Metving r480
+crawl/designs/cordrazine/LLM-Ward Mordaving r11380.design	content/stsa/cordrazine/c1/designs/ships/LLM-Ward Mordaving r11380.design	stsa	cordrazine	c1	stsa cluster c1	LLM-Ward Mordaving r11380
+crawl/designs/cordrazine/LLM-Ward Storving r1380.design	content/stsa/cordrazine/c1/designs/ships/LLM-Ward Storving r1380.design	stsa	cordrazine	c1	stsa cluster c1	LLM-Ward Storving r1380
+crawl/designs/cordrazine/LLM-Ward Tornaving r23881.design	content/stsa/cordrazine/c1/designs/ships/LLM-Ward Tornaving r23881.design	stsa	cordrazine	c1	stsa cluster c1	LLM-Ward Tornaving r23881
+crawl/designs/corsairs/LLM-Wake Corsair r28350.design	content/stsa/corsairs/c2/designs/ships/LLM-Wake Corsair r28350.design	stsa	corsairs	c2	stsa cluster c2	LLM-Wake Corsair r28350
+crawl/designs/corsairs/LLM-Wake Corsair r480.design	content/stsa/corsairs/c2/designs/ships/LLM-Wake Corsair r480.design	stsa	corsairs	c2	stsa cluster c2	LLM-Wake Corsair r480
+crawl/designs/dominion/LLM-Chain Chimera r380.design	content/stsa/dominion/c4/designs/ships/LLM-Chain Chimera r380.design	stsa	dominion	c4	stsa cluster c4	LLM-Chain Chimera r380
+crawl/designs/dominion/LLM-Chain Devastator r11280.design	content/stsa/dominion/c4/designs/ships/LLM-Chain Devastator r11280.design	stsa	dominion	c4	stsa cluster c4	LLM-Chain Devastator r11280
+crawl/designs/dominion/LLM-Chain Dominator r0.design	content/stsa/dominion/c4/designs/ships/LLM-Chain Dominator r0.design	stsa	dominion	c4	stsa cluster c4	LLM-Chain Dominator r0
+crawl/designs/dominion/LLM-Chain Enslaver r4780.design	content/stsa/dominion/c4/designs/ships/LLM-Chain Enslaver r4780.design	stsa	dominion	c4	stsa cluster c4	LLM-Chain Enslaver r4780
+crawl/designs/dominion/LLM-Chain Leviathan r1280.design	content/stsa/dominion/c4/designs/ships/LLM-Chain Leviathan r1280.design	stsa	dominion	c4	stsa cluster c4	LLM-Chain Leviathan r1280
+crawl/designs/dominion/LLM-Chain Reaper r23781.design	content/stsa/dominion/c4/designs/ships/LLM-Chain Reaper r23781.design	stsa	dominion	c4	stsa cluster c4	LLM-Chain Reaper r23781
+crawl/designs/draylok/LLM-Talon Aferka r23881.design	content/stsa/draylok/c1/designs/ships/LLM-Talon Aferka r23881.design	stsa	draylok	c1	stsa cluster c1	LLM-Talon Aferka r23881
+crawl/designs/draylok/LLM-Talon Bird of Prey r1380.design	content/stsa/draylok/c1/designs/ships/LLM-Talon Bird of Prey r1380.design	stsa	draylok	c1	stsa cluster c1	LLM-Talon Bird of Prey r1380
+crawl/designs/draylok/LLM-Talon Crescent r100.design	content/stsa/draylok/c1/designs/ships/LLM-Talon Crescent r100.design	stsa	draylok	c1	stsa cluster c1	LLM-Talon Crescent r100
+crawl/designs/draylok/LLM-Talon Scythe r480.design	content/stsa/draylok/c1/designs/ships/LLM-Talon Scythe r480.design	stsa	draylok	c1	stsa cluster c1	LLM-Talon Scythe r480
+crawl/designs/draylok/LLM-Talon Sentinel r11380.design	content/stsa/draylok/c1/designs/ships/LLM-Talon Sentinel r11380.design	stsa	draylok	c1	stsa cluster c1	LLM-Talon Sentinel r11380
+crawl/designs/draylok/LLM-Talon Warbird r4880.design	content/stsa/draylok/c1/designs/ships/LLM-Talon Warbird r4880.design	stsa	draylok	c1	stsa cluster c1	LLM-Talon Warbird r4880
+crawl/designs/freeborg/LLM-Node Coffin r480.design	content/stsa/freeborg/c5/designs/ships/LLM-Node Coffin r480.design	stsa	freeborg	c5	stsa cluster c5	LLM-Node Coffin r480
+crawl/designs/freeborg/LLM-Node Cube r23881.design	content/stsa/freeborg/c5/designs/ships/LLM-Node Cube r23881.design	stsa	freeborg	c5	stsa cluster c5	LLM-Node Cube r23881
+crawl/designs/freeborg/LLM-Node Cube r28350.design	content/stsa/freeborg/c5/designs/ships/LLM-Node Cube r28350.design	stsa	freeborg	c5	stsa cluster c5	LLM-Node Cube r28350
+crawl/designs/freeborg/LLM-Node Cylinder r1380.design	content/stsa/freeborg/c5/designs/ships/LLM-Node Cylinder r1380.design	stsa	freeborg	c5	stsa cluster c5	LLM-Node Cylinder r1380
+crawl/designs/freeborg/LLM-Node Pyramid r11380.design	content/stsa/freeborg/c5/designs/ships/LLM-Node Pyramid r11380.design	stsa	freeborg	c5	stsa cluster c5	LLM-Node Pyramid r11380
+crawl/designs/freeborg/LLM-Node Scout r100.design	content/stsa/freeborg/c5/designs/ships/LLM-Node Scout r100.design	stsa	freeborg	c5	stsa cluster c5	LLM-Node Scout r100
+crawl/designs/freeborg/LLM-Node Sphere r4880.design	content/stsa/freeborg/c5/designs/ships/LLM-Node Sphere r4880.design	stsa	freeborg	c5	stsa cluster c5	LLM-Node Sphere r4880
+crawl/designs/freeborg/LLM-Node TacticalPyramid r14881.design	content/stsa/freeborg/c5/designs/ships/LLM-Node TacticalPyramid r14881.design	stsa	freeborg	c5	stsa cluster c5	LLM-Node TacticalPyramid r14881
+crawl/designs/human/LLM-Charger Battleship r4780.design	content/stsa/human/c1/designs/ships/LLM-Charger Battleship r4780.design	stsa	human	c1	stsa cluster c1	LLM-Charger Battleship r4780
+crawl/designs/human/LLM-Charger Dreadnought r11280.design	content/stsa/human/c1/designs/ships/LLM-Charger Dreadnought r11280.design	stsa	human	c1	stsa cluster c1	LLM-Charger Dreadnought r11280
+crawl/designs/human/LLM-Charger HeavyGunboat r380.design	content/stsa/human/c1/designs/ships/LLM-Charger HeavyGunboat r380.design	stsa	human	c1	stsa cluster c1	LLM-Charger HeavyGunboat r380
+crawl/designs/human/LLM-Charger Hunter r0.design	content/stsa/human/c1/designs/ships/LLM-Charger Hunter r0.design	stsa	human	c1	stsa cluster c1	LLM-Charger Hunter r0
+crawl/designs/human/LLM-Charger LightCarrier r1280.design	content/stsa/human/c1/designs/ships/LLM-Charger LightCarrier r1280.design	stsa	human	c1	stsa cluster c1	LLM-Charger LightCarrier r1280
+crawl/designs/human/LLM-Charger Scarlet r23781.design	content/stsa/human/c1/designs/ships/LLM-Charger Scarlet r23781.design	stsa	human	c1	stsa cluster c1	LLM-Charger Scarlet r23781
+crawl/designs/klingon/LLM-Blade Brel r0.design	content/stsa/klingon/c6/designs/ships/LLM-Blade Brel r0.design	stsa	klingon	c6	stsa cluster c6	LLM-Blade Brel r0
+crawl/designs/klingon/LLM-Blade Kron r4780.design	content/stsa/klingon/c6/designs/ships/LLM-Blade Kron r4780.design	stsa	klingon	c6	stsa cluster c6	LLM-Blade Kron r4780
+crawl/designs/klingon/LLM-Blade NeghVar r23781.design	content/stsa/klingon/c6/designs/ships/LLM-Blade NeghVar r23781.design	stsa	klingon	c6	stsa cluster c6	LLM-Blade NeghVar r23781
+crawl/designs/klingon/LLM-Blade QehRal r14781.design	content/stsa/klingon/c6/designs/ships/LLM-Blade QehRal r14781.design	stsa	klingon	c6	stsa cluster c6	LLM-Blade QehRal r14781
+crawl/designs/klingon/LLM-Blade Riskadh r380.design	content/stsa/klingon/c6/designs/ships/LLM-Blade Riskadh r380.design	stsa	klingon	c6	stsa cluster c6	LLM-Blade Riskadh r380
+crawl/designs/klingon/LLM-Blade Vorcha r1280.design	content/stsa/klingon/c6/designs/ships/LLM-Blade Vorcha r1280.design	stsa	klingon	c6	stsa cluster c6	LLM-Blade Vorcha r1280
+crawl/designs/klingon/LLM-Blade Warblood r11280.design	content/stsa/klingon/c6/designs/ships/LLM-Blade Warblood r11280.design	stsa	klingon	c6	stsa cluster c6	LLM-Blade Warblood r11280
+crawl/designs/kulrathi/LLM-Claw Claw r380.design	content/stsa/kulrathi/c1/designs/ships/LLM-Claw Claw r380.design	stsa	kulrathi	c1	stsa cluster c1	LLM-Claw Claw r380
+crawl/designs/kulrathi/LLM-Claw Mauler r1280.design	content/stsa/kulrathi/c1/designs/ships/LLM-Claw Mauler r1280.design	stsa	kulrathi	c1	stsa cluster c1	LLM-Claw Mauler r1280
+crawl/designs/kulrathi/LLM-Claw Protector r23781.design	content/stsa/kulrathi/c1/designs/ships/LLM-Claw Protector r23781.design	stsa	kulrathi	c1	stsa cluster c1	LLM-Claw Protector r23781
+crawl/designs/kulrathi/LLM-Claw Ravager r4780.design	content/stsa/kulrathi/c1/designs/ships/LLM-Claw Ravager r4780.design	stsa	kulrathi	c1	stsa cluster c1	LLM-Claw Ravager r4780
+crawl/designs/kulrathi/LLM-Claw Razor r0.design	content/stsa/kulrathi/c1/designs/ships/LLM-Claw Razor r0.design	stsa	kulrathi	c1	stsa cluster c1	LLM-Claw Razor r0
+crawl/designs/kulrathi/LLM-Claw Yamamoto r11280.design	content/stsa/kulrathi/c1/designs/ships/LLM-Claw Yamamoto r11280.design	stsa	kulrathi	c1	stsa cluster c1	LLM-Claw Yamamoto r11280
+crawl/designs/kulrathi/LLM-Claw Yamamoto r14781.design	content/stsa/kulrathi/c1/designs/ships/LLM-Claw Yamamoto r14781.design	stsa	kulrathi	c1	stsa cluster c1	LLM-Claw Yamamoto r14781
+crawl/designs/opteris/LLM-Chitin Chitin r1280.design	content/stsa/opteris/c1/designs/ships/LLM-Chitin Chitin r1280.design	stsa	opteris	c1	stsa cluster c1	LLM-Chitin Chitin r1280
+crawl/designs/opteris/LLM-Chitin Hiver r4780.design	content/stsa/opteris/c1/designs/ships/LLM-Chitin Hiver r4780.design	stsa	opteris	c1	stsa cluster c1	LLM-Chitin Hiver r4780
+crawl/designs/opteris/LLM-Chitin Queen r11280.design	content/stsa/opteris/c1/designs/ships/LLM-Chitin Queen r11280.design	stsa	opteris	c1	stsa cluster c1	LLM-Chitin Queen r11280
+crawl/designs/opteris/LLM-Chitin Queen r23781.design	content/stsa/opteris/c1/designs/ships/LLM-Chitin Queen r23781.design	stsa	opteris	c1	stsa cluster c1	LLM-Chitin Queen r23781
+crawl/designs/opteris/LLM-Chitin Soldier r380.design	content/stsa/opteris/c1/designs/ships/LLM-Chitin Soldier r380.design	stsa	opteris	c1	stsa cluster c1	LLM-Chitin Soldier r380
+crawl/designs/opteris/LLM-Chitin Worker r0.design	content/stsa/opteris/c1/designs/ships/LLM-Chitin Worker r0.design	stsa	opteris	c1	stsa cluster c1	LLM-Chitin Worker r0
+crawl/designs/orion-syndicate/LLM-Ledger Corsair r28350.design	content/stsa/orion-syndicate/c7/designs/ships/LLM-Ledger Corsair r28350.design	stsa	orion-syndicate	c7	stsa cluster c7	LLM-Ledger Corsair r28350
+crawl/designs/orion-syndicate/LLM-Ledger Corsair r480.design	content/stsa/orion-syndicate/c7/designs/ships/LLM-Ledger Corsair r480.design	stsa	orion-syndicate	c7	stsa cluster c7	LLM-Ledger Corsair r480
+crawl/designs/pollops/LLM-Bloom Chrysalis r1380.design	content/stsa/pollops/c1/designs/ships/LLM-Bloom Chrysalis r1380.design	stsa	pollops	c1	stsa cluster c1	LLM-Bloom Chrysalis r1380
+crawl/designs/pollops/LLM-Bloom Corpse Flower r4880.design	content/stsa/pollops/c1/designs/ships/LLM-Bloom Corpse Flower r4880.design	stsa	pollops	c1	stsa cluster c1	LLM-Bloom Corpse Flower r4880
+crawl/designs/pollops/LLM-Bloom Eldritch r23881.design	content/stsa/pollops/c1/designs/ships/LLM-Bloom Eldritch r23881.design	stsa	pollops	c1	stsa cluster c1	LLM-Bloom Eldritch r23881
+crawl/designs/pollops/LLM-Bloom Entangler r11380.design	content/stsa/pollops/c1/designs/ships/LLM-Bloom Entangler r11380.design	stsa	pollops	c1	stsa cluster c1	LLM-Bloom Entangler r11380
+crawl/designs/pollops/LLM-Bloom Fern r480.design	content/stsa/pollops/c1/designs/ships/LLM-Bloom Fern r480.design	stsa	pollops	c1	stsa cluster c1	LLM-Bloom Fern r480
+crawl/designs/pollops/LLM-Bloom Thicket r100.design	content/stsa/pollops/c1/designs/ships/LLM-Bloom Thicket r100.design	stsa	pollops	c1	stsa cluster c1	LLM-Bloom Thicket r100
+crawl/designs/ralyeh/LLM-Psalm Acolyte r1380.design	content/stsa/ralyeh/c1/designs/ships/LLM-Psalm Acolyte r1380.design	stsa	ralyeh	c1	stsa cluster c1	LLM-Psalm Acolyte r1380
+crawl/designs/ralyeh/LLM-Psalm Godcaller r11380.design	content/stsa/ralyeh/c1/designs/ships/LLM-Psalm Godcaller r11380.design	stsa	ralyeh	c1	stsa cluster c1	LLM-Psalm Godcaller r11380
+crawl/designs/ralyeh/LLM-Psalm Missionary r100.design	content/stsa/ralyeh/c1/designs/ships/LLM-Psalm Missionary r100.design	stsa	ralyeh	c1	stsa cluster c1	LLM-Psalm Missionary r100
+crawl/designs/ralyeh/LLM-Psalm Pious r23881.design	content/stsa/ralyeh/c1/designs/ships/LLM-Psalm Pious r23881.design	stsa	ralyeh	c1	stsa cluster c1	LLM-Psalm Pious r23881
+crawl/designs/ralyeh/LLM-Psalm Sceptre r4880.design	content/stsa/ralyeh/c1/designs/ships/LLM-Psalm Sceptre r4880.design	stsa	ralyeh	c1	stsa cluster c1	LLM-Psalm Sceptre r4880
+crawl/designs/ralyeh/LLM-Psalm Zion r480.design	content/stsa/ralyeh/c1/designs/ships/LLM-Psalm Zion r480.design	stsa	ralyeh	c1	stsa cluster c1	LLM-Psalm Zion r480
+crawl/designs/romulan/LLM-Talon DDeridex r23781.design	content/stsa/romulan/c9/designs/ships/LLM-Talon DDeridex r23781.design	stsa	romulan	c9	stsa cluster c9	LLM-Talon DDeridex r23781
+crawl/designs/romulan/LLM-Talon GallantWing r0.design	content/stsa/romulan/c9/designs/ships/LLM-Talon GallantWing r0.design	stsa	romulan	c9	stsa cluster c9	LLM-Talon GallantWing r0
+crawl/designs/romulan/LLM-Talon Griffin r1280.design	content/stsa/romulan/c9/designs/ships/LLM-Talon Griffin r1280.design	stsa	romulan	c9	stsa cluster c9	LLM-Talon Griffin r1280
+crawl/designs/romulan/LLM-Talon Noraxan r4780.design	content/stsa/romulan/c9/designs/ships/LLM-Talon Noraxan r4780.design	stsa	romulan	c9	stsa cluster c9	LLM-Talon Noraxan r4780
+crawl/designs/romulan/LLM-Talon Veles r380.design	content/stsa/romulan/c9/designs/ships/LLM-Talon Veles r380.design	stsa	romulan	c9	stsa cluster c9	LLM-Talon Veles r380
+crawl/designs/romulan/LLM-Talon Venator r11280.design	content/stsa/romulan/c9/designs/ships/LLM-Talon Venator r11280.design	stsa	romulan	c9	stsa cluster c9	LLM-Talon Venator r11280
+crawl/designs/species8472/LLM-Undine S8472 Battleship r4780.design	content/stsa/species8472/c11/designs/ships/LLM-Undine S8472 Battleship r4780.design	stsa	species8472	c11	stsa cluster c11	LLM-Undine S8472 Battleship r4780
+crawl/designs/species8472/LLM-Undine S8472 Cruiser r1280.design	content/stsa/species8472/c11/designs/ships/LLM-Undine S8472 Cruiser r1280.design	stsa	species8472	c11	stsa cluster c11	LLM-Undine S8472 Cruiser r1280
+crawl/designs/species8472/LLM-Undine S8472 Frigate r380.design	content/stsa/species8472/c11/designs/ships/LLM-Undine S8472 Frigate r380.design	stsa	species8472	c11	stsa cluster c11	LLM-Undine S8472 Frigate r380
+crawl/designs/species8472/LLM-Undine S8472 Raider r0.design	content/stsa/species8472/c11/designs/ships/LLM-Undine S8472 Raider r0.design	stsa	species8472	c11	stsa cluster c11	LLM-Undine S8472 Raider r0
+crawl/designs/species8472/LLM-Undine S8472 Titan r14781.design	content/stsa/species8472/c11/designs/ships/LLM-Undine S8472 Titan r14781.design	stsa	species8472	c11	stsa cluster c11	LLM-Undine S8472 Titan r14781
+crawl/designs/species8472/LLM-Undine S8472 Titan r28350.design	content/stsa/species8472/c11/designs/ships/LLM-Undine S8472 Titan r28350.design	stsa	species8472	c11	stsa cluster c11	LLM-Undine S8472 Titan r28350
+crawl/designs/starfleet/LLM-Sabre Akira r4880.design	content/stsa/starfleet/c10/designs/ships/LLM-Sabre Akira r4880.design	stsa	starfleet	c10	stsa cluster c10	LLM-Sabre Akira r4880
+crawl/designs/starfleet/LLM-Sabre Excelsior r1380.design	content/stsa/starfleet/c10/designs/ships/LLM-Sabre Excelsior r1380.design	stsa	starfleet	c10	stsa cluster c10	LLM-Sabre Excelsior r1380
+crawl/designs/starfleet/LLM-Sabre Galaxy Class r23881.design	content/stsa/starfleet/c10/designs/ships/LLM-Sabre Galaxy Class r23881.design	stsa	starfleet	c10	stsa cluster c10	LLM-Sabre Galaxy Class r23881
+crawl/designs/starfleet/LLM-Sabre Miranda r480.design	content/stsa/starfleet/c10/designs/ships/LLM-Sabre Miranda r480.design	stsa	starfleet	c10	stsa cluster c10	LLM-Sabre Miranda r480
+crawl/designs/starfleet/LLM-Sabre Oberth r100.design	content/stsa/starfleet/c10/designs/ships/LLM-Sabre Oberth r100.design	stsa	starfleet	c10	stsa cluster c10	LLM-Sabre Oberth r100
+crawl/designs/starfleet/LLM-Sabre Sovereign r11380.design	content/stsa/starfleet/c10/designs/ships/LLM-Sabre Sovereign r11380.design	stsa	starfleet	c10	stsa cluster c10	LLM-Sabre Sovereign r11380
+crawl/designs/vulcan/LLM-Sehlat Hellis r100.design	content/stsa/vulcan/c11/designs/ships/LLM-Sehlat Hellis r100.design	stsa	vulcan	c11	stsa cluster c11	LLM-Sehlat Hellis r100
+crawl/designs/vulcan/LLM-Sehlat Mirres r1380.design	content/stsa/vulcan/c11/designs/ships/LLM-Sehlat Mirres r1380.design	stsa	vulcan	c11	stsa cluster c11	LLM-Sehlat Mirres r1380
+crawl/designs/vulcan/LLM-Sehlat Taurik r480.design	content/stsa/vulcan/c11/designs/ships/LLM-Sehlat Taurik r480.design	stsa	vulcan	c11	stsa cluster c11	LLM-Sehlat Taurik r480
+crawl/designs/vulcan/LLM-Sehlat Tokra r23881.design	content/stsa/vulcan/c11/designs/ships/LLM-Sehlat Tokra r23881.design	stsa	vulcan	c11	stsa cluster c11	LLM-Sehlat Tokra r23881
+crawl/designs/vulcan/LLM-Sehlat Tran r4880.design	content/stsa/vulcan/c11/designs/ships/LLM-Sehlat Tran r4880.design	stsa	vulcan	c11	stsa cluster c11	LLM-Sehlat Tran r4880
+crawl/designs/vulcan/LLM-Sehlat Trankis r11380.design	content/stsa/vulcan/c11/designs/ships/LLM-Sehlat Trankis r11380.design	stsa	vulcan	c11	stsa cluster c11	LLM-Sehlat Trankis r11380
+crawl/designs/vulfen/LLM-Fang Type III r0.design	content/stsa/vulfen/c1/designs/ships/LLM-Fang Type III r0.design	stsa	vulfen	c1	stsa cluster c1	LLM-Fang Type III r0
+crawl/designs/vulfen/LLM-Fang Type VII r380.design	content/stsa/vulfen/c1/designs/ships/LLM-Fang Type VII r380.design	stsa	vulfen	c1	stsa cluster c1	LLM-Fang Type VII r380
+crawl/designs/vulfen/LLM-Fang Type X r1280.design	content/stsa/vulfen/c1/designs/ships/LLM-Fang Type X r1280.design	stsa	vulfen	c1	stsa cluster c1	LLM-Fang Type X r1280
+crawl/designs/vulfen/LLM-Fang Type XIII r4780.design	content/stsa/vulfen/c1/designs/ships/LLM-Fang Type XIII r4780.design	stsa	vulfen	c1	stsa cluster c1	LLM-Fang Type XIII r4780
+crawl/designs/vulfen/LLM-Fang Type XIX r11280.design	content/stsa/vulfen/c1/designs/ships/LLM-Fang Type XIX r11280.design	stsa	vulfen	c1	stsa cluster c1	LLM-Fang Type XIX r11280
+crawl/designs/vulfen/LLM-Fang Type XVI r23781.design	content/stsa/vulfen/c1/designs/ships/LLM-Fang Type XVI r23781.design	stsa	vulfen	c1	stsa cluster c1	LLM-Fang Type XVI r23781
+ships/LLM Aegis BS.design	content/vanilla/human/defence/designs/ships/LLM Aegis BS.design	vanilla	human	defence	inferred main tech	LLM Aegis BS
+ships/LLM Aegis OL.design	content/vanilla/human/defence/designs/ships/LLM Aegis OL.design	vanilla	human	defence	inferred main tech	LLM Aegis OL
+ships/LLM Arm Pla.design	content/vanilla/human/defence/designs/ships/LLM Arm Pla.design	vanilla	human	defence	inferred main tech	LLM Arm Pla
+ships/LLM Armour 48.design	content/vanilla/human/defence/designs/ships/LLM Armour 48.design	vanilla	human	defence	inferred main tech	LLM Armour 48
+ships/LLM Armour R5.design	content/vanilla/human/defence/designs/ships/LLM Armour R5.design	vanilla	human	defence	inferred main tech	LLM Armour R5
+ships/LLM Beam Band.design	content/vanilla/human/beam/designs/ships/LLM Beam Band.design	vanilla	human	beam	inferred main tech	LLM Beam Band
+ships/LLM Broadside LRM.design	content/vanilla/human/ordnance/designs/ships/LLM Broadside LRM.design	vanilla	human	ordnance	inferred main tech	LLM Broadside LRM
+ships/LLM E1 Beam Cruiser.design	content/vanilla/human/beam/designs/ships/LLM E1 Beam Cruiser.design	vanilla	human	beam	inferred main tech	LLM E1 Beam Cruiser
+ships/LLM E1 Brawler.design	content/vanilla/human/defence/designs/ships/LLM E1 Brawler.design	vanilla	human	defence	inferred main tech	LLM E1 Brawler
+ships/LLM E1 Gunline.design	content/vanilla/human/beam/designs/ships/LLM E1 Gunline.design	vanilla	human	beam	inferred main tech	LLM E1 Gunline
+ships/LLM E1 Missile Cruiser.design	content/vanilla/human/ordnance/designs/ships/LLM E1 Missile Cruiser.design	vanilla	human	ordnance	inferred main tech	LLM E1 Missile Cruiser
+ships/LLM E1 Standoff.design	content/vanilla/human/ordnance/designs/ships/LLM E1 Standoff.design	vanilla	human	ordnance	inferred main tech	LLM E1 Standoff
+ships/LLM G Heavy S1.design	content/vanilla/human/beam/designs/ships/LLM G Heavy S1.design	vanilla	human	beam	inferred main tech	LLM G Heavy S1
+ships/LLM G Heavy S2.design	content/vanilla/human/beam/designs/ships/LLM G Heavy S2.design	vanilla	human	beam	inferred main tech	LLM G Heavy S2
+ships/LLM G Lamp S1.design	content/vanilla/human/beam/designs/ships/LLM G Lamp S1.design	vanilla	human	beam	inferred main tech	LLM G Lamp S1
+ships/LLM G Lamp S2.design	content/vanilla/human/beam/designs/ships/LLM G Lamp S2.design	vanilla	human	beam	inferred main tech	LLM G Lamp S2
+ships/LLM HalfShield Broad.design	content/vanilla/human/defence/designs/ships/LLM HalfShield Broad.design	vanilla	human	defence	inferred main tech	LLM HalfShield Broad
+ships/LLM Hammer Bomber.design	content/vanilla/human/bomber/designs/ships/LLM Hammer Bomber.design	vanilla	human	bomber	inferred main tech	LLM Hammer Bomber
+ships/LLM Intcept Laser.design	content/vanilla/human/pd/designs/ships/LLM Intcept Laser.design	vanilla	human	pd	inferred main tech	LLM Intcept Laser
+ships/LLM Intcept NoPD.design	content/vanilla/human/pd/designs/ships/LLM Intcept NoPD.design	vanilla	human	pd	inferred main tech	LLM Intcept NoPD
+ships/LLM Intcept PD SR.design	content/vanilla/human/pd/designs/ships/LLM Intcept PD SR.design	vanilla	human	pd	inferred main tech	LLM Intcept PD SR
+ships/LLM Intcept PD.design	content/vanilla/human/pd/designs/ships/LLM Intcept PD.design	vanilla	human	pd	inferred main tech	LLM Intcept PD
+ships/LLM Intcept Shield.design	content/vanilla/human/pd/designs/ships/LLM Intcept Shield.design	vanilla	human	pd	inferred main tech	LLM Intcept Shield
+ships/LLM Intcept Vulcan.design	content/vanilla/human/pd/designs/ships/LLM Intcept Vulcan.design	vanilla	human	pd	inferred main tech	LLM Intcept Vulcan
+ships/LLM KIN R1 Rail.design	content/vanilla/human/kinetic/designs/ships/LLM KIN R1 Rail.design	vanilla	human	kinetic	inferred main tech	LLM KIN R1 Rail
+ships/LLM KIN R2 AK.design	content/vanilla/human/kinetic/designs/ships/LLM KIN R2 AK.design	vanilla	human	kinetic	inferred main tech	LLM KIN R2 AK
+ships/LLM KIN R3 Mass.design	content/vanilla/human/kinetic/designs/ships/LLM KIN R3 Mass.design	vanilla	human	kinetic	inferred main tech	LLM KIN R3 Mass
+ships/LLM KIN R4 Mag.design	content/vanilla/human/kinetic/designs/ships/LLM KIN R4 Mag.design	vanilla	human	kinetic	inferred main tech	LLM KIN R4 Mag
+ships/LLM KIN R5 Cruiser.design	content/vanilla/human/kinetic/designs/ships/LLM KIN R5 Cruiser.design	vanilla	human	kinetic	inferred main tech	LLM KIN R5 Cruiser
+ships/LLM KIN R5 Dual.design	content/vanilla/human/kinetic/designs/ships/LLM KIN R5 Dual.design	vanilla	human	kinetic	inferred main tech	LLM KIN R5 Dual
+ships/LLM KIN R6 Cruiser.design	content/vanilla/human/kinetic/designs/ships/LLM KIN R6 Cruiser.design	vanilla	human	kinetic	inferred main tech	LLM KIN R6 Cruiser
+ships/LLM KIN R6 Dual.design	content/vanilla/human/kinetic/designs/ships/LLM KIN R6 Dual.design	vanilla	human	kinetic	inferred main tech	LLM KIN R6 Dual
+ships/LLM Kestrel CV.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV
+ships/LLM Kestrel CV10.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV10.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV10
+ships/LLM Kestrel CV11.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV11.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV11
+ships/LLM Kestrel CV12.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV12.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV12
+ships/LLM Kestrel CV13.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV13.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV13
+ships/LLM Kestrel CV14.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV14.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV14
+ships/LLM Kestrel CV15.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV15.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV15
+ships/LLM Kestrel CV16.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV16.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV16
+ships/LLM Kestrel CV17.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV17.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV17
+ships/LLM Kestrel CV19.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV19.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV19
+ships/LLM Kestrel CV2.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV2.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV2
+ships/LLM Kestrel CV20.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV20.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV20
+ships/LLM Kestrel CV21.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV21.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV21
+ships/LLM Kestrel CV24.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV24.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV24
+ships/LLM Kestrel CV26.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV26.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV26
+ships/LLM Kestrel CV3.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV3.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV3
+ships/LLM Kestrel CV4.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV4.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV4
+ships/LLM Kestrel CV5.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV5.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV5
+ships/LLM Kestrel CV6.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV6.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV6
+ships/LLM Kestrel CV7.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV7.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV7
+ships/LLM Kestrel CV8.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV8.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV8
+ships/LLM Kestrel CV9.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel CV9.design	vanilla	human	carrier	inferred main tech	LLM Kestrel CV9
+ships/LLM Kestrel FA1.design	content/vanilla/human/ordnance/designs/ships/LLM Kestrel FA1.design	vanilla	human	ordnance	inferred main tech	LLM Kestrel FA1
+ships/LLM Kestrel FA1P.design	content/vanilla/human/ordnance/designs/ships/LLM Kestrel FA1P.design	vanilla	human	ordnance	inferred main tech	LLM Kestrel FA1P
+ships/LLM Kestrel TA1 Flak SR.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel TA1 Flak SR.design	vanilla	human	carrier	inferred main tech	LLM Kestrel TA1 Flak SR
+ships/LLM Kestrel TA1 SR.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel TA1 SR.design	vanilla	human	carrier	inferred main tech	LLM Kestrel TA1 SR
+ships/LLM Kestrel TA1.design	content/vanilla/human/carrier/designs/ships/LLM Kestrel TA1.design	vanilla	human	carrier	inferred main tech	LLM Kestrel TA1
+ships/LLM Kestrel Talon.design	content/vanilla/human/ordnance/designs/ships/LLM Kestrel Talon.design	vanilla	human	ordnance	inferred main tech	LLM Kestrel Talon
+ships/LLM Kuma Station Runner.design	content/vanilla/kulrathi/freighter/designs/ships/LLM Kuma Station Runner.design	vanilla	kulrathi	freighter	inferred main tech	LLM Kuma Station Runner
+ships/LLM LRM Orbit.design	content/vanilla/human/ordnance/designs/ships/LLM LRM Orbit.design	vanilla	human	ordnance	inferred main tech	LLM LRM Orbit
+ships/LLM Locker Frigate L1.design	content/vanilla/human/bomber/designs/ships/LLM Locker Frigate L1.design	vanilla	human	bomber	inferred main tech	LLM Locker Frigate L1
+ships/LLM M10 Heavy.design	content/vanilla/human/beam/designs/ships/LLM M10 Heavy.design	vanilla	human	beam	inferred main tech	LLM M10 Heavy
+ships/LLM M10 Repeater.design	content/vanilla/human/pd/designs/ships/LLM M10 Repeater.design	vanilla	human	pd	inferred main tech	LLM M10 Repeater
+ships/LLM M10R Hellstorm PD4 AF Sh.design	content/vanilla/human/relic/designs/ships/LLM M10R Hellstorm PD4 AF Sh.design	vanilla	human	relic	inferred main tech	LLM M10R Hellstorm PD4 AF Sh
+ships/LLM M10R Hellstorm PD4 AF.design	content/vanilla/human/relic/designs/ships/LLM M10R Hellstorm PD4 AF.design	vanilla	human	relic	inferred main tech	LLM M10R Hellstorm PD4 AF
+ships/LLM M10R Hellstorm PD4 G.design	content/vanilla/human/relic/designs/ships/LLM M10R Hellstorm PD4 G.design	vanilla	human	relic	inferred main tech	LLM M10R Hellstorm PD4 G
+ships/LLM M10R Hellstorm PD4 Gs.design	content/vanilla/human/relic/designs/ships/LLM M10R Hellstorm PD4 Gs.design	vanilla	human	relic	inferred main tech	LLM M10R Hellstorm PD4 Gs
+ships/LLM M10R Hellstorm PD4.design	content/vanilla/human/relic/designs/ships/LLM M10R Hellstorm PD4.design	vanilla	human	relic	inferred main tech	LLM M10R Hellstorm PD4
+ships/LLM M10R Hellstorm PD8.design	content/vanilla/human/relic/designs/ships/LLM M10R Hellstorm PD8.design	vanilla	human	relic	inferred main tech	LLM M10R Hellstorm PD8
+ships/LLM M10R Hellstorm.design	content/vanilla/human/relic/designs/ships/LLM M10R Hellstorm.design	vanilla	human	relic	inferred main tech	LLM M10R Hellstorm
+ships/LLM M10R Rocket.design	content/vanilla/human/ordnance/designs/ships/LLM M10R Rocket.design	vanilla	human	ordnance	inferred main tech	LLM M10R Rocket
+ships/LLM Owl Freighter.design	content/vanilla/cordrazine/freighter/designs/ships/LLM Owl Freighter.design	vanilla	cordrazine	freighter	inferred main tech	LLM Owl Freighter
+ships/LLM PD Escort.design	content/vanilla/human/pd/designs/ships/LLM PD Escort.design	vanilla	human	pd	inferred main tech	LLM PD Escort
+ships/LLM PD Probe.design	content/vanilla/human/pd/designs/ships/LLM PD Probe.design	vanilla	human	pd	inferred main tech	LLM PD Probe
+ships/LLM PDTEST.design	content/vanilla/human/pd/designs/ships/LLM PDTEST.design	vanilla	human	pd	inferred main tech	LLM PDTEST
+ships/LLM Plain Escort.design	content/vanilla/human/defence/designs/ships/LLM Plain Escort.design	vanilla	human	defence	inferred main tech	LLM Plain Escort
+ships/LLM S Fusion.design	content/vanilla/human/beam/designs/ships/LLM S Fusion.design	vanilla	human	beam	inferred main tech	LLM S Fusion
+ships/LLM S Heavy BS.design	content/vanilla/human/beam/designs/ships/LLM S Heavy BS.design	vanilla	human	beam	inferred main tech	LLM S Heavy BS
+ships/LLM S Heavy F.design	content/vanilla/human/beam/designs/ships/LLM S Heavy F.design	vanilla	human	beam	inferred main tech	LLM S Heavy F
+ships/LLM S Heavy P.design	content/vanilla/human/beam/designs/ships/LLM S Heavy P.design	vanilla	human	beam	inferred main tech	LLM S Heavy P
+ships/LLM S Heavy.design	content/vanilla/human/beam/designs/ships/LLM S Heavy.design	vanilla	human	beam	inferred main tech	LLM S Heavy
+ships/LLM S Lamp.design	content/vanilla/human/beam/designs/ships/LLM S Lamp.design	vanilla	human	beam	inferred main tech	LLM S Lamp
+ships/LLM Shield 5.design	content/vanilla/human/defence/designs/ships/LLM Shield 5.design	vanilla	human	defence	inferred main tech	LLM Shield 5
+ships/LLM Shield 5R BR.design	content/vanilla/human/defence/designs/ships/LLM Shield 5R BR.design	vanilla	human	defence	inferred main tech	LLM Shield 5R BR
+ships/LLM Shield 5R OL.design	content/vanilla/human/defence/designs/ships/LLM Shield 5R OL.design	vanilla	human	defence	inferred main tech	LLM Shield 5R OL
+ships/LLM Shield 5R.design	content/vanilla/human/defence/designs/ships/LLM Shield 5R.design	vanilla	human	defence	inferred main tech	LLM Shield 5R
+ships/LLM Shield 8.design	content/vanilla/human/defence/designs/ships/LLM Shield 8.design	vanilla	human	defence	inferred main tech	LLM Shield 8
+ships/LLM Shield Broad.design	content/vanilla/human/defence/designs/ships/LLM Shield Broad.design	vanilla	human	defence	inferred main tech	LLM Shield Broad
+ships/LLM Siphon Ctrl.design	content/vanilla/human/drain/designs/ships/LLM Siphon Ctrl.design	vanilla	human	drain	inferred main tech	LLM Siphon Ctrl
+ships/LLM Siphon.design	content/vanilla/human/drain/designs/ships/LLM Siphon.design	vanilla	human	drain	inferred main tech	LLM Siphon
+ships/LLM Spread Broad.design	content/vanilla/human/defence/designs/ships/LLM Spread Broad.design	vanilla	human	defence	inferred main tech	LLM Spread Broad
+ships/LLM Support Frigate L1.design	content/vanilla/human/support/designs/ships/LLM Support Frigate L1.design	vanilla	human	support	inferred main tech	LLM Support Frigate L1
+ships/LLM Support Frigate L2.design	content/vanilla/human/support/designs/ships/LLM Support Frigate L2.design	vanilla	human	support	inferred main tech	LLM Support Frigate L2
+ships/LLM Support Frigate L3.design	content/vanilla/human/support/designs/ships/LLM Support Frigate L3.design	vanilla	human	support	inferred main tech	LLM Support Frigate L3
+ships/LLM Wall Arty.design	content/vanilla/human/defence/designs/ships/LLM Wall Arty.design	vanilla	human	defence	inferred main tech	LLM Wall Arty
+ships/LLM Wasp Duo.design	content/vanilla/human/ordnance/designs/ships/LLM Wasp Duo.design	vanilla	human	ordnance	inferred main tech	LLM Wasp Duo
+ships/LLM Wasp Interceptor.design	content/vanilla/human/ordnance/designs/ships/LLM Wasp Interceptor.design	vanilla	human	ordnance	inferred main tech	LLM Wasp Interceptor
+ships/LLM Wasp Short.design	content/vanilla/human/ordnance/designs/ships/LLM Wasp Short.design	vanilla	human	ordnance	inferred main tech	LLM Wasp Short
+ships/LLM-8472 Broodmother mk1.design	content/stsa/species8472/c11/designs/ships/LLM-8472 Broodmother mk1.design	stsa	species8472	c11	stsa cluster c11	LLM-8472 Broodmother mk1
+ships/LLM-8472 Maw mk1.design	content/stsa/species8472/c11/designs/ships/LLM-8472 Maw mk1.design	stsa	species8472	c11	stsa cluster c11	LLM-8472 Maw mk1
+ships/LLM-8472 Omen mk1.design	content/stsa/species8472/c11/designs/ships/LLM-8472 Omen mk1.design	stsa	species8472	c11	stsa cluster c11	LLM-8472 Omen mk1
+ships/LLM-8472 Sting mk1.design	content/stsa/species8472/c11/designs/ships/LLM-8472 Sting mk1.design	stsa	species8472	c11	stsa cluster c11	LLM-8472 Sting mk1
+ships/LLM-8472 Venom mk1.design	content/stsa/species8472/c11/designs/ships/LLM-8472 Venom mk1.design	stsa	species8472	c11	stsa cluster c11	LLM-8472 Venom mk1
+ships/packs/cordrazine-line/LLM Cordrazine Dodaving.design	content/vanilla/cordrazine/battleship/designs/ships/LLM Cordrazine Dodaving.design	vanilla	cordrazine	battleship	generic role (unclustered race line)	LLM Cordrazine Dodaving
+ships/packs/cordrazine-line/LLM Cordrazine Litving.design	content/vanilla/cordrazine/corvette/designs/ships/LLM Cordrazine Litving.design	vanilla	cordrazine	corvette	generic role (unclustered race line)	LLM Cordrazine Litving
+ships/packs/cordrazine-line/LLM Cordrazine Metving.design	content/vanilla/cordrazine/frigate/designs/ships/LLM Cordrazine Metving.design	vanilla	cordrazine	frigate	generic role (unclustered race line)	LLM Cordrazine Metving
+ships/packs/cordrazine-line/LLM Cordrazine Mordaving.design	content/vanilla/cordrazine/capital/designs/ships/LLM Cordrazine Mordaving.design	vanilla	cordrazine	capital	generic role (unclustered race line)	LLM Cordrazine Mordaving
+ships/packs/cordrazine-line/LLM Cordrazine Storving.design	content/vanilla/cordrazine/cruiser/designs/ships/LLM Cordrazine Storving.design	vanilla	cordrazine	cruiser	generic role (unclustered race line)	LLM Cordrazine Storving
+ships/packs/cordrazine-line/LLM Cordrazine Ving.design	content/vanilla/cordrazine/fighter/designs/ships/LLM Cordrazine Ving.design	vanilla	cordrazine	fighter	generic role (unclustered race line)	LLM Cordrazine Ving
+ships/packs/corsair-line/LLM Corsair CorsairFlagShip.design	content/vanilla/corsairs/cruiser/designs/ships/LLM Corsair CorsairFlagShip.design	vanilla	corsairs	cruiser	generic role (unclustered race line)	LLM Corsair CorsairFlagShip
+ships/packs/corsair-line/LLM Corsair HeavyFrigate.design	content/vanilla/corsairs/frigate/designs/ships/LLM Corsair HeavyFrigate.design	vanilla	corsairs	frigate	generic role (unclustered race line)	LLM Corsair HeavyFrigate
+ships/packs/draugar-line/LLM Draugar DraugFighter.design	content/vanilla/draugar/fighter/designs/ships/LLM Draugar DraugFighter.design	vanilla	draugar	fighter	generic role (unclustered race line)	LLM Draugar DraugFighter
+ships/packs/draugar-line/LLM Draugar DraugFighterAdvanced.design	content/vanilla/draugar/fighter/designs/ships/LLM Draugar DraugFighterAdvanced.design	vanilla	draugar	fighter	generic role (unclustered race line)	LLM Draugar DraugFighterAdvanced
+ships/packs/draylok-line/LLM Draylok BirdofPrey.design	content/vanilla/draylok/cruiser/designs/ships/LLM Draylok BirdofPrey.design	vanilla	draylok	cruiser	generic role (unclustered race line)	LLM Draylok BirdofPrey
+ships/packs/draylok-line/LLM Draylok Crescent.design	content/vanilla/draylok/corvette/designs/ships/LLM Draylok Crescent.design	vanilla	draylok	corvette	generic role (unclustered race line)	LLM Draylok Crescent
+ships/packs/draylok-line/LLM Draylok Scythe.design	content/vanilla/draylok/frigate/designs/ships/LLM Draylok Scythe.design	vanilla	draylok	frigate	generic role (unclustered race line)	LLM Draylok Scythe
+ships/packs/draylok-line/LLM Draylok Sentinel.design	content/vanilla/draylok/capital/designs/ships/LLM Draylok Sentinel.design	vanilla	draylok	capital	generic role (unclustered race line)	LLM Draylok Sentinel
+ships/packs/draylok-line/LLM Draylok Warbird.design	content/vanilla/draylok/battleship/designs/ships/LLM Draylok Warbird.design	vanilla	draylok	battleship	generic role (unclustered race line)	LLM Draylok Warbird
+ships/packs/draylok-line/LLM Draylok Wisp.design	content/vanilla/draylok/fighter/designs/ships/LLM Draylok Wisp.design	vanilla	draylok	fighter	generic role (unclustered race line)	LLM Draylok Wisp
+ships/packs/fb-line/FB B1p Flagship.design	content/vanilla/human/kinetic/designs/ships/FB B1p Flagship.design	vanilla	human	kinetic	inferred main tech	FB B1p Flagship
+ships/packs/fb-line/FB B2p Battery.design	content/vanilla/human/ordnance/designs/ships/FB B2p Battery.design	vanilla	human	ordnance	inferred main tech	FB B2p Battery
+ships/packs/fb-line/FB B3w Screen.design	content/vanilla/human/kinetic/designs/ships/FB B3w Screen.design	vanilla	human	kinetic	inferred main tech	FB B3w Screen
+ships/packs/fb-line/FB B6 Escort.design	content/vanilla/human/beam/designs/ships/FB B6 Escort.design	vanilla	human	beam	inferred main tech	FB B6 Escort
+ships/packs/fb-line/FB CV LongRange.design	content/vanilla/human/carrier/designs/ships/FB CV LongRange.design	vanilla	human	carrier	inferred main tech	FB CV LongRange
+ships/packs/fb-line/FB G1 Generalist.design	content/vanilla/human/kinetic/designs/ships/FB G1 Generalist.design	vanilla	human	kinetic	inferred main tech	FB G1 Generalist
+ships/packs/fb-line/FB G2 Generalist.design	content/vanilla/human/kinetic/designs/ships/FB G2 Generalist.design	vanilla	human	kinetic	inferred main tech	FB G2 Generalist
+ships/packs/fb-line/FB G3 Generalist.design	content/vanilla/human/kinetic/designs/ships/FB G3 Generalist.design	vanilla	human	kinetic	inferred main tech	FB G3 Generalist
+ships/packs/fb-line/FB G4 Generalist.design	content/vanilla/human/kinetic/designs/ships/FB G4 Generalist.design	vanilla	human	kinetic	inferred main tech	FB G4 Generalist
+ships/packs/fb-line/FB Polaron Fighter.design	content/vanilla/human/beam/designs/ships/FB Polaron Fighter.design	vanilla	human	beam	inferred main tech	FB Polaron Fighter
+ships/packs/fb-line/FB Rocket Fighter.design	content/vanilla/human/ordnance/designs/ships/FB Rocket Fighter.design	vanilla	human	ordnance	inferred main tech	FB Rocket Fighter
+ships/packs/fb-line/FB Worker LRM.design	content/vanilla/opteris/ordnance/designs/ships/FB Worker LRM.design	vanilla	opteris	ordnance	inferred main tech	FB Worker LRM
+ships/packs/fb-line/FB Worker MicroTorpedo Mk2.design	content/vanilla/opteris/ordnance/designs/ships/FB Worker MicroTorpedo Mk2.design	vanilla	opteris	ordnance	inferred main tech	FB Worker MicroTorpedo Mk2
+ships/packs/fb-line/FB Worker Polaron.design	content/vanilla/opteris/beam/designs/ships/FB Worker Polaron.design	vanilla	opteris	beam	inferred main tech	FB Worker Polaron
+ships/packs/kulrathi-line/LLM Kulrathi Fang.design	content/vanilla/kulrathi/fighter/designs/ships/LLM Kulrathi Fang.design	vanilla	kulrathi	fighter	generic role (unclustered race line)	LLM Kulrathi Fang
+ships/packs/kulrathi-line/LLM Kulrathi Mauler.design	content/vanilla/kulrathi/cruiser/designs/ships/LLM Kulrathi Mauler.design	vanilla	kulrathi	cruiser	generic role (unclustered race line)	LLM Kulrathi Mauler
+ships/packs/kulrathi-line/LLM Kulrathi Ravager.design	content/vanilla/kulrathi/battleship/designs/ships/LLM Kulrathi Ravager.design	vanilla	kulrathi	battleship	generic role (unclustered race line)	LLM Kulrathi Ravager
+ships/packs/kulrathi-line/LLM Kulrathi Razor.design	content/vanilla/kulrathi/corvette/designs/ships/LLM Kulrathi Razor.design	vanilla	kulrathi	corvette	generic role (unclustered race line)	LLM Kulrathi Razor
+ships/packs/kulrathi-line/LLM Kulrathi Talon.design	content/vanilla/kulrathi/frigate/designs/ships/LLM Kulrathi Talon.design	vanilla	kulrathi	frigate	generic role (unclustered race line)	LLM Kulrathi Talon
+ships/packs/kulrathi-line/LLM Kulrathi Yamamoto.design	content/vanilla/kulrathi/capital/designs/ships/LLM Kulrathi Yamamoto.design	vanilla	kulrathi	capital	generic role (unclustered race line)	LLM Kulrathi Yamamoto
+ships/packs/opteris-line/LLM Opteris Chitin.design	content/vanilla/opteris/cruiser/designs/ships/LLM Opteris Chitin.design	vanilla	opteris	cruiser	generic role (unclustered race line)	LLM Opteris Chitin
+ships/packs/opteris-line/LLM Opteris Drone.design	content/vanilla/opteris/fighter/designs/ships/LLM Opteris Drone.design	vanilla	opteris	fighter	generic role (unclustered race line)	LLM Opteris Drone
+ships/packs/opteris-line/LLM Opteris Hiver.design	content/vanilla/opteris/battleship/designs/ships/LLM Opteris Hiver.design	vanilla	opteris	battleship	generic role (unclustered race line)	LLM Opteris Hiver
+ships/packs/opteris-line/LLM Opteris Queen.design	content/vanilla/opteris/capital/designs/ships/LLM Opteris Queen.design	vanilla	opteris	capital	generic role (unclustered race line)	LLM Opteris Queen
+ships/packs/opteris-line/LLM Opteris Soldier.design	content/vanilla/opteris/frigate/designs/ships/LLM Opteris Soldier.design	vanilla	opteris	frigate	generic role (unclustered race line)	LLM Opteris Soldier
+ships/packs/opteris-line/LLM Opteris Worker.design	content/vanilla/opteris/corvette/designs/ships/LLM Opteris Worker.design	vanilla	opteris	corvette	generic role (unclustered race line)	LLM Opteris Worker
+ships/packs/pollops-line/LLM Pollops Chrysalis.design	content/vanilla/pollops/cruiser/designs/ships/LLM Pollops Chrysalis.design	vanilla	pollops	cruiser	generic role (unclustered race line)	LLM Pollops Chrysalis
+ships/packs/pollops-line/LLM Pollops CorpseFlower.design	content/vanilla/pollops/battleship/designs/ships/LLM Pollops CorpseFlower.design	vanilla	pollops	battleship	generic role (unclustered race line)	LLM Pollops CorpseFlower
+ships/packs/pollops-line/LLM Pollops Entangler.design	content/vanilla/pollops/capital/designs/ships/LLM Pollops Entangler.design	vanilla	pollops	capital	generic role (unclustered race line)	LLM Pollops Entangler
+ships/packs/pollops-line/LLM Pollops Fern.design	content/vanilla/pollops/frigate/designs/ships/LLM Pollops Fern.design	vanilla	pollops	frigate	generic role (unclustered race line)	LLM Pollops Fern
+ships/packs/pollops-line/LLM Pollops Thicket.design	content/vanilla/pollops/corvette/designs/ships/LLM Pollops Thicket.design	vanilla	pollops	corvette	generic role (unclustered race line)	LLM Pollops Thicket
+ships/packs/pollops-line/LLM Pollops Thorn.design	content/vanilla/pollops/fighter/designs/ships/LLM Pollops Thorn.design	vanilla	pollops	fighter	generic role (unclustered race line)	LLM Pollops Thorn
+ships/packs/ralyeh-line/LLM Ralyeh Acolyte.design	content/vanilla/ralyeh/cruiser/designs/ships/LLM Ralyeh Acolyte.design	vanilla	ralyeh	cruiser	generic role (unclustered race line)	LLM Ralyeh Acolyte
+ships/packs/ralyeh-line/LLM Ralyeh Godcaller.design	content/vanilla/ralyeh/capital/designs/ships/LLM Ralyeh Godcaller.design	vanilla	ralyeh	capital	generic role (unclustered race line)	LLM Ralyeh Godcaller
+ships/packs/ralyeh-line/LLM Ralyeh Inquisitor.design	content/vanilla/ralyeh/fighter/designs/ships/LLM Ralyeh Inquisitor.design	vanilla	ralyeh	fighter	generic role (unclustered race line)	LLM Ralyeh Inquisitor
+ships/packs/ralyeh-line/LLM Ralyeh Missionary.design	content/vanilla/ralyeh/corvette/designs/ships/LLM Ralyeh Missionary.design	vanilla	ralyeh	corvette	generic role (unclustered race line)	LLM Ralyeh Missionary
+ships/packs/ralyeh-line/LLM Ralyeh Sceptre.design	content/vanilla/ralyeh/battleship/designs/ships/LLM Ralyeh Sceptre.design	vanilla	ralyeh	battleship	generic role (unclustered race line)	LLM Ralyeh Sceptre
+ships/packs/ralyeh-line/LLM Ralyeh Zion.design	content/vanilla/ralyeh/frigate/designs/ships/LLM Ralyeh Zion.design	vanilla	ralyeh	frigate	generic role (unclustered race line)	LLM Ralyeh Zion
+ships/packs/remnant-line/LLM Remnant AncientFrigate.design	content/vanilla/remnant/frigate/designs/ships/LLM Remnant AncientFrigate.design	vanilla	remnant	frigate	generic role (unclustered race line)	LLM Remnant AncientFrigate
+ships/packs/remnant-line/LLM Remnant Behemoth.design	content/vanilla/remnant/capital/designs/ships/LLM Remnant Behemoth.design	vanilla	remnant	capital	generic role (unclustered race line)	LLM Remnant Behemoth
+ships/packs/remnant-line/LLM Remnant XenoCruiser.design	content/vanilla/remnant/cruiser/designs/ships/LLM Remnant XenoCruiser.design	vanilla	remnant	cruiser	generic role (unclustered race line)	LLM Remnant XenoCruiser
+ships/packs/remnant-line/LLM Remnant XenoFighter.design	content/vanilla/remnant/fighter/designs/ships/LLM Remnant XenoFighter.design	vanilla	remnant	fighter	generic role (unclustered race line)	LLM Remnant XenoFighter
+ships/packs/remnant-line/LLM Remnant XenoGunship.design	content/vanilla/remnant/corvette/designs/ships/LLM Remnant XenoGunship.design	vanilla	remnant	corvette	generic role (unclustered race line)	LLM Remnant XenoGunship
+ships/packs/remnant-line/LLM Remnant XenoHeavyCruiser.design	content/vanilla/remnant/battleship/designs/ships/LLM Remnant XenoHeavyCruiser.design	vanilla	remnant	battleship	generic role (unclustered race line)	LLM Remnant XenoHeavyCruiser
+ships/packs/terran-line/LLM Terran Dreadnought.design	content/vanilla/human/ordnance/designs/ships/LLM Terran Dreadnought.design	vanilla	human	ordnance	inferred main tech	LLM Terran Dreadnought
+ships/packs/terran-line/LLM Terran HeavyGunboat.design	content/vanilla/human/ordnance/designs/ships/LLM Terran HeavyGunboat.design	vanilla	human	ordnance	inferred main tech	LLM Terran HeavyGunboat
+ships/packs/terran-line/LLM Terran Hunter.design	content/vanilla/human/ordnance/designs/ships/LLM Terran Hunter.design	vanilla	human	ordnance	inferred main tech	LLM Terran Hunter
+ships/packs/terran-line/LLM Terran LightCarrier.design	content/vanilla/human/carrier/designs/ships/LLM Terran LightCarrier.design	vanilla	human	carrier	inferred main tech	LLM Terran LightCarrier
+ships/packs/vulfen-line/Beam/LLM Vulfen Beam mk1.design	content/vanilla/vulfen/beam/designs/ships/LLM Vulfen Beam mk1.design	vanilla	vulfen	beam	vulfen-line Beam	LLM Vulfen Beam mk1
+ships/packs/vulfen-line/Beam/LLM Vulfen Corvette Beam mk1.design	archive/superseded/LLM Vulfen Corvette Beam mk1 (vulfen-line).design	vanilla	vulfen	beam	archived: superseded by the vulfen-all-hulls copy	LLM Vulfen Corvette Beam mk1
+ships/packs/vulfen-line/Defence/LLM Vulfen Defence mk1.design	content/vanilla/vulfen/defence/designs/ships/LLM Vulfen Defence mk1.design	vanilla	vulfen	defence	vulfen-line Defence	LLM Vulfen Defence mk1
+ships/packs/vulfen-line/Drain/LLM Vulfen Drain mk1.design	content/vanilla/vulfen/drain/designs/ships/LLM Vulfen Drain mk1.design	vanilla	vulfen	drain	vulfen-line Drain	LLM Vulfen Drain mk1
+ships/packs/vulfen-line/Engines/LLM Vulfen Corvette Engines mk1.design	content/vanilla/vulfen/engines/designs/ships/LLM Vulfen Corvette Engines mk1.design	vanilla	vulfen	engines	vulfen-line Engines	LLM Vulfen Corvette Engines mk1
+ships/packs/vulfen-line/Engines/LLM Vulfen Engines mk1.design	content/vanilla/vulfen/engines/designs/ships/LLM Vulfen Engines mk1.design	vanilla	vulfen	engines	vulfen-line Engines	LLM Vulfen Engines mk1
+ships/packs/vulfen-line/Kinetic/LLM Vulfen Kinetic mk1.design	content/vanilla/vulfen/kinetic/designs/ships/LLM Vulfen Kinetic mk1.design	vanilla	vulfen	kinetic	vulfen-line Kinetic	LLM Vulfen Kinetic mk1
+ships/packs/vulfen-line/LLM Vulfen TypeI.design	content/vanilla/vulfen/fighter/designs/ships/LLM Vulfen TypeI.design	vanilla	vulfen	fighter	generic role (unclustered race line)	LLM Vulfen TypeI
+ships/packs/vulfen-line/LLM Vulfen TypeIII.design	content/vanilla/vulfen/corvette/designs/ships/LLM Vulfen TypeIII.design	vanilla	vulfen	corvette	generic role (unclustered race line)	LLM Vulfen TypeIII
+ships/packs/vulfen-line/LLM Vulfen TypeVII.design	content/vanilla/vulfen/frigate/designs/ships/LLM Vulfen TypeVII.design	vanilla	vulfen	frigate	generic role (unclustered race line)	LLM Vulfen TypeVII
+ships/packs/vulfen-line/LLM Vulfen TypeX.design	content/vanilla/vulfen/cruiser/designs/ships/LLM Vulfen TypeX.design	vanilla	vulfen	cruiser	generic role (unclustered race line)	LLM Vulfen TypeX
+ships/packs/vulfen-line/LLM Vulfen TypeXIII.design	content/vanilla/vulfen/battleship/designs/ships/LLM Vulfen TypeXIII.design	vanilla	vulfen	battleship	generic role (unclustered race line)	LLM Vulfen TypeXIII
+ships/packs/vulfen-line/LLM Vulfen TypeXIX.design	content/vanilla/vulfen/capital/designs/ships/LLM Vulfen TypeXIX.design	vanilla	vulfen	capital	generic role (unclustered race line)	LLM Vulfen TypeXIX
+ships/packs/vulfen-line/Ordnance/LLM Vulfen Ordnance mk1.design	content/vanilla/vulfen/ordnance/designs/ships/LLM Vulfen Ordnance mk1.design	vanilla	vulfen	ordnance	vulfen-line Ordnance	LLM Vulfen Ordnance mk1
+ships/packs/vulfen-line/PD/LLM Vulfen Corvette PD mk1.design	content/vanilla/vulfen/pd/designs/ships/LLM Vulfen Corvette PD mk1.design	vanilla	vulfen	pd	vulfen-line PD	LLM Vulfen Corvette PD mk1
+ships/packs/vulfen-line/PD/LLM Vulfen PD mk1.design	content/vanilla/vulfen/pd/designs/ships/LLM Vulfen PD mk1.design	vanilla	vulfen	pd	vulfen-line PD	LLM Vulfen PD mk1
+ships/packs/vulfen-line/Power/LLM Vulfen Power mk1.design	content/vanilla/vulfen/power/designs/ships/LLM Vulfen Power mk1.design	vanilla	vulfen	power	vulfen-line Power	LLM Vulfen Power mk1
+ships/packs/vulfen-line/Relic/LLM Vulfen Corvette Relic mk1.design	content/vanilla/vulfen/relic/designs/ships/LLM Vulfen Corvette Relic mk1.design	vanilla	vulfen	relic	vulfen-line Relic	LLM Vulfen Corvette Relic mk1
+ships/packs/vulfen-line/Relic/LLM Vulfen Relic mk1.design	content/vanilla/vulfen/relic/designs/ships/LLM Vulfen Relic mk1.design	vanilla	vulfen	relic	vulfen-line Relic	LLM Vulfen Relic mk1
+ships/packs/vulfen-line/Shell/LLM Vulfen Corvette Shell mk1.design	content/vanilla/vulfen/shell/designs/ships/LLM Vulfen Corvette Shell mk1.design	vanilla	vulfen	shell	vulfen-line Shell	LLM Vulfen Corvette Shell mk1
+ships/packs/vulfen-line/Shell/LLM Vulfen Shell mk1.design	content/vanilla/vulfen/shell/designs/ships/LLM Vulfen Shell mk1.design	vanilla	vulfen	shell	vulfen-line Shell	LLM Vulfen Shell mk1
+ships/vulfen-all-hulls/Vulfar/LLM Vulfen Type WI Freighter mk1.design	content/vanilla/vulfen/freighter/designs/ships/LLM Vulfen Type WI Freighter mk1.design	vanilla	vulfen	freighter	vulfen all-hulls Freighter	LLM Vulfen Type WI Freighter mk1
+ships/vulfen-all-hulls/Vulfar/LLM Vulfen Type WII Freighter mk1.design	content/vanilla/vulfen/freighter/designs/ships/LLM Vulfen Type WII Freighter mk1.design	vanilla	vulfen	freighter	vulfen all-hulls Freighter	LLM Vulfen Type WII Freighter mk1
+ships/vulfen-all-hulls/Vulfar/LLM Vulfen Type WIII Freighter mk1.design	content/vanilla/vulfen/freighter/designs/ships/LLM Vulfen Type WIII Freighter mk1.design	vanilla	vulfen	freighter	vulfen all-hulls Freighter	LLM Vulfen Type WIII Freighter mk1
+ships/vulfen-all-hulls/Vulfar/Military/Beam/LLM Vulfen Corvette Beam mk1.design	content/vanilla/vulfen/beam/designs/ships/LLM Vulfen Corvette Beam mk1.design	vanilla	vulfen	beam	vulfen all-hulls Beam	LLM Vulfen Corvette Beam mk1
+ships/vulfen-all-hulls/Vulfar/Military/Beam/LLM Vulfen Cruiser Beam mk1.design	content/vanilla/vulfen/beam/designs/ships/LLM Vulfen Cruiser Beam mk1.design	vanilla	vulfen	beam	vulfen all-hulls Beam	LLM Vulfen Cruiser Beam mk1
+ships/vulfen-all-hulls/Vulfar/Military/Beam/LLM Vulfen Frigate Beam mk1.design	content/vanilla/vulfen/beam/designs/ships/LLM Vulfen Frigate Beam mk1.design	vanilla	vulfen	beam	vulfen all-hulls Beam	LLM Vulfen Frigate Beam mk1
+ships/vulfen-all-hulls/Vulfar/Military/Beam/LLM Vulfen Type I Fighter Beam mk1.design	content/vanilla/vulfen/beam/designs/ships/LLM Vulfen Type I Fighter Beam mk1.design	vanilla	vulfen	beam	vulfen all-hulls Beam	LLM Vulfen Type I Fighter Beam mk1
+ships/vulfen-all-hulls/Vulfar/Military/Beam/LLM Vulfen Type III Corvette Beam mk1.design	content/vanilla/vulfen/beam/designs/ships/LLM Vulfen Type III Corvette Beam mk1.design	vanilla	vulfen	beam	vulfen all-hulls Beam	LLM Vulfen Type III Corvette Beam mk1
+ships/vulfen-all-hulls/Vulfar/Military/Beam/LLM Vulfen Type XIII Battleship Beam mk1.design	content/vanilla/vulfen/beam/designs/ships/LLM Vulfen Type XIII Battleship Beam mk1.design	vanilla	vulfen	beam	vulfen all-hulls Beam	LLM Vulfen Type XIII Battleship Beam mk1
+ships/vulfen-all-hulls/Vulfar/Military/Beam/LLM Vulfen Type XIX Titan Beam mk1.design	content/vanilla/vulfen/beam/designs/ships/LLM Vulfen Type XIX Titan Beam mk1.design	vanilla	vulfen	beam	vulfen all-hulls Beam	LLM Vulfen Type XIX Titan Beam mk1
