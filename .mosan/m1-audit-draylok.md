@@ -136,11 +136,45 @@ Sentinel had 35 unpowered modules.
   at range 8,170 (inside 14,000), dealt 51,677 / 47,894, took 0; both pairs
   won at 6.5 s (b2c5 destroyed). Log n_my12eucl_78f2ff.
 
-## Remaining for this line (not done yet)
+## Iteration 5 — Sentinel (2026-12-23)
 
-- Sentinel
-- Sentinel (capital): completion 95, ftl 3,000, BackUpCommand, 35 unpowered
-  modules, LowPdValue (> 2423/60 = 40), LowTroops Major (needs 5).
+### LLM Draylok Sentinel (capital, 70x66, 2534 cells, 136 E cells)
+
+- Fit: E block (rows 55-65) preplaced: 2× WarpEngine_4x4 (25,55 and 39,55),
+  4× WarpEngine_2x2 at the tower edges, 20× WarpEngine_1x1 on row 59 and 3 on
+  row 60, 3× WarpEngine_2x2 + 2× CombatEngine_2x2 + 2× WarpEngine_1x1 on rows
+  61-62, 2× WarpEngine_3x3 at 31,63 and 36,63, 6× WarpEngine_1x1 at
+  (34-35, 63-65); row 60 is a free 20-cell conduit trunk and x=34 rows 61-62
+  stay free (211 conduits). 10× Fusion Reactor, Cockpit, Bridge, Sensor1x2,
+  20× HVTurret_2x2, 16× MicroTorpedo, 9× FlakAA Cannon, 7× MarineBarracks2x2,
+  OrdnanceSupplyBay, 30× OrdnanceLockerSmall, 320× CompositeAlloys Small,
+  1,613× Structure, 2534/2534 cells, BroadsideRight.
+- Why: the starter took 44,972 mass (16 ArmoredTurret 11,200, 6 ArmoredMissile
+  7,800, 127 MicroTorpedo 7,620) so ftl stayed at the 3,000 floor; those
+  became HVTurret_2x2 (24 each) + 16 MicroTorpedo and the filler is Structure
+  (mass 1, restrict IO) with CompositeAlloys Small only on the free O cells ->
+  game mass 14,669 (about 2x the mkdesign catalog sum), ftl 33,623.
+  BackUpCommand -> Bridge; LowPdValue needs PD > 2534/60 = 42 -> 9× FlakAA
+  (45); LowTroops uses int size/500 = 5 -> 7× MarineBarracks2x2;
+  LowWarpTime -> 10 reactors (flow 3,100 = 229% of demand 1,352; ChargeAtWarp
+  > 0). Warp engines only gave stl 0 (NoSpeed Critical), so two 2x2 warp
+  blocks on rows 61-62 became CombatEngine_2x2 (stl 14.15). The conduit BFS
+  stops at the first zone cell, so the free channel cells below (34,63-65)
+  stayed empty (completion 99); filling them with warp 1x1 engines made the
+  BFS lay conduits at (34,61)-(34,62) and lit them.
+- Gate 1: PASS (completion 100, weapons 36, flow 3,100 / demand 1,352 = 229%
+  OK, ftl 33,623, stl 14.15, mass 14,669, gunRange 14,000, 2 issues worst
+  Minor: LowOrdnance Minor, SlowWarp Informative). Log n_my146tt7_a29a18.
+- Gate 2 vs b2c5 (arena-20261224-051938.json, pairs 0/1, startRange 10,921):
+  PASS. MicroTorpedo 85 shots / 42,165 damage (pair 0) and 97 / 49,971
+  (pair 1), first hit 7.15 s / 7.17 s at range 8,161 (inside 14,000);
+  HVTurret_2x2 85 shots / 14,393 in pair 0; took 660 / 1,109; both pairs won
+  at 8.7 s (b2c5 destroyed). Log n_my146tur_645227.
+
+## Remaining for this line
+
+- None: all six Draylok designs pass Gate 1 and Gate 2 (Wisp, Crescent,
+  Scythe, BirdofPrey, Warbird, Sentinel).
 
 Route note: RACE-SCHEME.md says Draylok big hulls should be `Artillery`
 (kite at max range), small `ShortRange` — the rocket + Artillery refit matches

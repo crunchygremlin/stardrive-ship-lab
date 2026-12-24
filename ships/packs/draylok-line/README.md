@@ -19,8 +19,8 @@ Install: copy `*.design` into `game/Content/ShipDesigns/Prototypes/`.
 The 2026-12-10 starters fail the current Gate 1 rules on all six designs
 (SlowWarp Major on all; plus BackUpCommand, LowPdValue, LowTroops and
 UnpoweredModules on the big hulls, and completion 89-95 on four of them) —
-see `.mosan/m1-audit-draylok.md`. Wisp, Crescent, Scythe, BirdofPrey and Warbird were refitted; Sentinel is
-still pending.
+see `.mosan/m1-audit-draylok.md`. All six were refitted; the line is
+complete (Gate 1 + Gate 2 pass on every design).
 
 Gate 1 (yard check):
 - Wisp — PASS: completion 100, weapons 2, flow 94 / demand 25 (376% OK),
@@ -43,8 +43,15 @@ Gate 1 (yard check):
   cells, BroadsideRight): completion 100, weapons 60, flow 2,800 / demand 1,099
   (255% OK), ftl 29,739, stl 30.03, mass 15,245, gunRange 18,000, 2 issues worst
   Minor (LowOrdnance, SlowWarp Informative). `verify.py`: all lit, 137 conduits.
-- Sentinel — FAIL: completion 95, BackUpCommand, UnpoweredModules (35), SlowWarp,
-  LowPdValue, LowTroops (Major), LowOrdnance (Info).
+- Sentinel — PASS after the 2026-12-23 refit (2x WarpEngine_4x4, 2x WarpEngine_3x3,
+  7x WarpEngine_2x2, 31x WarpEngine_1x1, 2x CombatEngine_2x2, 10x Fusion Reactor,
+  Cockpit, Bridge, Sensor1x2, 20x HVTurret_2x2, 16x MicroTorpedo, 9x FlakAA Cannon,
+  7x MarineBarracks2x2, OrdnanceSupplyBay, 30x OrdnanceLockerSmall, 320x
+  CompositeAlloys Small, 1,613x Structure, 211 conduits, 2534/2534 cells,
+  BroadsideRight): completion 100, weapons 36, flow 3,100 / demand 1,352
+  (229% OK), ftl 33,623, stl 14.15, mass 14,669, gunRange 14,000, 2 issues worst
+  Minor (LowOrdnance Minor, SlowWarp Informative). `verify.py`: all lit, 211
+  conduits connected. Gate 1 log n_my146tt7_a29a18.
 
 Gate 2 (arena flights vs `b2c5`, 2 pairs each):
 - Wisp — PASS after the 2026-12-23 refit (WarpEngine_1x1 + RocketLauncher,
@@ -73,4 +80,8 @@ Gate 2 (arena flights vs `b2c5`, 2 pairs each):
   0/1, startRange 10,644, BroadsideRight): MicroTorpedo 46 shots / 11 and 10
   connected, first hit 6.27 s / 6.32 s at range 8,170, dealt 51,677 / 47,894,
   took 0; won both pairs at 6.5 s (b2c5 destroyed).
-- Sentinel — not yet flown (Gate 1 fails first).
+- Sentinel — PASS after the 2026-12-23 refit (arena-20261224-051938.json pairs
+  0/1, startRange 10,921, BroadsideRight): MicroTorpedo 85 shots / 42,165 damage
+  (pair 0) and 97 / 49,971 (pair 1), first hit 7.15 s / 7.17 s at range 8,161
+  (inside 14,000); HVTurret_2x2 85 shots / 14,393 in pair 0; took 660 / 1,109;
+  won both pairs at 8.7 s (b2c5 destroyed). Gate 2 log n_my146tur_645227.
