@@ -1014,6 +1014,36 @@ def vanilla_status(here):
     return races
 
 
+def vanilla_summary(here):
+    """A short plan + progress block for the index page, from the same data as vanilla.html."""
+    state = _shiplab_state(here)
+    races = vanilla_status(here)
+    if not state and not races:
+        return ""
+    total = sum(len(r["designs"]) for r in races.values())
+    g1 = sum(len(r["gate1"]) for r in races.values())
+    g2 = sum(len(r["gate2"]) for r in races.values())
+    done = sum(1 for r in races.values() for n in r["designs"] if n in r["gate1"] and n in r["gate2"])
+    milestones = state.get("milestones") or []
+    current = next((m for m in milestones if m.get("status") == "active"), None) \
+        or next((m for m in milestones if m.get("status") == "open"), None)
+    cur = ("%s &mdash; %s" % (esc(current.get("id") or ""), esc(current.get("title") or ""))
+           if current else "no current milestone")
+    lines = ""
+    if state.get("step"):
+        lines += "<p><b>Step:</b> %s</p>" % esc(state.get("step"))
+    if state.get("next"):
+        lines += "<p><b>Next:</b> %s</p>" % esc(state.get("next"))
+    return ("<h2>Vanilla plan</h2>"
+            "<p><b>Current milestone:</b> %s</p>%s"
+            "<p class=\"facts\"><span>designs: <b>%d</b></span>"
+            "<span>Gate 1 logged: <b>%d</b></span><span>Gate 2 logged: <b>%d</b></span>"
+            "<span>both logged: <b>%d</b></span></p>"
+            "<p class=\"note\">Per-race table and the full milestone list: "
+            "<a href=\"vanilla.html\">vanilla plan and status</a>.</p>"
+            % (cur, lines, total, g1, g2, done))
+
+
 def vanilla_page(here):
     state = _shiplab_state(here)
     races = vanilla_status(here)
@@ -1170,7 +1200,7 @@ matters.</p>
 
 # --------------------------------------------------------------------------- index
 
-def index_page(ships_count, rows_count, open_count, crawl_races=18, crawl_ships=111):
+def index_page(ships_count, rows_count, open_count, crawl_races=18, crawl_ships=111, vanilla_summary=""):
     body = f"""
 <div class="grid">
  <a class="card" href="state.html"><b>State</b><span>Readiness, the champions by module signature, and
@@ -1195,6 +1225,8 @@ def index_page(ships_count, rows_count, open_count, crawl_races=18, crawl_ships=
  <a class="card" href="fleet.html"><b>Fleet</b><span>The six billets flown as a fleet: scrub the
  fight, see where the sort put each hull, and which flank bled first.</span></a>
 </div>
+
+{vanilla_summary}
 
 <h2>What this is</h2>
 <p>StarDrive's era 1 is 1,830 points of root-cumulative research: the hulls and modules a Human can own
@@ -1501,7 +1533,8 @@ def main(argv=None):
     crawl_ships = len(list((here / "content" / "stsa").glob("*/*/designs/ships/*.design")))
 
     (out / "index.html").write_text(index_page(ships_count, rows, open_count,
-                                                crawl_races, crawl_ships), encoding="utf-8")
+                                                crawl_races, crawl_ships,
+                                                vanilla_summary(here)), encoding="utf-8")
     (out / "state.html").write_text(state_page(src, out), encoding="utf-8")
     (out / "skill.html").write_text(skill_page(src, out), encoding="utf-8")
     (out / "ships.html").write_text(ships_page(src, out), encoding="utf-8")
