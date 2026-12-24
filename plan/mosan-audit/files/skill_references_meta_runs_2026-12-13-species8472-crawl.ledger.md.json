@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md",
+  "file_node": {
+    "id": "n_mxok6em8_ff980a",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md as graph nodes (5 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md",
+      "sha256": "3a23b12438bdc567e89fdc81607da9e8764b68a29930520b2656407e2337c128",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 7239,
+      "nodes": [
+        {
+          "id": "n_mxok6elt_35b36b",
+          "key": "run-ledger-2026-12-13-species8472-crawl",
+          "title": "Run ledger — 2026-12-13 species8472-crawl",
+          "kind": "result",
+          "textSha256": "144d07dae4ed257b3b66f75b13e81efe85c2fad751933aad9bed87a46b457515"
+        },
+        {
+          "id": "n_mxok6em1_d3ff31",
+          "key": "phase-1-analyst-numbers-only",
+          "title": "Phase 1 — Analyst (numbers only)",
+          "kind": "inventory",
+          "textSha256": "5559c41e565740966e4ad6eb6c7134435633f539a29b6c3216db41c02681f903"
+        },
+        {
+          "id": "n_mxok6em3_11e929",
+          "key": "phase-2-theorist-hypotheses",
+          "title": "Phase 2 — Theorist (hypotheses)",
+          "kind": "resource-section",
+          "textSha256": "1ebc4bbe56a2cc00f375c0e22ada59cdf9d322eeef8f814a2182d094be5c3546"
+        },
+        {
+          "id": "n_mxok6em5_a1d07b",
+          "key": "phase-3-decider-execution-log",
+          "title": "Phase 3 — Decider (execution log)",
+          "kind": "resource-section",
+          "textSha256": "ff8f82cc6d5c8f3e6f242ee3a3085d99ddb576909b0f24a65b6af46d099b740b"
+        },
+        {
+          "id": "n_mxok6em6_475c0c",
+          "key": "phase-4-consolidator-strategic-lesson",
+          "title": "Phase 4 — Consolidator (strategic lesson)",
+          "kind": "resource-section",
+          "textSha256": "a7580028ae062e7d78d6005620a6b5aef37056fa1c4c390bf23a567917f24844"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6elt_35b36b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6em1_d3ff31"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6em3_11e929"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6em5_a1d07b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6em6_475c0c"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6elt_35b36b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6em1_d3ff31"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6em3_11e929"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6em5_a1d07b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6em6_475c0c"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6elt_35b36b",
+      "kind": "result",
+      "title": "Run ledger — 2026-12-13 species8472-crawl",
+      "text": "# Run ledger — 2026-12-13 species8472-crawl\n\nproject: stardrive-ship-lab\nartefact: Species8472 tech crawl, 6 rungs on the Remnant bench (`LLM-Undine ...`)\nbaseline: none — first crawl of this race; the 0014 crawl's 17 races never included Species8472\nbudget: 8 steps; last step reserved for Phase 4",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "run-ledger-2026-12-13-species8472-crawl",
+        "title": "Run ledger — 2026-12-13 species8472-crawl",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md",
+        "span": [
+          0,
+          298
+        ],
+        "textSha256": "144d07dae4ed257b3b66f75b13e81efe85c2fad751933aad9bed87a46b457515",
+        "fileSha256": "3a23b12438bdc567e89fdc81607da9e8764b68a29930520b2656407e2337c128",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6em8_ff980a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6em1_d3ff31",
+      "kind": "inventory",
+      "title": "Phase 1 — Analyst (numbers only)",
+      "text": "## Phase 1 — Analyst (numbers only)\n\n- Mod under test: STSA v1.60.0018, install `~/Code/STSA-Ship/stardrives/stardrive1..4`; `Globals.yaml`\n  `UseVanillaShips: false`, `UseVanillaTechs: false`, `DisableShipPicker: true`.\n- Race dial, first time printed (`scripts/stsa/race-brief.py --race Species8472 --all-rungs`, 2026-12-13):\n  `ShipCostMod -0.20`, `ModHpModifier +0.20`, `TargetingModifier +0.20`. The cluster file carried this as\n  **unverified** since 2026-12-11 because the brief tool did not run; the number now prints.\n- Hull ladder as the tree prices it (same command): 11 combat hulls, top reach 23,781 (47,560 real points).\n  Rungs where the biggest combat hull grows: `S8472_Raider` 34 cells (r0), `S8472_Frigate` 123 (r380),\n  `S8472_Cruiser2` 260 (r1280), `S8472_Battleship` 776 (r4780), `S8472_Titan` 1827 (r14781), plus the\n  end-of-tree second fit on Titan at r28350. `S8472_Patrol` (22, r600), `S8472_Cruiser` (156, r1280),\n  `S8472_HeavyCruiser` (168, r2600), `S8472_Carrier` (497, r6600), `S8472_Battlecruiser` (540, r11280) and\n  `S8472_Dreadnought` (1102, r23781) are branches (smaller than the rung already held), not rungs.\n- Fits, from the build log (`python3 crawl/tech-crawl.py --build --races Species8472`), all `errors: 0`:\n\n  | rung | hull | cells | fill | thrust | gun | weapon dps total |\n  |---:|---|---:|---:|---:|---|---:|\n  | 0 | Raider | 34 | 34/34 100 % | 76,200 | generic 2x2 laser | 235 |\n  | 380 | Frigate | 123 | 123/123 100 % | 147,800 | 5 x `auto_turets_mk1` 2x4 | 1,587 |\n  | 1280 | Cruiser2 | 260 | 259/260 100 % | 588,400 | own cannon/beam at rung | 69,002 |\n  | 4780 | Battleship | 776 | 775/776 100 % | 2,680,600 | own cannon/beam at rung | 199,496 |\n  | 14781 | Titan | 1827 | 1801/1827 99 % | 1,303,800 | 62 x `S8472_PhotonTorpedoMk3` | 709,171 |\n  | 28350 | Titan | 1827 | 1801/1827 99 % | 1,303,800 | same guns, `S8472_ablative_ship_armor_Small` plate | 709,171 |\n\n- Flights: 36 (6 per design: 3 Remnant bench opponents, both seats), 60 s window,\n  `STARDRIVE_COMBAT_SECONDS=60`, full duel JSON (not LITE). `arena-parallel.sh` 4 installs, 3 chunks:\n  **36 flights in 5.9 s = 6.11 flights/s**.\n- Result table (`python3 crawl/tech-crawl.py --score --races Species8472 --out crawl/specs/crawl-ledger-species8472.md`):\n\n  | rung | dealt | taken | taken/hp | exchange | hp % | verdict |\n  |---:|---:|---:|---:|---:|---:|---|\n  | 0 | 3,290 | 123,291 | 0.57 | 0.03 | 69 | base |\n  | 380 | 267,501 | 522,780 | 0.66 | 0.51 | 79 | **hp share up** |\n  | 1280 | 2,629,259 | 480,493 | 0.14 | 5.47 | 92 | ok |\n  | 4780 | 3,428,556 | 43,997 | 0.00 | 77.93 | 100 | ok |\n  | 14781 | 3,950,565 | 0 | 0.00 | — | 100 | ok |\n  | 28350 | 4,013,957 | 0 | 0.00 | — | 100 | ok |\n\n- Unmeasured: no flight against a peer race (bench is the Remnant's three static ships); the two Titan\n  rungs show `taken 0`, which is the documented top-rung saturation, so their rows cannot separate them.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-1-analyst-numbers-only",
+        "title": "Phase 1 — Analyst (numbers only)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md",
+        "span": [
+          300,
+          3215
+        ],
+        "textSha256": "5559c41e565740966e4ad6eb6c7134435633f539a29b6c3216db41c02681f903",
+        "fileSha256": "3a23b12438bdc567e89fdc81607da9e8764b68a29930520b2656407e2337c128",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6em8_ff980a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6em3_11e929",
+      "kind": "resource-section",
+      "title": "Phase 2 — Theorist (hypotheses)",
+      "text": "## Phase 2 — Theorist (hypotheses)\n\n1. H1: the crawl replaces the cluster file's \"no flight has measured it\" with a curve — the line should\n   improve every rung. Predicts every transition `ok`; overturned by any `hp share up` / `dealt down` row.\n2. H2: if a rung fails, the cause is the fit, not the hull — the generator spends the rung's extra cells on\n   mounts before plate. knob=armour share of the fit predicts `taken/hp` rising where mounts rose most;\n   overturned if `taken/hp` rises on a rung whose plate share did not fall.\n3. H3: the top rungs will saturate the bench (`taken 0`, `dealt` capped), so the last two rows cannot be\n   read as a step. Predicted from the 0014 crawl's top-rung pattern.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-2-theorist-hypotheses",
+        "title": "Phase 2 — Theorist (hypotheses)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md",
+        "span": [
+          3217,
+          3925
+        ],
+        "textSha256": "1ebc4bbe56a2cc00f375c0e22ada59cdf9d322eeef8f814a2182d094be5c3546",
+        "fileSha256": "3a23b12438bdc567e89fdc81607da9e8764b68a29930520b2656407e2337c128",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6em8_ff980a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6em5_a1d07b",
+      "kind": "resource-section",
+      "title": "Phase 3 — Decider (execution log)",
+      "text": "## Phase 3 — Decider (execution log)\n\n- Harness repairs needed before the crawl would run at all (all in this session, all one cause: the\n  `tools/` → `scripts/stsa/` migration moved the scripts one level deeper and left their path constants):\n  - `scripts/stsa/tech-line.py`: `PROJECT` read `scripts/`, so `ERA_SCAN` pointed at\n    `stardrive-ship-lab/era-explorer/era-scan.py` (absent). Now repo root two levels up, `ERA_SCAN` from\n    `~/Code/era-explorer/era-scan.py`, install from `STSA_SHIP_REPO`.\n  - `tech-line.default_view`: kept a stale `/tmp/stsa-view` symlink forever, and callers pass either the\n    install root or its `game/` dir (the `game/game/Mods` double). Now repoints a stale link and\n    normalises the path.\n  - `scripts/stsa/arena-parallel.sh`: `root=$project/stardrives` resolved to `scripts/stardrives`. Now the\n    repo root, with `STSA_SHIP_REPO` honoured.\n  - `crawl/tech-crawl.py`: loaded `race-fill.py`/`aar.py` from `crawl/` (they moved), wrote designs and\n    specs under a repo root with no `designs/` or `specs/`, and crashed on a missing `specs/layouts/`.\n    Now loads from `scripts/stsa/`, writes `crawl/designs/<race>/` + `crawl/specs/`, creates the layout\n    dir, and takes `--out` so a race ledger does not overwrite the 0014 campaign ledger.\n  - `scripts/stsa/race-fill.py`: added `Species8472` to `STEEL` (`S8472_SteelArmorSmall`), `FOLDER`\n    (`s8472`), `WORD` (`Undine`); without the steel entry the filler falls back to the generic plate.\n- Smoke test after the repairs: 2 flights, both PASS, 4.3 s. Then the crawl spec: 36 flights, 0 FAIL.\n- H1 measured: **4 of 5 transitions pass**; r380 fails `hp share up` 0.57 → 0.66 while `dealt` rises\n  3,290 → 267,501 (exchange 0.03 → 0.51). H1 overturned at r380 only.\n- H2 read from the fit: the Frigate r380 carries 5 x `auto_turets_mk1` (40 of 123 cells = 33 % guns),\n  2 x `S8472_Shield_1KW`, 2 engines and 44 cells of `S8472_SteelArmorSmall` — the rung added mounts and\n  shields, not plate, and lost 66 % of its hull against the r0 raider's 57 %. H2 supported as a fit\n  explanation, not yet separated from \"a 123-cell hull meets the bench's 8,000 m guns\".\n- H3 measured: both Titan rungs read `taken 0`, `hp 100`, `dealt` ~4.0M — the bench dies inside the 60 s\n  window, so r14781 → r28350 cannot be scored as a step. The only difference between them is the plate\n  family (crystal vs ablative), which the window cannot price.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-3-decider-execution-log",
+        "title": "Phase 3 — Decider (execution log)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md",
+        "span": [
+          3927,
+          6351
+        ],
+        "textSha256": "ff8f82cc6d5c8f3e6f242ee3a3085d99ddb576909b0f24a65b6af46d099b740b",
+        "fileSha256": "3a23b12438bdc567e89fdc81607da9e8764b68a29930520b2656407e2337c128",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6em8_ff980a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6em6_475c0c",
+      "kind": "resource-section",
+      "title": "Phase 4 — Consolidator (strategic lesson)",
+      "text": "## Phase 4 — Consolidator (strategic lesson)\n\n- Lesson: Species8472's curve is real from the cruiser rung up — exchange 0.03 → 0.51 → 5.47 → 77.93 —\n  and the race's identity (photon torpedoes, 12,000 m on the Titan) is what carries it. The one bad rung is\n  the frigate, the same `hp share up` fit failure the 0014 crawl found in 14 places.\n- Stays OPEN: whether an armour floor in `fit()` (reserve plate cells before mounts on a rung whose hull\n  grows >2x) clears r380; whether the bench can price the two Titan rungs at all (needs a shorter window\n  or a kill-time read); the race's in-game load (0018 defaults verified statically only).\n- Next probe: rebuild the r380 fit with the plate reservation, re-fly the 6 flights, and compare\n  `taken/hp` — one knob, same bench.\n- attempt-index row: added\n- chronicle updated: yes — dial verified, first crawl for this race, pointer to the ledger.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-4-consolidator-strategic-lesson",
+        "title": "Phase 4 — Consolidator (strategic lesson)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md",
+        "span": [
+          6353,
+          7247
+        ],
+        "textSha256": "a7580028ae062e7d78d6005620a6b5aef37056fa1c4c390bf23a567917f24844",
+        "fileSha256": "3a23b12438bdc567e89fdc81607da9e8764b68a29930520b2656407e2337c128",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6em8_ff980a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md"
+        }
+      ]
+    }
+  ]
+}

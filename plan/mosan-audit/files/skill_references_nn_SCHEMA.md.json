@@ -1,0 +1,1541 @@
+{
+  "file_path": "skill/references/nn/SCHEMA.md",
+  "file_node": {
+    "id": "n_mxok72jk_c83267",
+    "kind": "resource-file-graph",
+    "text": "skill/references/nn/SCHEMA.md as graph nodes (24 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/nn/SCHEMA.md",
+      "sha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 46630,
+      "nodes": [
+        {
+          "id": "n_mxok72ie_b556ed",
+          "key": "duel-data-as-a-graph-the-shape",
+          "title": "Duel data as a graph: the shape",
+          "kind": "resource-section",
+          "textSha256": "3043d86565e92c0af1d64ff3e59027fa1f16070b0ef64b55eaa632936b2bab1a"
+        },
+        {
+          "id": "n_mxok72im_dd1300",
+          "key": "tensors",
+          "title": "Tensors",
+          "kind": "resource-section",
+          "textSha256": "14ca7e68a3dafb30482de032cca8c76a37d66039474edceb3297b3cb760776e8"
+        },
+        {
+          "id": "n_mxok72io_197b1d",
+          "key": "node-features-x",
+          "title": "Node features (`x`)",
+          "kind": "resource-section",
+          "textSha256": "38c5b609d4ff26c68775594608fda36990057660c21fa11dfe342e879b626a26"
+        },
+        {
+          "id": "n_mxok72iq_d1ea4e",
+          "key": "edge-features-edge-attr",
+          "title": "Edge features (`edge_attr`)",
+          "kind": "resource-section",
+          "textSha256": "4cd30ff71fe6ccdab5f5c4587d0d857d290bee440ac19e4654237d044620b4da"
+        },
+        {
+          "id": "n_mxok72ir_884e10",
+          "key": "targets-y",
+          "title": "Targets (`y`)",
+          "kind": "resource-section",
+          "textSha256": "89b27ff8b29543eed3e87d5c6a917be2a03c407b4f45fa5673633e9858efa5f2"
+        },
+        {
+          "id": "n_mxok72it_1fabe9",
+          "key": "the-pool-what-each-node-a-different-design-should-",
+          "title": "The pool: what \"each node a different design\" should mean",
+          "kind": "resource-section",
+          "textSha256": "e42030cdceb2180bc264f93e0f2affdd30a23879a07ed7664f1d0db868ab73a2"
+        },
+        {
+          "id": "n_mxok72iu_8ae331",
+          "key": "adjacency-is-success-not-distance",
+          "title": "Adjacency is success, not distance",
+          "kind": "resource-section",
+          "textSha256": "6f783c051e9ab36f83e10e28fc6d17bfa443c4082f195ef17fe5bea93c5efad6"
+        },
+        {
+          "id": "n_mxok72iw_763eaf",
+          "key": "who-each-design-fights-the-anti-anchor-rule",
+          "title": "Who each design fights (the anti-anchor rule)",
+          "kind": "resource-section",
+          "textSha256": "c0a7eb369c927c7ecc39f10fb521a3dc0eaaebdd77d9114a5a21a0080cba6c3e"
+        },
+        {
+          "id": "n_mxok72iy_f5c752",
+          "key": "budget-and-repetitions",
+          "title": "Budget and repetitions",
+          "kind": "resource-section",
+          "textSha256": "528db9f14a9af3c8a85e084f86c2a3cae793cf989b5a5841a86452c480439857"
+        },
+        {
+          "id": "n_mxok72iz_c45072",
+          "key": "the-per-era-pools-as-built",
+          "title": "The per-era pools, as built",
+          "kind": "resource-section",
+          "textSha256": "d011a468776350b38ee49753b9ae236b5f51ec01ba26bc2f4e57001533c53be9"
+        },
+        {
+          "id": "n_mxok72j1_82988e",
+          "key": "signatures-the-pile-not-the-label",
+          "title": "Signatures: the pile, not the label",
+          "kind": "resource-section",
+          "textSha256": "b227ad43144b55875010758377eb6c3708378a270b17c9821e8abe16f7541f97"
+        },
+        {
+          "id": "n_mxok72j2_35a3e1",
+          "key": "groups-are-a-projection-of-the-pile",
+          "title": "Groups are a projection of the pile",
+          "kind": "resource-section",
+          "textSha256": "03e44f04b4db870ab4335b1d4fa5ee36b2797e3f4a9335622ce0c15cd9b159a9"
+        },
+        {
+          "id": "n_mxok72j3_e63cf7",
+          "key": "the-battle-tensor-three-axes-not-two",
+          "title": "The battle tensor: three axes, not two",
+          "kind": "resource-section",
+          "textSha256": "970ebf38fef74d908932426944203cd6d7ae196ea73cec1ef1a64da82a04bdb3"
+        },
+        {
+          "id": "n_mxok72j5_a0fff6",
+          "key": "beyond-eras-one-pool-per-race",
+          "title": "Beyond eras: one pool per race",
+          "kind": "resource-section",
+          "textSha256": "b9f20c671d3a4f01afdd1ab69f28d76e2bef1c63edb60d09e6d3b76fe8c389f8"
+        },
+        {
+          "id": "n_mxok72j6_353bae",
+          "key": "a-design-has-to-be-able-to-fire-not-just-pack",
+          "title": "A design has to be able to fire, not just pack",
+          "kind": "resource-section",
+          "textSha256": "820304ece9ff39698fc06b6fca7f89811c8b2b12245c4fc1aed1a2827c57aba6"
+        },
+        {
+          "id": "n_mxok72j8_8649bf",
+          "key": "hull-validity-a-hull-no-technology-unlocks-is-not-",
+          "title": "Hull validity: a hull no technology unlocks is not a hull",
+          "kind": "resource-section",
+          "textSha256": "21dff10c97e07007f358009a00316920df5b643a65d14306872b1105889d3b2b"
+        },
+        {
+          "id": "n_mxok72j9_b58aca",
+          "key": "flying-it-in-shards",
+          "title": "Flying it in shards",
+          "kind": "resource-section",
+          "textSha256": "fb3441625a2756f0d80b5970f91c4d3934efc03923b13be4df2538f883272642"
+        },
+        {
+          "id": "n_mxok72ja_7bb962",
+          "key": "stance-and-hangars-sit-on-the-node-not-the-edge",
+          "title": "Stance and hangars sit on the node, not the edge",
+          "kind": "resource-section",
+          "textSha256": "4de883659bc43933ee65775da0f1b51eaf56264a1e20e33c86d3591a38d9d957"
+        },
+        {
+          "id": "n_mxok72jc_335b67",
+          "key": "seeding-a-league-not-one-target",
+          "title": "Seeding: a league, not one target",
+          "kind": "resource-section",
+          "textSha256": "96e8b41d06ea5da79a7cd357353f21e659b8de31a7d7ad03ac557c5a529b2f1f"
+        },
+        {
+          "id": "n_mxok72jd_74797b",
+          "key": "how-many-designs-fit-per-era",
+          "title": "How many designs fit, per era",
+          "kind": "resource-section",
+          "textSha256": "d07df6fc01bb1379fe5d6c0fe2e85ebfd16e037cf22451d89c611c367dea5490"
+        },
+        {
+          "id": "n_mxok72je_708480",
+          "key": "tools-output-and-index-traps",
+          "title": "Tools, output and index traps",
+          "kind": "tool",
+          "textSha256": "5e88f5222af82e2ce9047e83c43ed5729fc315c327b3fd7b5538ec12dc0bafb7"
+        },
+        {
+          "id": "n_mxok72jg_3f2230",
+          "key": "scenarios-that-are-not-duels",
+          "title": "Scenarios that are not duels",
+          "kind": "resource-section",
+          "textSha256": "a968f6ed8232977e1053a2654839d2caa5b739d7b8e2621a8c4b56840e8ad994"
+        },
+        {
+          "id": "n_mxok72jh_089eaa",
+          "key": "lineages-how-far-the-self-play-walk-actually-went",
+          "title": "Lineages: how far the self-play walk actually went",
+          "kind": "resource-section",
+          "textSha256": "66a203391941edca339c81b9a5fe6472a802fb7c2607b4a7daa4d46bf50302ab"
+        },
+        {
+          "id": "n_mxok72ji_1fac3b",
+          "key": "what-not-to-do",
+          "title": "What not to do",
+          "kind": "resource-section",
+          "textSha256": "969ea8fa5a0b85ee54f91a8999c98830b16d670121c147191aaec5b18943068f"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok72ie_b556ed"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72im_dd1300"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72io_197b1d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72iq_d1ea4e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72ir_884e10"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72it_1fabe9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72iu_8ae331"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72iw_763eaf"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72iy_f5c752"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72iz_c45072"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72j1_82988e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72j2_35a3e1"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72j3_e63cf7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72j5_a0fff6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72j6_353bae"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72j8_8649bf"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72j9_b58aca"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72ja_7bb962"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72jc_335b67"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72jd_74797b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72je_708480"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72jg_3f2230"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72jh_089eaa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72ji_1fac3b"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok72ie_b556ed"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72im_dd1300"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72io_197b1d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72iq_d1ea4e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72ir_884e10"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72it_1fabe9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72iu_8ae331"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72iw_763eaf"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72iy_f5c752"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72iz_c45072"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72j1_82988e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72j2_35a3e1"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72j3_e63cf7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72j5_a0fff6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72j6_353bae"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72j8_8649bf"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72j9_b58aca"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72ja_7bb962"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72jc_335b67"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72jd_74797b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72je_708480"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72jg_3f2230"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72jh_089eaa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72ji_1fac3b"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/nn/SCHEMA.md"
+      }
+    ]
+  },
+  "section_count": 24,
+  "sections": [
+    {
+      "id": "n_mxok72ie_b556ed",
+      "kind": "resource-section",
+      "title": "Duel data as a graph: the shape",
+      "text": "# Duel data as a graph: the shape\n\nNodes are **ship designs**, keyed by **role + stance + pile** - not by hull, because role normally\nincludes the hull (a capital design is built on a capital hull) and because the role is itself a\nfunction of the pile. `tools/roleof.py` ports the game's `RoleData.GetDesignRole()`; `signature.py`\nexposes `module_signature()` (no hull, no role) and `role_signature()`.\n\nThere are **two** relations, and only one of them is a fight:\n\n- **Fights** (`edge_index` below): a schedule, one directed edge per flight.\n- **Success** (`tools/success.py`): module pairs ranked by lift over winning piles, role stripped.\n  Two modules that win together are adjacent even if they never shared a map. There is no starting\n  adjacency in the fight graph, and none is wanted - see \"Adjacency is success, not distance\".\n\nEdges are **fights**. One arena index is not a table of\nindependent battles, it is a batch of edges over a shared node set — which is exactly\nwhat a graph net (or a two-tower model, or a pairwise ranker) consumes.\n\n```\n        design_i  --(fight, outcome)--> design_j\n        design_k  --(fight, outcome)--> design_j\n```\n\nOne fight gives one **directed** edge `a -> b`. Do not emit both directions: the mirror\nfight was never run, and inventing it teaches the model that `p(a beats b) = 1 - p(b beats a)`,\nwhich the data does not support (attacker/defender sit in different empires, start facing\neach other, and the timeout is one-sided).",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "duel-data-as-a-graph-the-shape",
+        "title": "Duel data as a graph: the shape",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          0,
+          1476
+        ],
+        "textSha256": "3043d86565e92c0af1d64ff3e59027fa1f16070b0ef64b55eaa632936b2bab1a",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72im_dd1300",
+      "kind": "resource-section",
+      "title": "Tensors",
+      "text": "## Tensors\n\n| array | shape | dtype | meaning |\n|---|---|---|---|\n| `x` | `[N, 36]` | float32 | node features, one row per design |\n| `edge_index` | `[2, E]` | int32 | `[attacker_ids, defender_ids]` |\n| `edge_attr` | `[E, 11]` | float32 | matchup features for that ordered pair |\n| `y` | `[E, 7]` | float32 | outcomes; `NaN` where not observed |\n| `node_names` | `[N]` | str | design name per row |\n\n`N` is the size of the design pool, not the number of fights. A 5,000-fight run over two\ndesigns is `N=2, E=5000` — one node pair, 5,000 observations on one edge.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "tensors",
+        "title": "Tensors",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          1478,
+          2040
+        ],
+        "textSha256": "14ca7e68a3dafb30482de032cca8c76a37d66039474edceb3297b3cb760776e8",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72io_197b1d",
+      "kind": "resource-section",
+      "title": "Node features (`x`)",
+      "text": "## Node features (`x`)\n\nComputed from the `.design` file plus `catalog.txt`, so a design that never flew still has\na vector. All are scale-free or log-scaled; see `FEATURES` in `tools/nnshape.py`.\n\n- **Size / cost**: `log1p` of cost, mass, hull hp, shield hp, armour hp; cell count; module count.\n- **Efficiency**: hp per 1,000 cost, shield-to-hp, armour share of hp.\n- **Offence**: total dps (÷1000), dps per cost, max range, dps-weighted mean range,\n  and the dps **share** in each damage family:\n  `kinetic, energy, beam, plasma, explosive, guided, pd, other`.\n- **Logistics**: ordnance use per second, power use per second, thrust per mass.\n- **Defence**: area-weighted resistances for `kinetic, energy, plasma, beam, explosive`,\n  shield recharge, max deflection.\n- **Shape**: fraction of cells that are armour / shield / weapon / engine.\n\nDamage families are assigned by first match on the module's tags, so a beam is `beam` and\nnever also `energy`; `cannon` is a delivery mechanism and is not a family. Guided covers\nmissiles and torpedoes; `pd` is weapons whose primary job is interception.\n\nNumbers come from the `.design` file plus `catalog.txt`, so a design that never flew still\nhas a vector. The catalogue can lag a content change: the stock `Talon mk1-a` sums to\n121,400 hull hp here against 145,680 in flight. Where a full-mode pair json exists, its\n`ShipA`/`ShipB` snapshot overrides cost, mass, hull hp, shield, armour hp and thrust\n(`--no-snapshots` keeps the derived values instead). Lite runs have no snapshot, so refresh\nthe catalogue with the runner's `dump` mode before building a set from lite data.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "node-features-x",
+        "title": "Node features (`x`)",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          2042,
+          3665
+        ],
+        "textSha256": "38c5b609d4ff26c68775594608fda36990057660c21fa11dfe342e879b626a26",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72iq_d1ea4e",
+      "kind": "resource-section",
+      "title": "Edge features (`edge_attr`)",
+      "text": "## Edge features (`edge_attr`)\n\nSigned, attacker-minus-defender: Δ cost, Δ mass, Δ effective hp, Δ dps, Δ max range.\nThen the interaction terms, which are the reason to model this as a graph at all:\n\n- `eff_a` = A's dps discounted by B's **resistances, family by family**\n  (`effective_dps`), and `eff_b` likewise,\n- `eff_share_a` = `eff_a / (eff_a + eff_b)`,\n- `log_eff_ratio`,\n- Δ point-defence share (PD is what blunts missiles/torpedoes),\n- Δ effective hp per cost.\n\nThese make \"kinetic guns into ceramic armour\" and \"beams into shields\" separable without\nthe model having to relearn the damage table from 200 rows.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "edge-features-edge-attr",
+        "title": "Edge features (`edge_attr`)",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          3667,
+          4286
+        ],
+        "textSha256": "4cd30ff71fe6ccdab5f5c4587d0d857d290bee440ac19e4654237d044620b4da",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72ir_884e10",
+      "kind": "resource-section",
+      "title": "Targets (`y`)",
+      "text": "## Targets (`y`)\n\n| column | meaning | notes |\n|---|---|---|\n| `win_a` | 1 / 0 / NaN | a kill, or a 10:1 damage standoff; `NaN` only on an even trade at the cap |\n| `timeout` | 1 if the cap was hit | 8–11 % in lopsided star runs, **32 %** when all-pairs; no longer means undecided |\n| `hp_frac_a`, `hp_frac_b` | health fraction at the end | needs full-mode per-pair json |\n| `log_dealt_per_cost_a`, `log_taken_per_cost_a` | `log1p(damage ÷ cost)` | available in lite mode |\n| `log_hits` | `log1p(damage ticks)` | available in lite mode |\n\nA cap hit is not an automatic `NaN`. If one side had dealt at least 10x the other's damage when\ntime ran out, the harness names it the winner (`StandoffWinner`), so `win_a` is 1 or 0 while\n`timeout` is also 1 — the two columns answer different questions now (`timeout` = how the flight\nended, `win_a` = who was winning). On a 200-flight sample at the 120 s cap that settled 99 of 167\ntimeouts (49 attacker, 50 defender) and left 68 as even trades. The stricter \"took no damage\" test\nsettles 87, so the 10:1 ratio settles a little more while still handling zero without a special case. A pair where\nneither side landed a shot stays `winner: none` / `win_a: NaN` and is flagged `no_engage` — that is\na design or approach bug, not a draw to average over.\n\nThe index's per-pair `duration` is the **arena** clock (every pair reports 90 s whether it\nended at 12 s or 90 s), so it is not a fight-length target. Use `log_hits`, or the samples\ncsv from a full-mode run. The csv also carries `no_engage` (1 when the pair exchanged zero\ndamage ticks); those flights are broken, not draws — drop them before training (40/1,200 =\n3 % in the all-pairs run below).\n\n**Train on `hp_frac_b` as the primary head, not `win_a`.** Two identical 250-fight runs\ndisagreed on 58/250 labels and 45 of those were timeout↔win flips at the cap; decisive\noutcomes flipped only 10/250. `hp_frac` moves continuously through those flips, so it is a\nfar lower-variance target, and `win_a` is available as a second head on the decisive subset.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "targets-y",
+        "title": "Targets (`y`)",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          4288,
+          6336
+        ],
+        "textSha256": "89b27ff8b29543eed3e87d5c6a917be2a03c407b4f45fa5673633e9858efa5f2",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72it_1fabe9",
+      "kind": "resource-section",
+      "title": "The pool: what \"each node a different design\" should mean",
+      "text": "## The pool: what \"each node a different design\" should mean\n\n`tools/nnshape.py plan` prints this matrix. Hull × primary weapon family × defence, not a\nblend grid around one centre — the point is to cover **the weapons that exist**:\n\n- 6 hulls: Litving (corvette), Type V (corvette), Metving (frigate), Talon (frigate),\n  Storving (cruiser), Dodaving (battleship).\n- 8 weapon families: kinetic cannon, beam, energy cannon, plasma, missile, torpedo, EMP, PD.\n- 3 defences: ceramic plate, shields, mixed.\n\n= **144 designs**, 10,296 unordered matchups. At 20 reps that is 205,920 flights, ≈30 min\nof simulation at the measured 114 flights/s (8 chunks of ~250 in parallel). A cheaper first\ncut is 6 hulls × 6 families × 2 defences = 72 designs → 2,556 matchups → 51,120 flights at\n20 reps, ≈7.5 min.\n\nDesigns also carry a **cost band** (the era gate in `grid.py`): gate each module against\n`era-human.json` so the pool is legal at one era, or hold cost constant across the pool so\nthe model is not just learning \"more cost wins\". Both matter more than node count: 1,365\nstock designs give a held-out set for free, since features need no simulation.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-pool-what-each-node-a-different-design-should-",
+        "title": "The pool: what \"each node a different design\" should mean",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          6338,
+          7482
+        ],
+        "textSha256": "e42030cdceb2180bc264f93e0f2affdd30a23879a07ed7664f1d0db868ab73a2",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72iu_8ae331",
+      "kind": "resource-section",
+      "title": "Adjacency is success, not distance",
+      "text": "## Adjacency is success, not distance\n\nA fight pair is adjacent because a spec scheduled it. That is a property of the run, not of the\nships, and it is why a design that never met a design can still be informative about it.\n`tools/success.py` builds the relation the net should learn:\n\n    python3 tools/success.py --edges set.edges.csv --pool pool-full.json --win 0.6 --min-flights 3\n\nWinners are projected onto their piles with role stripped, **grouped by stance first** - the\nsignature is `stance + pile`, because the same modules brawling and kiting are different ships - and\neach module pair gets support (winning designs holding both) and lift\n`P(a and b) / (P(a) P(b))`. Lift > 1 = win together, lift < 1 = alternatives. The tool also reports\nmodule x stance lift, i.e. whether a module only wins because of the distance its design fights at.\nWhen pairing has no signature to match, `arena-spec.py --match sig` falls back to any design with the\nsame role. Verified on a planted rule over 810 synthetic flights: 44 designs cleared 60% and the\nrewarded armour + kinetic pair ranked 2.3-2.8 while always-present modules (Armour, Engine, Plant,\nConduit) sat at 1.00. Use it beside the fight graph, not instead of it: the fight graph says how a\npair trades, the success graph says which parts belong together.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "adjacency-is-success-not-distance",
+        "title": "Adjacency is success, not distance",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          7484,
+          8795
+        ],
+        "textSha256": "6f783c051e9ab36f83e10e28fc6d17bfa443c4082f195ef17fe5bea93c5efad6",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72iw_763eaf",
+      "kind": "resource-section",
+      "title": "Who each design fights (the anti-anchor rule)",
+      "text": "## Who each design fights (the anti-anchor rule)\n\nA design that only ever meets one ship learns to beat that ship. Measured directly:\n6 designs × 30 ordered matchups × 40 reps = 1,200 flights (`combat-data/nn-spread.txt`,\nindex `arena-nnspread-20261127-070428.json`), 814 decisive / 386 timeouts.\n\n| rank the other 5 by their record against… | Kendall τ vs all-pairs ranking | scout's best | actual best |\n|---|---|---|---|\n| AI G1 V7 | +1.00 | AI G2 V1 | AI G4 V0 |\n| AI G1 V8 | +0.78 | AI G4 V0 | AI G4 V0 |\n| AI G2 V1 | +1.00 | AI G1 V8 | AI G4 V0 |\n| AI G2 V8 | +1.00 | AI G2 V1 | AI G4 V0 |\n| AI G4 V0 | **+0.00** | AI G1 V8 | AI P2 Anvil |\n| AI P2 Anvil | +0.71 | AI G4 V0 | AI G4 V0 |\n\nFour of six single-opponent scouts named the wrong design, and one anchor carried no\nranking information at all (everything loses to it). Strength is opponent-specific: across\nits five opponents `AI G2 V1` went 0–100 %, `AI P2 Anvil` 0–100 %, `AI G1 V8` 2–100 %.\n\nSo:\n\n1. **All-pairs, no anchor.** Every design meets every other design. Eight of the nine runs\nalready on disk are star topologies (`X vs Talon mk1-a`); that shape produces a ranking\nagainst one ship, and is what the 76 prototype designs were bred on.\n2. **Keep opponent features on the edge.** `eff_a`/`eff_b` are what let the model represent\n\"beats this one, loses to that one\" instead of averaging into a single strength number.\n3. **Split by design, not by fight.** Hold out entire designs (and all their edges); never\nleave some reps of a held-out pair in train. A random fight split leaks the opponent.\n4. **Hold out a family too.** Test on missile/torpedo opponents with every missile/torpedo\nedge removed from train — that is the transfer test that exposes anchor tuning.\n5. **Don't breed outside the support.** If designs are then optimised against the model, the\nresult is only valid inside the pool: the net has never seen a hull or family you did not\nsimulate, and a red-queen cycle will walk straight off that support.\n\nAll-pairs also raises the timeout share (32 % vs 8–11 % in the lopsided star runs), which is\nthe second reason `hp_frac` is the primary head. The original cause was the start distance: at\n24,000 (max sensor range) a capital ship needs ~270 s of empty-sky closing before a shot is\npossible. Since 2026-11-27 a pair starts 10,000 units apart hull-edge to hull-edge plus both hull radii\n(`ApproachRange` in the harness) - the band the long mounts live in (BigCannon 12,500, QTCannon\n12,000, beams 11,000), so both sides start inside their own reach. A 200-flight probe at that\ndistance ran start ranges 10,238-11,208, 8/200 zero-damage and 161/200 decisive.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "who-each-design-fights-the-anti-anchor-rule",
+        "title": "Who each design fights (the anti-anchor rule)",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          8797,
+          11442
+        ],
+        "textSha256": "c0a7eb369c927c7ecc39f10fb521a3dc0eaaebdd77d9114a5a21a0080cba6c3e",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72iy_f5c752",
+      "kind": "resource-section",
+      "title": "Budget and repetitions",
+      "text": "## Budget and repetitions\n\nEdge-level precision at `p ≈ 0.88`: ±4.0 pts at 250 flights, ±2.0 at 1,000, ±0.9 at 5,000 —\nbut that is for *one* matchup. Across 2,556 matchups with 20 reps each, the per-edge\nuncertainty is ±0.2 on the win rate near 50/50, which is enough for ranking and for a\ncontinuous target. Grow reps, not map size: a 5,000-fight single map costs 6:17 and buys one\nedge, while 8×250 chunks flew 2,000 fights in 52 s.\n\nChunk spec generation is mechanical: for each unordered pair `(i, j)` emit `design_i|design_j|tag`\n`reps` times, split into 250-line arena specs, and run 8 at a time with the existing\n`tools/arena.sh` (per-PID log, `NOBUILD=1`, `STARDRIVE_COMBAT_LITE=1` for exploration and\nfull mode for the final set that needs `hp_frac`).",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "budget-and-repetitions",
+        "title": "Budget and repetitions",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          11444,
+          12204
+        ],
+        "textSha256": "528db9f14a9af3c8a85e084f86c2a3cae793cf989b5a5841a86452c480439857",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72iz_c45072",
+      "kind": "resource-section",
+      "title": "The per-era pools, as built",
+      "text": "## The per-era pools, as built\n\n`tools/erapool.py` writes one all-pairs pool per Human era band from `era-human.json`:\n\n    python3 tools/erapool.py list                 # what each era can legally field\n    python3 tools/erapool.py build --era all --reps 20\n    python3 tools/erapool.py check                # prove every design is legal\n\nA node is **hull x primary weapon family x defence**, and a module is admitted only if the\nresearch cost of the technology that unlocks it is at or below the era limit and no tech in\nits chain is `secret`. That is 28 modules refused at era 1 (Ancient, Remnant, Owlwok\nFreedom, Armor Phasing...), because a secret is not something this people can field.\n\nHuman means the race file's `ship_type`, which is **Terran** - not Cordrazine, which is how\nthe older hand-built pools were centred. Hull unlocks are research costs: Hunter 200,\nGunboat/Heavy Gunboat 480, LightCruiser 1,200, Battleship 3,500, Dreadnought 6,500.\nStations, freighters, transports and carriers are legal hulls but not duel hulls, so they\nare excluded; that leaves 4 hulls at era 1, 5 from era 2 and 6 from era 5.\n\n| era | limit | legal modules | hulls | nodes | flights | raw | on disk |\n|---|---|---|---|---|---|---|---|\n| full | - | 171 | 4 | 192 | 733,440 | 208.1 GB | 10.3 GB |\n\n192 nodes and 733,440 flights, 208 GB raw / 10.3 GB on disk. There are no era pools any more:\none pool at the full tree, built by `python3 erapool.py build --reps 20`. `check` reports\nzero secrets, zero off-era modules, zero unarmed designs and zero designs without a thruster.\nThat last column exists because it was missing: `WarpEngine_*` is typed `Engine` and carries no\nthrust, so a picker that asks for the type hands small hulls two drives and no engine, and\n`mkdesign` with `strict: false` drops the module that will not fit instead of failing. Such a\nship has zero speed, never closes, and produces a fight in which neither side fires - which\nlooks like an opponent bug and is really a design bug. The builder now asks for `thrust > 0`,\nfits in engine-size order, and refuses a design without a real thruster. Four things the build exposes:\n\n* **There are four families, not five.** Every bomb is a planet or orbital weapon, so there is\n  no explosive family. Plasma is out of the current pool, but its reason has expired: the drop\n  was measured against a 24,000 start, where the only plasma mount reaches 1,000, and E1 Gunboat\n  and E1 LightCruiser plasma designs dealt exactly 0 in 12 of 12 flights. The start distance is\n  now 10 s of sublight travel (~1,000 units), so a 1,000-range mount is no longer dead — adding\n  plasma back is a pool decision (`MIN_RANGE = 4000` still drops it), not a harness one.\n* **e2, e3 and e4 are the same node set.** Only two weapons arrive at 5,140 and one at 6,390,\n  so the pool does not change; only the strongest kinetic swaps at e4 (`BigCannon`). One\ndataset covers all three bands; splitting them is wasted simulation.\n* **A frigate cannot fight a cruiser.** Era-1 and era-2 frigates lose 0/9 against light\n  cruisers, dead in 11 s; the era-1 champion beats every corvette and frigate in both eras and\n  loses every flight to a light cruiser. One era of technology is worth about one hull class.\n* **The hull ladder is where eras actually differ.** Hunter 200, Gunboat 480, LightCruiser\n  1,200 (all legal at era 1), Battleship 3,500 (era 2), Dreadnought 6,500 (era 5). Each rung is\n  a wall a smaller hull cannot build around: frigates go 0/9 against light cruisers, and light\n  cruisers go 0/12 against battleships, dead in 15 s while taking 54,525-88,516. So the\n  LightCruiser is an *era-1* hull, not an era-2 one; era 2's new hull is the Battleship. And\n  because e3 and e4 add weapons but no hull, the five bands are three hull eras: cruiser (e1),\n  battleship (e2-e4), dreadnought (e5). The engine's `RoleName` also has a **destroyer** slot\n  between frigate and cruiser, but no hull in this tree uses it - not Terran, not any of the\n  nine styles - so the ladder here is corvette 42 cells, frigate 70-94, cruiser 310, battleship\n  780, capital 1,378. There is no heavy cruiser either; `capital` is the top role. The one\n  cruiser-role hull left out is the 420-cell Light Carrier, dropped as a carrier by name, so it\n  is the biggest human hull that a duel pool ignores.\n* **The Hunter is a two-cell hull.** Its two outward cells fit only 1x2 and 2x2 mounts, so the\n  corvette carries one 1x2 gun or one missile rack and nothing else.\n  A dud is a property of one mount, not of the class: Hunter beam (`IonCannon1x2`, 3,000 range)\n  dealt 6,144 and won 2 of 2 against a gunboat, while Hunter kinetic (`HVVulcanCannon`, 3,100)\n  dealt 0 in 4 of 4. Only flying a design tells you which it is.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-per-era-pools-as-built",
+        "title": "The per-era pools, as built",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          12206,
+          16945
+        ],
+        "textSha256": "d011a468776350b38ee49753b9ae236b5f51ec01ba26bc2f4e57001533c53be9",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72j1_82988e",
+      "kind": "resource-section",
+      "title": "Signatures: the pile, not the label",
+      "text": "## Signatures: the pile, not the label\n\n`tools/signature.py` reduces a `.design` to `hull|module xN;...`, placement discarded:\n\n    python3 tools/signature.py show \"E1 LightCruiser kinetic plate\"\n    python3 tools/signature.py roles --era e1\n    python3 tools/signature.py group --era all\n\nThat is what a policy would actually choose - hull, role, and how many of each legal module -\nand it maps back to exactly one design file, because `mkdesign.py` is deterministic: same spec,\nsame cells, same order. Measured on the 200-node build:\n\n- **200 designs collapse to 106 signatures.** 42 signatures appear in more than one era, so 94\n  of the 200 nodes are the same ship under a different era tag. Within an era every node is\n  distinct, so the signature earns its keep across bands, not inside one.\n- **A pile is small and lumpy.** Era-1 designs hold 7-8 distinct module types in 16-86 copies:\n  `E1 LightCruiser kinetic plate` is 86 parts, 53 of them `PowerConduit` (62 %). The\n  `kinetic plate` label does not say that; the signature does.\n- **One design per role is one bit.** Era 1 has three roles (corvette, frigate, cruiser) and the\n  three role champions flew a pure ladder: cruiser 6/6, gunboat 1/6, hunter 0/6. That measures\n  hull size. Module-level signal only exists between signatures on the *same* hull.\n- **Winning is not dealing.** `E1 Gunboat guided plate` out-damaged `E1 LightCruiser guided\n  plate` 24,998 to 12,644 and still went 0/3, all three at the 90 s cap - the same reason\n  `hp_frac_b` is the primary head.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "signatures-the-pile-not-the-label",
+        "title": "Signatures: the pile, not the label",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          16947,
+          18480
+        ],
+        "textSha256": "b227ad43144b55875010758377eb6c3708378a270b17c9821e8abe16f7541f97",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72j2_35a3e1",
+      "kind": "resource-section",
+      "title": "Groups are a projection of the pile",
+      "text": "### Groups are a projection of the pile\n\n`tools/groups.py` treats every module type and every catalogue tag as a group, so a design\nbelongs to many at once - armour, shield, kinetic, hangar - which is a multi-label feature\nvector, not a partition. The catalogue holds 199 modules and **31 groups**:\n\n- **2^31 = 2.1 billion** group sets are possible in principle; 20-23 of the 31 groups hold\n  three or more modules in any one era, so the usable space is around 2^20 per era.\n- **The pools realize 26-28 patterns** from 32-48 designs, and no pattern covers more than\n  **4 piles** (2 at era 1, 4 at era 5).\n- The coarsest era-1 pattern merges exactly one thing, the same loadout on two hulls:\n  `E1 Gunboat kinetic plate` (19 parts) and `E1 LightCruiser kinetic plate` (86 parts) both\n  read as `Turret + Armor + Engine + PowerPlant + PowerConduit + Storage + Command + cannon`.\n\nSo a group set is nearly as fine as the node label for this pool, and it loses the counts that\nmatter (19 parts against 86). Use groups as **features** - with their area share, because\n`RoleData.GetDesignRole` thresholds on area rather than count - and keep the pile as the\nidentity.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "groups-are-a-projection-of-the-pile",
+        "title": "Groups are a projection of the pile",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          18482,
+          19644
+        ],
+        "textSha256": "03e44f04b4db870ab4335b1d4fa5ee36b2797e3f4a9335622ce0c15cd9b159a9",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72j3_e63cf7",
+      "kind": "resource-section",
+      "title": "The battle tensor: three axes, not two",
+      "text": "## The battle tensor: three axes, not two\n\nA flight is a cell in `[era, my design, their design]`. Role is a **derived** label, not a free\naxis: `RoleData.GetDesignRole()` computes it from the hull role, the declared `Role=` field,\n`ShipCategory` and the **surface-area share** of certain module classes, then clamps the result.\nThe thresholds, in the order the method tests them:\n\n| role | needs | share of surface area |\n|---|---|---|\n| colony | any `Colony` module | - |\n| support | a salvage bay | - |\n| freighter | cargo holds, `ShipCategory=Civilian` | 50 % |\n| troopShip | troop bays *and* one troop capacity | 10 % |\n| bomber | bomb modules | 5 % |\n| carrier | hangars (not supply, not troop) | 10 % |\n| support | supply bay, ordnance transport, inhibitor, tractor/EMP/repulsor/siphon/troop-damage weapon, repair drone | 10 % |\n| scout | `ShipCategory=Recon` and no weapon at all | - |\n\nThen `fixRole`: gunboat and corvette report **corvette**, carrier reports **battleship**,\ndestroyer and frigate report **frigate**, and an armed fighter reports fighter. So role is a\nfunction of hull, pile and category - two piles on one hull can be different roles, but one\npile cannot be two roles - and the count stays\n\n    battles = signatures x signatures x reps        (within an era)\n\nRole and group are views of the same object, not extra axes: `role x group x signature` counts\none design three times. Era 1 has 3 roles, 26 realised group patterns and 32 signatures, so the\nproduct would claim 4,992 pairs where the pool holds 992; era 5 would claim 13,440 where it\nholds 2,256. The `x 2` is the factor that *is* real - ordered against unordered - because A-vs-B\nand B-vs-A are different flights (different empires, facing, and a one-sided timeout), which is\nwhy the pairs are ordered, `N x (N-1)`. Where the product does earn its keep is as a **coverage\ngrid**: era 1 has 3 roles x 26 patterns = 78 cells for 32 designs and era 5 has 5 x 28 = 140\ncells for 48, so the pool is 2-3x under-filled, and closing that gap is exactly what adding\nrole modules and loadout variants buys.\n\n| era | designs | signatures | roles | ordered pairs | flights @ 20 reps |\n|---|---|---|---|---|---|\n| full | 192 | 192 | 4 | 36,672 | 733,440 |\n\nThe built set is one pool: 192 designs, 36,672 ordered pairs, 733,440 flights (208 GB raw /\n10.3 GB disk). That is the complete all-pairs matrix over the designs the builder can make -\nnothing skipped, no pair flown twice - and at the measured 65.7 flights/s it is ~3.1 h on 8\ninstalls.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-battle-tensor-three-axes-not-two",
+        "title": "The battle tensor: three axes, not two",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          19646,
+          22163
+        ],
+        "textSha256": "970ebf38fef74d908932426944203cd6d7ae196ea73cec1ef1a64da82a04bdb3",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72j5_a0fff6",
+      "kind": "resource-section",
+      "title": "Beyond eras: one pool per race",
+      "text": "## Beyond eras: one pool per race\n\nThe era axis was nearly free to drop. At e5 the Human tree reaches 153 of the 199 catalogued\nmodules; dropping the research cap entirely adds exactly **one** more (`CanopyShield`), so the\ne1-e5 ladder spans 113 -> 153 modules while full tech is 154. Seventeen modules sit on no Human\nresearch path at all (Remnant reactors and disruptors, EMP torpedoes, `QTCannon`, salvage cargo,\n`MarineBarracks8x4`, `FlakTurret3x3`, three test dummies) and 28 more are secret-gated, which is\nwhy one tree cannot reach the whole catalogue.\n\nWhat does expand is the race axis. The hull file already carries every race: 125 hull files and\n**57 combat hulls** over the ten real races plus `Misc` (Terran 10, Remnant 7, Kulrathi 6,\nVulfen 6, Cordrazine 5, Draylok 5, Opteris 5, Pollops 5, Ralyeh 5, Corsair 2). At the five nodes\nper hull these pools use, that is about 285 designs at one tech level rather than 200 over five:\n\n| | designs | ordered pairs | flights @ 20 | wall | raw |\n|---|---|---|---|---|---|\n| today, e1-e5 Human | 200 | 39,800 | 796,000 | 1h56m | 226 GB |\n| per-race, full tech | ~285 | ~80,900 | ~1.6 M | ~3h55m | ~460 GB |\n\n`docs/era-explorer/era-scan.py --race <Name> --json <path>` already emits a per-race dataset, so\nthe node set becomes a loop over races rather than new machinery. Cross-race pairs are the part\nno era pool can fly, which is the argument for the change. The race axis also changes what the\nnet is given: a **tech envelope** (which modules this people can field) rather than an era\nnumber, with the era kept only as a filter on that envelope.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "beyond-eras-one-pool-per-race",
+        "title": "Beyond eras: one pool per race",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          22165,
+          23766
+        ],
+        "textSha256": "b9f20c671d3a4f01afdd1ab69f28d76e2bef1c63edb60d09e6d3b76fe8c389f8",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72j6_353bae",
+      "kind": "resource-section",
+      "title": "A design has to be able to fire, not just pack",
+      "text": "### A design has to be able to fire, not just pack\n\n`erapool.py` sizes the plant from the battery and the ammo from the clock, and refuses a design that\nfails either: power flow >= 1.25 x (continuous fire + every module's `PowerDraw`, which is what warp\nis billed as), power store >= 1.1 x the most expensive single shot (a shot bigger than the store can\nnever be paid for - `PowerCurrent` is clamped at it), ordnance >= 3 x the average fight (360 s at the\n120 s cap), and a warp drive unless the design is carrier-only.\n\nWhy it is written down twice: the pool used to rank plants by footprint, and `BosonTransmiter` -\ntyped `PowerPlant`, 1x1, `PowerFlowMax` 1, no store, it is the power *transmitter* - won that tie for\n**96 of the 168 FULL designs**. They carried thirteen of them and one `QTCannon` that needs 2,850 for\na single shot, and dealt exactly 0 damage in every flight. They read as a losing weapon family and\nwere ships with no engine room. `check` now reports `no pow`, `no shot` and `dry` counts beside the\nsecret/off-era columns.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "a-design-has-to-be-able-to-fire-not-just-pack",
+        "title": "A design has to be able to fire, not just pack",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          23768,
+          24813
+        ],
+        "textSha256": "820304ece9ff39698fc06b6fca7f89811c8b2b12245c4fc1aed1a2827c57aba6",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72j8_8649bf",
+      "kind": "resource-section",
+      "title": "Hull validity: a hull no technology unlocks is not a hull",
+      "text": "### Hull validity: a hull no technology unlocks is not a hull\n\n\"No empire can use hulls it can not normally research\" (owner, 2026-11-27). A node is legal only\nwhen some **non-secret** technology lists the hull in `HullsUnlocked`: `Player.CanBuildShip` asks\nfor the hull tech in `UnlockedHullsDict`, and nothing grants a hull that no tech names. Parsed from\n`game/Content/Technology/**/*.xml` (190 techs, 125 hull files), the researchable combat fleet is\n**53 hulls over 8 races** - 45 after single-seat fighters, which reach a fight only by hangar:\n\n| race | combat | duel hulls | unlocking techs |\n|---|---|---|---|\n| Terran | 8 | 7 | Hunter 200, Gunboat + HeavyGunboat 480, LightCruiser + LightCarrier 1,200, Battleship 3,500, Dreadnought 6,500, Shuttle 50 |\n| Kulrathi | 7 | 6 | Razor 200, Claw + Talon 480, Mauler 1,200, Ravager 3,500, Yamamoto 6,500 |\n| Vulfen | 7 | 6 | Type III 200, Type V + Type VII 480, Type X 1,200, Type XIII 3,500, Type XIX 6,500 |\n| Cordrazine, Draylok, Opteris, Pollops, Ralyeh | 6 each | 5 each | same five ladder techs, one hull per class |\n| Remnant | 1 | 1 | Xeno Cruiser only, `Cruisers` 1,200 |\n| Corsair, Draugar, Meteors, Misc | 0 | 0 | not one hull carries a `HullsUnlocked` entry |\n\nWhat that exposed in the 192-design pool, and the fix:\n\n- `Terran/Caravan` has `VisibleName=Military Transport`, `Role=frigate` and **no** unlock entry: it\n  is the transport. Its 200 s of zero damage across 48 pairs is a freighter that cannot fight, not\n  the packer bug the lineage table assumed.\n- `Terran/Heavy Gunboat` and `Terran/Light Carrier` (spaced) duplicate `Terran/HeavyGunboat` and\n  `Terran/LightCarrier` - same role, same `Size` 6,18 and 20,36 - and no technology names the\n  spaced files. 48 of the 192 designs (24 + 24) were built on those orphan files, including the\n  Light Carrier lineage whose fitness saturated at 209,601.\n- `Terran/LightCruiser` **is** researchable (`Cruisers`, 1,200, `ShipHull`, no prerequisites), so\n  its zero engagement remains the open packer/power defect, and fixing it comes before the pool\n  grows.\n\n`erapool.py` now records `gated` per hull and refuses an ungated one, instead of reading \"no tech\nlists this hull\" as \"free at the start\"; when two files share a visible name it keeps the\ngated copy. That takes the Terran pool from 8 hulls to 7 and from 192 designs to 168.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "hull-validity-a-hull-no-technology-unlocks-is-not-",
+        "title": "Hull validity: a hull no technology unlocks is not a hull",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          24815,
+          27163
+        ],
+        "textSha256": "21dff10c97e07007f358009a00316920df5b643a65d14306872b1105889d3b2b",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72j9_b58aca",
+      "kind": "resource-section",
+      "title": "Flying it in shards",
+      "text": "### Flying it in shards\n\n`tools/shard.py plan|check|stitch` splits the pair matrix into N specs, `tools/shard-run.sh` or\n`tools/install-arena.sh` flies them, and `stitch` merges the results. Era 1 plans as 992 ordered pairs in\n8 shards of 124 and `check` proves every pair appears exactly once. `stitch` reads the\n`log-*.txt` PASS/FAIL lines instead of the duel JSONs - the full matrix is 460 GB of per-flight\nfiles - and writes `index-<tag>.json` holding the glob of per-flight JSONs that `nnshape.py export`\ntakes, plus the missing-pair list when the run is short. The arena summary is named\n`arena-<YYYYmmdd-HHMMSS>.json`, with no tag in it, so parallel instances must keep separate output\ndirectories (each install writes to its own `combat-data` by default) and `stitch` has to glob across\nthem.\n\nMeasured wall clock, 12 cores, arena mode (one sim per map), one 124-pair shard per process. A\nshard is ~5.7 s of work, of which the sim is 2.7 s and *writing the JSON is 2.8 s*.\n\nTwo files are shared by every instance and both have to be private before shards can overlap:\n`game/blackbox.log`, an exclusive lock held for the process lifetime, and the Wine prefix's\n`AppData/Roaming/StarDrive/StarDrive.user.config`, which `GlobalStats.LoadConfig` rewrites on every\nstart - the second instance then dies in setup at ~110 ms with\n`ConfigurationErrorsException: The configuration file has been changed by another program`.\n`tools/install-arena.sh` gives each instance its own `<root>/game`, `<root>/UnitTests/bin/Debug`\n(the test cds to `../../../game`, so the DLLs must sit two levels under the same root) and\n`<root>/prefix`. On btrfs those copies are reflinks: 12 installs show 30 GB apparent and leave `df`\nunmoved.\n\n| N shards | wall | flights | flights/s | per shard |\n|---|---|---|---|---|\n| 1  | 7.9 s  | 124   | 15.6 | 7.9 s |\n| 2  | 8.2 s  | 248   | 30.1 | 8.2 s |\n| 4  | 9.5 s  | 496   | 52.2 | 9.5 s |\n| 6  | 12.1 s | 744   | 61.7 | 12.1 s |\n| 8  | 15.1 s | 992   | **65.7** | 15.1 s |\n| 12 | 24.5 s | 1,488 | 60.6 | 24.5 s |\n\nAll launched at once with no stagger, and every instance passed at every count. Throughput peaks at\n8 installs (4.1x one process), then falls: at 12 a shard takes 3.1x as long as it does alone, which\nis memory pressure on this 15 GB box plus the shared 2.8 s write, not the locks any more. The earlier\nflat ~15.5 flights/s ramp (N=2 15.5 s, N=12 94.4 s, dead instances at every gap below 8 s) was those\ntwo shared files, not the CPU. What did not change is the per-shard cost: half of it is still the\nJSON write (~284 KB per flight), so the next lever is shrinking the write, not more installs. At\n65.7 flights/s, 1.6 M flights extrapolate to ~6.8 h and 222,600 flights (the 106-design pool, 20\nreps) to ~1 h; the earlier 28 h and 4 h estimates are both withdrawn.\n\nA single process is 15.6 flights/s end to end, its 1.5 s game load included; only 2.7 s of its 5.7 s\nof work is simulation. For reference, `matrix` mode is roughly 100x slower per flight and was the\nsource of an earlier \"field size\" claim of mine: 124 lines there run as sequential duels, 76 in 570 s.\n\nOne trap worth keeping in the tool: the harness resolves the spec path against its own working\ndirectory, so `shard-run.sh` resolves every spec to an absolute path *before* it changes\ndirectory.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flying-it-in-shards",
+        "title": "Flying it in shards",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          27165,
+          30467
+        ],
+        "textSha256": "fb3441625a2756f0d80b5970f91c4d3934efc03923b13be4df2538f883272642",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72ja_7bb962",
+      "kind": "resource-section",
+      "title": "Stance and hangars sit on the node, not the edge",
+      "text": "### Stance and hangars sit on the node, not the edge\n\n`DefaultCombatState` is written into the `.design` (`mkdesign.py`) and `Ship_Initialize` applies it\nat spawn, so combat stance is an attribute of the design: the net has to emit it, and it multiplies\nthe pair matrix. `Ship_Game/AI/ShipAI/CombatState.cs` has 13 values, of which seven are ranged\nmovement (Artillery, BroadsideLeft, BroadsideRight, OrbitLeft, OrbitRight, AttackRuns, ShortRange),\ntwo are stationary (HoldPosition, OrbitalDefense) and the rest never fight (Evade, AssaultShip,\nGuardMode, None). Stance is a build axis and the pool carries the **three range-decision stances for now** (owner,\n2026-11-27: \"we likely can reduce it by taking only these stances for now\"): `STANCES` in\n`erapool.py` is ShortRange, Artillery, AttackRuns. Those are the values where the ship picks a\ndistance against its weapon range - brawl, kite at max range, or run in and loop out - which is the\ndecision a missile boat gets wrong by closing. The other six fighting values (BroadsideLeft/Right,\nOrbitLeft/Right, HoldPosition, OrbitalDefense) are legal designs but out of the pool for now: the\nmirrors add pairs without adding a decision and the stationary two are fixed targets. Cost of the\ndifference, measured: 9 stances is 504 Terran designs / 5.07 M flights / 21.5 h / 1.44 TB raw; 3\nstances is 168 / 561 k / 2.4 h / 159 GB. Evade, AssaultShip, GuardMode and None never fight and stay\nout entirely.\n\nWhat is built: 192 designs (8 Terran hulls x 4 families x 2 defences x 3 stances), 36,672 ordered\npairs, 733,440 flights at 20 reps. Hunter is in there only because the builder now falls back to\n1x1/1x2 modules: at the full tree every best-fit module is a 3x3/4x4 and the 42-cell corvette could\nnot hold one beside a reactor.\n\nCarriers are where the design file stops describing the ship. The Terran Light Carrier hull is free\n(no technology gates it) and its `FighterBay` module needs FighterTheory at 550 research points,\nand there is no research ceiling left, so it is legal everywhere. `P.DebugDisableShipLaunch`, which\n`PrepareHarness` sets, only blocks *planet and shipyard* launch plans (`Ship_Initialize.InitLaunch`);\nhangar fighters launch through `CarrierBays`, gated by `CarrierBays.DisableFighterLaunch`, which\nnothing in the arena sets. A carrier here has no fighters because no design carries a hangar - not\nbecause the harness forbids it.\nTwo honest options: enable launch and fill each hangar with the current champion fighter designs (the\nnode becomes time-dependent - same hull, different complement), or leave carriers out of the fight\npool and say they are scored as gun platforms. Fighter hulls are 12 cells and reach a fight only through a hangar. To build one: a design slot line\ncarries the fighter's name in a 4th optional field (`x,y;idx;w,h;;;FighterName`), `mkdesign` does not\nwrite that field yet, and the name has to resolve through `ResourceManager.GetShipTemplate`, so the\nfighter design must exist first.That is the next change; a premade fighter per flight is the cheap version of the champion-complement idea.\n\nFighters are also their own dataset (owner, 2026-11-27: \"single pilot fights are also important. its\nwhat the empire starts with and they are used in carriers\"). `erapool.py build --fighters` builds the\neight researchable fighter hulls - Shuttle 4x4, Fang 6x4, Type I, Ving 6x3, Wisp 6x3, Drone 4x4,\nThorn 4x5, Inquisitor 4x4 - at families x defences x the same three stances, with two differences: a carrier-only design is built\nwith **no warp engine at all** (a hangar fighter needs no FTL drive and the 1x1 warp costs a cell\nand a module slot), and the design is written\n`IsCarrierOnly=true`. That flag is the \"carrier only\" tag on a design: `ShipDesign_WriterParser.cs:64`\nwrites it, `ShipTechLineFocusing.cs:112` will not target such a design unless `CanBuildCarriers`,\n`ShipAI.OrderAction.cs:885` keeps it with the carrier and `ShipDesign_Stats.cs:262` drops it from the\npickable set. The game AI therefore never builds one; a spawn is the only way it reaches a fight,\nwhich is exactly what the arena does.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stance-and-hangars-sit-on-the-node-not-the-edge",
+        "title": "Stance and hangars sit on the node, not the edge",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          30469,
+          34580
+        ],
+        "textSha256": "4de883659bc43933ee65775da0f1b51eaf56264a1e20e33c86d3591a38d9d957",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72jc_335b67",
+      "kind": "resource-section",
+      "title": "Seeding: a league, not one target",
+      "text": "### Seeding: a league, not one target\n\nA target that changes every five rounds does not confuse the net as a *function* - its input is\nthe opponent's design tensor, so a new opponent is a new input - it confuses the *measurement*\nand the *data mix*. Three things stay fixed:\n\n- **A frozen anchor set.** Win rate against a moving target is not comparable across rounds. Score\n  every round against the same held-out designs (vanilla ships plus the first LLM seed) that are\n  never trained on; that number, not the loss, says whether round 6 beats round 1.\n- **The whole league in the buffer.** Train on every past target, not only the current one, or the\n  net forgets matchups it already solved. Sample opponents from all rounds with a recency weight.\n- **Rebuild on a trigger, not a clock.** Five rounds can fire while the net still loses 70 % of its\n  flights (a wall worth learning) or after it already wins 95 % (wasted flights). Rebuild when the\n  win rate against the live target passes roughly 70 %.\n\nThe LLM proposes signatures, not geometry: `signature.py` -> `mkdesign.py` already turns a pile\ninto a legal, placed design, so a seed is validated by the builder before it ever flies. Keeping\nseveral LLM seeds plus the vanilla hulls alive at once is the difference between a curriculum and\nan opponent the net overfits to.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "seeding-a-league-not-one-target",
+        "title": "Seeding: a league, not one target",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          34582,
+          35913
+        ],
+        "textSha256": "96e8b41d06ea5da79a7cd357353f21e659b8de31a7d7ad03ac557c5a529b2f1f",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72jd_74797b",
+      "kind": "resource-section",
+      "title": "How many designs fit, per era",
+      "text": "## How many designs fit, per era\n\nThree separate ceilings, and the net is the least binding one.\n\n**Parameters do not scale with N.** An inductive 2-layer message-passing net (36 node and\n11 edge features in, hidden 128) is ~139 k parameters (6.3 k encoders, 131.8 k in the two\nblocks, 0.9 k head) whether the pool holds 28 designs or 2,000 — there is no per-design\nembedding table, so N is bounded by data, not by capacity.\n\n**Simulation and storage are the real ceilings.** `N` designs all-pairs, both directions,\n20 reps, at the measured 114 flights/s and ~390 KB per full-mode pair:\n\n| N | matchups | flights | sim wall | full-mode storage | edges | edges/node |\n|---|---|---|---|---|---|---|\n| 28 | 378 | 15,120 | 2 min | 5.8 GB | 15 k | 540 |\n| 70 | 2,415 | 96,600 | 14 min | 36 GB | 97 k | 1,380 |\n| 144 | 10,296 | 411,840 | 60 min | 157 GB | 412 k | 2,860 |\n| 300 | 44,850 | 1,794,000 | 4.4 h | 683 GB | 1.8 M | 5,980 |\n\nA 24 GB card holds a few million edges in one pass (activations ≈ `E × 128 × 4 B × layers`,\nso 412 k edges is ~420 MB), i.e. roughly 1,000-2,000 designs before chunking. That is far\npast anything worth simulating, and far past the ~300 edges per node an embedding needs.\n\n**Era bands are cumulative, so per-era pools overlap.** Human bands by research points:\nB1 0–1830, B2 2470–4400, B3 5140, B4 6390, B5 8700–10140 (`docs/era-explorer/human-eras.md`).\nLegal modules per band: **113, 138, 142, 149, 154**, and the new weapon types per band are\n**48, 12, 2, 1, 5** — band 2 adds four of its twelve as point defence and not one new plasma\nor kinetic turret. Hulls unlock the same way (corvette and frigate at start, cruiser 1,200,\nbattleship 3,500), so the era-1 pool is ~5 hulls, not 6.\n\nThat means the pool barely grows after era 1: **~28 designs in era 1** (2 free hulls x 7\nfamilies x 2 defences) is already a legal, varied set, ~70 by era 2, and the same nodes stay\nlegal in every later band. Build one cumulative graph with an era field rather than five\ndisjoint ones, and the whole 28 → 154 progression is ~100 k-500 k edges — a one-evening\nsimulation, and a very small training set.\n\nThe binding constraint on quality is reps per edge, not node count: `sqrt(p(1-p)/reps)` is\n+-11 pts at 20 reps, +-8 at 40, +-5 at 100. If designs need ranking 10 points apart, 40-60\nreps per matchup, not more designs.\n\n**What it really costs on disk.** One full-mode flight writes 283,796 B of text, and\n`/mnt/fire` is mounted `compress-force=zstd:1`, which turns that into 14,101 B — **20.1x**.\nSo the scary raw totals shrink by themselves: N=130 -> 68 GB raw but 3.4 GB on disk, N=300\n-> 509 GB raw but 25 GB. Do not plan around the raw number, and do not tar the files to save\nspace; the filesystem already does it better than gzip -9 (11,531 B).\n\nA **lite** index is cheaper still at ~540 B per flight (129 MB for the whole cumulative set),\nand a distilled edge table (targets only, 40 B per flight) is ~10 MB. That last one is the\nthing to keep: the raw flights are **reconstructible** — the sim is deterministic from the\ndesign files and the spec txt — so prune the pair jsons once the tensor export is frozen.\nKeep the design files (KB), the spec (KB) and the exported tensors (MB); delete the rest.\n\n**The net never lives in VRAM at dataset scale.** 139,015 params is 543 KB fp32, 272 KB fp16,\n2.2 MB with Adam state. Training memory is set by the batch, not the dataset: 65 k-edge\nbatches peak around 0.8 GB, a full-batch pass over 412 k edges around 2.9 GB. Only archive\nthe weights and the exported edge table.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "how-many-designs-fit-per-era",
+        "title": "How many designs fit, per era",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          35915,
+          39456
+        ],
+        "textSha256": "d07df6fc01bb1379fe5d6c0fe2e85ebfd16e037cf22451d89c611c367dea5490",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72je_708480",
+      "kind": "tool",
+      "title": "Tools, output and index traps",
+      "text": "## Tools, output and index traps\n\n```\npython3 /home/danny/Code/stardrive-ship-lab/scripts/tools/nnshape.py nodes                      # the 76 prototypes, one row each\npython3 /home/danny/Code/stardrive-ship-lab/scripts/tools/nnshape.py plan [--json pool.json]    # matrix + flight/time budget\npython3 /home/danny/Code/stardrive-ship-lab/scripts/tools/nnshape.py export arena-*.json --out /tmp/nn/set\n```\n\n`export` writes `set.nodes.csv`, `set.edges.csv`, `set.meta.json` and (when numpy is\ninstalled) `set.npz`. This machine's `python3` has no numpy, so the CSV pair is the output;\nload with `csv.DictReader`, `design` is the node key and `a`/`b` index it. Column order is\n`a,b,fight`, the 11 edge features, the 7 targets, then `no_engage`. Glob arguments are\nexpanded by the tool, so an unmatched shell pattern prints `no files match …` instead of\nsilently reading nothing.\n\nTraps in the arena index, all confirmed against real runs:\n\n- `winner` is `\"A:<design>\"` / `\"B:<design>\"`, not `\"A\"` / `\"B\"`. Matching on the bare letter\n  labels every flight a timeout (386 real timeouts looked like 1,200).\n- `duration` is the **arena** clock, identical for every pair in a run (90 s), so per-pair\n  fight length is not in the index at all.\n- `outputDir` is a Windows-mapped path (`Z:\\\\mnt\\\\fire\\\\StarDrive\\\\combat-data`); the pair\n  files are next to the index, so join on the basename.\n- `samples` and `json` are empty in lite mode, so `hp_frac` can only come from a full run.\n- 3 % of flights exchange zero damage ticks (`hitCount == 0`) — broken target acquisition,\n  not a draw.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "tools-output-and-index-traps",
+        "title": "Tools, output and index traps",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          39458,
+          41036
+        ],
+        "textSha256": "5e88f5222af82e2ce9047e83c43ed5729fc315c327b3fd7b5538ec12dc0bafb7",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72jg_3f2230",
+      "kind": "resource-section",
+      "title": "Scenarios that are not duels",
+      "text": "## Scenarios that are not duels\n\nThese run **after** the combat matrix, and they are a second dataset, not more edges in the\nbattle graph: same node features, different targets. Do not merge them into the duel edge table —\nthe net that predicts \"who wins\" is not the net that predicts \"tons per turn\".\n\nA scenario is still one row per (design, world or route), flown on the same harness: a `scenario`\nmode beside `arena` in `UnitTests/bin/Debug/_runner/Program.cs`, one spec line per case, one map,\none sim loop.\n\n| scenario | what the ship controls | what the engine already gives you | target |\n|---|---|---|---|\n| freighter | cargo capacity, cargo/engine/warp count | `ShipAI_Trade` pickup and drop-off; `Planet_Trade` keeps `AverageFoodImportTurns` / `AverageProdImportTurns` (EMA of the round trip) | goods delivered per turn |\n| colony | `Ship_Cargo.StartingEquipment()` — sums `NumberOfFood`, `NumberOfEquipment`, `NumberOfColonists`, `DeployBuildingOnColonize` over every module — plus time to the target | `Planet.Colonize` → `CreateStartingEquipment` → `SpawnExtraBuildings`; `AddMaxBaseFertility` | colony output at turn N, split into the ship's part and the planet's |\n| troop | troop bays, `Troop.Strength` of the marines carried, armour/shield to survive the approach | `Ship_Troop.LandTroopsOnPlanet` returns the landed count; `TryLandTroop` fails on a full world; defences from `Planet_BuildDefenses` (`WantedPlatforms`, `GarrisonSize`) | troops landed under fire |\n| scout | `Ship.SensorRange` (20,000 default), `ExploreSystemDistance` = sensor × trait, engine/warp | range is a stat, so most of this needs no flight at all | planets revealed per turn; time to first contact |\n| carrier | already a duel node; the extra question is wing rebuild (`CarrierBays`), not a new dataset | the `TheCarrierStaysBackAcrossStancesAndRebuildsItsWing` test | wing back to full after losses |\n\nTwo corrections to the obvious framing, both from the code:\n\n- **Colony production and population are not the ship's.** Tiles, biosphere and fertility are\n  planet state (`Planet_EvaluateBuildings`, `PlanetGridSquare.Habitable`); the ship contributes its\n  equipment vector and the fact that it arrived. So a colony scenario scores equipment value at\n  t0 (free — parse the `.design`, no flight), arrival time (flight) and survived (flight). The\n  planet's output is a constant per world type, measured once, not per design.\n- **A freighter needs an economy to trade in.** `CanSupplyStation` wants two colonies of the same\n  empire with free export/import slots, and `ShipAI_Trade` cancels the plan when the export planet\n  runs dry. Building and seeding two colonies is the real cost of that scenario; the flight is trivial.\n\nCost order, cheapest first: scout (mostly geometry) → colony (one-way flight, no combat) →\nfreighter (two colonies plus storage) → troop (planet with defences and a garrison). Each is one\nmap and a short sim, so the 733 k-flight matrix stays the long pole.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "scenarios-that-are-not-duels",
+        "title": "Scenarios that are not duels",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          41038,
+          44018
+        ],
+        "textSha256": "a968f6ed8232977e1053a2654839d2caa5b739d7b8e2621a8c4b56840e8ad994",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72jh_089eaa",
+      "kind": "resource-section",
+      "title": "Lineages: how far the self-play walk actually went",
+      "text": "## Lineages: how far the self-play walk actually went\n\nThe pool is the breadth; a lineage is the depth. `/home/danny/Code/stardrive-ship-lab/scripts/tools/lineage.py` screens every\nstance design for one hull against same-hull anchors plus one weak reference, hands the ranking\nto `evolve.py`, and repeats until the elite stops improving. Round zero has to be a screen\nrather than a chosen seed, because a design in the pool is not proof of a design that fights.\n\nMeasured 2026-11-27, cap 8 generations, stop after 2 flat rounds (+2%):\n\n| hull | generations | designs | best fitness |\n|---|---|---|---|\n| Light Carrier | 7 | 63 | 209,601 (saturated) |\n| Hunter | 5 | 45 | 6.40 |\n| Heavy Gunboat | 5 | 45 | 10.42 |\n| Gunboat | 4 | 36 | 9.84 |\n| Battleship | 4 | 36 | 3.25 |\n| Dreadnought | 2 | 18 | 368,125 (saturated) |\n| Military Transport | 0 | 0 | - |\n| LightCruiser | 0 | 0 | - |\n\n243 designs, all on disk as `AI L*`. Three things the walk exposed:\n\n- **A pool node can be flight-inert.** All 24 Hunter designs carry a gun and thrust, yet the 18\n  kinetic/energy/beam ones dealt 0 in every stance; only the guided mounts landed hits\n  (10,560 dealt / 2,033 taken). `erapool.py check` counts guns, not hits, so this is invisible\n  until something flies.\n- **Fitness against a weak anchor saturates.** `dealt / (taken + 1)` divides by ~0 against a\n  vanilla frigate, which is where 209,601 and 368,125 come from. The ranking still picks a\n  ship; the absolute number is meaningless and must not be compared across anchors.\n- **Two hulls never engaged.** Military Transport and LightCruiser exchanged zero damage in\n  200 s across 48 pairs each, while all 24 designs on both have dps > 0 and thrust/mass ~= 20.\n  That is a packer/power defect (the conduit network does not reach the mounts), not a\n  geometry problem, and it is open.\n\n`evolve.py` also had to learn the game's mount types: it treated only `Turret` and `Weapon` as\nweapons, but the catalogue uses `MainGun`, `MissileLauncher`, `Bomb` and `Drone` too, so every\nmutation on a missile elite reported \"no legal mutation\" and the round came back with one ship.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "lineages-how-far-the-self-play-walk-actually-went",
+        "title": "Lineages: how far the self-play walk actually went",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          44020,
+          46140
+        ],
+        "textSha256": "66a203391941edca339c81b9a5fe6472a802fb7c2607b4a7daa4d46bf50302ab",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72ji_1fac3b",
+      "kind": "resource-section",
+      "title": "What not to do",
+      "text": "## What not to do\n\n- Do not treat each fight as an independent row with fixed columns `feat_a..., feat_b...`.\n  It works for a plain MLP but throws away the shared-node structure, needs 2× the features,\n  and cannot score an unseen design without retraining.\n- Do not feed the 5,000-fight single matchup as 5,000 training rows. It is 1 edge, and the\n  model will memorise that pair.\n- Do not train a win/loss classifier and expect it to rank designs near the timeout\n  boundary: 13 % of fights sit there, and the label is a coin flip.",
+      "meta": {
+        "path": "skill/references/nn/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-not-to-do",
+        "title": "What not to do",
+        "concept": "concept:file:skill__references__nn__SCHEMA.md",
+        "span": [
+          46142,
+          46676
+        ],
+        "textSha256": "969ea8fa5a0b85ee54f91a8999c98830b16d670121c147191aaec5b18943068f",
+        "fileSha256": "ed78147be0aab45ad5d3ed3905b42f541508ea71ff049644afadead6831044a6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72jk_c83267"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__SCHEMA.md"
+        }
+      ]
+    }
+  ]
+}

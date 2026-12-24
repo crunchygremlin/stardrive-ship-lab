@@ -1,0 +1,407 @@
+{
+  "file_path": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md",
+  "file_node": {
+    "id": "n_mxok6e97_917c7e",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md as graph nodes (6 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md",
+      "sha256": "fbaf40c121b005f5ab360fe8dc1052abd757d8bfb458c80dff66d62e9b907a75",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 6981,
+      "nodes": [
+        {
+          "id": "n_mxok6e8r_b213e6",
+          "key": "run-ledger-2026-12-13-freeborg-crawl",
+          "title": "Run ledger — 2026-12-13 freeborg-crawl",
+          "kind": "result",
+          "textSha256": "91a2a14d80cb3c6c268565768d65dd621fafb56c48df2827946bc5193b9e87c2"
+        },
+        {
+          "id": "n_mxok6e8y_382fc2",
+          "key": "phase-1-analyst-numbers-only",
+          "title": "Phase 1 — Analyst (numbers only)",
+          "kind": "inventory",
+          "textSha256": "efe0e8afac8ff9fd212941aa59f883b01bf50443207c5ea06d3f729e1e0d76e7"
+        },
+        {
+          "id": "n_mxok6e90_bdd6f9",
+          "key": "phase-2-hypotheses",
+          "title": "Phase 2 — Hypotheses",
+          "kind": "resource-section",
+          "textSha256": "7a6daa51b3eefbfeccdb184504178bed1b5366c2c7bcee0fb2d2ad888314db2c"
+        },
+        {
+          "id": "n_mxok6e92_37904c",
+          "key": "phase-3-execution",
+          "title": "Phase 3 — Execution",
+          "kind": "resource-section",
+          "textSha256": "77c98d6bba1de445478e85cfef493d0b4e53a362c91981c06fd0e85d32270f38"
+        },
+        {
+          "id": "n_mxok6e94_1ebc2f",
+          "key": "phase-4-lesson",
+          "title": "Phase 4 — Lesson",
+          "kind": "resource-section",
+          "textSha256": "f269ce55159f998fbc6f0c98eea299f6ea18b709061e3a77b4d506f0e0c831bc"
+        },
+        {
+          "id": "n_mxok6e95_fbaf40",
+          "key": "fleet-assembly-for-this-line-by-rule-not-flown",
+          "title": "Fleet assembly for this line (by rule, not flown)",
+          "kind": "resource-section",
+          "textSha256": "e412a123416aa9edbddca1e836789450a3feabd3e23aa1d67641a418ff3deadb"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e8r_b213e6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e8y_382fc2"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e90_bdd6f9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e92_37904c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e94_1ebc2f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e95_fbaf40"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e8r_b213e6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e8y_382fc2"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e90_bdd6f9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e92_37904c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e94_1ebc2f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e95_fbaf40"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok6e8r_b213e6",
+      "kind": "result",
+      "title": "Run ledger — 2026-12-13 freeborg-crawl",
+      "text": "# Run ledger — 2026-12-13 freeborg-crawl\n\nproject: stardrive-ship-lab\nartefact: FreeBorg tech crawl, 8 rungs on the Remnant bench (`LLM-Node ...`)\nbaseline: none — first crawl of this race; the 0014 crawl's 17 races never included FreeBorg\nbudget: 8 steps; last step reserved for Phase 4",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "run-ledger-2026-12-13-freeborg-crawl",
+        "title": "Run ledger — 2026-12-13 freeborg-crawl",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md",
+        "span": [
+          0,
+          287
+        ],
+        "textSha256": "91a2a14d80cb3c6c268565768d65dd621fafb56c48df2827946bc5193b9e87c2",
+        "fileSha256": "fbaf40c121b005f5ab360fe8dc1052abd757d8bfb458c80dff66d62e9b907a75",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e97_917c7e"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e8y_382fc2",
+      "kind": "inventory",
+      "title": "Phase 1 — Analyst (numbers only)",
+      "text": "## Phase 1 — Analyst (numbers only)\n\n- Mod under test: STSA v1.60.0017/0018 content, installs `~/Code/STSA-Ship/stardrives/stardrive1..4`;\n  `Globals.yaml` `UseVanillaShips: false`, `UseVanillaTechs: false`, `UseVanillaModules: true`,\n  `DisableShipPicker: true`. Race dials (`race-brief.py --race FreeBorg`): `ShipCostMod -0.30`,\n  `ModHpModifier +0.20`; no targeting modifier.\n- Hull ladder as the tree prices it (`crawl/tech-crawl.py --plan --races FreeBorg`): 8 rungs,\n  `Borg_Scout` 84 cells (r100), `Borg_Coffin` 260 (r480), `Borg_Cylinder` 774 (r1380),\n  `Borg_Sphere` 1,148 (r4880), `Pyramid` 1,984 (r11380), `Borg_TacticalPyramid` 2,180 (r14881),\n  `Borg_Cube` 4,096 (r23881), and the end-of-tree fit on `Borg_Cube` at r28350.\n- The r23881 → r28350 step was **skipped before this run**: the generator's rung key did not include\n  the plant, and r28350 is where `Bor_warpcore_6x6` (28,900 flow, 36 cells) unlocks. It is a real step.\n- Power, as Gate 1 read it before the fix (stardrive1 `_runner run.sh check`, `STARDRIVE_TEST_MOD` set):\n\n  | design | flow | demand | coverage | worst issue |\n  |---|---:|---:|---:|---|\n  | Sphere r4880 | 6,383 | 21,518 | 30 % | `PowerBudget` Critical |\n  | Pyramid r11380 | 10,177 | 33,526 | 30 % | `SalvoFirePowerEfficiency` Critical |\n  | TacticalPyramid r14881 | 5,446 | 34,323 | 16 % | `NegativeRecharge` Critical |\n  | Cube r23881 | 13,924 | 42,423 | 33 % | `PowerBudget` Critical |\n\n  The committed pre-run copies read the same way (Cube 39 % coverage, `NegativeRecharge` Critical):\n  this was a generator defect, not a regression.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-1-analyst-numbers-only",
+        "title": "Phase 1 — Analyst (numbers only)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md",
+        "span": [
+          289,
+          1869
+        ],
+        "textSha256": "efe0e8afac8ff9fd212941aa59f883b01bf50443207c5ea06d3f729e1e0d76e7",
+        "fileSha256": "fbaf40c121b005f5ab360fe8dc1052abd757d8bfb458c80dff66d62e9b907a75",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e97_917c7e"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e90_bdd6f9",
+      "kind": "resource-section",
+      "title": "Phase 2 — Hypotheses",
+      "text": "## Phase 2 — Hypotheses\n\n- H1: the fit places the 1x1 `NuclearReactorSmall` as *filler* only and never a block core, so every\n  hull above the Corvette is lit but not fed. One knob: the plant.\n- H2: demand scales with the gun count, not the hull, because the yard charges every mount at its\n  average fire rate. A plant count sized to cells (1 per 350) therefore under-feeds a gun-heavy hull.\n- H3: r28350 is a real step for FreeBorg and should produce a distinct design (the 6x6 core).",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-2-hypotheses",
+        "title": "Phase 2 — Hypotheses",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md",
+        "span": [
+          1871,
+          2357
+        ],
+        "textSha256": "7a6daa51b3eefbfeccdb184504178bed1b5366c2c7bcee0fb2d2ad888314db2c",
+        "fileSha256": "fbaf40c121b005f5ab360fe8dc1052abd757d8bfb458c80dff66d62e9b907a75",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e97_917c7e"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e92_37904c",
+      "kind": "resource-section",
+      "title": "Phase 3 — Execution",
+      "text": "## Phase 3 — Execution\n\n- `crawl/tech-crawl.py` fit(): `best_plant()` picks the race's best affordable core, placed as its own\n  block (legend letter `z`, relabelled on its own coordinates so a same-size gun is never rewritten);\n  count = `ceil(guns * 300 * 1.15 / core flow)`. Plant added to the rung key. A second `Bridge` is\n  placed on hulls ≥ 700 cells (`BackUpCommand`).\n- Gate 1, all 8 rungs, errors 0, no Critical, no `NEVER-IN-RANGE`:\n\n  | rung | design | completion | stl | gunRange | flow / demand | coverage |\n  |---:|---|---:|---:|---:|---|---:|\n  | 100 | Scout | 100 % | 576 | 3,500 | 1,254 / 758 | 165 % |\n  | 480 | Coffin | 100 % | 337 | 5,000 | 3,762 / 678 | 555 % |\n  | 1380 | Cylinder | 100 % | 562 | 7,000 | 10,434 / 12,652 | 82 % (Minor) |\n  | 4880 | Sphere | 98 % | 268 | 7,000 | 39,117 / 21,511 | 182 % |\n  | 11380 | Pyramid | 100 % | 144 | 14,000 | 50,910 / 33,539 | 152 % |\n  | 14881 | TacticalPyramid | 100 % | 88 | 14,000 | 49,961 / 34,306 | 146 % |\n  | 23881 | Cube | 100 % | 79 | 14,000 | 62,678 / 42,706 | 147 % |\n  | 28350 | Cube | 100 % | 123 | 14,000 | 71,689 / 42,706 | 168 % |\n\n- Gate 2/3: 48 flights, 3 Remnant opponents x 2 seats x 8 rungs, 60 s, 4 installs\n  (`arena-parallel.sh crawl/specs/crawl/crawl-freeborg.txt 12 60 4`, 10.9 s wall, 4.4 flights/s).\n  Every flight has `hitCount` 4,298-16,796 and `dealt > 0`; no `SPAWN-FAILED`.\n\n| rung | design | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---|\n| 100 | Scout | 2,878 | 226,810 | 0.22 | 0.01 | 84 | base |\n| 480 | Coffin | 535,082 | 455,594 | 0.53 | 1.17 | 85 | hp share up |\n| 1380 | Cylinder | 864,233 | 563,972 | 0.06 | 1.53 | 98 | ok |\n| 4880 | Sphere | 1,166,967 | 526,379 | 0.02 | 2.22 | 98 | ok |\n| 11380 | Pyramid | 1,874,112 | 0 | 0.00 | — | 100 | ok |\n| 14881 | TacticalPyramid | 2,030,604 | 0 | 0.00 | — | 100 | ok |\n| 23881 | Cube | 1,745,735 | 0 | 0.00 | — | 100 | dealt down |\n| 28350 | Cube | 1,861,595 | 0 | 0.00 | — | 100 | ok |",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-3-execution",
+        "title": "Phase 3 — Execution",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md",
+        "span": [
+          2359,
+          4344
+        ],
+        "textSha256": "77c98d6bba1de445478e85cfef493d0b4e53a362c91981c06fd0e85d32270f38",
+        "fileSha256": "fbaf40c121b005f5ab360fe8dc1052abd757d8bfb458c80dff66d62e9b907a75",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e97_917c7e"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e94_1ebc2f",
+      "kind": "resource-section",
+      "title": "Phase 4 — Lesson",
+      "text": "## Phase 4 — Lesson\n\n- **A fit that does not size the plant is not a ship.** The generator's filler plant lit the guns but\n  fed 16-33 % of their draw, and every hull above the Corvette came out `PowerBudget` Critical on both\n  the committed and the regenerated design. The plant is a module choice like the gun, and its count\n  follows the gun count, not the hull.\n- **A rung key that omits a module hides a step.** r28350 unlocked the race's best core and was\n  silently skipped for weeks because the key compared hull/gun/shield/plate/engine only.\n- Open: Coffin r480 reads `hp share up` (0.53 vs 0.22) - it takes twice the hull share of the Scout,\n  and it is the only rung with `CantTargetFighters` Major (no wide-arc gun at 480). Cube r23881 reads\n  `dealt down` (-4 % against TacticalPyramid) while killing on every flight; the r28350 refit is level\n  with it in exchange, so the Cube step is a power/speed step, not a damage step.\n- Not measured: no STSA fleet flight exists (the planet harness hard-codes vanilla designs), so the\n  flank sort for this line is by rule (`Fleet.SortIntoFlanks`), not by flight.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-4-lesson",
+        "title": "Phase 4 — Lesson",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md",
+        "span": [
+          4346,
+          5463
+        ],
+        "textSha256": "f269ce55159f998fbc6f0c98eea299f6ea18b709061e3a77b4d506f0e0c831bc",
+        "fileSha256": "fbaf40c121b005f5ab360fe8dc1052abd757d8bfb458c80dff66d62e9b907a75",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e97_917c7e"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e95_fbaf40",
+      "kind": "resource-section",
+      "title": "Fleet assembly for this line (by rule, not flown)",
+      "text": "## Fleet assembly for this line (by rule, not flown)\n\nToughness = armour HP + shield power, read from the designs; range = `gunRange` from Gate 1.\n\n| design | armour + shield | range | design stance |\n|---|---:|---:|---|\n| Scout r100 | 8,976 | 3,500 | ShortRange |\n| Coffin r480 | 137,908 | 5,000 | ShortRange |\n| Cylinder r1380 | 503,184 | 7,000 | ShortRange |\n| Sphere r4880 | 968,000 | 7,000 | ShortRange |\n| Pyramid r11380 | 5,544,385 | 14,000 | Artillery |\n| TacticalPyramid r14881 | 8,134,415 | 14,000 | Artillery |\n| Cube r23881 | 45,250,368 | 14,000 | Artillery |\n| Cube r28350 | 45,638,406 | 14,000 | Artillery |\n\nWorked example, 10 hulls at r14881 (4 Coffin, 2 Cylinder, 2 Sphere, 1 Pyramid, 1 TacticalPyramid):\nmean toughness 1,717,280, mean range 7,600. By `Fleet.cs:397` - command ship to Center, then\n`ArmorMax + ShieldMax >= mean` to Screen, then range `>= mean` to Center, the rest to Left/Right -\nthat fleet sorts the TacticalPyramid to the Center, the Pyramid to the Screen, and every Coffin,\nCylinder and Sphere to the wings. The AI stamps Artillery on Center and on the Screen (`ShortRange`\nfor a screen ship slower than the fleet mean) and leaves the wings on the design stance, so the\nwings fly the `ShortRange` the generator wrote.\n\nFleet task: `ClearAreaOfEnemies` for a defence, `StrikeForce` for an assault. Per `references/fleet/f1`,\nthe 14,000-range ships decide the fight and the wings must be ordered to close - a Coffin or a\nCylinder sitting at 9,500 outside its own 5,000-7,000 gun never fires.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fleet-assembly-for-this-line-by-rule-not-flown",
+        "title": "Fleet assembly for this line (by rule, not flown)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md",
+        "span": [
+          5465,
+          6991
+        ],
+        "textSha256": "e412a123416aa9edbddca1e836789450a3feabd3e23aa1d67641a418ff3deadb",
+        "fileSha256": "fbaf40c121b005f5ab360fe8dc1052abd757d8bfb458c80dff66d62e9b907a75",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e97_917c7e"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md"
+        }
+      ]
+    }
+  ]
+}

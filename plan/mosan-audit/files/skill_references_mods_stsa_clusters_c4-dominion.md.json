@@ -1,0 +1,443 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c4-dominion.md",
+  "file_node": {
+    "id": "n_mxojwjvt_89458f",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c4-dominion.md as graph nodes (6 nodes, coverage 99.3%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c4-dominion.md",
+      "sha256": "e7248e9c514e87eacdf6329161091414916963c23408ab3d5d34389112a2c38c",
+      "source": "llm-plan",
+      "plan": "c4-dominion.graph.json",
+      "coveragePct": 99.3,
+      "coveredChars": 1459,
+      "nodes": [
+        {
+          "id": "n_mxojwjvi_e81852",
+          "key": "identity",
+          "title": "C4 Dominion cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "3edf7bfdeab6939db416dcfd5607a9b48bbd54647abbeda885efe11a76cef654"
+        },
+        {
+          "id": "n_mxojwjvl_0030ea",
+          "key": "inventory",
+          "title": "C4 inventory totals",
+          "kind": "inventory",
+          "textSha256": "86ef8a854a1e4a0d3b3236d2c6c13f45a112c4462ef8808296b55b69bbba9f18"
+        },
+        {
+          "id": "n_mxojwjvm_0fbbc8",
+          "key": "catalogue",
+          "title": "C4 catalogue: trait advantage but weaker modules",
+          "kind": "observation",
+          "textSha256": "8fd163cf9069326326da577d5f551fe2810f1371a2ad77e31e63bc1a0de65999"
+        },
+        {
+          "id": "n_mxojwjvn_1788ca",
+          "key": "theme",
+          "title": "C4 theme and Chain Insidious corvette pass",
+          "kind": "theme",
+          "textSha256": "03a14e35bf754fa8b30afb1c506a300d797bd884e2f684bb4fe0704c347fb1dd"
+        },
+        {
+          "id": "n_mxojwjvq_ccbfbc",
+          "key": "gaps",
+          "title": "C4 gaps",
+          "kind": "gaps",
+          "textSha256": "b74e3f9e8e1e287ad8c7e24b47265df1423942f9b1167d08ef01d4840cfe31ed"
+        },
+        {
+          "id": "n_mxojwjvr_1f84b0",
+          "key": "printed-by",
+          "title": "C4 printed by",
+          "kind": "tool",
+          "textSha256": "bd39cc3701899f4e1e56150b61e29e48952417c912e7d425a128b62f421a0b24"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxojwjvi_e81852"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojwjvl_0030ea"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojwjvm_0fbbc8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojwjvn_1788ca"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojwjvq_ccbfbc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojwjvr_1f84b0"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxojwjvi_e81852"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojwjvl_0030ea"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojwjvm_0fbbc8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojwjvn_1788ca"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojwjvq_ccbfbc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojwjvr_1f84b0"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c4-dominion.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxojwjvi_e81852",
+      "kind": "cluster-scope",
+      "title": "C4 Dominion cluster identity and scope",
+      "text": "# STSA / C4 dominion - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C4\nscope: Dominion\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c4-dominion.md",
+        "source": "llm-plan",
+        "plan": "c4-dominion.graph.json",
+        "key": "identity",
+        "title": "C4 Dominion cluster identity and scope",
+        "concept": "concept:cluster:C4",
+        "span": [
+          0,
+          153
+        ],
+        "textSha256": "3edf7bfdeab6939db416dcfd5607a9b48bbd54647abbeda885efe11a76cef654",
+        "fileSha256": "e7248e9c514e87eacdf6329161091414916963c23408ab3d5d34389112a2c38c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c4-dominion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojwjvt_89458f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojwjvl_0030ea",
+      "kind": "inventory",
+      "title": "C4 inventory totals",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 121 |\n| broken | 1 |\n| on another race's hull | 6 |\n| by era (E1..E6) | 90 · 5 · 2 · 2 · 15 · 7 |\n| roles present | 12 of 19 |\n| race | Dominion (`ShipType dominion`), 132 modules |\n\nAbsent roles: bomber, construction, fighter, platform, prototype, ssp, supply.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c4-dominion.md",
+        "source": "llm-plan",
+        "plan": "c4-dominion.graph.json",
+        "key": "inventory",
+        "title": "C4 inventory totals",
+        "concept": "concept:cluster:C4",
+        "span": [
+          155,
+          457
+        ],
+        "textSha256": "86ef8a854a1e4a0d3b3236d2c6c13f45a112c4462ef8808296b55b69bbba9f18",
+        "fileSha256": "e7248e9c514e87eacdf6329161091414916963c23408ab3d5d34389112a2c38c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C4"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c4-dominion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojwjvt_89458f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C4"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojwjvm_0fbbc8",
+      "kind": "observation",
+      "title": "C4 catalogue: trait advantage but weaker modules",
+      "text": "## Catalogue\n\nThe cost/hp pair is the best in the tree (-20 % build, +20 % module hp, Militaristic), but the modules\nare weaker at every node: `dom_energy_torpedo_mk1` 816 dps/cell by 600 against C1's 875,\n`dom_particalPhasor_beam_mk1` 97/cell at 5,400, `Dom_ablative_ship_armor_Small` 12,302/cell against the\ngeneric 16,469. Hulls: `Dom_Chimera` 128 at 380, `Dom_Leviathan` 460 at 1,280, `Dom_Enslaver` 651 at\n4,780, `Dom_Devastator` 843 at 11,280.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c4-dominion.md",
+        "source": "llm-plan",
+        "plan": "c4-dominion.graph.json",
+        "key": "catalogue",
+        "title": "C4 catalogue: trait advantage but weaker modules",
+        "concept": "concept:cluster:C4",
+        "span": [
+          459,
+          908
+        ],
+        "textSha256": "8fd163cf9069326326da577d5f551fe2810f1371a2ad77e31e63bc1a0de65999",
+        "fileSha256": "e7248e9c514e87eacdf6329161091414916963c23408ab3d5d34389112a2c38c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "notes",
+            "dst": "concept:race:Dominion"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:race:Dominion"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c4-dominion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojwjvt_89458f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "notes",
+          "dst": "concept:race:Dominion"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C4"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojwjvn_1788ca",
+      "kind": "theme",
+      "title": "C4 theme and Chain Insidious corvette pass",
+      "text": "## Theme\n\nHulls and discounts, not modules: the deepest small hull it owns with the race's 45° torpedoes, and\nthe saved 20 % spent on more hulls. `ShortRange`. `Engineered Soldiers` (+0.4 ground) makes the troop\nrung a real step here. Corvette pass `LLM-Chain Insidious` mk1-mk3 at rung 600, exchange 1.85x / 0.48x\n/ 0.85x - the extra guns did not buy damage on this hull.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c4-dominion.md",
+        "source": "llm-plan",
+        "plan": "c4-dominion.graph.json",
+        "key": "theme",
+        "title": "C4 theme and Chain Insidious corvette pass",
+        "concept": "concept:cluster:C4",
+        "span": [
+          910,
+          1282
+        ],
+        "textSha256": "03a14e35bf754fa8b30afb1c506a300d797bd884e2f684bb4fe0704c347fb1dd",
+        "fileSha256": "e7248e9c514e87eacdf6329161091414916963c23408ab3d5d34389112a2c38c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "produces",
+            "dst": "concept:ship:LLM-Chain Insidious"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c4-dominion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojwjvt_89458f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "produces",
+          "dst": "concept:ship:LLM-Chain Insidious"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojwjvq_ccbfbc",
+      "kind": "gaps",
+      "title": "C4 gaps",
+      "text": "## Gaps\n\nNo bomber, fighter, platform, construction, supply or prototype design; E4 has two ships.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c4-dominion.md",
+        "source": "llm-plan",
+        "plan": "c4-dominion.graph.json",
+        "key": "gaps",
+        "title": "C4 gaps",
+        "concept": "concept:cluster:C4",
+        "span": [
+          1284,
+          1382
+        ],
+        "textSha256": "b74e3f9e8e1e287ad8c7e24b47265df1423942f9b1167d08ef01d4840cfe31ed",
+        "fileSha256": "e7248e9c514e87eacdf6329161091414916963c23408ab3d5d34389112a2c38c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C4"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c4-dominion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojwjvt_89458f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C4"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojwjvr_1f84b0",
+      "kind": "tool",
+      "title": "C4 printed by",
+      "text": "## Printed by\n\n`python3 tools/race-brief.py --race Dominion --json`; scan for counts.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c4-dominion.md",
+        "source": "llm-plan",
+        "plan": "c4-dominion.graph.json",
+        "key": "printed-by",
+        "title": "C4 printed by",
+        "concept": "concept:cluster:C4",
+        "span": [
+          1384,
+          1469
+        ],
+        "textSha256": "bd39cc3701899f4e1e56150b61e29e48952417c912e7d425a128b62f421a0b24",
+        "fileSha256": "e7248e9c514e87eacdf6329161091414916963c23408ab3d5d34389112a2c38c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C4"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c4-dominion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojwjvt_89458f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C4"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

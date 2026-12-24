@@ -1,0 +1,218 @@
+{
+  "file_path": "skill/references/meta/lockbox.md",
+  "file_node": {
+    "id": "n_mxok6d04_fa0706",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/lockbox.md as graph nodes (3 nodes, coverage 99.3%).",
+    "meta": {
+      "path": "skill/references/meta/lockbox.md",
+      "sha256": "078eed6142c913ad824277b4d9062ab0e5cb16d08025f3fa13498f492795271b",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.3,
+      "coveredChars": 705,
+      "nodes": [
+        {
+          "id": "n_mxok6czs_c46942",
+          "key": "lockbox-ship-lab",
+          "title": "Lockbox — ship lab",
+          "kind": "resource-section",
+          "textSha256": "e9e916d77f28ca1a8464f21d21b702619c6fb477e18de05b4eb48c60865249ad"
+        },
+        {
+          "id": "n_mxok6d00_c15c75",
+          "key": "members",
+          "title": "Members",
+          "kind": "resource-section",
+          "textSha256": "199dab8976a421ffb47205a5ad5a280d525badb9f2e2a76262c48c6a688d1eb4"
+        },
+        {
+          "id": "n_mxok6d03_52237d",
+          "key": "sign-off-queries",
+          "title": "Sign-off queries",
+          "kind": "resource-section",
+          "textSha256": "b9fd986a5d8636b6b501dacd7a22882d4a50d2380463c5af2a9e6abbef52a2d8"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6czs_c46942"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6d00_c15c75"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6d03_52237d"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6czs_c46942"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6d00_c15c75"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6d03_52237d"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/lockbox.md"
+      }
+    ]
+  },
+  "section_count": 3,
+  "sections": [
+    {
+      "id": "n_mxok6czs_c46942",
+      "kind": "resource-section",
+      "title": "Lockbox — ship lab",
+      "text": "# Lockbox — ship lab\n\nkind: lockbox\ntopic: champion set excluded from tuning (lab-core SPEC §5)\nscope: sign-off G6 — queried once at sign-off, never for tuning",
+      "meta": {
+        "path": "skill/references/meta/lockbox.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "lockbox-ship-lab",
+        "title": "Lockbox — ship lab",
+        "concept": "concept:file:skill__references__meta__lockbox.md",
+        "span": [
+          0,
+          159
+        ],
+        "textSha256": "e9e916d77f28ca1a8464f21d21b702619c6fb477e18de05b4eb48c60865249ad",
+        "fileSha256": "078eed6142c913ad824277b4d9062ab0e5cb16d08025f3fa13498f492795271b",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__lockbox.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__lockbox.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__lockbox.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/lockbox.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6d04_fa0706"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__lockbox.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6d00_c15c75",
+      "kind": "resource-section",
+      "title": "Members",
+      "text": "## Members\n\n| member | why it's in | added | source/evidence |\n|---|---|---|---|\n| `Talon Slayer mk1` | the one imported human-made design; G6's bar | before 2026-11-28 | SKILL.md, \"Where it stands\" |\n\nOne member is not a set (SKILL.md: \"Get 3–5 human-made ships before\nclaiming that criterion\"). Tuning against it is forbidden; when the\nset reaches 3–5 members, G6 becomes testable and its first query is a\nsign-off event, recorded here.",
+      "meta": {
+        "path": "skill/references/meta/lockbox.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "members",
+        "title": "Members",
+        "concept": "concept:file:skill__references__meta__lockbox.md",
+        "span": [
+          161,
+          599
+        ],
+        "textSha256": "199dab8976a421ffb47205a5ad5a280d525badb9f2e2a76262c48c6a688d1eb4",
+        "fileSha256": "078eed6142c913ad824277b4d9062ab0e5cb16d08025f3fa13498f492795271b",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__lockbox.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__lockbox.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/lockbox.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6d04_fa0706"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__lockbox.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__lockbox.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6d03_52237d",
+      "kind": "resource-section",
+      "title": "Sign-off queries",
+      "text": "## Sign-off queries\n\n| date | artefact | result | ledger |\n|---|---|---|---|\n| — | — | not yet queried | — |",
+      "meta": {
+        "path": "skill/references/meta/lockbox.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "sign-off-queries",
+        "title": "Sign-off queries",
+        "concept": "concept:file:skill__references__meta__lockbox.md",
+        "span": [
+          601,
+          709
+        ],
+        "textSha256": "b9fd986a5d8636b6b501dacd7a22882d4a50d2380463c5af2a9e6abbef52a2d8",
+        "fileSha256": "078eed6142c913ad824277b4d9062ab0e5cb16d08025f3fa13498f492795271b",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__lockbox.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__lockbox.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/lockbox.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6d04_fa0706"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__lockbox.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__lockbox.md"
+        }
+      ]
+    }
+  ]
+}

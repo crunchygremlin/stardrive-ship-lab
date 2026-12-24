@@ -1,0 +1,281 @@
+{
+  "file_path": "skill/references/evolution/KINETIC-WALK.md",
+  "file_node": {
+    "id": "n_mxok6b46_0a51b6",
+    "kind": "resource-file-graph",
+    "text": "skill/references/evolution/KINETIC-WALK.md as graph nodes (4 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/evolution/KINETIC-WALK.md",
+      "sha256": "903dfa052aba79a62713f4f240c5b61289fdf08f66e655cc0fbdb227f67a0261",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 5008,
+      "nodes": [
+        {
+          "id": "n_mxok6b3p_b9c5b0",
+          "key": "the-kinetic-walk-2026-11-28",
+          "title": "The kinetic walk (2026-11-28)",
+          "kind": "resource-section",
+          "textSha256": "fab3f2df5ca63c80e132a28fcde9cb56c361f64811a15bdc72aca59f5e79f710"
+        },
+        {
+          "id": "n_mxok6b3y_f8794c",
+          "key": "what-the-line-says",
+          "title": "What the line says",
+          "kind": "resource-section",
+          "textSha256": "ca4e18f20c81976ffd5724b59d3c1e9619aa10e0b4c89c619c0d2b76f014896e"
+        },
+        {
+          "id": "n_mxok6b42_d35aef",
+          "key": "the-rung-that-was-blocked-and-the-rebuild-m37",
+          "title": "The rung that was blocked, and the rebuild (M37)",
+          "kind": "resource-section",
+          "textSha256": "12126a9e9aa47b4d903379f91151e6266f17af829c170ba5ec60c50aa0c90f52"
+        },
+        {
+          "id": "n_mxok6b43_064df4",
+          "key": "what-this-says-about-automating-the-walk",
+          "title": "What this says about automating the walk",
+          "kind": "resource-section",
+          "textSha256": "3b5ac27f9ac484bcd5ca48b68eff6a3b197c80f73a0b61a834f7541bcd7aa453"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6b3p_b9c5b0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6b3y_f8794c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6b42_d35aef"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6b43_064df4"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6b3p_b9c5b0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6b3y_f8794c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6b42_d35aef"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6b43_064df4"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/evolution/KINETIC-WALK.md"
+      }
+    ]
+  },
+  "section_count": 4,
+  "sections": [
+    {
+      "id": "n_mxok6b3p_b9c5b0",
+      "kind": "resource-section",
+      "title": "The kinetic walk (2026-11-28)",
+      "text": "# The kinetic walk (2026-11-28)\n\nOne cluster, six rungs, each built at the reach where its gun lands and flown against `b2c5` (9,100\nkinetic brawler), both seats, n=3, 60 s cap. Hull held at Heavy Gunboat for rungs 1-5 so the gun is the\nonly knob; rung 6 steps to the LightCruiser (`Cruisers`, reach 1,680).\n\n| rung | reach | gun | range | dps | ordnance | L attacker | L defender | median L | won/6 |\n|---|---|---|---|---|---|---|---|---|---|\n| R1 Rail  | 0 | `Railgun1x3` | 7,700 | 64 | 140 | 12.77 | 13.04 | **12.90** | 0/6 |\n| R2 AK    | 400 | `AdvancedKineticTurret` | 6,600 | 124 | 112 | 6.17 | 4.09 | **4.99** | 0/6 |\n| R3 Mass  | 530 | `MassDriver2x4` | 9,100 | 220 | 314 | 1.59 | 1.45 | **1.46** | 4/6 |\n| R4 Mag   | 1400 | `MagneticTurret_3x3` | 8,000 | 376 | 468 | 5.04 | 0.19 | **0.50** | 4/6 |\n| R5 Dual  | 1830 | `DualMassDriver_2x5` | 10,500 | 328 | 336 | 0.37 | 0.00 | **0.22** | 5/6 |\n| R6 Cruiser | 1680 | `MagneticTurret_2x2` | 7,700 | 145 | 970 | 0.77 | 0.63 | **0.65** | 5/6 |\n\nSpec `/tmp/kin-ladder2.txt`, tags `r<n>a<k>` (my ship first) and `r<n>d<k>` (b2c5 first). 36 flights in\none arena call, 2.5 s of simulation. Console log `/tmp/kin-arena.txt`; index is the 15:12 `arena-*.json`.",
+      "meta": {
+        "path": "skill/references/evolution/KINETIC-WALK.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-kinetic-walk-2026-11-28",
+        "title": "The kinetic walk (2026-11-28)",
+        "concept": "concept:file:skill__references__evolution__KINETIC-WALK.md",
+        "span": [
+          0,
+          1208
+        ],
+        "textSha256": "fab3f2df5ca63c80e132a28fcde9cb56c361f64811a15bdc72aca59f5e79f710",
+        "fileSha256": "903dfa052aba79a62713f4f240c5b61289fdf08f66e655cc0fbdb227f67a0261",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/KINETIC-WALK.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6b46_0a51b6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6b3y_f8794c",
+      "kind": "resource-section",
+      "title": "What the line says",
+      "text": "## What the line says\n\n* **L falls at every gun rung:** 12.90 -> 4.99 -> 1.46 -> 0.50 -> **0.22**. Five builds, one direction,\n  and the endpoint is the gun that names the era: `DualMassDriver_2x5` at 10,500, the last weapon inside\n  1,830. Rung 6 steps hulls instead of guns and climbs back to **0.65**.\n* **The top rung out-trades the mirror.** Median L **0.22**, 5 of 6 won, and three of its six\n  flights are shutouts (b2c5 dealt 0: L 0.00). That is M5's range law reached from inside the kinetic\n  cluster instead of imported from the missile boat, and the first kinetic build on file to beat `b2c5`.\n* **Range, not dps, orders the rungs.** Rung 4 carries the most damage in the line (375 dps) and lands\n  mid-table (0.50), because its gun is 1,100 short of the baseline's. Its seat split is the whole warning:\n  L 5.04 attacking, 0.19 defending - the same ship, the same cells, opposite verdicts. Quote the seat.\n* **Rung 1 is a floor, not a step.** 7,700 range with 63.8 dps loses 12.90:1 and never wins. A long gun\n  with no damage behind it does not hold a band.\n* **Ordnance was the invisible knob.** Kinetic guns carry their own magazine (railgun 5, 3x3 turret 12)\n  where `ArmoredTurret` carries 50, so every first build reported `LowOrdnance` at ammoTime 5-14 s.\n  `OrdnanceLockerSmall` (22 each, reach 0) sized to 60 s of fire cleared it and cost 4-18 cells of armour:\n  a kinetic line's cells are guns, then lockers, then armour.",
+      "meta": {
+        "path": "skill/references/evolution/KINETIC-WALK.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-line-says",
+        "title": "What the line says",
+        "concept": "concept:file:skill__references__evolution__KINETIC-WALK.md",
+        "span": [
+          1210,
+          2654
+        ],
+        "textSha256": "ca4e18f20c81976ffd5724b59d3c1e9619aa10e0b4c89c619c0d2b76f014896e",
+        "fileSha256": "903dfa052aba79a62713f4f240c5b61289fdf08f66e655cc0fbdb227f67a0261",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/KINETIC-WALK.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6b46_0a51b6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6b42_d35aef",
+      "kind": "resource-section",
+      "title": "The rung that was blocked, and the rebuild (M37)",
+      "text": "## The rung that was blocked, and the rebuild (M37)\n\n`LLM KIN R6 Cruiser` first flew with 6 of its 18 guns lit: 12 turrets and the cockpit reported\n`UnpoweredModules` (13 modules), so it dealt 0 in all six flights while `stl` read 51.2 and the power\nbudget 1,319 %. Nothing was dropped - every module was placed, they were dark. `Fusion Reactor` is\n`PowerRadius` 1 and a touched cell lights a module's whole footprint, so the ring around the plant block\nreaches one cell out; the gun line sits 4-5 cells out on the O wedge and the design's only conduits ran\naft to the engine rows. The six stern turrets those columns touched were the whole live battery.\n\nThe rebuild runs a conduit trunk down each flank, seeded from the forward and aft plants, so every\npower-drawing module has a conduit in its own row or column within 3 cells. Gate 1: `weapons=18`, zero\nunpowered, `stl` 118.5, mass 1,549 (the old build carried armour outside the hull and massed 3,584).\nSix flights: L 0.55 / 0.91 / 0.77 attacking, 0.37 / 0.68 / 0.63 defending, median **0.65**, 5 of 6 won\nplus one both-destroyed draw.\n\nIt still loses to the five-rung frigate (0.65 against 0.22). The cruiser's gun is `MagneticTurret_2x2` at\n7,700 facing a 10,500 baseline: eighteen short guns do not buy back 2,800 of range. Rung 6 is a hull rung\n(`Cruisers`, 1,680), not a gun rung - the gun available at that reach is a step down from\n`DualMassDriver_2x5` at 1,830, and the flight says so.",
+      "meta": {
+        "path": "skill/references/evolution/KINETIC-WALK.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-rung-that-was-blocked-and-the-rebuild-m37",
+        "title": "The rung that was blocked, and the rebuild (M37)",
+        "concept": "concept:file:skill__references__evolution__KINETIC-WALK.md",
+        "span": [
+          2656,
+          4105
+        ],
+        "textSha256": "12126a9e9aa47b4d903379f91151e6266f17af829c170ba5ec60c50aa0c90f52",
+        "fileSha256": "903dfa052aba79a62713f4f240c5b61289fdf08f66e655cc0fbdb227f67a0261",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/KINETIC-WALK.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6b46_0a51b6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6b43_064df4",
+      "kind": "resource-section",
+      "title": "What this says about automating the walk",
+      "text": "## What this says about automating the walk\n\n| step | automatable | why |\n|---|---|---|\n| reach -> rung list | **yes** | `era-human.json` `reach` + the cluster table is a pure lookup |\n| cell-map emission | **partly** | decision-free once a skeleton is chosen, but skeletons are per hull\n  shape. Encode the invariant, not the skeleton: every power-drawing module needs a conduit in its own row\n  or column within 3 cells of its top-left, asserted before emit. That one line is what the cruiser cost |\n| Gate 1 -> fix loop | **no** | reading `ISSUE|`/`POWER|`/`REACH|` and naming the knob each points at is\n  where all three defects of this run were found, two of them invisible in the design file |\n| flight + L table | **yes** | one spec, one arena call, parse `dealt`/`taken` by tag; 36 flights = 2.5 s |\n| recording | **after judgement** | the row needs the one knob and the claim, which is not a loop |",
+      "meta": {
+        "path": "skill/references/evolution/KINETIC-WALK.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-this-says-about-automating-the-walk",
+        "title": "What this says about automating the walk",
+        "concept": "concept:file:skill__references__evolution__KINETIC-WALK.md",
+        "span": [
+          4107,
+          5014
+        ],
+        "textSha256": "3b5ac27f9ac484bcd5ca48b68eff6a3b197c80f73a0b61a834f7541bcd7aa453",
+        "fileSha256": "903dfa052aba79a62713f4f240c5b61289fdf08f66e655cc0fbdb227f67a0261",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/KINETIC-WALK.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6b46_0a51b6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__KINETIC-WALK.md"
+        }
+      ]
+    }
+  ]
+}

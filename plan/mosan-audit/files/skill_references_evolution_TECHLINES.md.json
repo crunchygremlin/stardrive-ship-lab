@@ -1,0 +1,533 @@
+{
+  "file_path": "skill/references/evolution/TECHLINES.md",
+  "file_node": {
+    "id": "n_mxok6bi2_7e3e56",
+    "kind": "resource-file-graph",
+    "text": "skill/references/evolution/TECHLINES.md as graph nodes (8 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/evolution/TECHLINES.md",
+      "sha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 7156,
+      "nodes": [
+        {
+          "id": "n_mxok6bhj_234832",
+          "key": "tech-lines-arena-20261128-074445-json",
+          "title": "Tech lines — arena-20261128-074445.json",
+          "kind": "resource-section",
+          "textSha256": "a7a68bbb9e5d836c3ce323025c56c84845c43f8a0db3abff1d34c2fe62412cdf"
+        },
+        {
+          "id": "n_mxok6bhr_37923d",
+          "key": "kinetic-from-100-to-810-research",
+          "title": "Kinetic — from 100 to 810 research",
+          "kind": "resource-section",
+          "textSha256": "ddb63799bb515971e97160c7722deafa60acdd052724e05cea6ff551f4547444"
+        },
+        {
+          "id": "n_mxok6bhu_d74a63",
+          "key": "missile-from-100-to-2-410-research",
+          "title": "Missile — from 100 to 2,410 research",
+          "kind": "resource-section",
+          "textSha256": "080aff887f96f5823ef395a04798ecb5508610e437762a4b2e81b0b8e1ff9df4"
+        },
+        {
+          "id": "n_mxok6bhw_8ba5f3",
+          "key": "shielded-from-1-840-to-2-490-research",
+          "title": "Shielded — from 1,840 to 2,490 research",
+          "kind": "resource-section",
+          "textSha256": "742bc0e82fbd990549d9713a94979d0d3479f4499cbd09194477e5aa2558de52"
+        },
+        {
+          "id": "n_mxok6bhx_b0fd41",
+          "key": "what-this-says",
+          "title": "What this says",
+          "kind": "resource-section",
+          "textSha256": "d9359ae793470d735156a3741decbe916b1814fd1cafd3ddf3a20a27b3ae3c12"
+        },
+        {
+          "id": "n_mxok6bhy_167dd9",
+          "key": "method",
+          "title": "Method",
+          "kind": "resource-section",
+          "textSha256": "fe398e8afb602c361084aaeacf49c664cf4c5f5a9f62b25dc1c2e281ca61d3a2"
+        },
+        {
+          "id": "n_mxok6bhz_1d01c7",
+          "key": "limits",
+          "title": "Limits",
+          "kind": "resource-section",
+          "textSha256": "047a28a08263074c7b06476a3ee44b65f88a0a9d45e8cde93e45bc9fe3132377"
+        },
+        {
+          "id": "n_mxok6bi1_4e03bc",
+          "key": "patterns-across-the-ladders",
+          "title": "Patterns across the ladders",
+          "kind": "resource-section",
+          "textSha256": "df09e2e18b2714ca56a4b500f17b3f49a74e51593d22013e5d9a8c7ee2c94795"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bhj_234832"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bhr_37923d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bhu_d74a63"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bhw_8ba5f3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bhx_b0fd41"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bhy_167dd9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bhz_1d01c7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bi1_4e03bc"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bhj_234832"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bhr_37923d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bhu_d74a63"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bhw_8ba5f3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bhx_b0fd41"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bhy_167dd9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bhz_1d01c7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bi1_4e03bc"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/evolution/TECHLINES.md"
+      }
+    ]
+  },
+  "section_count": 8,
+  "sections": [
+    {
+      "id": "n_mxok6bhj_234832",
+      "kind": "resource-section",
+      "title": "Tech lines — arena-20261128-074445.json",
+      "text": "# Tech lines — arena-20261128-074445.json\n\n9 rungs, 360 flights, seat +393 Elo. The gauntlet anchors flew here too, so these numbers sit on the same scale as the field chart, but they are a separate fit.",
+      "meta": {
+        "path": "skill/references/evolution/TECHLINES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "tech-lines-arena-20261128-074445-json",
+        "title": "Tech lines — arena-20261128-074445.json",
+        "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+        "span": [
+          0,
+          203
+        ],
+        "textSha256": "a7a68bbb9e5d836c3ce323025c56c84845c43f8a0db3abff1d34c2fe62412cdf",
+        "fileSha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/TECHLINES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bi2_7e3e56"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bhr_37923d",
+      "kind": "resource-section",
+      "title": "Kinetic — from 100 to 810 research",
+      "text": "## Kinetic — from 100 to 810 research\n\n| rung | research | prod | W-P-D-L-PL | rating | dealt/flight | taken/flight | dmg per 1k prod | KO% | killed |\n|---|---|---|---|---|---|---|---|---|---|\n| TL Kinetic t100 | 100 (era 1) | 288 | 20-0-4-16-0 | +70 ±102 | 28,031 | 24,448 | 97,329 | 20/40 | 24/40 |\n| TL Kinetic t360 | 360 (era 1) | 296 | 13-0-9-18-0 | +54 ±94 | 28,644 | 24,275 | 96,770 | 13/40 | 22/40 |\n| **b2c5** | 810 (era 1) | 312 | 26-1-4-9-0 | -25 ±97 | 30,010 | 25,705 | 96,185 | 26/40 | 30/40 |\n\n- **Cheapest rung that still trades like the champion: TL Kinetic t100 at 100 research** (exchange 1.15 against 1.17 for b2c5). 3 of 3 rungs are inside one standard error of b2c5 (-25 ±97): the rating cannot tell them apart either.\n- **Completion: 810 research** is the whole price of this ship - the union of its parts' technologies, each paid once. Nothing on the branch beyond that is needed to carry this weapon.\n- **The biggest step is `budget 300`: -16 Elo** between TL Kinetic t100 and TL Kinetic t360; every other step is worth -80.",
+      "meta": {
+        "path": "skill/references/evolution/TECHLINES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "kinetic-from-100-to-810-research",
+        "title": "Kinetic — from 100 to 810 research",
+        "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+        "span": [
+          205,
+          1253
+        ],
+        "textSha256": "ddb63799bb515971e97160c7722deafa60acdd052724e05cea6ff551f4547444",
+        "fileSha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/TECHLINES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bi2_7e3e56"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bhu_d74a63",
+      "kind": "resource-section",
+      "title": "Missile — from 100 to 2,410 research",
+      "text": "## Missile — from 100 to 2,410 research\n\n| rung | research | prod | W-P-D-L-PL | rating | dealt/flight | taken/flight | dmg per 1k prod | KO% | killed |\n|---|---|---|---|---|---|---|---|---|---|\n| TL Missile t100 | 100 (era 1) | 288 | 18-0-8-14-0 | +156 ±89 | 30,129 | 26,094 | 104,613 | 18/40 | 26/40 |\n| TL Missile t360 | 360 (era 1) | 296 | 16-0-6-18-0 | -103 ±94 | 29,753 | 22,993 | 100,515 | 16/40 | 22/40 |\n| TL Missile t810 | 810 (era 1) | 312 | 21-0-5-14-0 | -43 ±95 | 30,217 | 26,613 | 96,849 | 21/40 | 26/40 |\n| **b3c6** | 2,410 | 726 | 40-0-0-0-0 | +248 ±178 | 39,992 | 10,282 | 55,086 | 40/40 | 40/40 |\n\n- **Cheapest rung that still trades like the champion: b3c6 at 2,410 research** (exchange 3.89 against 3.89 for b3c6). 2 of 4 rungs are inside one standard error of b3c6 (+248 ±177): the rating cannot tell them apart either.\n- **Completion: 2,410 research** is the whole price of this ship - the union of its parts' technologies, each paid once. Nothing on the branch beyond that is needed to carry this weapon.\n- **The biggest step is `budget 1,650`: +291 Elo** between TL Missile t810 and b3c6; every other step is worth -259, +59.",
+      "meta": {
+        "path": "skill/references/evolution/TECHLINES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "missile-from-100-to-2-410-research",
+        "title": "Missile — from 100 to 2,410 research",
+        "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+        "span": [
+          1255,
+          2404
+        ],
+        "textSha256": "080aff887f96f5823ef395a04798ecb5508610e437762a4b2e81b0b8e1ff9df4",
+        "fileSha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/TECHLINES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bi2_7e3e56"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bhw_8ba5f3",
+      "kind": "resource-section",
+      "title": "Shielded — from 1,840 to 2,490 research",
+      "text": "## Shielded — from 1,840 to 2,490 research\n\n| rung | research | prod | W-P-D-L-PL | rating | dealt/flight | taken/flight | dmg per 1k prod | KO% | killed |\n|---|---|---|---|---|---|---|---|---|---|\n| TL Shielded t1840 | 1,840 | 301 | 11-1-5-23-0 | -19 ±99 | 23,938 | 43,375 | 79,528 | 11/40 | 16/40 |\n| **H1 Gunboat shield brawl** | 2,490 | 275 | 18-1-2-19-0 | +1 ±99 | 23,898 | 41,359 | 86,903 | 18/40 | 20/40 |\n\n- **Cheapest rung that still trades like the champion: TL Shielded t1840 at 1,840 research** (exchange 0.55 against 0.58 for H1 Gunboat shield brawl). 2 of 2 rungs are inside one standard error of H1 Gunboat shield brawl (+1 ±99): the rating cannot tell them apart either.\n- **Completion: 2,490 research** is the whole price of this ship - the union of its parts' technologies, each paid once. Nothing on the branch beyond that is needed to carry this weapon.\n- **The biggest step is `budget 1,200`: +20 Elo** between TL Shielded t1840 and H1 Gunboat shield brawl; this line has one step.",
+      "meta": {
+        "path": "skill/references/evolution/TECHLINES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "shielded-from-1-840-to-2-490-research",
+        "title": "Shielded — from 1,840 to 2,490 research",
+        "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+        "span": [
+          2406,
+          3408
+        ],
+        "textSha256": "742bc0e82fbd990549d9713a94979d0d3479f4499cbd09194477e5aa2558de52",
+        "fileSha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/TECHLINES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bi2_7e3e56"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bhx_b0fd41",
+      "kind": "resource-section",
+      "title": "What this says",
+      "text": "## What this says\n\n- **A controlled ladder.** TL Missile t100 and b3c6 are the same hull, the same stance and the same gun mounts; the weapon tier is the difference. TL Missile t100 costs 100 research and 288 production; b3c6 costs 2,410 and 726.\n- **Attrition against alpha, measured.** TL Missile t100 deals 30,129 a flight and takes 26,094 - an exchange of 1.15 - and ends 18/40 of its fights with a kill. b3c6 deals 39,992 and takes 10,282: exchange 3.89, 40/40 kills. The cheap ship grinds out damage; the expensive one finishes the fight.\n- **Production efficiency runs the other way.** TL Missile t100 turns 104,613 damage per 1,000 production, b3c6 55,086. Damage per production point is bought by surviving long enough to spend it, not by winning.\n- **At the same production the hull decides, not the tech.** TL Missile t360 (Heavy Gunboat, 296 prod  -  360 research) exchanges 1.29; TL Kinetic t360 (Heavy Gunboat, 296 prod  -  360 research) exchanges 1.18; b2c5 (Heavy Gunboat, 312 prod  -  810 research) exchanges 1.17; TL Missile t100 (Heavy Gunboat, 288 prod  -  100 research) exchanges 1.15; TL Kinetic t100 (Heavy Gunboat, 288 prod  -  100 research) exchanges 1.15; TL Missile t810 (Heavy Gunboat, 312 prod  -  810 research) exchanges 1.14; H1 Gunboat shield brawl (Gunboat, 275 prod  -  2,490 research) exchanges 0.58; TL Shielded t1840 (Gunboat, 301 prod  -  1,840 research) exchanges 0.55.\n- **Tech arrives as a cliff.** Below the weapon node the rungs span 259 Elo and none of them is separable from the others; the node itself is +291. The points spent below it buy a turret ship, which is a different ship wearing the same hull.\n- **The mechanism is range, not burst.** The champion deals 1.3x the cheap rung's damage but takes 2.5x less: its gun reaches 18,000 against 9,100. It is not hitting harder, it is finishing before the other side is in range.\n- **Exchange sorts the whole round**: TL Kinetic t100 1.15 (9,100 range), TL Kinetic t360 1.18 (9,100 range), b2c5 1.17 (9,100 range), TL Missile t100 1.15 (9,100 range), TL Missile t360 1.29 (9,100 range), TL Missile t810 1.14 (9,100 range), b3c6 3.89 (18,000 range), TL Shielded t1840 0.55 (9,100 range), H1 Gunboat shield brawl 0.58 (9,100 range).",
+      "meta": {
+        "path": "skill/references/evolution/TECHLINES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-this-says",
+        "title": "What this says",
+        "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+        "span": [
+          3410,
+          5636
+        ],
+        "textSha256": "d9359ae793470d735156a3741decbe916b1814fd1cafd3ddf3a20a27b3ae3c12",
+        "fileSha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/TECHLINES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bi2_7e3e56"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bhy_167dd9",
+      "kind": "resource-section",
+      "title": "Method",
+      "text": "## Method\n\nEach rung is the champion's own `.design` file with same-footprint part swaps: the best part of each class a given research budget can buy, tiled into the same cells when nothing the same size exists (four 1x1 reactors where one 2x2 reactor sat). The geometry is never repacked, so every rung passed the shipyard test the champion passed, and the only things that change between rungs are the parts the technology changes.",
+      "meta": {
+        "path": "skill/references/evolution/TECHLINES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "method",
+        "title": "Method",
+        "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+        "span": [
+          5638,
+          6071
+        ],
+        "textSha256": "fe398e8afb602c361084aaeacf49c664cf4c5f5a9f62b25dc1c2e281ca61d3a2",
+        "fileSha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/TECHLINES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bi2_7e3e56"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bhz_1d01c7",
+      "kind": "resource-section",
+      "title": "Limits",
+      "text": "## Limits\n\n- **Fight length is not measured.** The arena writes the map duration (60 s) into every pair, not the moment a hull died, so \"attrition\" here means damage exchanged, not time.\n- **Tech and production move together.** A rung with more research also carries better parts. Separating the two needs rungs held at one tech level and rebuilt with more or fewer guns, which this round does not have.\n- **The rating saturates.** The strongest opponent in this round is the champion itself, so a 40-0 record has no finite maximum-likelihood strength: the bars are wide and the exchange ratio is the number to trust.\n- **Ten opponents.** Each rung flew the other ten designs twice per seat. That is enough to separate the ladders from each other and not enough to rank two rungs that differ by one armour tier.",
+      "meta": {
+        "path": "skill/references/evolution/TECHLINES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "limits",
+        "title": "Limits",
+        "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+        "span": [
+          6073,
+          6884
+        ],
+        "textSha256": "047a28a08263074c7b06476a3ee44b65f88a0a9d45e8cde93e45bc9fe3132377",
+        "fileSha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/TECHLINES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bi2_7e3e56"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bi1_4e03bc",
+      "kind": "resource-section",
+      "title": "Patterns across the ladders",
+      "text": "## Patterns across the ladders\n\n| what | Pearson r |\n|---|---|\n| production vs damage per 1,000 production | -0.87 |\n| production vs share of fights that end in a KO | +0.87 |\n| research vs share of fights that end in a KO | +0.38 |\n| research vs damage per 1,000 production | -0.82 |",
+      "meta": {
+        "path": "skill/references/evolution/TECHLINES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "patterns-across-the-ladders",
+        "title": "Patterns across the ladders",
+        "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+        "span": [
+          6887,
+          7171
+        ],
+        "textSha256": "df09e2e18b2714ca56a4b500f17b3f49a74e51593d22013e5d9a8c7ee2c94795",
+        "fileSha256": "e1f877f6a98690f8a314d863b0a9c68e7317c141b59a7f64f69dcca4eb0d1870",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/TECHLINES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bi2_7e3e56"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__TECHLINES.md"
+        }
+      ]
+    }
+  ]
+}

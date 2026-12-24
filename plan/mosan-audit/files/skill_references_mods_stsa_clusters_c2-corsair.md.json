@@ -1,0 +1,593 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+  "file_node": {
+    "id": "n_mxojunlf_d1a11b",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c2-corsair.md as graph nodes (8 nodes, coverage 99.3%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+      "sha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+      "source": "llm-plan",
+      "plan": "c2-corsair.graph.json",
+      "coveragePct": 99.3,
+      "coveredChars": 2179,
+      "nodes": [
+        {
+          "id": "n_mxojunl2_c9a970",
+          "key": "identity",
+          "title": "C2 Corsair cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "85ee04b8eba103f0cfccfc7a5448d50572acb5247d0917ea1433991298e6989a"
+        },
+        {
+          "id": "n_mxojunl5_5a2b12",
+          "key": "inventory",
+          "title": "C2 inventory totals",
+          "kind": "inventory",
+          "textSha256": "e43748bef5944a03a1639ae9bb5b1a1d2b3a20eaac8193e0570ac9261e407826"
+        },
+        {
+          "id": "n_mxojunl6_35a2ed",
+          "key": "race-counts",
+          "title": "C2 race design and module counts",
+          "kind": "race-counts",
+          "textSha256": "518da346d3320ddb90dcb412d5c56412f2f6124ce3e4c4b6cb4d7dd1793aac9d"
+        },
+        {
+          "id": "n_mxojunl8_2511e5",
+          "key": "absent-roles",
+          "title": "C2 absent roles",
+          "kind": "gaps",
+          "textSha256": "603ed0030f8345e41dadcc8a14924242cb3a2204021bedbee24f086e4825f478"
+        },
+        {
+          "id": "n_mxojunl9_6cfe4e",
+          "key": "catalogue",
+          "title": "C2 catalogue and hull access",
+          "kind": "observation",
+          "textSha256": "75819046e3be15be08416012aa8e0c04e738f5ac864c40f932ca65affa3129e4"
+        },
+        {
+          "id": "n_mxojunla_db7acf",
+          "key": "theme",
+          "title": "C2 theme and Blackwake Frigate patch/build",
+          "kind": "theme",
+          "textSha256": "90264379b78a5ad1b51c07a72409618e793707933dbbdef6b8a5e6c1a017d624"
+        },
+        {
+          "id": "n_mxojunlc_b50221",
+          "key": "gaps",
+          "title": "C2 gaps",
+          "kind": "gaps",
+          "textSha256": "4e463c737004aaeb9928288d6d9c514dbaa1a4e3bfd58608ed57e3090fcefb73"
+        },
+        {
+          "id": "n_mxojunld_c31259",
+          "key": "printed-by",
+          "title": "C2 printed by",
+          "kind": "tool",
+          "textSha256": "8c23072ff73333fae7b963e39e2991d4406a5e5d5379bca4659ce319447cc857"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxojunl2_c9a970"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojunl5_5a2b12"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojunl6_35a2ed"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojunl8_2511e5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojunl9_6cfe4e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojunla_db7acf"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojunlc_b50221"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojunld_c31259"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxojunl2_c9a970"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojunl5_5a2b12"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojunl6_35a2ed"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojunl8_2511e5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojunl9_6cfe4e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojunla_db7acf"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojunlc_b50221"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojunld_c31259"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+      }
+    ]
+  },
+  "section_count": 8,
+  "sections": [
+    {
+      "id": "n_mxojunl2_c9a970",
+      "kind": "cluster-scope",
+      "title": "C2 Corsair cluster identity and scope",
+      "text": "# STSA / C2 Corsair - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C2\nscope: Corsairs, Draugar\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+        "source": "llm-plan",
+        "plan": "c2-corsair.graph.json",
+        "key": "identity",
+        "title": "C2 Corsair cluster identity and scope",
+        "concept": "concept:cluster:C2",
+        "span": [
+          0,
+          161
+        ],
+        "textSha256": "85ee04b8eba103f0cfccfc7a5448d50572acb5247d0917ea1433991298e6989a",
+        "fileSha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojunlf_d1a11b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojunl5_5a2b12",
+      "kind": "inventory",
+      "title": "C2 inventory totals",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 29 |\n| broken | 25 |\n| on another race's hull | 28 |\n| by era (E1..E6) | 25 · 3 · 1 · 0 · 0 · 0 |\n| roles present | 7 of 19 |\n| races | 2 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+        "source": "llm-plan",
+        "plan": "c2-corsair.graph.json",
+        "key": "inventory",
+        "title": "C2 inventory totals",
+        "concept": "concept:cluster:C2",
+        "span": [
+          163,
+          343
+        ],
+        "textSha256": "e43748bef5944a03a1639ae9bb5b1a1d2b3a20eaac8193e0570ac9261e407826",
+        "fileSha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C2"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojunlf_d1a11b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C2"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojunl6_35a2ed",
+      "kind": "race-counts",
+      "title": "C2 race design and module counts",
+      "text": "| race | `ShipType` | designs | modules |\n|---|---|---:|---:|\n| Corsairs | `Corsair` | 13 | 86 |\n| Draugar | `Draug` | 16 | 87 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+        "source": "llm-plan",
+        "plan": "c2-corsair.graph.json",
+        "key": "race-counts",
+        "title": "C2 race design and module counts",
+        "concept": "concept:cluster:C2",
+        "span": [
+          345,
+          473
+        ],
+        "textSha256": "518da346d3320ddb90dcb412d5c56412f2f6124ce3e4c4b6cb4d7dd1793aac9d",
+        "fileSha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C2"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojunlf_d1a11b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C2"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojunl8_2511e5",
+      "kind": "gaps",
+      "title": "C2 absent roles",
+      "text": "Absent roles: battleship, bomber, carrier, colony, construction, corvette, freighter, platform,\nprototype, scout, supply, ssp.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+        "source": "llm-plan",
+        "plan": "c2-corsair.graph.json",
+        "key": "absent-roles",
+        "title": "C2 absent roles",
+        "concept": "concept:cluster:C2",
+        "span": [
+          475,
+          601
+        ],
+        "textSha256": "603ed0030f8345e41dadcc8a14924242cb3a2204021bedbee24f086e4825f478",
+        "fileSha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C2"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojunlf_d1a11b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C2"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojunl9_6cfe4e",
+      "kind": "observation",
+      "title": "C2 catalogue and hull access",
+      "text": "## Catalogue\n\nBoth races are `ShipType Corsair` and as shipped have **no reachable combat hull**: the only combat\nentry names `<ShipType>Corsairs</ShipType>`, which no empire is. With the hull patch (below) both get a\n480-research `Corsair/HeavyFrigate`, 200 cells. Best gun at that rung is `auto_turets_mk1` (2x4, 180°,\n4,200 dps at 5,000, 75/cell); `Fighter_Shield` and a Bridge fill the rest.\n\nDraugar is a wing and a titan: three fighter hulls on `StarshipConstruction`/`Corvettes` and one\n`Draug Flagship Hull` at `Titans`, with no corvette, frigate, cruiser or battleship between.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+        "source": "llm-plan",
+        "plan": "c2-corsair.graph.json",
+        "key": "catalogue",
+        "title": "C2 catalogue and hull access",
+        "concept": "concept:cluster:C2",
+        "span": [
+          603,
+          1189
+        ],
+        "textSha256": "75819046e3be15be08416012aa8e0c04e738f5ac864c40f932ca65affa3129e4",
+        "fileSha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "notes",
+            "dst": "concept:race:Corsairs"
+          },
+          {
+            "rel": "notes",
+            "dst": "concept:race:Draugar"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:module:Bridge"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:race:Corsairs"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:race:Draugar"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:weapon:auto_turets_mk1"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojunlf_d1a11b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "notes",
+          "dst": "concept:race:Corsairs"
+        },
+        {
+          "rel": "notes",
+          "dst": "concept:race:Draugar"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C2"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojunla_db7acf",
+      "kind": "theme",
+      "title": "C2 theme and Blackwake Frigate patch/build",
+      "text": "## Theme\n\nPirate line begins with a tech-file fix, not a layout:\n`python3 specs/mod-patches/0001-corsair-heavyfrigate-hull.py` adds one `UnlockedHull` entry\n(`Corsair/HeavyFrigate`, `<ShipType>Corsair</ShipType>`) to `FrigateConstruction` in every install,\nidempotently. It is a script, not a `.patch`, because the folder `Technology/Ship construction/` has a\nspace. Reapply after a reinstall.\n\n`LLM-Blackwake Frigate mk1` (200 cells, rung 510, build 794, 100 % fill) mounts 7 x `auto_turets_mk1`,\nBridge, 6 x `Fighter_Shield`, 2 x `Fusion Reactor`, 9 x `CombatEngine_2x1`; flew 0W 0D 4L at `cor-`,\n0-7 connected hits against the 10,000-range Ancient Frigate.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+        "source": "llm-plan",
+        "plan": "c2-corsair.graph.json",
+        "key": "theme",
+        "title": "C2 theme and Blackwake Frigate patch/build",
+        "concept": "concept:cluster:C2",
+        "span": [
+          1191,
+          1850
+        ],
+        "textSha256": "90264379b78a5ad1b51c07a72409618e793707933dbbdef6b8a5e6c1a017d624",
+        "fileSha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "produces",
+            "dst": "concept:ship:LLM-Blackwake Frigate mk1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojunlf_d1a11b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "produces",
+          "dst": "concept:ship:LLM-Blackwake Frigate mk1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojunlc_b50221",
+      "kind": "gaps",
+      "title": "C2 gaps",
+      "text": "## Gaps\n\nC2 is the only cluster that stops before E6 (nothing past 13,000), 25 of 29 designs are broken, and 12\nroles have never had a design. Draugar has no hull at any rung and cannot be built.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+        "source": "llm-plan",
+        "plan": "c2-corsair.graph.json",
+        "key": "gaps",
+        "title": "C2 gaps",
+        "concept": "concept:cluster:C2",
+        "span": [
+          1852,
+          2047
+        ],
+        "textSha256": "4e463c737004aaeb9928288d6d9c514dbaa1a4e3bfd58608ed57e3090fcefb73",
+        "fileSha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C2"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojunlf_d1a11b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C2"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojunld_c31259",
+      "kind": "tool",
+      "title": "C2 printed by",
+      "text": "## Printed by\n\n`docs/status.md` and `docs/roster.md` (scan); `python3 tools/race-brief.py --race Corsairs --json` for\nthe patched hull and rung.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c2-corsair.md",
+        "source": "llm-plan",
+        "plan": "c2-corsair.graph.json",
+        "key": "printed-by",
+        "title": "C2 printed by",
+        "concept": "concept:cluster:C2",
+        "span": [
+          2049,
+          2193
+        ],
+        "textSha256": "8c23072ff73333fae7b963e39e2991d4406a5e5d5379bca4659ce319447cc857",
+        "fileSha256": "14322c77fae039eb9ef9d040f080c85f9916e4489954abd9a7da594caf8385ee",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C2"
+          },
+          {
+            "rel": "see_also",
+            "dst": "file:skill/references/mods/stsa/docs/status.md"
+          },
+          {
+            "rel": "see_also",
+            "dst": "file:skill/references/mods/stsa/docs/roster.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c2-corsair.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojunlf_d1a11b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/mods/stsa/docs/roster.md"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/mods/stsa/docs/status.md"
+        }
+      ]
+    }
+  ]
+}

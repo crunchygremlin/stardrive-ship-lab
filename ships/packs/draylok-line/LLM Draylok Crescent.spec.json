@@ -3,8 +3,77 @@
  "hull": "Draylok/Crescent",
  "role": "corvette",
  "style": "Draylok",
- "combatState": "ShortRange",
+ "combatState": "Artillery",
  "strict": false,
+ "seed": 5,
+ "slack": 0.0,
+ "preplace": [
+  [
+   4,
+   1,
+   "NuclearReactorMed"
+  ],
+  [
+   4,
+   4,
+   "WarpEngine_2x2"
+  ],
+  [
+   3,
+   5,
+   "Engine"
+  ],
+  [
+   6,
+   5,
+   "Engine"
+  ],
+  [
+   0,
+   2,
+   "HVVulcanCannon"
+  ],
+  [
+   1,
+   3,
+   "HVVulcanCannon"
+  ],
+  [
+   2,
+   4,
+   "Cockpit"
+  ],
+  [
+   4,
+   0,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   5,
+   0,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   9,
+   2,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   8,
+   3,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   0,
+   4,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   6,
+   3,
+   "RocketLauncher"
+  ]
+ ],
  "modules": [
   [
    "Cockpit",
@@ -15,11 +84,11 @@
    1
   ],
   [
-   "Engine",
-   4
+   "WarpEngine_2x2",
+   1
   ],
   [
-   "IonCannon1x2",
+   "Engine",
    2
   ],
   [
@@ -28,15 +97,15 @@
   ],
   [
    "OrdnanceLockerSmall",
-   6
+   5
   ],
   [
-   "SteelArmorSmall",
-   40
+   "Structure",
+   12
   ],
   [
-   "Internal Bulkhead",
-   10
+   "RocketLauncher",
+   1
   ]
  ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "stardrive-ship-lab-mcp",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "description": "MCP server for the StarDrive ship lab: reads and writes the ship-lab Mosan graph (project shiplab). No content files. Graph test suite in test-graph.js (mosan: p_mxrb6gr4_dbdd8e).",
   "bin": { "stardrive-ship-lab-mcp": "server.js" },
   "main": "server.js",

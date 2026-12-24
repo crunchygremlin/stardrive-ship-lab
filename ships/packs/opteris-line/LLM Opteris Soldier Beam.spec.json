@@ -1,0 +1,23 @@
+{
+ "name": "LLM Opteris Soldier Beam",
+ "hull": "Opteris/Soldier",
+ "role": "frigate",
+ "style": "Opteris",
+ "combatState": "ShortRange",
+ "strict": false,
+ "seed": 5,
+ "slack": 0.0,
+ "modules": [
+  ["Cockpit", 1],
+  ["Sensor1x2", 1],
+  ["Extreme Fusion Reactor", 3],
+  ["CombatEngine_2x1", 1],
+  ["WarpEngine_2x2", 1],
+  ["FrigateEngine", 1],
+  ["Shield_1KW", 2],
+  ["FusionTurret2x2", 6],
+  ["LaserCannon", 2],
+  ["CompositeAlloys Small", 80],
+  ["Internal Bulkhead", 30]
+ ]
+}

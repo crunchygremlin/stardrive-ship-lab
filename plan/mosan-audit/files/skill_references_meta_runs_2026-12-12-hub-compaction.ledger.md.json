@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md",
+  "file_node": {
+    "id": "n_mxok6dcx_b5158b",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md as graph nodes (5 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md",
+      "sha256": "28ce58bec5e1fa68a226b9ad6b6bf4000da791fe03f94a18732fec76a63a17c2",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 3769,
+      "nodes": [
+        {
+          "id": "n_mxok6dcj_d56f3c",
+          "key": "run-ledger-hub-compaction-sentinel-reload-lab-core",
+          "title": "Run ledger — hub compaction sentinel + reload (lab-core SPEC §9)",
+          "kind": "resource-section",
+          "textSha256": "931d88aa6fbbc534b37442fc5626f63a4de25c528f5c6f121fd19ab9f0a81b7a"
+        },
+        {
+          "id": "n_mxok6dcs_11d0a8",
+          "key": "phase-1-analyst-numbers-only",
+          "title": "Phase 1 — Analyst (numbers only)",
+          "kind": "inventory",
+          "textSha256": "7cb5ba7fda45ba4e25ad34d034513a74df99b4595fa315d40eb73a5bb2c85d34"
+        },
+        {
+          "id": "n_mxok6dct_1742fa",
+          "key": "phase-2-theorist-falsifiable-hypotheses",
+          "title": "Phase 2 — Theorist (falsifiable hypotheses)",
+          "kind": "resource-section",
+          "textSha256": "2d69f915d38c5a1281df45dca317ae3d4a312478bfa85cb0243e9a388b9082b0"
+        },
+        {
+          "id": "n_mxok6dcv_b0883b",
+          "key": "phase-3-decider-execution-log",
+          "title": "Phase 3 — Decider (execution log)",
+          "kind": "resource-section",
+          "textSha256": "6eb7ee7984ae3e377d457f9cdf195fdab683be763ea8360e86991bac2159f953"
+        },
+        {
+          "id": "n_mxok6dcw_4f85d8",
+          "key": "phase-4-consolidator-strategic-lesson",
+          "title": "Phase 4 — Consolidator (strategic lesson)",
+          "kind": "resource-section",
+          "textSha256": "eb84f1079c02cc0d1a1b63e4b177a894d3b008e00ca6667e341ec4b5e9ca1647"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dcj_d56f3c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dcs_11d0a8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dct_1742fa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dcv_b0883b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dcw_4f85d8"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dcj_d56f3c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dcs_11d0a8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dct_1742fa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dcv_b0883b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dcw_4f85d8"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6dcj_d56f3c",
+      "kind": "resource-section",
+      "title": "Run ledger — hub compaction sentinel + reload (lab-core SPEC §9)",
+      "text": "# Run ledger — hub compaction sentinel + reload (lab-core SPEC §9)\n\ndate: 2026-12-12\nslug: hub-compaction\nkind: process / compaction detection (MOSAN follow-on)",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "run-ledger-hub-compaction-sentinel-reload-lab-core",
+        "title": "Run ledger — hub compaction sentinel + reload (lab-core SPEC §9)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md",
+        "span": [
+          0,
+          160
+        ],
+        "textSha256": "931d88aa6fbbc534b37442fc5626f63a4de25c528f5c6f121fd19ab9f0a81b7a",
+        "fileSha256": "28ce58bec5e1fa68a226b9ad6b6bf4000da791fe03f94a18732fec76a63a17c2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dcx_b5158b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dcs_11d0a8",
+      "kind": "inventory",
+      "title": "Phase 1 — Analyst (numbers only)",
+      "text": "## Phase 1 — Analyst (numbers only)\n\n- Hub `AGENTS.md` start-of-session: 3 steps (read PROJECTS.md, read memory/<project>.md, refresh dashboard). No compaction sentinel, no reload protocol. (verified by grep: no `HUB-COMPACT`, no `sentinel` in `~/Code/AGENTS.md` / `lab-core/` before change.)\n- Shiplab already had: `SENTINEL: SHIPLAB-MCP-v1` at `skill/SKILL.md:9`; reload protocol at `skill/SKILL.md:1216` (\"Reload on compaction\") referencing `shiplab_status` MCP. MCP tools (`shiplab_search/read/status`) present in `mcp/server.js` + `mcp/README.md`; server serves files live from disk (no symlink farm).\n- Audit instrument before change: 9 checks (A1-A6, B1-B3), all GREEN on live tree.\n- Files changed: `AGENTS.md` (+sentinel + reload section), `lab-core/SPEC.md` (+§9), `lab-core/README.md` (+adoption step 10 + summary line), `lab-core/templates/audit.md` (+B2 row), `stardrive-ship-lab/mcp/audit.js` (+B4), `stardrive-ship-lab/skill/references/meta/audit.md` (+B4 row), `stardrive-ship-lab/mcp/test-audit.js` (+B4 verdict/existence/live assertions), `stardrive-ship-lab/mcp/test-lab-core.js` (+sentinel/reload wiring assertions), `memory/lab-core.md` (note).\n- No production/game code changed.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-1-analyst-numbers-only",
+        "title": "Phase 1 — Analyst (numbers only)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md",
+        "span": [
+          162,
+          1362
+        ],
+        "textSha256": "7cb5ba7fda45ba4e25ad34d034513a74df99b4595fa315d40eb73a5bb2c85d34",
+        "fileSha256": "28ce58bec5e1fa68a226b9ad6b6bf4000da791fe03f94a18732fec76a63a17c2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dcx_b5158b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dct_1742fa",
+      "kind": "resource-section",
+      "title": "Phase 2 — Theorist (falsifiable hypotheses)",
+      "text": "## Phase 2 — Theorist (falsifiable hypotheses)\n\n- H1: a sentinel+reload at hub entry point reduces risk of post-compaction stale-memory action (T0 = PROJECTS.md + memory/<project>.md + project entry point re-read). Overturns if a real compaction occurs and the agent still acts on stale state because it missed the sentinel or the reload missed a needed artefact.\n- H2: audit B4 (sentinel present + reload section present + pinned by test) catches accidental removal/drift of the compaction path. Overturns if sentinel is removed and audit still reports GREEN.\n- Budget: process change only (no flights). Reserve step for running full test suites + audit --append.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-2-theorist-falsifiable-hypotheses",
+        "title": "Phase 2 — Theorist (falsifiable hypotheses)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md",
+        "span": [
+          1364,
+          2028
+        ],
+        "textSha256": "2d69f915d38c5a1281df45dca317ae3d4a312478bfa85cb0243e9a388b9082b0",
+        "fileSha256": "28ce58bec5e1fa68a226b9ad6b6bf4000da791fe03f94a18732fec76a63a17c2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dcx_b5158b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dcv_b0883b",
+      "kind": "resource-section",
+      "title": "Phase 3 — Decider (execution log)",
+      "text": "## Phase 3 — Decider (execution log)\n\n- Added `HUB-COMPACT-v1` sentinel comment + `SENTINEL: HUB-COMPACT-v1` and \"Reload on compaction\" section to `~/Code/AGENTS.md` (kept pre-existing uncommitted wall-rule diff intact; only additive hunks).\n- Added lab-core `SPEC.md` §9 \"Compaction detection\" (sentinel form, reload protocol requirement, both-apply rule, compaction = audit trigger event).\n- Updated `lab-core/README.md` summary and adoption checklist step 10.\n- Added B2 compaction row to `lab-core/templates/audit.md`.\n- Extended `stardrive-ship-lab/mcp/audit.js` with B4: checks SKILL.md contains `SENTINEL: SHIPLAB-MCP-v1` and `Reload on compaction`, and that `mcp/test-lab-core.js` pins the sentinel string.\n- Extended `test-audit.js` (B4 in expected ids + live pass) and `test-lab-core.js` (SKILL.md sentinel + reload wiring assertions).\n- Tests: `node mcp/test-lab-core.js` ALL PASS exit 0 (1151 checks, 252 chronicle words, 109 catalog files); `node mcp/test-client.js` ALL PASS exit 0; `node mcp/test-audit.js` ALL PASS exit 0 (live 10/10). `node mcp/audit.js --append` -> GREEN A:6/6 B:4/4.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-3-decider-execution-log",
+        "title": "Phase 3 — Decider (execution log)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md",
+        "span": [
+          2030,
+          3132
+        ],
+        "textSha256": "6eb7ee7984ae3e377d457f9cdf195fdab683be763ea8360e86991bac2159f953",
+        "fileSha256": "28ce58bec5e1fa68a226b9ad6b6bf4000da791fe03f94a18732fec76a63a17c2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dcx_b5158b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dcw_4f85d8",
+      "kind": "resource-section",
+      "title": "Phase 4 — Consolidator (strategic lesson)",
+      "text": "## Phase 4 — Consolidator (strategic lesson)\n\n- Lesson: compaction detection is an entry-point pair — a sentinel (tripwire) plus a reload protocol (the action). Hub now has it (`HUB-COMPACT-v1`) mirroring shiplab (`SHIPLAB-MCP-v1`); SPEC §9 makes it a core contract so future instances inherit it.\n- OPEN: H1 not exercised by a real compaction yet (overturn: real compaction where reload is missed or insufficient). B4 is a static presence check, not a behavioural proof.\n- Next: on the next real compaction or long session, confirm the reload actually happens; if a needed artefact is missed, add it to the reload list and to B4's instrument.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-4-consolidator-strategic-lesson",
+        "title": "Phase 4 — Consolidator (strategic lesson)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md",
+        "span": [
+          3134,
+          3777
+        ],
+        "textSha256": "eb84f1079c02cc0d1a1b63e4b177a894d3b008e00ca6667e341ec4b5e9ca1647",
+        "fileSha256": "28ce58bec5e1fa68a226b9ad6b6bf4000da791fe03f94a18732fec76a63a17c2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dcx_b5158b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md"
+        }
+      ]
+    }
+  ]
+}

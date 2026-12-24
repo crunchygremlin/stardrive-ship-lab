@@ -1,0 +1,407 @@
+{
+  "file_path": "skill/references/mods/stsa/records/tech-crawl.md",
+  "file_node": {
+    "id": "n_mxok6irt_10b8a7",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/tech-crawl.md as graph nodes (6 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/tech-crawl.md",
+      "sha256": "81856f196072a76f5c78fefcf8ac27feccc9866c87e877afd1a059771be33b0f",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 5280,
+      "nodes": [
+        {
+          "id": "n_mxok6ira_f37236",
+          "key": "stsa-tech-crawl",
+          "title": "STSA tech crawl",
+          "kind": "result",
+          "textSha256": "05555ec6cf1efbba1c33443394f9dcbc8f16f55cd1283b76eec12a26845d6197"
+        },
+        {
+          "id": "n_mxok6irj_4522c7",
+          "key": "races-and-rungs",
+          "title": "Races and rungs",
+          "kind": "resource-section",
+          "textSha256": "8eaec20dd782b27d37d0c061bf03e6102d4fb4ce0522adc896eb3a31e0088658"
+        },
+        {
+          "id": "n_mxok6irn_565664",
+          "key": "bench",
+          "title": "Bench",
+          "kind": "resource-section",
+          "textSha256": "7da8af045dee800d5d440684c92e9ba5c2723db08f999e0a46ee131a07c0b419"
+        },
+        {
+          "id": "n_mxok6irp_dc76a0",
+          "key": "running-it",
+          "title": "Running it",
+          "kind": "resource-section",
+          "textSha256": "b026bc07f4a090dc051050a8ccd6aaaf6508fdb932284957c01e943777d0885c"
+        },
+        {
+          "id": "n_mxok6irq_8c099f",
+          "key": "result-2026-12-03",
+          "title": "Result (2026-12-03)",
+          "kind": "result",
+          "textSha256": "2e74fe57a669d2c43b84bee8671ef053a4c1f410631a322e9119e9989a483c24"
+        },
+        {
+          "id": "n_mxok6irs_679197",
+          "key": "artifacts",
+          "title": "Artifacts",
+          "kind": "resource-section",
+          "textSha256": "02012152b88c8213461bd0dc4428adae3332464c852728ad1a2c298d55022b20"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ira_f37236"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6irj_4522c7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6irn_565664"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6irp_dc76a0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6irq_8c099f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6irs_679197"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ira_f37236"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6irj_4522c7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6irn_565664"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6irp_dc76a0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6irq_8c099f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6irs_679197"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/tech-crawl.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok6ira_f37236",
+      "kind": "result",
+      "title": "STSA tech crawl",
+      "text": "# STSA tech crawl\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nOne design per rung, every researchable race, to the end of its tech tree, flown\nagainst the same Remnant bench in a fixed 60 s window. The point is the curve:\neach rung should deal at least as much damage as the one below it and lose no\nmore of its hull doing so.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/tech-crawl.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stsa-tech-crawl",
+        "title": "STSA tech crawl",
+        "concept": "concept:file:skill__references__mods__stsa__records__tech-crawl.md",
+        "span": [
+          0,
+          442
+        ],
+        "textSha256": "05555ec6cf1efbba1c33443394f9dcbc8f16f55cd1283b76eec12a26845d6197",
+        "fileSha256": "81856f196072a76f5c78fefcf8ac27feccc9866c87e877afd1a059771be33b0f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/tech-crawl.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6irt_10b8a7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6irj_4522c7",
+      "kind": "resource-section",
+      "title": "Races and rungs",
+      "text": "## Races and rungs\n\n17 races research hulls; Draugar has no hull at any rung and is out, and the\nRemnant is the bench rather than a line. Corsairs and Orion Syndicate only ever\nreach the patched `Corsair/HeavyFrigate` hull, so they have two rungs each.\n\nA **rung** is a hull that grows the race's maximum affordable combat hull.\nSmaller hulls at the same reach are branches, not rungs, so they are not flown.\nRung 0 is the free starter hull. The last rung is a second fit at the race's\nmaximum affordable module reach, and is dropped when it is identical to the rung\nbelow it — which is why 114 planned steps became 99 designs.\n\nEach fit:\n\n- guns ranked by the compiler's own module dps per cell, weighted by\n  `min(range, 9000) / 9000`. The brief's `dps` is per salvo for some families\n  (plasma prices at 700/cell and lands 140), so it cannot be used for this.\n  Guns under 90° of arc are skipped; a gun that will not fit the hull falls\n  through to the next candidate.\n- 35% of the hull's cells to guns, up to 120 mounts.\n- remaining cells split between the best affordable plate and shield, one\n  command module, one engine, and plants for the draw.\n- `Combat: Artillery` when the gun reaches 9,000 or more, otherwise\n  `ShortRange`; the build supplies `ModName`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/tech-crawl.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "races-and-rungs",
+        "title": "Races and rungs",
+        "concept": "concept:file:skill__references__mods__stsa__records__tech-crawl.md",
+        "span": [
+          444,
+          1711
+        ],
+        "textSha256": "8eaec20dd782b27d37d0c061bf03e6102d4fb4ce0522adc896eb3a31e0088658",
+        "fileSha256": "81856f196072a76f5c78fefcf8ac27feccc9866c87e877afd1a059771be33b0f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/tech-crawl.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6irt_10b8a7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6irn_565664",
+      "kind": "resource-section",
+      "title": "Bench",
+      "text": "## Bench\n\n`Support Drone`, `Medium Ancient Bomber`, `Ancient Frigate`, both seats, 60 s\ncap, tag `crawl-<race-slug>-<reach>`. Six flights per design, 594 flights for the\nfull campaign.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/tech-crawl.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "bench",
+        "title": "Bench",
+        "concept": "concept:file:skill__references__mods__stsa__records__tech-crawl.md",
+        "span": [
+          1713,
+          1897
+        ],
+        "textSha256": "7da8af045dee800d5d440684c92e9ba5c2723db08f999e0a46ee131a07c0b419",
+        "fileSha256": "81856f196072a76f5c78fefcf8ac27feccc9866c87e877afd1a059771be33b0f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/tech-crawl.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6irt_10b8a7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6irp_dc76a0",
+      "kind": "resource-section",
+      "title": "Running it",
+      "text": "## Running it\n\n    python3 scripts/stsa/tech-crawl.py --plan --all\n    python3 scripts/stsa/tech-crawl.py --clean --build --all        # 99 designs, ~4 min\n    python3 scripts/stsa/tech-crawl.py --spec                       # records/crawl-all.txt\n    bash scripts/stsa/arena-parallel.sh records/crawl-all.txt 12 60 4 # 594 flights, ~67 s\n    python3 scripts/stsa/tech-crawl.py --score                      # records/crawl-ledger.md\n\nUse `--races Cordrazine` (or any race name) on `--plan`, `--build`, `--spec` and\n`--score` to work a single line. `--clean` removes the built and installed crawl\ndesigns but keeps the specs and the ledger.\n\nFull (non-LITE) runs write `duel-*.json`, which carry the hull's own health and\nthe per-sample health. The ledger reads `taken/hp` from those: absolute damage\ntaken grows with the hull, so comparing it directly would fail every step. A\nstep passes when `dealt` does not fall by more than 5% and `taken/hp` does not\nrise by more than 5% against the previous rung of the same race.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/tech-crawl.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "running-it",
+        "title": "Running it",
+        "concept": "concept:file:skill__references__mods__stsa__records__tech-crawl.md",
+        "span": [
+          1899,
+          2919
+        ],
+        "textSha256": "b026bc07f4a090dc051050a8ccd6aaaf6508fdb932284957c01e943777d0885c",
+        "fileSha256": "81856f196072a76f5c78fefcf8ac27feccc9866c87e877afd1a059771be33b0f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/tech-crawl.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6irt_10b8a7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6irq_8c099f",
+      "kind": "result",
+      "title": "Result (2026-12-03)",
+      "text": "## Result (2026-12-03)\n\n17 races, 99 designs, 594 flights, 8.9 flights/s, 67 s of arena time. 59 of the\n82 transitions pass, 17 are base rungs, 23 fail:\n\n| race | rungs | pass | failing rungs |\n|---|---:|---:|---|\n| Cardassia | 8 | 5 | 1,280 hp share up; 6,600 hp share up |\n| Cordrazine | 6 | 3 | 1,380 hp share up; 23,881 dealt down |\n| Corsairs | 2 | 1 | - |\n| Dominion | 6 | 5 | - |\n| Draylok | 6 | 3 | 1,380 hp share up; 23,881 dealt down |\n| FreeBorg | 7 | 5 | 480 hp share up |\n| Human | 6 | 3 | 380 hp share up; 23,781 dealt down |\n| Klingon | 7 | 5 | 14,781 hp share up |\n| Kulrathi | 7 | 4 | 380 hp share up; 23,781 dealt down |\n| Opteris | 6 | 4 | 380 hp share up |\n| Orion Syndicate | 2 | 1 | - |\n| Pollops | 6 | 2 | 480 hp share up; 1,380 hp share up; 23,881 dealt down |\n| Ralyeh | 6 | 3 | 480 hp share up; 23,881 both |\n| Romulan | 6 | 4 | 23,781 both |\n| StarFleet | 6 | 4 | 1,380 hp share up |\n| Vulfen | 6 | 4 | 23,781 dealt down |\n| vulcan | 6 | 3 | 1,380 hp share up; 23,881 dealt down |\n\nTwo patterns in the failures:\n\n- **hp share up at the small-to-mid jumps** (380–1,380). The new hull is bigger\n  but the fit spends the extra cells on guns, not on plates, PD or shields, so\n  the share of hull lost rises. This is a fit problem, and the next pass should\n  hold a floor on armour/PD before adding mounts.\n- **dealt down at the top rung** (23,781–23,881). All three bench opponents die\n  before the window ends at this reach, so `dealt` is capped by the target's\n  hull, not by the design's output. A drop here is a saturation artifact, not a\n  worse ship; time-to-kill is the right measure and the arena only records the\n  window. The rows show hp% 98–100 and exchanges of 40:1 and up.\n\nThe fix list is therefore the 14 `hp share up` steps; the top-rung `dealt down`\nrows need a shorter bench or a kill-time read before they can mean anything.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/tech-crawl.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "result-2026-12-03",
+        "title": "Result (2026-12-03)",
+        "concept": "concept:file:skill__references__mods__stsa__records__tech-crawl.md",
+        "span": [
+          2921,
+          4788
+        ],
+        "textSha256": "2e74fe57a669d2c43b84bee8671ef053a4c1f410631a322e9119e9989a483c24",
+        "fileSha256": "81856f196072a76f5c78fefcf8ac27feccc9866c87e877afd1a059771be33b0f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/tech-crawl.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6irt_10b8a7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6irs_679197",
+      "kind": "resource-section",
+      "title": "Artifacts",
+      "text": "## Artifacts\n\n- `designs/crawl/<race-slug>/*.design` — the 99 ships.\n- `~/Code/STSA-Ship/specs/crawl/crawl-<race>.txt` — six flights per design for one race.\n- `records/crawl-all.txt` — the whole campaign.\n- `~/Code/STSA-Ship/specs/layouts/crawl-*.layout` — generated layouts, one per design.\n- `records/crawl-ledger.md` — the ledger above, rewritten by `--score`.\n- `stardrives/stardriveN/game/Mods/Star Trek/ShipDesigns/Crawl/` — installed\n  copies; `combat-data/duel-*.json` holds the raw flights.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/tech-crawl.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "artifacts",
+        "title": "Artifacts",
+        "concept": "concept:file:skill__references__mods__stsa__records__tech-crawl.md",
+        "span": [
+          4790,
+          5290
+        ],
+        "textSha256": "02012152b88c8213461bd0dc4428adae3332464c852728ad1a2c298d55022b20",
+        "fileSha256": "81856f196072a76f5c78fefcf8ac27feccc9866c87e877afd1a059771be33b0f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/tech-crawl.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6irt_10b8a7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__tech-crawl.md"
+        }
+      ]
+    }
+  ]
+}

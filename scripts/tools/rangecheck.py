@@ -20,7 +20,7 @@ import json
 import os
 import statistics as st
 
-DATA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive'), 'combat-data')
 
 
 def read_samples(path):

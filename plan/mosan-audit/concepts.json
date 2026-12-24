@@ -1,0 +1,1816 @@
+[
+  {
+    "concept": "concept:file:skill__references__BOMBER-SCENARIOS.md",
+    "family": "file",
+    "link_count": 202,
+    "example_sources": [
+      "n_mxok70nb_890f7c",
+      "n_mxok70ne_673f16",
+      "n_mxok70nf_788ed7",
+      "n_mxok70nh_bcbe5d",
+      "n_mxok70nj_6830eb"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__SKILL.md",
+    "family": "file",
+    "link_count": 96,
+    "example_sources": [
+      "n_mxq4l37w_055ee0",
+      "n_mxq4l381_87571f",
+      "n_mxq4l382_3bf510",
+      "n_mxq4l384_6d42f4",
+      "n_mxq4l386_5fbecc"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+    "family": "file",
+    "link_count": 70,
+    "example_sources": [
+      "n_mxok6hkv_8e2eba",
+      "n_mxok6hl3_089937",
+      "n_mxok6hl6_5495da",
+      "n_mxok6hl7_1ab14f",
+      "n_mxok6hl9_7de36e"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__evolution__ARCHETYPES.md",
+    "family": "file",
+    "link_count": 56,
+    "example_sources": [
+      "n_mxok710p_c29e9b",
+      "n_mxok710z_be288c",
+      "n_mxok7113_3432cd",
+      "n_mxok7114_5bd77f",
+      "n_mxok7116_bc0d68"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__nn__SCHEMA.md",
+    "family": "file",
+    "link_count": 48,
+    "example_sources": [
+      "n_mxok72ie_b556ed",
+      "n_mxok72im_dd1300",
+      "n_mxok72io_197b1d",
+      "n_mxok72iq_d1ea4e",
+      "n_mxok72ir_884e10"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+    "family": "file",
+    "link_count": 44,
+    "example_sources": [
+      "n_mxok71g8_b3f1d0",
+      "n_mxok71gh_9c139a",
+      "n_mxok71gj_d1934d",
+      "n_mxok71gk_ca5959",
+      "n_mxok71gm_02a0fb"
+    ]
+  },
+  {
+    "concept": "concept:file:skills__fleet-design__SKILL.md",
+    "family": "file",
+    "link_count": 44,
+    "example_sources": [
+      "n_mxq4l3ei_64668d",
+      "n_mxq4l3er_766d2a",
+      "n_mxq4l3ex_e34078",
+      "n_mxq4l3ey_69f903",
+      "n_mxq4l3f0_357892"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C1",
+    "family": "cluster",
+    "link_count": 39,
+    "example_sources": [
+      "n_mxofstbe_ded50c",
+      "n_mxofstbi_dbd6b8",
+      "n_mxofstbj_77c529",
+      "n_mxofstbk_244042",
+      "n_mxofstbm_6ee896"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+    "family": "file",
+    "link_count": 38,
+    "example_sources": [
+      "n_mxok71vw_f97bce",
+      "n_mxok71w7_d9bb09",
+      "n_mxok71wa_afa7dc",
+      "n_mxok71wd_d77cfe",
+      "n_mxok71wj_998158"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+    "family": "file",
+    "link_count": 36,
+    "example_sources": [
+      "n_mxok6gt1_cd4b2a",
+      "n_mxok6gt9_fe6876",
+      "n_mxok6gta_237dd9",
+      "n_mxok6gtc_19aba1",
+      "n_mxok6gtd_1dc612"
+    ]
+  },
+  {
+    "concept": "concept:hull:Type V",
+    "family": "hull",
+    "link_count": 33,
+    "example_sources": [
+      "n_mxpwmdex_347c35",
+      "n_mxpwmdf4_2ffa28",
+      "n_mxpwmp39_3b5972",
+      "n_mxpwy29q_63136c",
+      "n_mxpwy5nj_691c89"
+    ]
+  },
+  {
+    "concept": "concept:race:Vulfen",
+    "family": "race",
+    "link_count": 33,
+    "example_sources": [
+      "n_mxofstcb_4ae793",
+      "n_mxofstck_a69946",
+      "n_mxpwmdf4_2ffa28",
+      "n_mxpwmp39_3b5972",
+      "n_mxpwy29q_63136c"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__fleet-lab-README.md",
+    "family": "file",
+    "link_count": 32,
+    "example_sources": [
+      "n_mxok71o5_d0f58c",
+      "n_mxok71od_a1d2f5",
+      "n_mxok71og_93d763",
+      "n_mxok71oh_29fa8d",
+      "n_mxok71oj_23325f"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+    "family": "file",
+    "link_count": 30,
+    "example_sources": [
+      "n_mxok723o_a25050",
+      "n_mxok723w_19716b",
+      "n_mxok7240_b08a8b",
+      "n_mxok7242_8dc6b7",
+      "n_mxok7244_e3073e"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+    "family": "file",
+    "link_count": 30,
+    "example_sources": [
+      "n_mxok6lhe_504f58",
+      "n_mxok6lhl_93acb6",
+      "n_mxok6lhn_2cb455",
+      "n_mxok6lho_30903b",
+      "n_mxok6lhq_4d5f32"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+    "family": "file",
+    "link_count": 28,
+    "example_sources": [
+      "n_mxok6iy1_850a0a",
+      "n_mxok6iy9_caec45",
+      "n_mxok6iyb_30f2ba",
+      "n_mxok6iyc_4237cb",
+      "n_mxok6iye_1b9bbc"
+    ]
+  },
+  {
+    "concept": "concept:meta:knobs",
+    "family": "meta",
+    "link_count": 26,
+    "example_sources": [
+      "n_mxok4adx_368dc1",
+      "n_mxok4ae0_7b57de",
+      "n_mxok4ae2_98a9bd",
+      "n_mxok4ae3_adf687",
+      "n_mxok4ae5_e3eb2b"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C11",
+    "family": "cluster",
+    "link_count": 24,
+    "example_sources": [
+      "n_mxok28ad_14fa9c",
+      "n_mxok28al_ff4fad",
+      "n_mxok28an_3d69bd",
+      "n_mxok28ao_cc2e22",
+      "n_mxok28aq_03b95c"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__evolution__FIELD.md",
+    "family": "file",
+    "link_count": 24,
+    "example_sources": [
+      "n_mxok6awv_fc5db6",
+      "n_mxok6ax4_03a93a",
+      "n_mxok6ax6_2f8fc4",
+      "n_mxok6ax8_7f4128",
+      "n_mxok6ax9_d6bf28"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+    "family": "file",
+    "link_count": 22,
+    "example_sources": [
+      "n_mxok7190_41f8a6",
+      "n_mxok719a_919e5b",
+      "n_mxok719d_029524",
+      "n_mxok719f_07ef4a",
+      "n_mxok719g_e90467"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+    "family": "file",
+    "link_count": 22,
+    "example_sources": [
+      "n_mxok72b5_412434",
+      "n_mxok72bd_f43ea6",
+      "n_mxok72bg_d0ce4c",
+      "n_mxok72bh_58f313",
+      "n_mxok72bj_324739"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+    "family": "file",
+    "link_count": 22,
+    "example_sources": [
+      "n_mxok6jun_d2ac46",
+      "n_mxok6juu_d0cfe5",
+      "n_mxok6juv_d3f86f",
+      "n_mxok6juy_a964fa",
+      "n_mxok6juz_342378"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+    "family": "file",
+    "link_count": 20,
+    "example_sources": [
+      "n_mxok6h75_13f417",
+      "n_mxok6h7b_01ab54",
+      "n_mxok6h7d_1e083b",
+      "n_mxok6h7f_01a553",
+      "n_mxok6h7h_8e6710"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+    "family": "file",
+    "link_count": 20,
+    "example_sources": [
+      "n_mxok6i08_240e3c",
+      "n_mxok6i0g_be8447",
+      "n_mxok6i0i_9f6a3e",
+      "n_mxok6i0k_b8920e",
+      "n_mxok6i0l_fe1e50"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__operations__civilian-orbital.md",
+    "family": "file",
+    "link_count": 20,
+    "example_sources": [
+      "n_mxok72q6_9dce5b",
+      "n_mxok72qg_22be61",
+      "n_mxok72qj_cd1802",
+      "n_mxok72ql_321356",
+      "n_mxok72qn_6d64c9"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__evolution__STANCES.md",
+    "family": "file",
+    "link_count": 18,
+    "example_sources": [
+      "n_mxok6bar_a7bfea",
+      "n_mxok6bb0_4bbd36",
+      "n_mxok6bb2_cf7911",
+      "n_mxok6bb3_82042c",
+      "n_mxok6bb5_e54209"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__kestrel5-report.md",
+    "family": "file",
+    "link_count": 18,
+    "example_sources": [
+      "n_mxok6c1w_16206d",
+      "n_mxok6c24_0cbfcf",
+      "n_mxok6c26_bc8b46",
+      "n_mxok6c27_d1d6d8",
+      "n_mxok6c29_0b97f1"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__evidence.md",
+    "family": "file",
+    "link_count": 18,
+    "example_sources": [
+      "n_mxok6ct3_745136",
+      "n_mxok6ctc_78a445",
+      "n_mxok6cte_eb6c64",
+      "n_mxok6ctf_19d915",
+      "n_mxok6cth_d5187d"
+    ]
+  },
+  {
+    "concept": "concept:meta:tech-clusters",
+    "family": "meta",
+    "link_count": 18,
+    "example_sources": [
+      "n_mxok5b0a_029fd8",
+      "n_mxok5b0d_9d36f3",
+      "n_mxok5b0f_59d1d6",
+      "n_mxok5b0g_9fef51",
+      "n_mxok5b0j_f0808a"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C2",
+    "family": "cluster",
+    "link_count": 17,
+    "example_sources": [
+      "n_mxojunl2_c9a970",
+      "n_mxojunl5_5a2b12",
+      "n_mxojunl6_35a2ed",
+      "n_mxojunl8_2511e5",
+      "n_mxojunl9_6cfe4e"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__evolution__TECHLINES.md",
+    "family": "file",
+    "link_count": 16,
+    "example_sources": [
+      "n_mxok6bhj_234832",
+      "n_mxok6bhr_37923d",
+      "n_mxok6bhu_d74a63",
+      "n_mxok6bhw_8ba5f3",
+      "n_mxok6bhx_b0fd41"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__training-logic.md",
+    "family": "file",
+    "link_count": 16,
+    "example_sources": [
+      "n_mxok6esg_d06a41",
+      "n_mxok6esp_bb133a",
+      "n_mxok6esr_15a28e",
+      "n_mxok6ess_528cd6",
+      "n_mxok6esu_5427c6"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+    "family": "file",
+    "link_count": 16,
+    "example_sources": [
+      "n_mxok6f5m_60623d",
+      "n_mxok6f5v_fd8822",
+      "n_mxok6f5w_32de9d",
+      "n_mxok6f5z_27d926",
+      "n_mxok6f60_565dbc"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__orbital-lines.md",
+    "family": "file",
+    "link_count": 16,
+    "example_sources": [
+      "n_mxok6i76_52e2ec",
+      "n_mxok6i7e_73d653",
+      "n_mxok6i7h_6cefff",
+      "n_mxok6i7i_c775a0",
+      "n_mxok6i7k_e6508c"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+    "family": "file",
+    "link_count": 16,
+    "example_sources": [
+      "n_mxok6ie2_19f353",
+      "n_mxok6ieb_43487d",
+      "n_mxok6ied_29f6ad",
+      "n_mxok6ieg_9bc529",
+      "n_mxok6ieh_b930c3"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+    "family": "file",
+    "link_count": 16,
+    "example_sources": [
+      "n_mxok6k7u_a07c8b",
+      "n_mxok6k81_7e8aef",
+      "n_mxok6k83_fa50df",
+      "n_mxok6k85_58d10c",
+      "n_mxok6k86_504b46"
+    ]
+  },
+  {
+    "concept": "concept:module:PowerConduit",
+    "family": "module",
+    "link_count": 16,
+    "example_sources": [
+      "n_mxpwy8oi_6477bb",
+      "n_mxq0hpp0_396719",
+      "n_mxq0t5f8_05b0a6",
+      "n_mxq0t5fe_6d16db",
+      "n_mxq1q3yp_062cfa"
+    ]
+  },
+  {
+    "concept": "concept:module:SteelArmorSmall",
+    "family": "module",
+    "link_count": 16,
+    "example_sources": [
+      "n_mxojvzat_6a8b96",
+      "n_mxpwmp39_3b5972",
+      "n_mxq0hpm3_8ace84",
+      "n_mxq1q3sp_b3c12a",
+      "n_mxq1q4mv_55b273"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C4",
+    "family": "cluster",
+    "link_count": 15,
+    "example_sources": [
+      "n_mxlsj5o3_d9f98a",
+      "n_mxlsjb83_a15196",
+      "n_mxlsjghw_de60f8",
+      "n_mxojwjvi_e81852",
+      "n_mxojwjvl_0030ea"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C9",
+    "family": "cluster",
+    "link_count": 15,
+    "example_sources": [
+      "n_mxlrcq1j_ec506b",
+      "n_mxok27wd_e3e345",
+      "n_mxok27wm_50682a",
+      "n_mxok27wo_e65d31",
+      "n_mxok27wq_06d383"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C10",
+    "family": "cluster",
+    "link_count": 14,
+    "example_sources": [
+      "n_mxlspdyl_018caf",
+      "n_mxltd2r0_36d4db",
+      "n_mxok283l_240716",
+      "n_mxok283u_34d894",
+      "n_mxok283v_9965c0"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C3",
+    "family": "cluster",
+    "link_count": 14,
+    "example_sources": [
+      "n_mxojvzan_061629",
+      "n_mxojvzas_b9eb41",
+      "n_mxojvzat_6a8b96",
+      "n_mxojvzav_a39df1",
+      "n_mxojvzaw_2d6f85"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C5",
+    "family": "cluster",
+    "link_count": 14,
+    "example_sources": [
+      "n_mxojxcx5_ca7e3e",
+      "n_mxojxcx8_cfe678",
+      "n_mxojxcxa_9e7135",
+      "n_mxojxcxb_d0cce3",
+      "n_mxojxcxd_ba1597"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__kestrel-report.md",
+    "family": "file",
+    "link_count": 14,
+    "example_sources": [
+      "n_mxok6buu_59be7b",
+      "n_mxok6bv3_5138ce",
+      "n_mxok6bv5_0f02fa",
+      "n_mxok6bv6_0cabd7",
+      "n_mxok6bv8_df5a82"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__instrumentation-knobs.md",
+    "family": "file",
+    "link_count": 14,
+    "example_sources": [
+      "n_mxok6he3_a706a0",
+      "n_mxok6heb_732ead",
+      "n_mxok6hee_455a1e",
+      "n_mxok6heg_9e4a11",
+      "n_mxok6hek_bba363"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md",
+    "family": "file",
+    "link_count": 14,
+    "example_sources": [
+      "n_mxok6hth_c32221",
+      "n_mxok6htp_0a18e0",
+      "n_mxok6htt_335334",
+      "n_mxok6htv_668ae9",
+      "n_mxok6htw_1c265c"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__romulan-line-plan.md",
+    "family": "file",
+    "link_count": 14,
+    "example_sources": [
+      "n_mxok6ikq_fdf254",
+      "n_mxok6iky_2500c0",
+      "n_mxok6il1_7ea31d",
+      "n_mxok6il3_f2c970",
+      "n_mxok6il4_5c178e"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C6",
+    "family": "cluster",
+    "link_count": 13,
+    "example_sources": [
+      "n_mxlrxd1a_8b42e6",
+      "n_mxok27bw_706381",
+      "n_mxok27c0_2db9a7",
+      "n_mxok27c2_bd0050",
+      "n_mxok27c4_2cbfc8"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C7",
+    "family": "cluster",
+    "link_count": 13,
+    "example_sources": [
+      "n_mxlrxd1a_8b42e6",
+      "n_mxok27im_367696",
+      "n_mxok27it_9382d5",
+      "n_mxok27iv_66c92b",
+      "n_mxok27iw_0611c2"
+    ]
+  },
+  {
+    "concept": "concept:module:WarpEngine_2x2",
+    "family": "module",
+    "link_count": 13,
+    "example_sources": [
+      "n_mxok283v_9965c0",
+      "n_mxpwmdex_347c35",
+      "n_mxq0hps1_130d64",
+      "n_mxq0t5f5_1997d1",
+      "n_mxq1q44s_99408a"
+    ]
+  },
+  {
+    "concept": "concept:tool:race-brief.py",
+    "family": "tool",
+    "link_count": 13,
+    "example_sources": [
+      "n_mxofstcx_1e5aac",
+      "n_mxojvzat_6a8b96",
+      "n_mxojvzaz_886220",
+      "n_mxojwjvr_1f84b0",
+      "n_mxojxcxg_1c7f89"
+    ]
+  },
+  {
+    "concept": "concept:cluster:C8",
+    "family": "cluster",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxok27pk_70f9ce",
+      "n_mxok27pt_d388bd",
+      "n_mxok27pv_673723",
+      "n_mxok27px_4a66e6",
+      "n_mxok27py_11e9de"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__chronicle.md",
+    "family": "file",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxok6cmm_de1d28",
+      "n_mxok6cmv_f25a5e",
+      "n_mxok6cmx_05437f",
+      "n_mxok6cmy_f8251a",
+      "n_mxok6cn0_87dfe4"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md",
+    "family": "file",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxok6e8r_b213e6",
+      "n_mxok6e8y_382fc2",
+      "n_mxok6e90_bdd6f9",
+      "n_mxok6e92_37904c",
+      "n_mxok6e94_1ebc2f"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__ladder.md",
+    "family": "file",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxok6fc9_193194",
+      "n_mxok6fci_2eaea3",
+      "n_mxok6fcj_74db0c",
+      "n_mxok6fcl_22a384",
+      "n_mxok6fcm_4de884"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md",
+    "family": "file",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxok6gfm_1db176",
+      "n_mxok6gfs_e4e636",
+      "n_mxok6gfu_db5ed9",
+      "n_mxok6gfv_30afd3",
+      "n_mxok6gfx_9cc45e"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__e4-ships.md",
+    "family": "file",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxok6h0k_0c56c6",
+      "n_mxok6h0u_a456d6",
+      "n_mxok6h0x_900bf0",
+      "n_mxok6h0y_001536",
+      "n_mxok6h10_2a6e48"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__tech-crawl.md",
+    "family": "file",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxok6ira_f37236",
+      "n_mxok6irj_4522c7",
+      "n_mxok6irn_565664",
+      "n_mxok6irp_dc76a0",
+      "n_mxok6irq_8c099f"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__strategies__E1.md",
+    "family": "file",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxok6kl2_62332b",
+      "n_mxok6kl8_6f8d45",
+      "n_mxok6klb_a4d84b",
+      "n_mxok6kld_4ff309",
+      "n_mxok6kle_bd5416"
+    ]
+  },
+  {
+    "concept": "concept:module:CombatEngine_2x2",
+    "family": "module",
+    "link_count": 12,
+    "example_sources": [
+      "n_mxq0t5fe_6d16db",
+      "n_mxq1q4aw_ce79a6",
+      "n_mxq1w0zd_46c3bf",
+      "n_mxq1w0zh_3b898a",
+      "n_mxq1w0zl_d53401"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-12-audit.ledger.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6d68_8a9a14",
+      "n_mxok6d6g_56f8f3",
+      "n_mxok6d6i_b7b652",
+      "n_mxok6d6j_5cef30",
+      "n_mxok6d6k_3137b9"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6dcj_d56f3c",
+      "n_mxok6dcs_11d0a8",
+      "n_mxok6dct_1742fa",
+      "n_mxok6dcv_b0883b",
+      "n_mxok6dcw_4f85d8"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6dj2_6695dd",
+      "n_mxok6dje_69a471",
+      "n_mxok6djg_9729df",
+      "n_mxok6djh_2f30e5",
+      "n_mxok6djj_757712"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6dpn_d0a7f3",
+      "n_mxok6dpw_5b07c9",
+      "n_mxok6dpy_3891c4",
+      "n_mxok6dpz_05f077",
+      "n_mxok6dq1_dcdbf6"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-12-species8472-functional-set.ledger.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6dw0_4c0a77",
+      "n_mxok6dwa_8346cd",
+      "n_mxok6dwd_3bcd6f",
+      "n_mxok6dwe_bbd0bd",
+      "n_mxok6dwg_65e13b"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6e2g_df764f",
+      "n_mxok6e2k_e620cc",
+      "n_mxok6e2l_13178b",
+      "n_mxok6e2m_beccfd",
+      "n_mxok6e2o_bc7254"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6eff_9c0fcd",
+      "n_mxok6efr_b51126",
+      "n_mxok6eft_152f45",
+      "n_mxok6efu_3e5a51",
+      "n_mxok6efv_22558e"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6elt_35b36b",
+      "n_mxok6em1_d3ff31",
+      "n_mxok6em3_11e929",
+      "n_mxok6em5_a1d07b",
+      "n_mxok6em6_475c0c"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__SCHEMA.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6ez4_28d8d1",
+      "n_mxok6ezc_a0bca7",
+      "n_mxok6ezf_17dfce",
+      "n_mxok6ezg_1ac0dd",
+      "n_mxok6ezi_d85141"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6fpg_04a7c9",
+      "n_mxok6fpt_791b29",
+      "n_mxok6fpv_db7adb",
+      "n_mxok6fpw_18978e",
+      "n_mxok6fpy_10742e"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__cluster-board.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6fwa_2553b8",
+      "n_mxok6fwj_2d8884",
+      "n_mxok6fwl_6c465a",
+      "n_mxok6fwm_f58a64",
+      "n_mxok6fwn_4a5bcb"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6g2s_bc84f4",
+      "n_mxok6g30_ef267b",
+      "n_mxok6g32_f2f13d",
+      "n_mxok6g33_4e3130",
+      "n_mxok6g35_dc438f"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__strategies__SCHEMA.md",
+    "family": "file",
+    "link_count": 10,
+    "example_sources": [
+      "n_mxok6kri_753814",
+      "n_mxok6krr_7e3544",
+      "n_mxok6krt_f7ae3d",
+      "n_mxok6kru_b74490",
+      "n_mxok6krw_33e46a"
+    ]
+  },
+  {
+    "concept": "concept:module:Cockpit",
+    "family": "module",
+    "link_count": 9,
+    "example_sources": [
+      "n_mxq0t5f0_bfeb05",
+      "n_mxq1q41s_52fc9b",
+      "n_mxq2bw1s_7693a8",
+      "n_mxq2bw7y_8df6b4",
+      "n_mxq2bwk2_565386"
+    ]
+  },
+  {
+    "concept": "concept:race:FreeBorg",
+    "family": "race",
+    "link_count": 9,
+    "example_sources": [
+      "n_mxlspdyl_018caf",
+      "n_mxmm5w8f_c0d8b4",
+      "n_mxmm5wes_2b8b71",
+      "n_mxmm5zuk_02edf1",
+      "n_mxmm601p_ba3ca4"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__ANALYSIS-PROMPT.md",
+    "family": "file",
+    "link_count": 8,
+    "example_sources": [
+      "n_mxok6aqh_4f763b",
+      "n_mxok6aqo_ff7b1f",
+      "n_mxok6aqq_1b3c48",
+      "n_mxok6aqr_e7a29f"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__evolution__KINETIC-WALK.md",
+    "family": "file",
+    "link_count": 8,
+    "example_sources": [
+      "n_mxok6b3p_b9c5b0",
+      "n_mxok6b3y_f8794c",
+      "n_mxok6b42_d35aef",
+      "n_mxok6b43_064df4"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__fleet__SCHEMA.md",
+    "family": "file",
+    "link_count": 8,
+    "example_sources": [
+      "n_mxok6bof_a60266",
+      "n_mxok6boo_8b0e9a",
+      "n_mxok6boq_8eb375",
+      "n_mxok6bor_8b5e05"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__audit.md",
+    "family": "file",
+    "link_count": 8,
+    "example_sources": [
+      "n_mxok6cf9_1ce766",
+      "n_mxok6cgh_becc89",
+      "n_mxok6cgi_f7b973",
+      "n_mxok6cgk_51a7a1"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__notes.md",
+    "family": "file",
+    "link_count": 8,
+    "example_sources": [
+      "n_mxok6fj1_2d9fb5",
+      "n_mxok6fj9_cdb0fb",
+      "n_mxok6fjb_7a2dc3",
+      "n_mxok6fjc_28d69a"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__movement__SCHEMA.md",
+    "family": "file",
+    "link_count": 8,
+    "example_sources": [
+      "n_mxok6j52_1c4afa",
+      "n_mxok6j5b_f62d27",
+      "n_mxok6j5e_4f206f",
+      "n_mxok6j5f_ab18d7"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__operations__stations-boarding.md",
+    "family": "file",
+    "link_count": 8,
+    "example_sources": [
+      "n_mxok72x6_77bc3f",
+      "n_mxok72xf_e69180",
+      "n_mxok72xi_888d3d",
+      "n_mxok72xk_bb4ab6"
+    ]
+  },
+  {
+    "concept": "concept:race:Dominion",
+    "family": "race",
+    "link_count": 8,
+    "example_sources": [
+      "n_mxlsj5o3_d9f98a",
+      "n_mxlsjb83_a15196",
+      "n_mxlsjbex_5481f1",
+      "n_mxlsjghw_de60f8",
+      "n_mxlspdyl_018caf"
+    ]
+  },
+  {
+    "concept": "concept:graph-visualization",
+    "family": "graph-visualization",
+    "link_count": 7,
+    "example_sources": [
+      "n_mxltcp4k_1a1682",
+      "p_mxlrhwqd_6cb471",
+      "p_mxmldvz0_65e781",
+      "p_mxmle4zy_818812",
+      "p_mxmle502_ba8538"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__lockbox.md",
+    "family": "file",
+    "link_count": 6,
+    "example_sources": [
+      "n_mxok6czs_c46942",
+      "n_mxok6d00_c15c75",
+      "n_mxok6d03_52237d"
+    ]
+  },
+  {
+    "concept": "concept:race:Cardassia",
+    "family": "race",
+    "link_count": 6,
+    "example_sources": [
+      "n_mxlqyl8z_db191b",
+      "n_mxlrxd1a_8b42e6",
+      "n_mxlsjb83_a15196",
+      "n_mxlspdyl_018caf",
+      "n_mxojvzat_6a8b96"
+    ]
+  },
+  {
+    "concept": "concept:tactic:Artillery",
+    "family": "tactic",
+    "link_count": 6,
+    "example_sources": [
+      "n_mxlrxd1i_6c827d",
+      "n_mxofstcf_859b1e",
+      "n_mxq0iye5_f81b1a",
+      "n_mxq1w0zl_d53401",
+      "n_mxq2po6j_c1c694"
+    ]
+  },
+  {
+    "concept": "concept:module:CapEngines",
+    "family": "module",
+    "link_count": 5,
+    "example_sources": [
+      "n_mxq0t5f5_1997d1",
+      "n_mxq0t5f8_05b0a6",
+      "n_mxq0t5fe_6d16db",
+      "n_mxq1q47u_f21dc0",
+      "n_mxq2bwk2_565386"
+    ]
+  },
+  {
+    "concept": "concept:module:FlakAA Cannon",
+    "family": "module",
+    "link_count": 5,
+    "example_sources": [
+      "n_mxq1w0zd_46c3bf",
+      "n_mxq1w0zh_3b898a",
+      "n_mxq1w0zl_d53401",
+      "n_mxq2bwq5_d19b9d",
+      "n_mxq2mein_05441e"
+    ]
+  },
+  {
+    "concept": "concept:module:Fusion Reactor",
+    "family": "module",
+    "link_count": 5,
+    "example_sources": [
+      "n_mxq0hpfz_c5a4bc",
+      "n_mxq0iyti_746a27",
+      "n_mxq1q3vq_3ffa09",
+      "n_mxq1q4yw_68bf74",
+      "n_mxq2r9nf_b1cbc6"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md",
+    "family": "file",
+    "link_count": 4,
+    "example_sources": [
+      "n_mxok6g9g_43ce7d",
+      "n_mxok6g9o_d44418"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md",
+    "family": "file",
+    "link_count": 4,
+    "example_sources": [
+      "n_mxok6gmo_2ed1c0",
+      "n_mxok6gmx_294858"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__movement__m5-combat-stance.md",
+    "family": "file",
+    "link_count": 4,
+    "example_sources": [
+      "n_mxok6k1d_8bb431",
+      "n_mxok6k1m_4e0795"
+    ]
+  },
+  {
+    "concept": "concept:hull:Type VII",
+    "family": "hull",
+    "link_count": 4,
+    "example_sources": [
+      "n_mxq2bw4w_097a05",
+      "n_mxq2bw7y_8df6b4",
+      "n_mxq2bwn3_464760",
+      "n_mxq2ra7q_57aaf8"
+    ]
+  },
+  {
+    "concept": "concept:module:AncientRepulsor",
+    "family": "module",
+    "link_count": 4,
+    "example_sources": [
+      "n_mxq2bwq5_d19b9d",
+      "n_mxq2kjza_67cd81",
+      "n_mxq2kjze_32e10d",
+      "n_mxq2meop_54117b"
+    ]
+  },
+  {
+    "concept": "concept:module:ArmoredTurret",
+    "family": "module",
+    "link_count": 4,
+    "example_sources": [
+      "n_mxq0t5f5_1997d1",
+      "n_mxq1q3pn_f037bf",
+      "n_mxq2bwq5_d19b9d",
+      "n_mxq2eqv2_119f01"
+    ]
+  },
+  {
+    "concept": "concept:module:LRMmk1",
+    "family": "module",
+    "link_count": 4,
+    "example_sources": [
+      "n_mxq2melq_4fef98",
+      "n_mxq2po6d_9c4e8a",
+      "n_mxq2po6g_2dc80f",
+      "n_mxq2po6j_c1c694"
+    ]
+  },
+  {
+    "concept": "concept:weapon:auto_turets_mk1",
+    "family": "weapon",
+    "link_count": 4,
+    "example_sources": [
+      "n_mxofstbr_110d63",
+      "n_mxojunl9_6cfe4e",
+      "n_mxok27iv_66c92b",
+      "n_mxok27pv_673723"
+    ]
+  },
+  {
+    "concept": "concept:module:FrigateEngine",
+    "family": "module",
+    "link_count": 3,
+    "example_sources": [
+      "n_mxq1q4aw_ce79a6",
+      "n_mxq1q4dw_fdda35",
+      "n_mxq2bwn3_464760"
+    ]
+  },
+  {
+    "concept": "concept:module:SteelArmorMed",
+    "family": "module",
+    "link_count": 3,
+    "example_sources": [
+      "n_mxq1q4gt_3e914c",
+      "n_mxq2bwdv_7ec0b5",
+      "n_mxq2r9xv_81b3c7"
+    ]
+  },
+  {
+    "concept": "concept:race:Draugar",
+    "family": "race",
+    "link_count": 3,
+    "example_sources": [
+      "n_mxojunl9_6cfe4e",
+      "n_mxok28an_3d69bd"
+    ]
+  },
+  {
+    "concept": "concept:race:Terran",
+    "family": "race",
+    "link_count": 3,
+    "example_sources": [
+      "n_mxofstc0_5d5aa0",
+      "n_mxofstcn_46b26e",
+      "n_mxofstct_9e2776"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM Vulfen Corvette Ordnance mk1",
+    "family": "ship",
+    "link_count": 3,
+    "example_sources": [
+      "n_mxq2po63_a985a6",
+      "n_mxq2po6d_9c4e8a",
+      "n_mxq2po6j_c1c694"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM Vulfen Corvette PD mk1",
+    "family": "ship",
+    "link_count": 3,
+    "example_sources": [
+      "n_mxq1w0z5_5d9a6b",
+      "n_mxq1w0zd_46c3bf",
+      "n_mxq1w0zl_d53401"
+    ]
+  },
+  {
+    "concept": "concept:module:AdvancedKineticTurret",
+    "family": "module",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxq2bwq5_d19b9d",
+      "n_mxq2me9i_8174e9"
+    ]
+  },
+  {
+    "concept": "concept:module:Bridge",
+    "family": "module",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstco_3e43a4",
+      "n_mxojunl9_6cfe4e"
+    ]
+  },
+  {
+    "concept": "concept:module:FusionTurret2x2",
+    "family": "module",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxq2bwq5_d19b9d",
+      "n_mxq2mecl_7f1238"
+    ]
+  },
+  {
+    "concept": "concept:module:PlaSteelArmorSmall",
+    "family": "module",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxojvzat_6a8b96",
+      "n_mxq1q4mv_55b273"
+    ]
+  },
+  {
+    "concept": "concept:placement:flank",
+    "family": "placement",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstbq_cbb947",
+      "n_mxofstbr_110d63"
+    ]
+  },
+  {
+    "concept": "concept:race:Cordrazine",
+    "family": "race",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstby_f288c0",
+      "n_mxofstcp_2736e0"
+    ]
+  },
+  {
+    "concept": "concept:race:Corsairs",
+    "family": "race",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxojunl9_6cfe4e"
+    ]
+  },
+  {
+    "concept": "concept:race:Draylok",
+    "family": "race",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstbz_dbefc8",
+      "n_mxofstcr_8c68e9"
+    ]
+  },
+  {
+    "concept": "concept:race:Kulrathi",
+    "family": "race",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstc2_f393aa",
+      "n_mxofstcm_d08019"
+    ]
+  },
+  {
+    "concept": "concept:race:Opteris",
+    "family": "race",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstc3_5bab4d",
+      "n_mxofstco_3e43a4"
+    ]
+  },
+  {
+    "concept": "concept:race:Pollops",
+    "family": "race",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstc5_5dbff9",
+      "n_mxofstcr_8c68e9"
+    ]
+  },
+  {
+    "concept": "concept:race:Ralyeh",
+    "family": "race",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstc7_73a812",
+      "n_mxofstcp_2736e0"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM Vulfen Corvette Beam mk1",
+    "family": "ship",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxpwy29q_63136c",
+      "n_mxpwy5nj_691c89"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM Vulfen Corvette Defence mk1",
+    "family": "ship",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxq2equt_af954a",
+      "n_mxq2eqv2_119f01"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM Vulfen Corvette Engines mk1",
+    "family": "ship",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxq0t5f0_bfeb05",
+      "n_mxq0t5f5_1997d1"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM Vulfen Corvette Kinetic mk1",
+    "family": "ship",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxpyr4z9_48a36c",
+      "n_mxpyr55k_3317d5"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM Vulfen Corvette Relic mk1",
+    "family": "ship",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxq2kjz2_5b64a0",
+      "n_mxq2kjze_32e10d"
+    ]
+  },
+  {
+    "concept": "concept:tactic:ShortRange",
+    "family": "tactic",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxlrxd1i_6c827d",
+      "n_mxofstcf_859b1e"
+    ]
+  },
+  {
+    "concept": "concept:weapon:energy_torpedo_mk1",
+    "family": "weapon",
+    "link_count": 2,
+    "example_sources": [
+      "n_mxofstbn_11332c",
+      "n_mxohtb48_e69626"
+    ]
+  },
+  {
+    "concept": "concept:defence:ablative_ship_armor_Small",
+    "family": "defence",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstbv_84f44f"
+    ]
+  },
+  {
+    "concept": "concept:defence:advanced_CanopyShields",
+    "family": "defence",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstbx_845b10"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__meta__attempt-index.md",
+    "family": "file",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok6c8o_68ff3e"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__movement__m1-warp-end.md",
+    "family": "file",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok6jbi_1c9163"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__movement__m2-planet-inhibition.md",
+    "family": "file",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok6ji0_39841b"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__movement__m3-warp-power.md",
+    "family": "file",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok6job_328b6e"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__operations__support-slot.md",
+    "family": "file",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok6kel_1cbc28"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__strategies__s1-kinetic-wall.md",
+    "family": "file",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok6kyk_827402"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__strategies__s2-ordnance-standoff.md",
+    "family": "file",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok6l4q_35d908"
+    ]
+  },
+  {
+    "concept": "concept:file:skill__references__strategies__s3-beam-gunline.md",
+    "family": "file",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok6lb3_8fb448"
+    ]
+  },
+  {
+    "concept": "concept:knob:burst-store",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4ae3_adf687"
+    ]
+  },
+  {
+    "concept": "concept:knob:cargo-share",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aey_8a0954"
+    ]
+  },
+  {
+    "concept": "concept:knob:carrier-sensor-range",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aeo_6298bb"
+    ]
+  },
+  {
+    "concept": "concept:knob:conduit-topology",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aea_7e2aa1"
+    ]
+  },
+  {
+    "concept": "concept:knob:continuous-flow",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4ae5_e3eb2b"
+    ]
+  },
+  {
+    "concept": "concept:knob:defence-split",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4ae6_fcc2ad"
+    ]
+  },
+  {
+    "concept": "concept:knob:enemy-position",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aej_15b9ff"
+    ]
+  },
+  {
+    "concept": "concept:knob:enemy-power",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aeg_cc0f4e"
+    ]
+  },
+  {
+    "concept": "concept:knob:enemy-systems",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aeh_2d7d59"
+    ]
+  },
+  {
+    "concept": "concept:knob:engines",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4ae9_cf9860"
+    ]
+  },
+  {
+    "concept": "concept:knob:facing",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4ae8_9f50da"
+    ]
+  },
+  {
+    "concept": "concept:knob:gun-rung",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4ae2_98a9bd"
+    ]
+  },
+  {
+    "concept": "concept:knob:hull",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4ae0_7b57de"
+    ]
+  },
+  {
+    "concept": "concept:knob:interception",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4ael_f3fd7f"
+    ]
+  },
+  {
+    "concept": "concept:knob:module-placement-damage-map",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4af0_ba090d"
+    ]
+  },
+  {
+    "concept": "concept:knob:orbital-slot",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aez_9d9802"
+    ]
+  },
+  {
+    "concept": "concept:knob:ordnance-depth",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aed_471858"
+    ]
+  },
+  {
+    "concept": "concept:knob:shield-stripping",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aee_486020"
+    ]
+  },
+  {
+    "concept": "concept:knob:stance",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aec_dfd9a4"
+    ]
+  },
+  {
+    "concept": "concept:knob:station-stance",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aet_7ef2c4"
+    ]
+  },
+  {
+    "concept": "concept:knob:troop-bay-barracks",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aew_4d11da"
+    ]
+  },
+  {
+    "concept": "concept:knob:warp-end-clearance",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxohtb44_3387ed"
+    ]
+  },
+  {
+    "concept": "concept:knob:wing-hangar-ship",
+    "family": "knob",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxok4aem_e35969"
+    ]
+  },
+  {
+    "concept": "concept:module:CombatEngine_2x1",
+    "family": "module",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxq1q4vw_82e1b7"
+    ]
+  },
+  {
+    "concept": "concept:module:Extreme Fusion Reactor",
+    "family": "module",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxq1q4yw_68bf74"
+    ]
+  },
+  {
+    "concept": "concept:module:HVVulcanCannon",
+    "family": "module",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxq2meut_5f33b4"
+    ]
+  },
+  {
+    "concept": "concept:module:IonBeamTurret2x2",
+    "family": "module",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxq2mefk_cb44f1"
+    ]
+  },
+  {
+    "concept": "concept:module:PlaSteelArmorLarge",
+    "family": "module",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxq1q4sw_79198b"
+    ]
+  },
+  {
+    "concept": "concept:module:PlaSteelArmorMed",
+    "family": "module",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxq1q4px_78284e"
+    ]
+  },
+  {
+    "concept": "concept:module:Railgun1x3",
+    "family": "module",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxq2merq_ecbd7d"
+    ]
+  },
+  {
+    "concept": "concept:module:SteelArmorLarge",
+    "family": "module",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxq1q4jv_3f2282"
+    ]
+  },
+  {
+    "concept": "concept:placement:bow",
+    "family": "placement",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstbt_4c4a50"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM Vulfen Corvette Shell mk1",
+    "family": "ship",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxpwmdf4_2ffa28"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM-Blackwake Frigate mk1",
+    "family": "ship",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxojunla_db7acf"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM-Chain Insidious",
+    "family": "ship",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxojwjvn_1788ca"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM-Hunter Lance mk1",
+    "family": "ship",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstct_9e2776"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM-Kimal Javelin mk1",
+    "family": "ship",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxojvzav_a39df1"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM-Node Interceptor",
+    "family": "ship",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxojxcxb_d0cce3"
+    ]
+  },
+  {
+    "concept": "concept:ship:LLM-Sabre Kimal",
+    "family": "ship",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxojvzav_a39df1"
+    ]
+  },
+  {
+    "concept": "concept:tool:stsa-scan.py",
+    "family": "tool",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstcw_60e765"
+    ]
+  },
+  {
+    "concept": "concept:weapon:energy_torpedo_mk2",
+    "family": "weapon",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstbp_12e4d8"
+    ]
+  },
+  {
+    "concept": "concept:weapon:particalPhasor_beam_mk1",
+    "family": "weapon",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstbt_4c4a50"
+    ]
+  },
+  {
+    "concept": "concept:weapon:phased_cannon",
+    "family": "weapon",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstbq_cbb947"
+    ]
+  },
+  {
+    "concept": "concept:weapon:Plasma_Thrower",
+    "family": "weapon",
+    "link_count": 1,
+    "example_sources": [
+      "n_mxofstbu_d0a1d2"
+    ]
+  }
+]

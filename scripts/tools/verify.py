@@ -8,6 +8,7 @@ covers is lit, or if it draws no power.
     python3 verify.py "AI P1 Anvil"
 """
 import os
+import re
 import sys
 
 ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
@@ -20,7 +21,15 @@ def catalog():
         sx, sy = p[4].split(',')
         mods[p[1]] = dict(uid=p[1], type=p[2], w=int(sx), h=int(sy),
                           power=float(p[8]), thrust=float(p[9]), flow=float(p[10]),
-                          weapon=p[23], powerfire=float(p[27]))
+                          weapon=p[23], powerfire=float(p[27]), radius=1)
+    base = os.path.join(ROOT, 'game/Content/ShipModules')
+    for dirpath, _, files in os.walk(base):
+        for fn in files:
+            if fn.endswith('.xml') and fn[:-4] in mods:
+                txt = open(os.path.join(dirpath, fn), encoding='utf-8-sig', errors='ignore').read()
+                m = re.search(r'<PowerRadius>(\d+)</PowerRadius>', txt)
+                if m:
+                    mods[fn[:-4]]['radius'] = int(m.group(1))
     return mods
 
 
@@ -74,17 +83,17 @@ def main(name):
     mods = catalog()
     path = design_path(name)
     size, slots = parse(path)
-    plants = [(x, y, w, h) for x, y, u, w, h in slots if mods[u]['type'] == 'PowerPlant']
+    plants = [(x, y, w, h, mods[u]['radius']) for x, y, u, w, h in slots if mods[u]['type'] == 'PowerPlant']
     conduits = {(y, x) for x, y, u, w, h in slots if mods[u]['type'] == 'PowerConduit'}
 
     lit = set()
-    for x, y, w, h in plants:
-        lit |= disc(x, y, w, h, 1)
+    for x, y, w, h, radius in plants:
+        lit |= disc(x, y, w, h, radius)
 
     # conduit network: only conduits touching a plant rect, then chained orthogonally
     net = set()
     frontier = []
-    for x, y, w, h in plants:
+    for x, y, w, h, radius in plants:
         net |= set(rect_cells(x, y, w, h))
     changed = True
     while changed:

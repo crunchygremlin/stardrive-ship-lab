@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md",
+  "file_node": {
+    "id": "n_mxok6efx_95a170",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md as graph nodes (5 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md",
+      "sha256": "09aebb51940a1612996f6925641d63e528c5e4febb8c8594b8fe4f813e585dd5",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 5535,
+      "nodes": [
+        {
+          "id": "n_mxok6eff_9c0fcd",
+          "key": "run-ledger-2026-12-13-romulan-crawl",
+          "title": "Run ledger — 2026-12-13 romulan-crawl",
+          "kind": "result",
+          "textSha256": "d59cd0953315dc6f92b3f49a2c0d53b92208c8252b67f91a972758b6a809261e"
+        },
+        {
+          "id": "n_mxok6efr_b51126",
+          "key": "phase-1-analyst-numbers-only",
+          "title": "Phase 1 — Analyst (numbers only)",
+          "kind": "inventory",
+          "textSha256": "8554e45314c495999c22270afe5dbf822398a041151da8189edf8c9666fdf84e"
+        },
+        {
+          "id": "n_mxok6eft_152f45",
+          "key": "phase-2-theorist-hypotheses",
+          "title": "Phase 2 — Theorist (hypotheses)",
+          "kind": "resource-section",
+          "textSha256": "c1221b7457092fbd0108234d231cba81ddb1d9cdf0cba2e9a7c716d247ee6929"
+        },
+        {
+          "id": "n_mxok6efu_3e5a51",
+          "key": "phase-3-decider-execution-log",
+          "title": "Phase 3 — Decider (execution log)",
+          "kind": "resource-section",
+          "textSha256": "7f8d01fe1b5fb58afdf5b6d10bff1c7ef6787508eaabf6c04b6c8b22ea89ba8e"
+        },
+        {
+          "id": "n_mxok6efv_22558e",
+          "key": "phase-4-consolidator-strategic-lesson",
+          "title": "Phase 4 — Consolidator (strategic lesson)",
+          "kind": "resource-section",
+          "textSha256": "884b3cf5c288d584ff1ce0bf940fcc1a883cbd6d3b0f9f8501e33eba5d5a3f82"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6eff_9c0fcd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6efr_b51126"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6eft_152f45"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6efu_3e5a51"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6efv_22558e"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6eff_9c0fcd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6efr_b51126"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6eft_152f45"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6efu_3e5a51"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6efv_22558e"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6eff_9c0fcd",
+      "kind": "result",
+      "title": "Run ledger — 2026-12-13 romulan-crawl",
+      "text": "# Run ledger — 2026-12-13 romulan-crawl\n\nproject: stardrive-ship-lab\nartefact: Romulan tech crawl, 6 rungs on the Remnant bench (`LLM-Talon ...`)\nbaseline: the two crawls before it (Species8472, 6 rungs; Cardassia, 8 rungs) on the same bench\nbudget: 6 steps; last step reserved for Phase 4",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "run-ledger-2026-12-13-romulan-crawl",
+        "title": "Run ledger — 2026-12-13 romulan-crawl",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md",
+        "span": [
+          0,
+          289
+        ],
+        "textSha256": "d59cd0953315dc6f92b3f49a2c0d53b92208c8252b67f91a972758b6a809261e",
+        "fileSha256": "09aebb51940a1612996f6925641d63e528c5e4febb8c8594b8fe4f813e585dd5",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6efx_95a170"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6efr_b51126",
+      "kind": "inventory",
+      "title": "Phase 1 — Analyst (numbers only)",
+      "text": "## Phase 1 — Analyst (numbers only)\n\n- Mod under test: STSA **v1.60.0018**, installs `~/Code/STSA-Ship/stardrives/stardrive1..4`;\n  `Globals.yaml` `Name: \"Star Trek\"`, `UseVanillaShips/Techs/Races: false`,\n  `UseVanillaModules/Weapons/Buildings: true`.\n- Race: Romulan (`ShipType Romulan`, 144 modules, 102 designs). Chosen because it has a rung at\n  reach 0 (a 44-cell corvette), so the curve starts at turn one, and its cluster (C9) had no\n  measured line at all before this run.\n- Rungs (`crawl/tech-crawl.py --plan --races Romulan`): 7 planned, r28350 dropped as an\n  identical fit to r23781 -> **6 designs**, 36 flights.\n- Fits (`--build`, all `errors: 0`) and batteries:\n\n  | rung | hull | cells | modules | battery |\n  |---:|---|---:|---:|---|\n  | 0 | Rom_V6GallantWing | 44 | 28 | 4 x `FlakTurret` |\n  | 380 | Rom_Veles | 184 | 108 | 5 x `auto_turets_mk1` |\n  | 1280 | Rom_Griffin | 496 | 294 | 43 x `IG_PulseLaser` + 5 x `LaserCannon` |\n  | 4780 | Rom_Noraxan | 666 | 386 | 58 x `micro_torpedo` |\n  | 11280 | Rom_Venator | 1328 | 707 | 58 x `plasma_torpedo` (14,000) |\n  | 23781 | Rom_DDeridex | 1924 | 894 | 84 x `plasma_torpedo` |\n\n- Flights: 36 (6 designs x 3 opponents x both seats), 60 s window.\n  `arena-parallel.sh` 4 installs, 3 chunks of 12: **36 flights in 6.3 s = 5.72 flights/s**, 0 FAIL.\n- Result (`--score --races Romulan --out crawl/specs/crawl-ledger-romulan.md`): exchange\n  0.09 -> 0.44 -> 0.43 -> 3.85 -> 78.61 -> 64.22; `taken/hp` 0.85 -> 0.51 -> 0.23 -> 0.08 ->\n  0.00 -> 0.00. **5 of 5 transitions ok, no `dealt down` row.**\n- Unmeasured: no peer-race flight; the Support Drone's return fire at the top rungs (0 in both\n  seats, cause not read).",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-1-analyst-numbers-only",
+        "title": "Phase 1 — Analyst (numbers only)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md",
+        "span": [
+          291,
+          1967
+        ],
+        "textSha256": "8554e45314c495999c22270afe5dbf822398a041151da8189edf8c9666fdf84e",
+        "fileSha256": "09aebb51940a1612996f6925641d63e528c5e4febb8c8594b8fe4f813e585dd5",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6efx_95a170"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6eft_152f45",
+      "kind": "resource-section",
+      "title": "Phase 2 — Theorist (hypotheses)",
+      "text": "## Phase 2 — Theorist (hypotheses)\n\n1. H1: the Romulan line improves every rung like Cardassia's, because the generator's fit only\n   moves to a bigger hull and a bigger battery. Predicts `dealt` rising and `taken/hp` falling at\n   all 5 transitions; overturned by any `hp share up` or `dealt down` row.\n2. H2: r1280's large laser battery converts into damage. Predicts dealt against every opponent\n   above r380's; overturned by a battle where the gun count is high and dealt is low.\n3. H3: the two top rungs are interchangeable (same window as the Cardassia saturation finding).\n   Predicts the same kill window at r11280 and r23781; overturned by a different window.\n4. H4: where a top rung deals exactly 0 to one opponent in both seats and takes 0 back, the\n   cause is a targeting rule, not a fit. Predicts a weapon/hull-role exclusion in the files;\n   overturned by a fit or power cause.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-2-theorist-hypotheses",
+        "title": "Phase 2 — Theorist (hypotheses)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md",
+        "span": [
+          1969,
+          2862
+        ],
+        "textSha256": "c1221b7457092fbd0108234d231cba81ddb1d9cdf0cba2e9a7c716d247ee6929",
+        "fileSha256": "09aebb51940a1612996f6925641d63e528c5e4febb8c8594b8fe4f813e585dd5",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6efx_95a170"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6efu_3e5a51",
+      "kind": "resource-section",
+      "title": "Phase 3 — Decider (execution log)",
+      "text": "## Phase 3 — Decider (execution log)\n\n- H1 **confirmed**: 5/5 transitions, `taken/hp` monotone, dealt rises every rung.\n- H2 **overturned**: r1280 fires 6,800 hits a flight into the Bomber and Drone for 79 k / 69 k,\n  and 1,764 - 10,700 into the Ancient Frigate while taking 348 k. The battery is loud; shield\n  absorption eats it. 48 guns buy 0.43, the same as r380's five.\n- H3 **overturned in the good direction**: the top rungs kill faster, not the same - Frigate and\n  Bomber die at 4.5 - 31 s (r11280) and 10.7 - 18.4 s (r23781) against 55.8 - 60.0 s at r1280.\n  What is flat is the *set* of opponents killed: two of three at both rungs.\n- H4 **confirmed**: `plasma_torpedo.xml` sets `ExcludesFighters` and `ExcludesCorvettes`;\n  `Weapon.ShipTargetValid` (`Weapon.cs:768-786`) rejects by `ship.ShipData.HullRole`; the Support\n  Drone is `Role=support` on `Remnant/XenoGunship`, `HullRole corvette`. 58 and 84 tubes fire\n  nothing at it, both seats, range pinned 5,415. `micro_torpedo` at r4780 has no flag and kills it.\n- Not predicted: r23781's exchange (64.22) is below r11280's (78.61) - dealt +2.9 %, taken +26 %\n  on the two opponents that die either way. The crawl rule still passes it (hp share 0.00 both),\n  but the drop is real and is the only number in the line that moves backwards.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-3-decider-execution-log",
+        "title": "Phase 3 — Decider (execution log)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md",
+        "span": [
+          2864,
+          4163
+        ],
+        "textSha256": "7f8d01fe1b5fb58afdf5b6d10bff1c7ef6787508eaabf6c04b6c8b22ea89ba8e",
+        "fileSha256": "09aebb51940a1612996f6925641d63e528c5e4febb8c8594b8fe4f813e585dd5",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6efx_95a170"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6efv_22558e",
+      "kind": "resource-section",
+      "title": "Phase 4 — Consolidator (strategic lesson)",
+      "text": "## Phase 4 — Consolidator (strategic lesson)\n\n- Lesson: Romulan's line holds end to end on 0018, and its war band is **4,780** - 58\n  `micro_torpedo` on a 666-cell capital kill the Support Drone, put 598 - 753 k into the Bomber\n  and cost 3.85. r11280 buys 2.4x the dealt for 2.8x the cells without adding an opponent, and\n  both top rungs are blind to corvette hulls because `plasma_torpedo` excludes them.\n- New mechanism for the lab: **a weapon's `Excludes*` flags are a targeting wall, and on a mixed\n  bench they read as `dealt 0`.** Check `Weapon.ShipTargetValid` and the opponent's `HullRole`\n  before blaming a fit. The bench's Support Drone is a corvette hull, so any exclusion-flagged\n  gun reads zero against it.\n- Stays OPEN: why the Support Drone deals 0 back at the top rungs (its `Rem_LightningFork_2x2`\n  may exclude capitals - not read); whether a second gun type on the r11280 fit would add the\n  Drone and lift 78.61.\n- Next probe: same hull and cells on `LLM-Talon Venator r11280`, swap 8 of the 58\n  `plasma_torpedo` for `micro_torpedo` (the r4780 gun that already hits the Drone), re-fly the\n  same 6 flights. If the Drone enters `dealt`, the exclusion is the only reason it was 0 and the\n  rung's exchange should beat 78.61.\n- attempt-index row: added\n- chronicle updated: yes - one standing lesson (exclusion flag reads as `dealt 0`; Romulan band 4,780).",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-4-consolidator-strategic-lesson",
+        "title": "Phase 4 — Consolidator (strategic lesson)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md",
+        "span": [
+          4165,
+          5543
+        ],
+        "textSha256": "884b3cf5c288d584ff1ce0bf940fcc1a883cbd6d3b0f9f8501e33eba5d5a3f82",
+        "fileSha256": "09aebb51940a1612996f6925641d63e528c5e4febb8c8594b8fe4f813e585dd5",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6efx_95a170"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md"
+        }
+      ]
+    }
+  ]
+}

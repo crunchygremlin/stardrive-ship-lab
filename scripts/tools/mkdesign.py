@@ -19,6 +19,7 @@ Packing runs in stages, because the order is what makes a ship work:
 import json
 import os
 import random
+import re
 import sys
 
 ROOT = os.environ.get('STARDRIVE_ROOT', '/mnt/fire/StarDrive')
@@ -28,6 +29,15 @@ DESIGN_DIR = os.path.join(ROOT, 'game/Content/ShipDesigns/Prototypes')
 
 def read_catalog():
     modules = {}
+    radii = {}
+    base = os.path.join(ROOT, 'game/Content/ShipModules')
+    for dirpath, _, files in os.walk(base):
+        for fn in files:
+            if fn.endswith('.xml'):
+                txt = open(os.path.join(dirpath, fn), encoding='utf-8-sig', errors='ignore').read()
+                m = re.search(r'<PowerRadius>(\d+)</PowerRadius>', txt)
+                if m:
+                    radii[fn[:-4]] = int(m.group(1))
     with open(CATALOG) as f:
         for line in f:
             if not line.startswith('MODULE|'):
@@ -49,6 +59,7 @@ def read_catalog():
                 'weapon': p[23], 'dps': float(p[24]), 'range': float(p[25]),
                 'firedelay': float(p[26]), 'powerfire': float(p[27]),
                 'ordfire': float(p[28]), 'tags': p[29],
+                'radius': radii.get(p[1], 1),
             }
     return modules
 
@@ -150,7 +161,7 @@ def placement_cost(mtype, restrict, grid, x, y, w, h):
         cost += 1.0 * (1 - in_frac)
     elif mtype == 'PowerConduit':
         cost += 1.0 * (1 - in_frac) + 3.0 * out_frac         # keep the plating for guns
-    elif mtype in ('Turret', 'Weapon'):
+    elif mtype in ('Turret', 'Weapon', 'MainGun'):
         cost += 1.2 * (1 - out_frac) + 0.7 * abs(ynorm - 0.38)
     else:
         cost += 0.8 * (1 - in_frac)
@@ -173,8 +184,24 @@ def add_power_network(slots, occupied, grid, modules, powered):
     attach = set()
     for x, y, m in slots:
         if m['type'] == 'PowerPlant':
-            lit |= power_disc(x, y, m['w'], m['h'], 1)
+            lit |= power_disc(x, y, m['w'], m['h'], m.get('radius', 1))
             attach |= set(rect_cells(x, y, m['w'], m['h']))
+
+    # conduits laid by an earlier pass are already part of the network: seed the
+    # search from every conduit flood-filled from the plants, not just the plants
+    existing = {(y, x): (x, y) for x, y, m in slots if m['type'] == 'PowerConduit'}
+    connected = set()
+    frontier = list(attach)
+    while frontier:
+        yy, xx = frontier.pop()
+        for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+            cell = (yy + dy, xx + dx)
+            if cell in existing and cell not in connected:
+                connected.add(cell)
+                cx, cy = existing[cell]
+                lit |= power_disc(cx, cy, 1, 1, 3)
+                attach.add(cell)
+                frontier.append(cell)
 
     rows, cols = len(grid), len(grid[0])
     placed = 0
@@ -190,7 +217,7 @@ def add_power_network(slots, occupied, grid, modules, powered):
         cells = rect_cells(x, y, m['w'], m['h'])
         if set(cells) & lit:
             continue
-        target = set(cells)
+        zone = power_disc(x, y, m['w'], m['h'], 3)
         prev = {}
         queue = []
         for cell in attach:
@@ -204,15 +231,13 @@ def add_power_network(slots, occupied, grid, modules, powered):
             yy, xx = cell
             for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)):
                 nxt = (yy + dy, xx + dx)
-                if nxt in prev:
+                if nxt in prev or not passable(nxt):
                     continue
-                if nxt in target:
-                    prev[nxt] = cell
+                prev[nxt] = cell
+                if nxt in zone:
                     found = nxt
                     break
-                if passable(nxt):
-                    prev[nxt] = cell
-                    queue.append(nxt)
+                queue.append(nxt)
         if found is None:
             dark.append(m['uid'])
             continue
@@ -255,6 +280,25 @@ def pack(spec, modules, grid):
             continue  # the power network places its own
         for _ in range(int(count)):
             order.append(modules[uid])
+
+    preplace = spec.get('preplace') or []
+    for x, y, uid in preplace:
+        if uid not in modules:
+            raise SystemExit(f'unknown preplace module {uid!r}')
+        m = modules[uid]
+        need = set(m['restrict']) & set('IOE')
+        if not fits_free(occupied, grid, x, y, m['w'], m['h'], need):
+            raise SystemExit(f'preplace {uid} at {x},{y} does not fit')
+        for k, mm in enumerate(order):
+            if mm['uid'] == uid:
+                order.pop(k)
+                break
+        else:
+            raise SystemExit(f'preplace {uid} more times than the pile has')
+        for yy in range(y, y + m['h']):
+            for xx in range(x, x + m['w']):
+                occupied[yy][xx] = True
+        slots.append((x, y, m))
 
     def best_pos(m, occ):
         need = set(m['restrict']) & set('IOE')

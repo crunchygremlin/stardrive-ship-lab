@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md",
+  "file_node": {
+    "id": "n_mxok6djk_a159f9",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md as graph nodes (5 nodes, coverage 99.6%).",
+    "meta": {
+      "path": "skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md",
+      "sha256": "546bd94352ee2130ad29b61798335ccf2d9eaaaad4ce8d360a51dca79d60feea",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.6,
+      "coveredChars": 2414,
+      "nodes": [
+        {
+          "id": "n_mxok6dj2_6695dd",
+          "key": "run-ledger-2026-12-12-lab-core-redesign",
+          "title": "Run ledger — 2026-12-12 lab-core-redesign",
+          "kind": "resource-section",
+          "textSha256": "cdd8fa4e526bc2723e12a47447e35ca826af7751db2bc340a5920c9e005007f6"
+        },
+        {
+          "id": "n_mxok6dje_69a471",
+          "key": "phase-1-analyst-numbers-only",
+          "title": "Phase 1 — Analyst (numbers only)",
+          "kind": "inventory",
+          "textSha256": "2bcaf467d63ed59d2afe551658da98c2e639cf10d0d452a6940816e6398ab326"
+        },
+        {
+          "id": "n_mxok6djg_9729df",
+          "key": "phase-2-theorist-hypotheses",
+          "title": "Phase 2 — Theorist (hypotheses)",
+          "kind": "resource-section",
+          "textSha256": "b9f40c288b40bcc17a6052fb2c8349d6b41178422792c709a85d572564aa6277"
+        },
+        {
+          "id": "n_mxok6djh_2f30e5",
+          "key": "phase-3-decider-execution-log",
+          "title": "Phase 3 — Decider (execution log)",
+          "kind": "resource-section",
+          "textSha256": "0f18750c5bbebdbf3bf429d94cb0b78a6453256d6e315a08cd97837e7206cae4"
+        },
+        {
+          "id": "n_mxok6djj_757712",
+          "key": "phase-4-consolidator-strategic-lesson",
+          "title": "Phase 4 — Consolidator (strategic lesson)",
+          "kind": "resource-section",
+          "textSha256": "b37a67557d967606ed3363cf0a3126209b20376426e6b6d5a7fb5d16e8b2ef18"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dj2_6695dd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dje_69a471"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6djg_9729df"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6djh_2f30e5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6djj_757712"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dj2_6695dd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dje_69a471"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6djg_9729df"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6djh_2f30e5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6djj_757712"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6dj2_6695dd",
+      "kind": "resource-section",
+      "title": "Run ledger — 2026-12-12 lab-core-redesign",
+      "text": "# Run ledger — 2026-12-12 lab-core-redesign\n\nproject: stardrive-ship-lab (+ hub `~/Code/lab-core`)\nartefact: learning structure — chronicle, attempt index, run ledgers, tiers\nbaseline: no attempt ledger; `SKILL.md` 88 KB loaded whole + 986 KB tree\nbudget: docs + catalog metadata only; no behaviour change to builds",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "run-ledger-2026-12-12-lab-core-redesign",
+        "title": "Run ledger — 2026-12-12 lab-core-redesign",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md",
+        "span": [
+          0,
+          315
+        ],
+        "textSha256": "cdd8fa4e526bc2723e12a47447e35ca826af7751db2bc340a5920c9e005007f6",
+        "fileSha256": "546bd94352ee2130ad29b61798335ccf2d9eaaaad4ce8d360a51dca79d60feea",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6djk_a159f9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dje_69a471",
+      "kind": "inventory",
+      "title": "Phase 1 — Analyst (numbers only)",
+      "text": "## Phase 1 — Analyst (numbers only)\n\n- Tree on disk: `SKILL.md` 1210 lines / 88342 bytes; skill tree 14556\n  lines / 986025 bytes; `BOMBER-SCENARIOS.md` 120768 bytes,\n  `evidence.md` 43157 bytes.\n- Existing partial ledgers: `evidence.md` (belief register, tiers\n  LAW/MEASURED/OPEN, noise floor |ΔL| < 0.11), §0.1 seven-line reports\n  scattered across chat/evolution/matrix, `records/crawl-ledger.md`.\n  No single record of what changed and why.\n- MCP today: `shiplab_search` (file-level), `shiplab_read`\n  (offset/limit exists), `shiplab_status`; no section entries, no pool.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-1-analyst-numbers-only",
+        "title": "Phase 1 — Analyst (numbers only)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md",
+        "span": [
+          317,
+          893
+        ],
+        "textSha256": "2bcaf467d63ed59d2afe551658da98c2e639cf10d0d452a6940816e6398ab326",
+        "fileSha256": "546bd94352ee2130ad29b61798335ccf2d9eaaaad4ce8d360a51dca79d60feea",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6djk_a159f9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6djg_9729df",
+      "kind": "resource-section",
+      "title": "Phase 2 — Theorist (hypotheses)",
+      "text": "## Phase 2 — Theorist (hypotheses)\n\n1. H: a ≤320-word chronicle as Tier-0 load replaces whole-file reads of\n   `evidence.md` for orientation — knob = chronicle exists or not;\n   overturned if builds still load the full register to answer state\n   questions.\n2. H: section offsets + pool tiers in the catalog make T1 (one section)\n   the default read — knob = catalog metadata; overturned if search\n   still surfaces whole files as the smallest unit.\n3. H: per-run ledgers stop rationale reconstruction — knob = ledger per\n   attempt; overturned if the next fix's why still needs a transcript.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-2-theorist-hypotheses",
+        "title": "Phase 2 — Theorist (hypotheses)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md",
+        "span": [
+          895,
+          1487
+        ],
+        "textSha256": "b9f40c288b40bcc17a6052fb2c8349d6b41178422792c709a85d572564aa6277",
+        "fileSha256": "546bd94352ee2130ad29b61798335ccf2d9eaaaad4ce8d360a51dca79d60feea",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6djk_a159f9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6djh_2f30e5",
+      "kind": "resource-section",
+      "title": "Phase 3 — Decider (execution log)",
+      "text": "## Phase 3 — Decider (execution log)\n\n- Core written at `~/Code/lab-core/` (`PLAN.md`, `SPEC.md`, `README.md`,\n  `templates/` ×4), MOSAN steals/non-steals recorded there.\n- Shiplab seeded: `references/meta/chronicle.md`, `attempt-index.md`,\n  `lockbox.md`, this run + the Species8472 adoption ledger.\n- `SKILL.md` §0/§10b/§11 wired to the loop; MCP catalog gains\n  `sections[]` + `pool`. Verification results appended below at close.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-3-decider-execution-log",
+        "title": "Phase 3 — Decider (execution log)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md",
+        "span": [
+          1489,
+          1922
+        ],
+        "textSha256": "0f18750c5bbebdbf3bf429d94cb0b78a6453256d6e315a08cd97837e7206cae4",
+        "fileSha256": "546bd94352ee2130ad29b61798335ccf2d9eaaaad4ce8d360a51dca79d60feea",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6djk_a159f9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6djj_757712",
+      "kind": "resource-section",
+      "title": "Phase 4 — Consolidator (strategic lesson)",
+      "text": "## Phase 4 — Consolidator (strategic lesson)\n\n- Lesson: beliefs (evidence.md) and changes (attempt-index + ledgers)\n  are different tables; conflating them is why the rationale was lost.\n  Retrieval unit must be the section, not the file.\n- Stays OPEN: first build run under the new loop (does T0/T1/T2 hold?);\n  backfill of pre-2026-12-12 attempts beyond verified rows = unrecorded.\n- attempt-index row: added (lab-core adoption, verdict OPEN).\n- chronicle updated: yes (standing lesson recorded).",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-4-consolidator-strategic-lesson",
+        "title": "Phase 4 — Consolidator (strategic lesson)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md",
+        "span": [
+          1924,
+          2422
+        ],
+        "textSha256": "b37a67557d967606ed3363cf0a3126209b20376426e6b6d5a7fb5d16e8b2ef18",
+        "fileSha256": "546bd94352ee2130ad29b61798335ccf2d9eaaaad4ce8d360a51dca79d60feea",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6djk_a159f9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md"
+        }
+      ]
+    }
+  ]
+}

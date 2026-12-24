@@ -1,0 +1,596 @@
+{
+  "file_path": "skill/references/meta/evidence.md",
+  "file_node": {
+    "id": "n_mxok6ctp_93eee7",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/evidence.md as graph nodes (9 nodes, coverage 100%).",
+    "meta": {
+      "path": "skill/references/meta/evidence.md",
+      "sha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 100,
+      "coveredChars": 43154,
+      "nodes": [
+        {
+          "id": "n_mxok6ct3_745136",
+          "key": "evidence-the-learning-matrix-open-claims-measured-",
+          "title": "Evidence - the learning matrix (open claims, measured cells, noise floor)",
+          "kind": "resource-section",
+          "textSha256": "43f107a5ffa9cb1f2db1a372b1c9bb831e441cb40db0fc57d0052f28b974029b"
+        },
+        {
+          "id": "n_mxok6ctc_78a445",
+          "key": "what-this-is-and-what-it-is-not",
+          "title": "What this is, and what it is not",
+          "kind": "resource-section",
+          "textSha256": "fe3930bc1acaaca23cd982a2c18ba87810ef7dacbe66bfe9c2448913856e4606"
+        },
+        {
+          "id": "n_mxok6cte_eb6c64",
+          "key": "tiers",
+          "title": "Tiers",
+          "kind": "resource-section",
+          "textSha256": "a731209226abaa50f84ba9fd1a40e3732081a6a3c41c7f4a41e219faeea5c819"
+        },
+        {
+          "id": "n_mxok6ctf_19d915",
+          "key": "noise-floor-before-any-claim",
+          "title": "Noise floor, before any claim",
+          "kind": "resource-section",
+          "textSha256": "48005774a2e972fbeade736beffb6e59c87ae4eca4906a060f72a7713ad0bdfa"
+        },
+        {
+          "id": "n_mxok6cth_d5187d",
+          "key": "the-ablation-protocol-this-is-the-optimizer",
+          "title": "The ablation protocol (this is the optimizer)",
+          "kind": "resource-section",
+          "textSha256": "14dcf612d576f1a2bfe50b7812602675d4c827e4e13f906db012cd372bbf9e18"
+        },
+        {
+          "id": "n_mxok6cti_6a104d",
+          "key": "adding-a-cell",
+          "title": "Adding a cell",
+          "kind": "resource-section",
+          "textSha256": "6c9ab93a6f80fd78f16bdfa60987270097559bcb5ff74a470eaeb7f714320239"
+        },
+        {
+          "id": "n_mxok6ctk_ce030e",
+          "key": "the-six-axes-which-is-what-this-phase-is-learning",
+          "title": "The six axes, which is what this phase is learning",
+          "kind": "resource-section",
+          "textSha256": "bebeb3e5e9651e5a06d7fb1aa74a139b1d13b7b6d97e436a0cf2d041623e2dbd"
+        },
+        {
+          "id": "n_mxok6ctl_23d287",
+          "key": "the-matrix-as-it-stands-2026-12-04",
+          "title": "The matrix, as it stands (2026-12-04)",
+          "kind": "resource-section",
+          "textSha256": "fdac9a74e75c7f1ebd21573b803ca402a00a4b2552e97b3bb8d1c519bd50c98d"
+        },
+        {
+          "id": "n_mxok6ctn_e73cec",
+          "key": "what-the-open-cells-say-in-order",
+          "title": "What the open cells say in order",
+          "kind": "resource-section",
+          "textSha256": "136b47fd45ad7885553be14f4f8c4ee888dba4b56aa4be9ec381526f37838084"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ct3_745136"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ctc_78a445"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cte_eb6c64"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ctf_19d915"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cth_d5187d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cti_6a104d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ctk_ce030e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ctl_23d287"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ctn_e73cec"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ct3_745136"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ctc_78a445"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cte_eb6c64"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ctf_19d915"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cth_d5187d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cti_6a104d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ctk_ce030e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ctl_23d287"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ctn_e73cec"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/evidence.md"
+      }
+    ]
+  },
+  "section_count": 9,
+  "sections": [
+    {
+      "id": "n_mxok6ct3_745136",
+      "kind": "resource-section",
+      "title": "Evidence - the learning matrix (open claims, measured cells, noise floor)",
+      "text": "# Evidence - the learning matrix (open claims, measured cells, noise floor)\n\nkind: evidence\ntopic: learning-matrix claims\nscope: general (claims about vanilla mechanisms and strategies; mod-specific measurements stay in the mod register)\nsource: extracted verbatim from `../../SKILL.md` on 2026-12-10 (slim-pass); `SKILL.md` is the router and keeps a stub here. Edit this file, not a copy in SKILL.md.",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "evidence-the-learning-matrix-open-claims-measured-",
+        "title": "Evidence - the learning matrix (open claims, measured cells, noise floor)",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          0,
+          401
+        ],
+        "textSha256": "43f107a5ffa9cb1f2db1a372b1c9bb831e441cb40db0fc57d0052f28b974029b",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ctc_78a445",
+      "kind": "resource-section",
+      "title": "What this is, and what it is not",
+      "text": "## What this is, and what it is not\n\nIt is tempting to call this a neural net: inputs, a forward pass, a loss, and learned units that freeze\ninto the procedure. The vocabulary is useful where it touches data and misleading everywhere else.\n\n**What is real:**\n\n| net word | here |\n|---|---|\n| input `x` | the design vector: hull, cell budget, gun set x count, defence set x count, plant count, engine set, stance. ~10 discrete knobs |\n| forward pass | §1–§10. The steps *are* the current weights |\n| loss `L` | `taken / dealt` per fight, median over n. Lower is better; `1.00` is break-even |\n| gradient | **ablation** — change one knob class, hold everything else bit-identical, re-fly |\n| weight | confidence: `n` flights and the margin over the noise floor |\n| freeze | promotion into a numbered step, keeping the cell ID as a backreference |\n\n**What is not real, and why it matters:**\n\n* **There is no parameter vector to descend.** The rules are ~20 hand-written constraints and most of\n  the knob→outcome mapping is already closed-form: `stl = Σthrust/mass`, stance aim = f(offensive\n  ranges), power = shots/shot cost. Gradients on a solved equation is a sledgehammer; the equation is\n  right, and it is right in one line.\n* **What is genuinely unknown is not differentiable.** \"Does PD kill missiles\", \"does one wall survive\n  a flank\", \"does 4,500 in the battery stall the close\" are discrete structural questions. One\n  controlled flight pair answers each; ten thousand gradient steps average the answer away.\n* **The outcome is gated by the seat and the bell.** The second-listed ship wins 62 %, and 13 % of\n  flights sit at the timeout coin-flip. A net trained on raw wins learns the seat first. Fit it out and\n  the residual signal on 2 reps per cell is inside the noise.\n* **An unfalsifiable frozen rule rots.** The content has moved past 14b (owner, 2026-11-28): every\n  MEASURED cell records the version it flew on, and a content update re-opens all of them by default.\n  A step with no falsifier cannot be re-opened, so it is quietly wrong forever.\n\nSo the ledger is what gets written down: three tiers, one claim per row, each row reproducible from its\nspec. (Changes — what was tried and why — are a different table: `attempt-index.md`, fed by\n`runs/<date>-<slug>.ledger.md`; this file records beliefs, that one records attempts.)",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-this-is-and-what-it-is-not",
+        "title": "What this is, and what it is not",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          403,
+          2751
+        ],
+        "textSha256": "fe3930bc1acaaca23cd982a2c18ba87810ef7dacbe66bfe9c2448913856e4606",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6cte_eb6c64",
+      "kind": "resource-section",
+      "title": "Tiers",
+      "text": "### Tiers\n\n| tier | meaning | how it got there |\n|---|---|---|\n| **LAW** | true by reading the content or the code. Reproducible without flying | quote the file and line |\n| **MEASURED** | flew, paid, replicated. n >= 3 or both seats twice | the loss and the evidence path |\n| **OPEN** | a question with a probe attached | the probe must name the baseline and the one knob |",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "tiers",
+        "title": "Tiers",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          2753,
+          3127
+        ],
+        "textSha256": "a731209226abaa50f84ba9fd1a40e3732081a6a3c41c7f4a41e219faeea5c819",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ctf_19d915",
+      "kind": "resource-section",
+      "title": "Noise floor, before any claim",
+      "text": "### Noise floor, before any claim\n\n* `|ΔL| < 0.11` is inside the seat effect. Do not call it.\n* `n < 3` is a signal. Write it as OPEN with the observation, not as MEASURED.\n* A fight that ends by kill reports an exchange over the time it lived. Compare lives too, or a fast\n  death will look like a large exchange.\n* Both seats, always: the same design listed first and second. The seat is not symmetric.",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "noise-floor-before-any-claim",
+        "title": "Noise floor, before any claim",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          3129,
+          3533
+        ],
+        "textSha256": "48005774a2e972fbeade736beffb6e59c87ae4eca4906a060f72a7713ad0bdfa",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6cth_d5187d",
+      "kind": "resource-section",
+      "title": "The ablation protocol (this is the optimizer)",
+      "text": "### The ablation protocol (this is the optimizer)\n\n1. Freeze the baseline: same hull, same cell count, same stance, same plant count. Write the one knob\n   that differs.\n2. Fly both, both seats, `n=3` minimum.\n3. Compute `L` per fight; take the median. ΔL is the credit assigned to that knob — no other knob gets\n   any.\n4. If `|ΔL| >= 0.11` and it repeats, the knob is a cell. If it does not repeat, the cell stays OPEN and\n   the observation goes in with it.",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-ablation-protocol-this-is-the-optimizer",
+        "title": "The ablation protocol (this is the optimizer)",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          3535,
+          3995
+        ],
+        "textSha256": "14dcf612d576f1a2bfe50b7812602675d4c827e4e13f906db012cd372bbf9e18",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6cti_6a104d",
+      "kind": "resource-section",
+      "title": "Adding a cell",
+      "text": "## Adding a cell\n\nA cell is one table row and four rules:\n\n* **One claim, one sentence, falsifiable.** \"Shields beat equal-cell armour in a gun duel\" — not\n  \"shields are good\".\n* **The probe is a spec line.** If you cannot write the flight that settles it, it is not a cell.\n* **The evidence path is a file on disk.** A claim with no file is a guess with a table around it.\n* **The re-open trigger is mandatory.** `content update`, `hull or module change`, `stance code change`,\n  or a named contradiction. A frozen cell without a trigger stays wrong.\n\nPromotion: MEASURED → append it to the relevant step as one sentence with `(M#)` at the end, and flip\nthe row's status to `frozen -> §N`. The row stays in the table forever; the step carries the claim, the\nmatrix carries the evidence. Demotion is the same operation in reverse: status back to OPEN, and the\nstep sentence is deleted, not softened.",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "adding-a-cell",
+        "title": "Adding a cell",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          3997,
+          4897
+        ],
+        "textSha256": "6c9ab93a6f80fd78f16bdfa60987270097559bcb5ff74a470eaeb7f714320239",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ctk_ce030e",
+      "kind": "resource-section",
+      "title": "The six axes, which is what this phase is learning",
+      "text": "## The six axes, which is what this phase is learning\n\nThese are the knobs the LLM is being taught before any net is trained. The net inherits them as its\ninput space; the matrix is where each one is earned.\n\n| axis | the question | cells | state |\n|---|---|---|---|\n| **defensive weaponry** | does PD pay for its cells, and against what | M9, §6 | laws measured, benefit unmeasurable (blocked) |\n| **speed** | when do cells of thrust beat cells of armour | M17, §4.4 | formula closed-form, the trade unflown |\n| **armour and shields** | which defence, and at what split | M6, M11, M18 | endpoints measured, the split open |\n| **layout vs stance** | which flank, which wall, what aim | M7, M8, M12, M13 | two measured, two open |\n| **power** | does the plant cover simultaneous fire, not average draw | M19, §3.2 | per-shot numbers known, stall never read back |\n| **ordnance** | does the magazine outlast the fight | M20, §3.2 | one number known (`ordMax 72` = 22 s), no probe |\n| **drain and disable** | does tech that deals no damage pay for its cells | M22, M24, M25, M26 | siphon measured and negative; ion, EMP, tractor unflown |\n\nAnd one thing that is not an axis but is the goal: **the build has to transfer across damage families**\n(M21). Everything above is taught on one family at a time; that cell is what makes the line\nfamily-agnostic instead of a pile of laser ships with the labels changed.",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-six-axes-which-is-what-this-phase-is-learning",
+        "title": "The six axes, which is what this phase is learning",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          4899,
+          6305
+        ],
+        "textSha256": "bebeb3e5e9651e5a06d7fb1aa74a139b1d13b7b6d97e436a0cf2d041623e2dbd",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ctl_23d287",
+      "kind": "resource-section",
+      "title": "The matrix, as it stands (2026-12-04)",
+      "text": "## The matrix, as it stands (2026-12-04)\n\n| id | tier | claim | probe / input | loss | n | status |\n|---|---|---|---|---|---|---|\n| M1 | LAW | PD cannot target ships; `PickShipTarget` returns on `TruePD` (`Weapon.cs:555`) | 12 `VulcanCannon` + 8 `LaserCannon`, no offensive guns | dealt 0 | 1 | frozen → §6 |\n| M2 | LAW | nothing that shoots ships can intercept missiles (`Projectile.cs:1067`, `Beam.cs:282`) | code read | — | — | frozen → §6 |\n| M3 | LAW | no afterburner exists; `stl = Σthrust/mass` | engine table, validator | — | — | frozen → §4.4 |\n| M4 | LAW | stance aim uses **offensive** ranges only; `TruePD` filtered (`Ship.cs:1043`) | `ActiveWeapons` + formula | — | — | frozen → §5 |\n| M5 | MEASURED | the longer gun wins: 18,000 missile vs 9,100 turret | `b3c6` vs `b2c5` | ex **3.89**, 40-0 | 40 | frozen → §3.1 |\n| M6 | MEASURED | shields beat equal-cell armour in a gun duel | 5 `Shield_1KW` + 5 reactors vs 48 armour | 0.65 vs 0.46; 0.37 vs 0.15 | 2+2 | frozen → §4.2 |\n| M7 | MEASURED | one wall on the held flank beats a symmetric wall | `LLM Shield 5R` vs `LLM Shield 5R BR` | 0.76 vs 0.14 | 2 | frozen → §4.3 |\n| M8 | MEASURED | broadside holds range better than orbit at every band | `LLM Broadside LRM` vs `LLM LRM Orbit` | 0.92 vs 0.39; 0.53 vs 0.45 | 2 each | frozen → §4.3 |\n| M9 | MEASURED | PD **does** kill incoming missiles, and it is now counted: `CombatTelemetry.OnMissileIntercepted` fires where a PD round drops a missile, the arena writes `-pd.csv` (pair,time,pdShip,pdWeapon,missileVictim,missileWeapon,damage) and every pair reports `pdKills` with per-weapon `missileKills` | `LLM PD Probe` (36 x `VulcanCannon` on the LightCruiser) vs `b3c6` (`ArmoredMissile`), both seats, n=3 | **34 intercepts of 81 missile shots (42 %)** in 6 flights; PD dealt 0 ship damage (M1 restated) and the probe still died at 18.2-24.4 s | 6 | measured, and the exchange still loses: the next cell is a PD fit, not a read. `TL Missile t810` presents no missile - it fires `ArmoredTurret` - so its 4 flights are a 0-intercept control, and `LLM Intcept PD` carries no PD module despite the name |\n| M10 | MEASURED | `LaserTurretHeavy` is **not** the chaser's gun - at equal gun cells the 2x2 `AF_Repeater` out-trades it, and neither reaches the 9,100 brawler. dps per cell beats barrel size at this band: 235 dps in 9 cells = 26 per cell against 125 in 4 = 31 per cell | `LLM M10 Heavy` (4 x 3x3 = 36 cells, 4,500) vs `LLM M10 Repeater` (9 x 2x2 = 36 cells, 4,600), same LightCruiser skeleton, 7 plants, both seats, n=3; each also vs `b2c5` | head-to-head median L 1.25 heavy vs 0.80 repeater over 6 flights, no kill in any of them (censored at the 60 s cap); vs `b2c5` heavy 7.32 (0 of 6 won) and repeater 2.68 (5 of 6 won) | 18 | closed as a **negative**. The recorded probe was unbuildable as written: four 3x3 turrets on the 6x18 Heavy Gunboat span the full width, wall the hull into slabs, and no plant can reach the slabs across the wall (M37). Gate 1 on both arms: weapons=4 and weapons=9, zero unpowered, power 165 % / 114 % |\n| M11 | OPEN | the chaser dies because of defence, not guns: armour vs shields on the speed hull | `LLM Intcept NoPD` (0.23) ± 2 `Shield_1KW` (`LLM Intcept Shield`, 0.08) | 0.23 vs 0.08 | 4 | open. Shields cost 97 `stl` and doubled damage taken — but n is 2, so this is a signal |\n| M12 | OPEN | a 4,500-range offensive gun in the battery stalls `AttackRuns` short of its own plasma | aim 3,060 vs 900 on the same hull; closest 5,705 vs 788 | dealt 0–8,111 | 10 | open. Confounded with the PD fit — re-run the ablation with stance held |\n| M13 | OPEN | plasma works at 1,000 if the stance is `ShortRange` and nothing longer is aboard | plasma-only hull, `ShortRange`, vs `b2c5` | closest 788 | 2 | open |\n| M14 | MEASURED | the seat is worth ~0.11 of exchange; attacker side averages 0.89 | whole stance matrix, both seats | — | 716 | frozen as the noise floor (§0.1) |\n| M15 | MEASURED | one era of tech = one hull class | frigates 0/9 vs cruisers; cruisers 0/12 vs battleships | — | 21 | frozen → §10 |\n| M16 | OPEN | 1v1 cannot see formation effects; two brawlers cost less than one missile ship and the arena cannot fly them | needs 2v2, which the harness has no mode for | — | 0 | blocked. Not a ship question until the harness grows |\n| M17 | OPEN | speed is a budget, not a stat: at constant total cells, 8 cells of thrust beat 8 cells of armour on the intcep hull | `LLM Intcept NoPD` (20 `CombatEngine_2x1`) vs the same hull at 16 engines + 8 `SteelArmorSmall`; read closest approach and last tick | 0.23, dead 8.5 s | 2 | open. `stl = Σthrust/mass` is closed-form (§4.4); whether the cells pay is not |\n| M18 | OPEN | the shield/armour **split** decides the exchange, not the total defence cells | `LLM Shield 5R` (20 `Shield_1KW` + 29 armour) vs a twin at 10 shields + 33 armour, same hull, guns, reactors, stance, vs `b2c5` | endpoints 0.76 vs 0.36 (§4.2) | 2+2 | open. Both endpoints are measured; the middle of the curve is the build question |\n| M19 | OPEN | the plant must cover simultaneous fire, and `LowWeaponPowerTime` is dps the matrix has never counted | `LLM Shield 5R` at 20 `Fusion Reactor` vs 18 + 8 armour cells; read `LowWeaponPowerTime` and dealt on both | — | 0 | open. §3.2 has every per-shot number; no flight has ever read the stall back |\n| M20 | OPEN | ordnance depth, not launcher count, caps a missile line at ~22 s | same six `LRMmk1`, +2 `OrdnanceLockerSmall` in place of the armour cells that fill that space, vs `b2c5`; read `LowOrdnance` and hit rows after 22 s | 0.92 baseline | 2 | open. `ordMax 72` ÷ 6 launchers = 12 salvos is arithmetic; the locker's worth is not. Hellstorm's 1 ordnance per shot reached 257 s of fire in 42 lockers (M38), so the 22 s cap belongs to the 5-per-shot missiles, not to the family |\n| M21 | OPEN | family is second-order to band: at equal cells and the same range rung, a kinetic and an energy fit are inside the seat floor | the closest same-band cross-family pair at equal gun cells on the §7 skeleton, both seats, n = 3, no reach cap. A legal pair exists: `AdvancedKineticTurret_3x3` 6,600 kinetic 321 dps (reach 400), `DualDisruptor` 6,500 energy 300 dps (reach 440), `HeavyPhasorTurret` 6,300 beam 520 dps (reach 1,660) | — | 0 | open, **unblocked**. The recorded blocker (9,100 kinetic vs 4,500 energy, a rung apart) took the wrong kinetic rung; these are 100-300 apart and all flyable |\n| M22 | MEASURED | siphon strips **shield power** into the firer's own store and deals no hull damage (`ShipModule.cs:1081-1088`) | 4 `SiphonBeamTurret2x2` (16 cells) + 3 `LaserTurret` vs the identical hull with those same cells as armour, vs `LLM Shield 5R`, both seats | siphon `raw` **0** across 555 and 1,533 hit rows, `shieldPowerAfter` -12/tick per beam; L **46.0** with siphon vs **27.8** for the armour control, attacker seat, both lost | 2+2 | closed as a **negative**: a siphon ship is a support, never a champion |\n| M23 | LAW | a shot must fit in the **store** before it can fire at all - 100 per reactor, 2,000 per `CombatEngine_2x1` | validator `powerStore` vs `energyPerShot` | store 200 against 507/shot: `OneTimeFireEfficiency` Critical, 0 shots; same hull at store 4,200 fires | 3 | frozen → §3.2 |\n| M24 | OPEN | ion `PowerDamage` lowers the enemy's fire rate at equal dps | 3 `IonBeamTurret2x2` (6,700) + 3 `LaserTurret` vs the same hull with the ion cells as lasers, vs `b2c5`, both seats, n = 3; read damage ticks per second on both | — | 0 | open. Reach 350 (`Ionic Weaponry`), `IonBeam` 55 dps |\n| M25 | OPEN | EMP disables systems but only through armour, never through shields | `EMPTurret2x2` + a kinetic finisher, vs an armour build and against a shield build, both seats | — | 0 | open. Reach 700 (`EMP Cannons`); `ShipModule.cs:963` gates on not hitting shields |\n| M26 | OPEN | a tractor beam can hold a kiter inside the short band | `TractorBeamTurret2x2` + plasma, `ShortRange`, vs `LLM Broadside LRM`; read samples `distance` | — | 0 | open. Reach 400 (`Tractor Beam`) |\n| M27 | OPEN | the arena stalls an undecided pair at ~15 s with both ships alive, censoring all later exchange | `LLM Beam Band` (6 `LaserTurretHeavy`) vs `b2c5`, both seats: last hits at 15.0 s and 15.3 s, both ships at 37-40 %, then 44 s of `AwaitingOrders` / `inCombat 0` | 5 and 9 shots fired in 60 s | 2 | open. **Measurement blocker**: read the hit window before quoting any exchange from a long flight |\n| M28 | LAW | the era-1 tree is one purchase order, not a wall: 70 module-bearing nodes in ten labels - nine purchasable clusters plus the found relic branch - no purchasable cluster entering above 520, none finishing above 1,500 | `era-human.json` cost walk, grouped by knob | — | — | frozen → the tech clusters |\n| M29 | OPEN | one-knob screens do not compose: the best single-knob build loses to a 2-knob grid over the same winners | screens on store, flow, gun and defence, then the 2-knob grid at two levels (4 builds), every step both seats, n = 3; compare the best single-build against the best grid build | — | 0 | open. First grid flown 2026-11-28 (24 flights) and **void**: both heavy low-store builds fired 0 shots (M30). Refly after the fire check |\n| M30 | LAW | a design that passes the shipyard can still fire not one shot: 4 `LaserTurretHeavy` with 6,400 store, 1,270 flow and `gunRange 4500` fired **0 shots in 6/6 flights**, while its 9 x `LaserTurret` twin in the same 108 cells fired 42-44 | `LLM S Heavy` vs `LLM S Lamp`, both seats, vs `b2c5` | dealt **0** vs 2,100-2,800 inside an 11-12 s window | 3+3 | frozen → §9.2; the driver is the gun node, not the layout or stance (M33) |\n| M31 | LAW | the duel json's `Duration` and `Steps` are the **run's**, not the flight's: 6 armour flights all 43.63284 s, 18 saturation flights across three different designs all 19.733204 s, 24 grid flights all 17.56657 s | all 48 flights of 2026-11-28 13:07 | — | 48 | frozen → §0.2 |\n| M32 | MEASURED | armour grade is not a knob at this level: 29 `SteelArmorSmall` → 29 `PlaSteelArmorSmall` (identical cells, identical placements, +29 mass, one module swapped) moves L by +0.04 attacker / -0.03 defender | `LLM Shield 5R` vs `LLM Arm Pla`, both seats, same run, vs `b2c5` | att **0.61 → 0.65**, def **0.74 → 0.71** - both inside the 0.11 floor | 3+3 | **closed, no effect**. The 2.75 / 1.14 first reported for this cell came from the broken attribution and is withdrawn |\n| M33 | LAW | a gun fires only inside its own `BaseRange`, and against a fixed opponent the standoff does most of the work: of 543 flight-sides that never closed inside their range, **0 fired**, while 10202 of 10254 that did fired | the whole duel corpus (`duel-*.json`, 10797 single-brand flight-sides), including `LLM S Heavy` / `LLM S Heavy P` / `LLM S Heavy F` vs `b2c5` | silent sides sit at 4,764-10,304 against ranges of 4,000-9,100; the one laser-3x3 flight that closed to 4,236 fired 2 shots | 10797 sides | frozen → §9.2. A 3x3 footprint is **not** the defect: `LaserTurretHeavy`'s 18 silent flights were all outside 4,500, and the 2x2 `LaserTurret` (range 4,000) is silent in the same way whenever the fight stays beyond 4,000 |\n| M34 | OPEN | `DisruptorTurret2x2` is the real never-fire: 84 of 112 flight-sides never fired, 48 of them while the fight was **inside** its 6,000 range | `e1a` tag across the corpus; Disruptor hulls vs `b2c5` and kin | closest approach 39-5172 in the silent-inside sides; 28 sides did fire, so the gun is not dead | 112 | frozen → §9.2, open item. Same signature the 3x3 laser first looked to have, but distance does not explain it |\n| M36 | MEASURED | kinetic is a **line**, and the top of it is the era's own seam: at equal hull and cells median L falls 12.90 -> 4.99 -> 1.46 -> 0.50 -> 0.22 as the gun climbs, and `DualMassDriver_2x5` (10,500) out-trades the 9,100 brawler | six builds at reach 0 / 400 / 530 / 1400 / 1830 on the Heavy Gunboat skeleton vs `b2c5`, both seats, n=3, 60 s; `/home/danny/Code/stardrive-ship-lab/skill/references/evolution/KINETIC-WALK.md` | R1 12.90, R2 4.99, R3 1.46, R4 0.50, R5 **0.22** (5/6 won, 3 shutouts) | 3+3 each | frozen → §3.1 |\n| M37 | MEASURED | power is reachability, not budget: `Fusion Reactor` is `PowerRadius` 1, a touched cell lights a module's whole footprint, and only a plant seeds a conduit - so a gun 4 cells off the plant block and off any conduit is dark no matter what the flow budget says. The first cruiser left 12 of 18 guns and the cockpit dark (13 `UnpoweredModules`, 0 damage); a conduit trunk per flank, seeded off the plants, lit all 18 | `LLM KIN R6 Cruiser` at reach 1,680, Gate 1 + 6 flights vs `b2c5`, before and after the reroute | 18 of 18 guns lit, 0 unpowered, median L 0.65 (0.77 A, 0.63 D, 5 of 6 won + 1 draw) | 6 | closed. Still loses to the 5-rung frigate (L 0.22): 18 x 7,700 does not beat 6 x 10,500. Generator rule: seed conduits from the N/S/W/E bands of the plant only - `GetNeighbouringConduits` ignores diagonals, and a diagonally seeded chain lights nothing (M10 had 2 dark guns per arm until the router seeded orthogonally) |\n| M35 | LAW | the 1,830 era line is a **weapon** seam, not a tree seam: `DualMassDriver_2x5` (1,830) is the last gun inside it, three modules land in the 640-point gap, and `Shield_10KW` (2,150) is the first combat module above it | `era-human.json` `reach` over every module and hull; `docs/era-explorer/human-eras.md` (\"The 1830 → 2470 weapon seam is not empty\") | — | — | frozen → the tech clusters |\n| M38 | MEASURED | the chaser's gun is a **rocket**, and the 2x2 `Hellstorm` is the one to buy: 9 launchers at 9,000 outrange the 9,100 brawler's approach, carry 1 ordnance per shot so 42 lockers give ordMax 1,104 and 257 s of fire, and win 6 of 6. The 1x1 `Rocket` (36 launchers, 12,000, 3 ordnance per shot) is the weaker buy: same cells, half the dps per cell, and 0 wins | `LLM M10R Hellstorm` (9 x 2x2 = 36 cells) and `LLM M10R Rocket` (36 x 1x1 = 36 cells) on the M10 LightCruiser skeleton, 7 plants, 42 lockers, both seats, n=3 vs `b2c5`; Gate 1 both clean, weapons=9 and weapons=36 | Hellstorm median L 0.48 [0.43-0.68], 6 of 6 killed; Rocket median L 2.38 [1.93-2.89], 0 of 6; head-to-head vs the gun arm median L 0.20 over 6 flights (2 kills) | 6 + 6 | closed. **Splash is not a double count.** One blast's hit rows at a single tick are distinct plates with distinct post-hit health (2131.2, 2280.2, 2280.3, ...) and distinct absorbed amounts; the 148,887 absorbed equals 47 % of the target's 317,160 module HP, which the health trace confirms (1.00 to 0.62). A splash weapon deposits more than its nominal dps into one hull because `LateralSplashFraction` gives every splashed external plate 0.5 x the blast on top of the penetration column, so `dealt` is damage applied and not damage per shot - weapon rows now carry `absorbedPerShot` (ArmoredTurret 659.8 per shot) to make the amplification visible. PD on the chaser is a loss: 8 `Hellstorm` + 4 `VulcanCannon` wins 2 of 9 against `b3c6` (6 lost, 1 draw, L median 1.42, 6 flights lost with **zero damage dealt**) and 7 + 8 wins 3 of 9 (5 lost, 1 draw, L median 1.57), where the plain 9-launcher chaser wins 5 of 6 (0 lost, 1 draw, L median 1.48). The PD guns stopped 13 missiles in 18 flights, and 9 of 18 flights dealt no rocket damage because they never came inside 9,000: their closest approach was 10298-10312 (median 10308) against the launcher's 9,000 range, while the flights that fired closed to 7068-7958, and b3c6 shoots from 18,000. It is not top speed - the hybrids are the faster hulls (72.3 and 77.1 against the plain arm's 68.3). What splits them is the warp-in: in the 9 silent flights the ship never left STL (peak 72-77) and closed 119-133 of the ~1,427 units it needed, while every firing flight hit 1,649-1,665 within the first ticks and closed 1,893-4,459 (the plain arm warped in all 6 of its flights), so the rockets only trade when the approach warp fires at all. The warp is a ~4 s spool, not a speed threshold: every flight that warped crossed at exactly 3.98 s (24 of 33 flights across both arms), so the hull's speed does not shift the warp time, and the arena spawns both ships facing each other, so the 9 silent runs are not misalignment either - they simply never start the spool, which with the 19 s cap and ~1,427 units to close means zero damage. Raw traces put the split downstream of the warp code entirely. The spool starts at ~1 s in every flight (WarpStatus ReadyToWarp, power 700/700, no inhibition, warp range good, both ships spawned facing each other), and the per-tick AI change log shows the silent runs have exactly one transition for the whole flight - none - so no stand-down and no lost target; the spool event trail stops after START with no ABORT, GO or EXIT. The cause is that the ship goes Active=false at ~2.5-2.7 s with 85-90 % of its hull left: one ArmoredMissile volley at t~2.1 s destroys 47 modules including 5 of its 7 reactors and 20 of its 44 conduits in the silent runs, while the flight that lived lost 9 conduits and no reactor. The damage routine explains it: an explosive hit spends itself module by module, each module soaking up to its remaining HP and passing the remainder on, so the 200-HP conduits that run the length of the hull barely slow it - one ArmoredMissile (2,800 raw) damaged 44 modules and reached the reactor row for it. On a 20x28 grid with 94 armour cells (16.8 %) the seven reactors sit in the centre columns x=8 and x=10, and the five front ones sit 3-8 cells from the nearest armour while the rear pair sits 2, so the centre lane x=7..12 carries only 22 armour cells in all, at y=13-19 behind the reactor stack. The reactors are 2x2 and the front four touch on every shared edge, so a detonation reaches the next at point-blank rather than splash range. The cockpit at 9,15 is 1x1 with a 2-cell armour gap and survived, so the ship dies of a severed power network, not of a bridge kill. An inactive ship gets no Ship.Update, so the half-open spool, the missing thrust, the missing AI transitions and the arena's 'attacker destroyed' verdict are all one symptom of that mission kill. It is not mass: 8 identical flights (PD4, seat A, 2,540 t in all) split 3 warped / 5 silent. Consequence for the design: the PD4/PD8 losses are a 2,100-2,800-per-hit missile alpha reaching a clustered reactor stack in the first two seconds, so spreading or armouring the power plants matters more than the PD guns, and the earlier 'warp spool / AI stand-down' reading should not be carried forward. It is not ordnance: the pool is one float per ship and `Weapon` charges `OrdnancePerShot` to it, but `VulcanCannon` costs 0.02 a shot against `Hellstorm`'s 1, so the PD fire in a silent flight took the pool from 1,092 to 1,091.44 (28 shots) and left the launchers fully loaded: on a 9,000-range chaser PD costs launcher cells and buys nothing, and half the flights never fire a rocket at all. Against the kinetic `b2c5` the PD4 arm still wins 2 of 2 (L median 0.53) and the PD8 arm 1 of 2 (L median 0.54), so the loss is against missiles, not weight |\n| M39 | MEASURED | **death is module loss, not hull loss**: `OnModuleDeath` calls `Die` only when hull <= 0 or `InternalSlotsHealthPercent < ShipDestroyThreshold` (`Ship_Events.cs:40`), and a **bridge kill is a mission kill, not a death** - `HasCommand` false sets `CombatDisabled` (`Ship.cs:717`) and stops combat, engines and resupply while the ship stays active. The `MODULEDIED` stream is therefore the damage map: one line per module with its grid cell, footprint, type, max HP, `critical=bridge|power|none` and the weapon that last landed | two flights of `LLM M10R Hellstorm PD4` vs `b3c6` in the arena, `STARDRIVE_LOG_FILE` set; `grep -c MODULEDIED` per flight | 57-82 death lines a flight, ~15 KB against 700-800 hit rows from the harness CSV; the PD4 lost 6 of 7 reactors inside 7 ms at 88.1 % hull, and `b3c6` lost its 600-HP cockpit to one Hellstorm at 85.9 % hull then flew on to die at 73.5 % | 4 | measured. Weapon blame is only in the line because the module stamps it at hit time - the projectile's reference is gone when the module dies, and `Weapon.Name` is null where the identifier is `Weapon.UID` (this also repaired `SHIPDIED`'s `lastWeapon`). Bulk cleanup at ship removal is deliberately not logged. Only deaths are logged, so the map joins with the design file, not with a per-hit trace |\n| M40 | MEASURED | **armour placement is a defence, and on this hull it is the cheapest one**: the chaser's 94 `SteelArmorSmall` sat amidships and aft (y12-24) while the bow face y0-4 carried lockers, guns and conduits and no armour, so the first `ArmoredMissile` volley reached the 4x4 reactor block without crossing armour. Moving the *same* 94 cells to a 2-deep bow wall plus a shell round the plant block - module count 203, cells 257 and cost 2083 unchanged - turns a 0-damage death into a kill | `LLM M10R Hellstorm PD4` (control) and `LLM M10R Hellstorm PD4 AF` vs `b3c6`, arena, 60 s, both seats, 4 control + 5 AF per seat | control dealt **0** in 4 of 4 and died at 87-92 % hull; AF dealt 26-41 k and killed `b3c6` 4 of 5, then 4 of 5 with the seats reversed | 18 | measured. Reactor losses did not stop (AF still lost 9 and 9 a run): the bow wall eats the first volley at 99 % hull instead of the plants eating it at 88 %, which buys the ~20 s needed to empty the magazines. 2 `Shield_1KW` in the armour's place (2083 -> 2114) did not hurt - 9/10 wins - but that is inside the seat floor at n=10, and both shields sat on the aft plant |\n| **M41** | packer seed | `mkdesign.py` with `seed` over 0-29 on `LLM M10R Hellstorm PD4 G` | `WARN unreachable` appears in 29 of 30 seeds (6-20 modules dark: engines and Hellstorms boxed in by armour); seed 12 places 191 modules, 31 conduits, 1,075 dps, no warning | layout | a build enters a corpus only from a seed that reports no dark module | open |\n| M42 | MEASURED | **the launcher line is the only one that improves with the hull**: at equal research rung the same-rung median L goes 1.37 (frigate) -> **0.00** (cruiser) for ordnance, against 0.27 -> 0.30 for the kinetic wall and 2.27 -> 6.07 for the beam gunline. The frigate rung is a coin flip - the brawler kills the launcher once before it closes, the launcher kills the brawler once from outside - and the cruiser rung is a shutout | six E1 designs, three strategies x two rungs, every ordered pair once (both seats), 60 s, plus `b2c5`/`b3c6` each way; `combat-data/e1-field.txt`, arena `arena-20261204-071817.json`, record `strategies/E1.md` | missile cruiser 4/4, L 0.00, zero damage taken in 2 of 4; kinetic cruiser 2/4 at 0.30; beam cruiser 0/4 at 6.07 and **0 damage** vs the missile cruiser at a closest approach of 10,532 (never inside its own 6,300); missile cruiser 0.00 W both seats vs `b2c5` | 4 per rung + 4 bench | measured, open on the next build: the frigate's loss is salvoes (6 launchers, 116 ordnance, 35 s), so the E2 trades launchers for lockers before it buys a longer missile. The beam line is dropped as a line; its 6,300 gun must close to 5,670 and cannot trade with 9,100-13,000 batteries |\n| **M42** | spec addressing | `arena.sh` on a spec of absolute `.design` paths against one of ship names | paths fail in 92-117 ms with `FileNotFoundException: Could not find ship '<path>.design.design'`; names fly 9 pairs in 1,938 ms | harness | spec entries are ship names, never paths; the same bug killed the 900-pair night pass | closed |\n| M43 | MEASURED | **carrier against carrier is attrition at this hull scale**: 110-112 of 112 flights a generation hit the clock with both hulls alive | `LLM Kestrel CV` v1-v3 vs all 28 stock Human carriers, 4 wings each; `/mnt/fire/sdrun-kestrel*` | 0 wins in 336 flights; dealt 120-220 k a flight against 0.9-1.2 M hulls | 336 | closed. W-L is not the carrier signal; read dealt/taken |\n| M44 | MEASURED | **the flank battery is the carrier's damage knob**: 12 x 1x3 `MicroTorpedo` in the former armour columns lift dealt 9.30 -> 13.68 M and losses 7 -> 2 on the same matrix | `LLM Kestrel CV` (v1) vs `LLM Kestrel CV2`, one knob, 112 flights each | ratio 0.56 -> 0.81. The same cells with `IonCannon1x3` fail Gate 1 (demand 2,438 against 1,240 flow, 51 % coverage) | 224 | closed |\n| M45 | MEASURED | **bay count saturates**: 4 -> 6 `Raider Bay` cut launches 2,496 -> 2,295 and dealt 13.68 -> 9.14 M over the same 90 s | `LLM Kestrel CV2` vs `LLM Kestrel CV3`, one knob | the 30 s `HangarTimerConstant` gates sorties, not the number of bays | 224 | closed |\n| M46 | OPEN | **a designed wing is not automatically better**: `LLM Hammer Bomber` 1,771 and `LLM Wasp Interceptor` 840 damage per launch against stock `Rocket Scout` 1,764 and `Vulcan Scout` 973 | wing tags of the v2 carrier corpus, 28 flights each | the 3-gun Wasp loses to the 2-gun Vulcan Scout | 112 | open: the Wasp's third gun, its single ordnance locker and the thruster dropped for that locker are confounded - one knob at a time before the wing is judged. **2026-11-29, 300 s:** the 2-gun/3-locker arm (0.56) beat the 3-gun/1-locker arm (0.52) on the same carrier, so the magazine was part of the confound - the stock `Vulcan Scout` comparison is still unflown |\n| M47 | MEASURED | **the carrier magazine is the 5-minute clock**: ordMax 490 is empty at 48 - 50 s while the stock carrier's 1,210 ends at 770 - 900, so the Kestrel's guns stop at 69 - 167 s and the stock's at 290 - 291 s | samples `A.Ordnance` over 44 flights at 300 s, `LLM Kestrel CV2` x 4 wings x 11 opponents; hits csv last-hit time per attacker class | same fight reads 0.81 at 90 s and 0.52 at 300 s; `LLM Kestrel CV2` Gate 1 already said `LowOrdnance` Minor | 44 | closed -> §7b |\n| M48 | MEASURED | **a bay's sortie size outranks the bay count**: 4 `Raider Bay` launch 4 - 11 ships a flight, one stock `FighterBay` 9 - 42 (mean 24.5), on the same 30 s timer and the same pinned wing | `Carriers[] -> Hangars[] -> Launched[]` over 44 flights | per bay 1.0 - 2.8 against 9 - 42; M45's launch saturation is this fact seen from the carrier side | 44 | closed -> §7b |\n| M49 | MEASURED | **pinned on both sides, the wing is a defensive knob**: our wing is 3 - 10 % of dealt, the same design on the stock bay is 5 - 31 % of taken (0.19 - 1.43 M) | same corpus, `Carriers[]` split by side | Duo 0.56 > Wasp 0.52 > `ShortRange` 0.45 > rockets 0.40; `ShortRange` on a wing is a loss | 44 | closed -> §7b |\n| M56 | skill | **one skill, one resource directory per mod**: this file holds the code laws (§1, §3.2, §5, §6), the procedure (§9), the routing (§10b) and the vanilla line; a mod adds only its own numbers, gates and flags, in files this one routes to by cluster | `references/mods/stsa/` is the first directory (index, ladder, 13 clusters (0017; per-cluster files still carry 0014 numbering, renumber pending), notes); the old second skill and the single sheet are retired | — | — | open. Files are written by scanning the mod and flying one rung, never by cloning this file |\n| M50 | MEASURED | **siphon has no path to boarding defence**: `SiphonBeam` does no module damage (`DamageAmount` 0), drains no power store (`PowerDamage` unset) and only siphons shields; the defence pool is `Powered` wiring, not `PowerCurrent` | `LLM Kestrel CV26` = CV20 with 2 `EMPTurret2x2` -> 2 `SiphonBeamTurret2x2`, one knob, 10,400 research, vs `mk3-d` both seats, 20 flights | **9 captures in 20 (5 A / 4 B)** against CV20's 13 of 30 - the same rate, 700 points cheaper, no gain | 20 | closed -> §7c. Positive side: the siphon fit is a legal, cheaper, equally good boarder |\n| M51 | LAW | **boarding defence is a control-module pool, and ~8 points stop one marine**: `Bridge` 30 / `Cockpit` 10 / `CIC` 50, `Powered`-only, floor 1, no in-combat repair; the attacker rolls `Strength` x `BoardingStrength` (Space Marine 4.5) against it, the defence rolls 50 % - level (20 % EMPed) per point | `CV26` vs `mk3-d` (defence 50), 20 flights, landing counts per flight from `TroopLandings[]` | in the `Space Marine` seat **6+ landings captured 5 of 5, 5 or fewer 0 of 5**; ~1.3 ships per 50-defence cruiser by arithmetic (2-v-1 not flyable) | 20 | frozen -> §7c |\n| M52 | LAW | **EMP is a rate race against hull area + command protection, not a shield problem**: `EmpDamage` is skipped only on the plate whose own shield is live (`ShieldsAreActive` = `Active && ShieldPower > 1f`), except `ShieldPenChance` per projectile; `EmpTolerance` = `SurfaceArea` + `EMPProtection` (`Cockpit` 20 / `Bridge` 200 / `CIC` 400) and `EMPDamage` decays 60/s on high alert | code `ShipModule.cs:254/832/966`, `Ship.cs:418/421-423/538`; spawn JSON per design: `mk3-d` 310+240=**550**, `mk4-a` **550**, `Apollo` 420+200=**620**, `CV26` 420+20=**440**; `EmpCannon` 100 per 4 s = 25 EMP/s, floor 60/s | **two `EMPTurret2x2` are 50 EMP/s and can never stun anything**; 3 stun 550 in 37 s, 4 in 14 s, 5 in 8.5 s; one `EMPTorpedo` (4,500) stuns instantly for 66 s. CV24's two-turret EMP fit stayed at 5/10 against CV20's 13/30 for this reason. **A 75 % siphon / 23 % EMP split is below the floor by construction** - the minimum is 3 EMP of 8 mounts | 0 (code + spawn stats) | frozen -> §7c |\n| M53 | MEASURED | **a boarding carrier's defence is its cockpit plus its own troops**: `TroopCombatDefenseTurn` rolls every troop aboard at `BoardingStrength` per `Strength`, so `TroopBoardingDefense` adds to `MechanicalBoardingDefense` | `CV26` run JSON `ShipA`/`ShipB`: player Kestrel mechanical 10 + troop 80 = 90; Cordrazine Kestrel 10 + 56 (8 x `Owlwok Infantry` 7); `mk3-d` 50 + 0 | one marine takes an **empty** Kestrel (10, ~3 rounds) and is deleted by a loaded one (~36 defence successes in round one); no Kestrel was captured in 20 flights | 20 | frozen -> §7c |\n| M55 | MEASURED | **the flak turret's value is that it is the shortest damage-dealing gun aboard**: `WeaponsMinRange` is built from `DamageAmount > 0.1` weapons only, so `ShortRange` = min x 0.9 is set by the flak and never by a zero-damage EMP mount | `LLM Kestrel TA1 Flak SR` = `TA1 SR` with 2 `EMPTurret2x2` -> 2 `FlakTurret` in the same cells, 4 opponents x 20 flights, both seats, 600 s, one knob | flak 4,321 shots / 812 k absorbed; park 4,050 against 12,600 for the EMP fit; `Apollo` **10/20 captured** (10/10 player seat) against **0/20** in both EMP arms, landings 114 vs 59/56; median L 1.34 vs 1.13, so captures not exchange | 240 | closed -> §7c |\n| M54 | LAW | **a stun cuts the boarding load to four marines, not one**: EMP only changes `mechanicalDefenseChance` (50 -> 20 per pool point), so the pool deals 0.2 damage a point a round instead of 0.5, against 4.5 attack a marine | dice model (10-`Strength` marine, 45 dice, 5 s `TurnTimer` rounds, pool 50, level 0, 40k trials) validated against the CV26 wall: at 50 % it gives 4 marines 32 %, 5 98 %, 6 100 %, which is the measured \"6 landings capture, 5 or fewer never\" | at 20 %: 1 marine **0 %**, 2 0.1 %, 3 **67 %**, 4 **99.9 %**, 5 100 %; 4 capture in 20 s and 3 in 30 s, so the stun must outlast 20-30 s; pool 30 falls to 2, an 80-defence `CIC` still needs 5-6 | 0 (model) | frozen -> §7c |\n| M57 | LAW | **a freighter is defined by cargo area, not by its header**: `GetDesignRole` re-derives the role and wants cargo cells >= 50 % of the hull surface on a non-freighter hull, >= 1 % on a freighter hull, and reverts a cargo-less freighter hull to `Unclassified` | code `RoleData.cs:30-99`; `IsFreighter` at `ShipDesign_Stats.cs:193` | - | - | frozen -> §7d |\n| M58 | ANSWERED | **freighter throughput is a cycle, not a hold**: the `cargo` verb drives `FreighterCargoTests` - two or three systems, one farm world, the rest importing, one design and fleet size per line | three systems x two colonies, five 150-food stores, 100 turns of 5 s: 4 `Owlwok Freighter L` (174 hold) deliver 1,120 and keep every store fed from turn 25; 8 deliver 1,165 with all five stores at cap; 12 `Owlwok Freighter M` (39 hold) deliver 1,164 against the 8-ship 1,153 | 4 L = 96 % of 8 L | 0 | measured 2026-12-02, `combat-data/cargo-scenarios.txt`. The trip (roughly 11-20 turns a cycle), the store the goods land in (a 174 hold on a 150 store leaves with 42) and one inbound ship per store (`IncomingFood` closes it) set the rate; the hold only sets the load |\n| M59 | LAW | **the governor picks orbitals by cost, so a station design is an empire default**: `BuildOrScrapStations` builds `BestStationWeCanBuild`, 27 orbitals a planet with 3 shipyards, wanted counts by colony rank and halved without a war | code `Planet_BuildDefenses.cs:272-273, 370-378, 532-566`; `ShipBuilder.cs:13-14` | - | - | frozen -> §7d |\n| M60 | LAW | **a station's validator is a ship's plus three**: no-command Critical, a second command module Major past 500 cells, hangars with `HoldPosition` Critical - and a platform is exempt from no-command and from `LowOrdnance` | code `ShipDesignIssues.cs:112, 118, 126, 188`; `IsStation` at `ShipDesign_Stats.cs:184`; `ExcludesStations` at `Weapon.cs:784` | - | - | frozen -> §7d |\n| M61 | MEASURED (N=1) | **module-placement knob (damage-map driven): swapping 4 exposed `O` lockers for `Crystal Armor Small` on the kill-chain edge removed fighter module deaths on a 1-seed probe, at an ordnance price** - pooled `MODULEDIED` map (16 deaths, 2 x 1-seed CV probes) showed the chain front-locker -> central reactors -> cockpit/conduit, all `Hellstorm` from `LLM M10R Hellstorm PD4`; reactors/spine are `I`/`E` (Crystal is `O`-only) so the one lever was edge `O` cells (0,3)(0,4)(7,3),(7,4). `FB Worker MicroTorpedo` (4x 1x3 max pack, ord 342) -> `Mk2` (same torps/spine/big locker, 4 edge Crystal, ord 254, mass 314->338) under identical spec/seed (`wmt_probe2`/`wmt2_probe`, seed 12345, CV arm, 180 s, wing confirmed). Baseline: 6 fighter MODULEDIED + 1 SHIPDIED (40% hull, last Hellstorm, attacker owner-tagged) and 54 fighter-credited MicroTorpedo kills; Mk2: **0** fighter MODULEDIED / **0** SHIPDIED and 62 credited. Fleet kills moved opposite on this seed (defenders 24/36 left baseline vs 28/36 Mk2) - read as variance/ammo trade, not a damage verdict | `fleet-lab/data/wmt_probe/12345`, `wmt_probe2/12345`, `wmt2_probe/12345`; designs `FB Worker MicroTorpedo`, `FB Worker MicroTorpedo Mk2`; general procedure/record in `references/movement/m4-damage-map.md` (knob 22); module numbers are content data (see content-resource note there) | 1 seed, 1 arm, 1 knob step | measured N=1. **Open:** n>=3 seeds (both arms) before promotion; defender-kill delta unresolved (ammo 342->254). Next lever if front lane matters: (3,0)/(4,0) O-row Crystal for big-locker (ord -> 168) - unflown. `owner=` MODULEDIED tag (projectile.Owner / source ship) is the attribution instrument; rebuild required. |",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-matrix-as-it-stands-2026-12-04",
+        "title": "The matrix, as it stands (2026-12-04)",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          6307,
+          40988
+        ],
+        "textSha256": "fdac9a74e75c7f1ebd21573b803ca402a00a4b2552e97b3bb8d1c519bd50c98d",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ctn_e73cec",
+      "kind": "resource-section",
+      "title": "What the open cells say in order",
+      "text": "### What the open cells say in order\n\n1. **M10 is closed, as a negative, and M38 gives the chaser its gun.** `LaserTurretHeavy` is not it: at\n   equal 36 cells the 2x2 `AF_Repeater` out-trades it 1.25 to 0.80, and both lose to `b2c5` (7.32 / 2.68).\n   The rocket boat does win - `Hellstorm` 0.48, 6 of 6 - so **M11 next**: put the defence question on a\n   ship that already wins.\n2. **M21 next**, because the goal is a line per family and this cell decides whether \"per family\" is a\n   real constraint or just range in disguise - and it is now unblocked (a same-band pair exists).\n3. **M11 and M18 third.** Survivability is the binding constraint (8.3–8.5 s dead) and the defence split\n   is the knob with the most leverage on it; M11's shield result needs n before it is a claim.\n4. **M19 and M20 fourth.** They are single-knob, cheap, and they invalidate every dps figure taken while\n   the plant was starved or the magazine empty. Read them before trusting any exchange number.\n5. **M17 fifth.** Speed is the axis with a closed-form answer and an open budget question.\n6. **M9 sixth**, and it needs a different read: count missile rows, not PD rows. Until then PD stays\n   unmeasured and is never counted as a defence in a design decision.\n7. **M16 last**, because it is a harness change, not a flight.\n9. **M29 after the first four screens.** The screens choose knobs; the grid chooses the ship. Until the\n   grid has been flown, the best build on file is the best single-knob build, which is not the same thing.\n10. **`DisruptorTurret2x2` is silent inside its own range** (M34): 84 of 112 flight-sides, some closing to 39 against\n    a 6,000 range. Fly one controlled pair - Disruptor against `LaserTurret` in the same hull - before calling it a bad\n    gun. Note also that standoff is a per-opponent constant: the silent sides cluster at 5,000-7,500 against `b2c5`, so\n    any gun under 5,000 is untested against it by construction and its range tier must be bought before it can be judged.\n8. **M27 before any long flight.** A pair that stalls at 15 s hides 44 s of exchange; check the hit\n   window first, or the exchange you quote is a partial one dressed as a whole one.",
+      "meta": {
+        "path": "skill/references/meta/evidence.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-open-cells-say-in-order",
+        "title": "What the open cells say in order",
+        "concept": "concept:file:skill__references__meta__evidence.md",
+        "span": [
+          40990,
+          43170
+        ],
+        "textSha256": "136b47fd45ad7885553be14f4f8c4ee888dba4b56aa4be9ec381526f37838084",
+        "fileSha256": "383f956f039b2e457772d76a88153a886f4e4886540db095ae5040de47f364cc",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__evidence.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/evidence.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ctp_93eee7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__evidence.md"
+        }
+      ]
+    }
+  ]
+}

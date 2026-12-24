@@ -1,0 +1,427 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c7-orion.md",
+  "file_node": {
+    "id": "n_mxok27j1_a69534",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c7-orion.md as graph nodes (6 nodes, coverage 99.2%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c7-orion.md",
+      "sha256": "d7910d0b97eec117b2bab0f3cdce855a77d74d081cf4e7b45ad3e51ec36987b9",
+      "source": "llm-plan",
+      "plan": "plan.json",
+      "coveragePct": 99.2,
+      "coveredChars": 1355,
+      "nodes": [
+        {
+          "id": "n_mxok27im_367696",
+          "key": "identity",
+          "title": "C7 cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "3e4a30c2f54a32b6fd52d3f8de0f45611191c97ebfbc5ac023cd85a965b0672c"
+        },
+        {
+          "id": "n_mxok27it_9382d5",
+          "key": "numbers",
+          "title": "C7 Numbers",
+          "kind": "inventory",
+          "textSha256": "fcb7f1b7323f22f66a18aa8b6016bbc606c4a20bc992feeb08b781e419bf5261"
+        },
+        {
+          "id": "n_mxok27iv_66c92b",
+          "key": "catalogue",
+          "title": "C7 Catalogue",
+          "kind": "observation",
+          "textSha256": "5cebfde8e638f0dbb7e2f0668869e9b04a28b02508e274176e68bda5bcaf0d1b"
+        },
+        {
+          "id": "n_mxok27iw_0611c2",
+          "key": "theme",
+          "title": "C7 Theme",
+          "kind": "theme",
+          "textSha256": "8a273275c66751773254e45c5ec6f79003f24a8c5c4917f2462c08e8614f6e15"
+        },
+        {
+          "id": "n_mxok27iy_2e63a4",
+          "key": "gaps",
+          "title": "C7 Gaps",
+          "kind": "gaps",
+          "textSha256": "b4575d54a8414ba7a6d9eb296851dce9cdd2e0715bf7b6b38ec0b8407dea1ec1"
+        },
+        {
+          "id": "n_mxok27iz_e23a1d",
+          "key": "printed-by",
+          "title": "C7 Printed by",
+          "kind": "tool",
+          "textSha256": "f41b554b9cd312169790619faac7a722dfad9c655ddb4cebbd5c3a49cc0c554a"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok27im_367696"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27it_9382d5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27iv_66c92b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27iw_0611c2"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27iy_2e63a4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27iz_e23a1d"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok27im_367696"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27it_9382d5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27iv_66c92b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27iw_0611c2"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27iy_2e63a4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27iz_e23a1d"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c7-orion.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok27im_367696",
+      "kind": "cluster-scope",
+      "title": "C7 cluster identity and scope",
+      "text": "# STSA / C7 Orion - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C7\nscope: Orion Syndicate\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c7-orion.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "identity",
+        "title": "C7 cluster identity and scope",
+        "concept": "concept:cluster:C7",
+        "span": [
+          0,
+          157
+        ],
+        "textSha256": "3e4a30c2f54a32b6fd52d3f8de0f45611191c97ebfbc5ac023cd85a965b0672c",
+        "fileSha256": "d7910d0b97eec117b2bab0f3cdce855a77d74d081cf4e7b45ad3e51ec36987b9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C7"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c7-orion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27j1_a69534"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C7"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27it_9382d5",
+      "kind": "inventory",
+      "title": "C7 Numbers",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 24 |\n| broken | 9 |\n| on another race's hull | 14 |\n| by era (E1..E6) | 16 · 0 · 2 · 0 · 4 · 2 |\n| roles present | 5 of 19 |\n| race | Orion Syndicate (`ShipType Corsair`), 94 modules |\n\nAbsent roles: battleship, bomber, capital, colony, construction, corvette, cruiser, freighter,\nplatform, scout, ssp, supply, support, troop.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c7-orion.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "numbers",
+        "title": "C7 Numbers",
+        "concept": "concept:cluster:C7",
+        "span": [
+          159,
+          526
+        ],
+        "textSha256": "fcb7f1b7323f22f66a18aa8b6016bbc606c4a20bc992feeb08b781e419bf5261",
+        "fileSha256": "d7910d0b97eec117b2bab0f3cdce855a77d74d081cf4e7b45ad3e51ec36987b9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C7"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C7"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c7-orion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27j1_a69534"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C7"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C7"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27iv_66c92b",
+      "kind": "observation",
+      "title": "C7 Catalogue",
+      "text": "## Catalogue\n\nShares `ShipType Corsair` with C2, so `Style=Corsair` is ambiguous and the scan is first-match-wins -\ndo not read this design count as authoritative. The same hull patch gives it\n`Corsair/HeavyFrigate` at 480; the best gun at that rung is `auto_turets_mk1` (75 dps/cell, 5,000,\n180°). No unique module family of its own.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c7-orion.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "catalogue",
+        "title": "C7 Catalogue",
+        "concept": "concept:cluster:C7",
+        "span": [
+          528,
+          862
+        ],
+        "textSha256": "5cebfde8e638f0dbb7e2f0668869e9b04a28b02508e274176e68bda5bcaf0d1b",
+        "fileSha256": "d7910d0b97eec117b2bab0f3cdce855a77d74d081cf4e7b45ad3e51ec36987b9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C7"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C7"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C2"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C7"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:weapon:auto_turets_mk1"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c7-orion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27j1_a69534"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C7"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C7"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27iw_0611c2",
+      "kind": "theme",
+      "title": "C7 Theme",
+      "text": "## Theme\n\nPirate content fix first, layout second - identical to C2. `LLM-Ledger Corsair` mk1-mk3 flew the\ncorvette pass at rung 480: 0.16x / 0.39x / 0.54x, all losses, the 5,000-range turret never bearing on\nthe 10,000-range Gunship.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c7-orion.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "theme",
+        "title": "C7 Theme",
+        "concept": "concept:cluster:C7",
+        "span": [
+          864,
+          1098
+        ],
+        "textSha256": "8a273275c66751773254e45c5ec6f79003f24a8c5c4917f2462c08e8614f6e15",
+        "fileSha256": "d7910d0b97eec117b2bab0f3cdce855a77d74d081cf4e7b45ad3e51ec36987b9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C7"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C7"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c7-orion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27j1_a69534"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C7"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C7"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27iy_2e63a4",
+      "kind": "gaps",
+      "title": "C7 Gaps",
+      "text": "## Gaps\n\nNine broken designs, 14 foreign, five roles ever covered, and no era between E2 and E4. A pirate line\nfor Orion is the same tech-file fix plus its own chassis.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c7-orion.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "gaps",
+        "title": "C7 Gaps",
+        "concept": "concept:cluster:C7",
+        "span": [
+          1100,
+          1268
+        ],
+        "textSha256": "b4575d54a8414ba7a6d9eb296851dce9cdd2e0715bf7b6b38ec0b8407dea1ec1",
+        "fileSha256": "d7910d0b97eec117b2bab0f3cdce855a77d74d081cf4e7b45ad3e51ec36987b9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C7"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C7"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c7-orion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27j1_a69534"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C7"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C7"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27iz_e23a1d",
+      "kind": "tool",
+      "title": "C7 Printed by",
+      "text": "## Printed by\n\n`docs/status.md`; `python3 tools/race-brief.py --race \"Orion Syndicate\" --json`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c7-orion.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "printed-by",
+        "title": "C7 Printed by",
+        "concept": "concept:cluster:C7",
+        "span": [
+          1270,
+          1365
+        ],
+        "textSha256": "f41b554b9cd312169790619faac7a722dfad9c655ddb4cebbd5c3a49cc0c554a",
+        "fileSha256": "d7910d0b97eec117b2bab0f3cdce855a77d74d081cf4e7b45ad3e51ec36987b9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C7"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C7"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c7-orion.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27j1_a69534"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C7"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C7"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

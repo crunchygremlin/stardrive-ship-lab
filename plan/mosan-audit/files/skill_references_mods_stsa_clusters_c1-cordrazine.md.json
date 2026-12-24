@@ -1,0 +1,2133 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+  "file_node": {
+    "id": "n_mxofstcz_245889",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c1-cordrazine.md as graph nodes (32 nodes, coverage 96.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+      "sha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+      "source": "llm-plan",
+      "plan": "c1-cordrazine.graph.json",
+      "coveragePct": 96.8,
+      "coveredChars": 3449,
+      "nodes": [
+        {
+          "id": "n_mxofstbe_ded50c",
+          "key": "identity",
+          "title": "C1 cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "ca149846a53e1fbdd77a3d7ee7a20790e183674ac8057a15507984918f9ae96b"
+        },
+        {
+          "id": "n_mxofstbi_dbd6b8",
+          "key": "inventory",
+          "title": "C1 inventory totals",
+          "kind": "inventory",
+          "textSha256": "ed3887762f08ff94de452d507660df994399ca09923fcbda14b0a6c68c1054d1"
+        },
+        {
+          "id": "n_mxofstbj_77c529",
+          "key": "race-counts",
+          "title": "C1 race design and module counts",
+          "kind": "race-counts",
+          "textSha256": "247118327a1e514bf2806521f84c81c3c41367726134ff0f27d084d302d8d416"
+        },
+        {
+          "id": "n_mxofstbk_244042",
+          "key": "hull-table-intro",
+          "title": "Cheapest hull table intro",
+          "kind": "table-intro",
+          "textSha256": "f9ff2634e78acb7955cdf889efcb7368e36ea9d57aeaa8c23f40b9d9eba26d91"
+        },
+        {
+          "id": "n_mxofstbm_6ee896",
+          "key": "dial-intro",
+          "title": "Dial paragraph intro",
+          "kind": "dial-intro",
+          "textSha256": "c483ed4c71aa8bff275233a7cb87d33421b3b2de2724474a809255dfee578969"
+        },
+        {
+          "id": "n_mxofstbn_11332c",
+          "key": "weapon-torp-mk1",
+          "title": "Shared weapon energy_torpedo_mk1",
+          "kind": "weapon",
+          "textSha256": "7f2c5c037e02865eff7470e78210e35b7460b42928207fc0b9bf02ed69c14a27"
+        },
+        {
+          "id": "n_mxofstbp_12e4d8",
+          "key": "weapon-torp-mk2",
+          "title": "Shared weapon energy_torpedo_mk2",
+          "kind": "weapon",
+          "textSha256": "323a19a5570d91d2994e5cfb458fa1ce580939dfb707016c780a340c7a27b26e"
+        },
+        {
+          "id": "n_mxofstbq_cbb947",
+          "key": "weapon-phased-cannon",
+          "title": "Shared weapon phased_cannon",
+          "kind": "weapon",
+          "textSha256": "c424aceb7afbbc0f86a3f307346702b5f9a3abfdee7f0ba03ce637abd40b1858"
+        },
+        {
+          "id": "n_mxofstbr_110d63",
+          "key": "weapon-auto-turets",
+          "title": "Shared weapon auto_turets_mk1",
+          "kind": "weapon",
+          "textSha256": "2cd32b24b82400e2b88e8b06e071a834599c7ff4544d5af7fa95df726e4f2ce1"
+        },
+        {
+          "id": "n_mxofstbt_4c4a50",
+          "key": "weapon-phasor",
+          "title": "Shared weapon particalPhasor_beam_mk1",
+          "kind": "weapon",
+          "textSha256": "7db98e1c0aa3b1a542204ad97b318fdec66dfdbd13082dd3e68bb417866582fc"
+        },
+        {
+          "id": "n_mxofstbu_d0a1d2",
+          "key": "weapon-plasma",
+          "title": "Shared weapons Plasma_Thrower_Red/Purple",
+          "kind": "weapon",
+          "textSha256": "495277a4268403fd66eb44f564c7043dfdb148a6433f51edc24796dd450a94a8"
+        },
+        {
+          "id": "n_mxofstbv_84f44f",
+          "key": "defence-armour",
+          "title": "Shared defence ablative_ship_armor_Small",
+          "kind": "defence",
+          "textSha256": "5cddac72c47fd8e011a43c892d6008c84c011a3215df4035a0f2ce2c82439b16"
+        },
+        {
+          "id": "n_mxofstbx_845b10",
+          "key": "defence-shields",
+          "title": "Shared defence advanced_CanopyShields",
+          "kind": "defence",
+          "textSha256": "1d6e0f18713c33b3af16e5d6a4695037a170f0ceb9511872edf792a2e1a79f9f"
+        },
+        {
+          "id": "n_mxofstby_f288c0",
+          "key": "hull-cordrazine",
+          "title": "Cheapest Cordrazine hulls by rung",
+          "kind": "cheapest-hull-row",
+          "textSha256": "d36b9f752aee3ab1b8b1833c3cd76ac19b9f110c56005dc7776d370143585a12"
+        },
+        {
+          "id": "n_mxofstbz_dbefc8",
+          "key": "hull-draylok",
+          "title": "Cheapest Draylok hulls by rung",
+          "kind": "cheapest-hull-row",
+          "textSha256": "5d4d2d77f3b62da47c7fddaf4e734a7139bd9d8515e68fd2c2ec89efa7706483"
+        },
+        {
+          "id": "n_mxofstc0_5d5aa0",
+          "key": "hull-human",
+          "title": "Cheapest Human hulls by rung",
+          "kind": "cheapest-hull-row",
+          "textSha256": "d3ec2327370d7c91d81d1b0f114f93be2a3f826e2f5a4803e082103d5236e29c"
+        },
+        {
+          "id": "n_mxofstc2_f393aa",
+          "key": "hull-kulrathi",
+          "title": "Cheapest Kulrathi hulls by rung",
+          "kind": "cheapest-hull-row",
+          "textSha256": "55281d58ee5d344ae3472c640dcc23d309ae55b73e7befc5993036f55ed4e2e9"
+        },
+        {
+          "id": "n_mxofstc3_5bab4d",
+          "key": "hull-opteris",
+          "title": "Cheapest Opteris hulls by rung",
+          "kind": "cheapest-hull-row",
+          "textSha256": "6f923414cc0ebb3330afbbc7f9d2ceed3d50f4d2677e0bd178391903dbb064a3"
+        },
+        {
+          "id": "n_mxofstc5_5dbff9",
+          "key": "hull-pollops",
+          "title": "Cheapest Pollops hulls by rung",
+          "kind": "cheapest-hull-row",
+          "textSha256": "95de3df170daaf8a5a30e39eb6fc17b0e7217d8cc3da42c8d659b1e53a28b2d2"
+        },
+        {
+          "id": "n_mxofstc7_73a812",
+          "key": "hull-ralyeh",
+          "title": "Cheapest Ralyeh hulls by rung",
+          "kind": "cheapest-hull-row",
+          "textSha256": "c34e2cd60ffb7fb3aaacb4e0b638f076fb60147c0532bfbe8c2166e75072ea17"
+        },
+        {
+          "id": "n_mxofstcb_4ae793",
+          "key": "hull-vulfen",
+          "title": "Cheapest Vulfen hulls by rung",
+          "kind": "cheapest-hull-row",
+          "textSha256": "1d6e4e515b2eed9b874be963f2e19bc16e852e8105c359f049904553141615e2"
+        },
+        {
+          "id": "n_mxofstcf_859b1e",
+          "key": "theme-pattern",
+          "title": "C1 tactical pattern",
+          "kind": "theme",
+          "textSha256": "a4df9cedbeb46c7278d644e5375b78932fddf4c3b2153ca679eca79bd4e1dad0"
+        },
+        {
+          "id": "n_mxofstck_a69946",
+          "key": "dial-vulfen",
+          "title": "Vulfen dial effect",
+          "kind": "dial",
+          "textSha256": "a637d4dfd9d5dc25faaf75fd84e6df32751b3b46f92cad2a5be1c7828388918e"
+        },
+        {
+          "id": "n_mxofstcm_d08019",
+          "key": "dial-kulrathi",
+          "title": "Kulrathi dial effect",
+          "kind": "dial",
+          "textSha256": "8ce59e1a907ffb84adba0ccf708286d682841dec1be007e33aa5d73ebc3a758e"
+        },
+        {
+          "id": "n_mxofstcn_46b26e",
+          "key": "dial-human",
+          "title": "Human dial effect",
+          "kind": "dial",
+          "textSha256": "a49ef072fdae4b20d74773baa7c45b3750c51c04c63b7ca9d30ca15f5214d1a9"
+        },
+        {
+          "id": "n_mxofstco_3e43a4",
+          "key": "dial-opteris",
+          "title": "Opteris dial effect",
+          "kind": "dial",
+          "textSha256": "9837b5843bb7e4702c4825eab35c1d2f365e568b4f6d2a6fe96ba07d64699e6d"
+        },
+        {
+          "id": "n_mxofstcp_2736e0",
+          "key": "dial-cordrazine-ralyeh",
+          "title": "Cordrazine and Ralyeh dial effect",
+          "kind": "dial",
+          "textSha256": "cdacadb0e5b4e690008c18694d45eccfee151d38b10a4f5920c046d17579f598"
+        },
+        {
+          "id": "n_mxofstcr_8c68e9",
+          "key": "dial-draylok-pollops",
+          "title": "Draylok and Pollops dial effect",
+          "kind": "dial",
+          "textSha256": "8b82eb563293445d30d1782a828a387666e8f181bff6ee8bad2f706e95233314"
+        },
+        {
+          "id": "n_mxofstct_9e2776",
+          "key": "first-ship",
+          "title": "First ship of record LLM-Hunter Lance mk1",
+          "kind": "ship-record",
+          "textSha256": "837ebe02ce3a3fe611124223dc6ac1a3772424aac2fb377f5cf9a1fe6a15c8a0"
+        },
+        {
+          "id": "n_mxofstcv_264a50",
+          "key": "gaps",
+          "title": "C1 gaps",
+          "kind": "gaps",
+          "textSha256": "673fbd76c2c463de454c1f9289ae4f6f530ee0a3f0c4d27daddfa5c3545c86da"
+        },
+        {
+          "id": "n_mxofstcw_60e765",
+          "key": "tool-scan",
+          "title": "Tool for inventory: stsa-scan.py",
+          "kind": "tool",
+          "textSha256": "cfc759b6f92a478d86584451b53c663e0d82689ed687817b8db498d18b3082cc"
+        },
+        {
+          "id": "n_mxofstcx_1e5aac",
+          "key": "tool-race-brief",
+          "title": "Tool for hulls and dials: race-brief.py",
+          "kind": "tool",
+          "textSha256": "23a377ae825378f0f170bd8c4c085e392ea8e6c4427cd770eccc8cb048cf484f"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbe_ded50c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbi_dbd6b8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbj_77c529"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbk_244042"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbm_6ee896"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbn_11332c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbp_12e4d8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbq_cbb947"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbr_110d63"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbt_4c4a50"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbu_d0a1d2"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbv_84f44f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbx_845b10"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstby_f288c0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstbz_dbefc8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstc0_5d5aa0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstc2_f393aa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstc3_5bab4d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstc5_5dbff9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstc7_73a812"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcb_4ae793"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcf_859b1e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstck_a69946"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcm_d08019"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcn_46b26e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstco_3e43a4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcp_2736e0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcr_8c68e9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstct_9e2776"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcv_264a50"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcw_60e765"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxofstcx_1e5aac"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbe_ded50c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbi_dbd6b8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbj_77c529"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbk_244042"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbm_6ee896"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbn_11332c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbp_12e4d8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbq_cbb947"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbr_110d63"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbt_4c4a50"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbu_d0a1d2"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbv_84f44f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbx_845b10"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstby_f288c0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstbz_dbefc8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstc0_5d5aa0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstc2_f393aa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstc3_5bab4d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstc5_5dbff9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstc7_73a812"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcb_4ae793"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcf_859b1e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstck_a69946"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcm_d08019"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcn_46b26e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstco_3e43a4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcp_2736e0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcr_8c68e9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstct_9e2776"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcv_264a50"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcw_60e765"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxofstcx_1e5aac"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+      }
+    ]
+  },
+  "section_count": 32,
+  "sections": [
+    {
+      "id": "n_mxofstbe_ded50c",
+      "kind": "cluster-scope",
+      "title": "C1 cluster identity and scope",
+      "text": "# STSA / C1 Cordrazine - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C1\nscope: Cordrazine, Draylok, Human, Kulrathi, Opteris, Pollops, Ralyeh, Vulfen\n\nData only; the method is `../../../../SKILL.md`. Flags and the rung ladder: `../00-index.md`,\n`../ladder.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "identity",
+        "title": "C1 cluster identity and scope",
+        "concept": "concept:cluster:C1",
+        "span": [
+          0,
+          278
+        ],
+        "textSha256": "ca149846a53e1fbdd77a3d7ee7a20790e183674ac8057a15507984918f9ae96b",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          },
+          {
+            "rel": "see_also",
+            "dst": "file:skill/references/mods/stsa/00-index.md"
+          },
+          {
+            "rel": "see_also",
+            "dst": "file:skill/references/mods/stsa/ladder.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/mods/stsa/ladder.md"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbi_dbd6b8",
+      "kind": "inventory",
+      "title": "C1 inventory totals",
+      "text": "## Numbers\n\n`docs/roster.md` and `docs/status.md`, scan 2026-12-03.\n\n| | |\n|---|---:|\n| designs | 1,182 |\n| broken | 43 |\n| on another race's hull | 466 |\n| by era (E1..E6) | 793 · 85 · 36 · 11 · 168 · 89 |\n| roles present | 19 of 19 |\n| races | 8 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "inventory",
+        "title": "C1 inventory totals",
+        "concept": "concept:cluster:C1",
+        "span": [
+          280,
+          529
+        ],
+        "textSha256": "ed3887762f08ff94de452d507660df994399ca09923fcbda14b0a6c68c1054d1",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbj_77c529",
+      "kind": "race-counts",
+      "title": "C1 race design and module counts",
+      "text": "| race | `ShipType` | designs | modules |\n|---|---|---:|---:|\n| Cordrazine | `Cordrazine` | 140 | 147 |\n| Draylok | `Draylok` | 156 | 151 |\n| Human | `Terran` | 268 | 194 |\n| Kulrathi | `Kulrathi` | 227 | 163 |\n| Opteris | `Opteris` | 100 | 153 |\n| Pollops | `Pollops` | 81 | 125 |\n| Ralyeh | `Ralyeh` | 135 | 141 |\n| Vulfen | `Vulfen` | 75 | 126 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "race-counts",
+        "title": "C1 race design and module counts",
+        "concept": "concept:cluster:C1",
+        "span": [
+          531,
+          879
+        ],
+        "textSha256": "247118327a1e514bf2806521f84c81c3c41367726134ff0f27d084d302d8d416",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbk_244042",
+      "kind": "table-intro",
+      "title": "Cheapest hull table intro",
+      "text": ".\n\nCheapest hull per rung, cells in brackets (`race-brief.py`):\n\n| race | corvette | frigate | cruiser | battleship | capital |\n|---|---|---|---|---|---|",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-table-intro",
+        "title": "Cheapest hull table intro",
+        "concept": "concept:cluster:C1",
+        "span": [
+          1400,
+          1553
+        ],
+        "textSha256": "f9ff2634e78acb7955cdf889efcb7368e36ea9d57aeaa8c23f40b9d9eba26d91",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbm_6ee896",
+      "kind": "dial-intro",
+      "title": "Dial paragraph intro",
+      "text": "Dial separates them, not design: ",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "dial-intro",
+        "title": "Dial paragraph intro",
+        "concept": "concept:cluster:C1",
+        "span": [
+          2629,
+          2662
+        ],
+        "textSha256": "c483ed4c71aa8bff275233a7cb87d33421b3b2de2724474a809255dfee578969",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbn_11332c",
+      "kind": "weapon",
+      "title": "Shared weapon energy_torpedo_mk1",
+      "text": "`energy_torpedo_mk1` (1x3, 45°, **875 dps/cell**, 5,000, by 700 or 600 Militaristic)",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "weapon-torp-mk1",
+        "title": "Shared weapon energy_torpedo_mk1",
+        "concept": "concept:weapon:energy_torpedo_mk1",
+        "span": [
+          902,
+          986
+        ],
+        "textSha256": "7f2c5c037e02865eff7470e78210e35b7460b42928207fc0b9bf02ed69c14a27",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:weapon:energy_torpedo_mk1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:weapon:energy_torpedo_mk1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbp_12e4d8",
+      "kind": "weapon",
+      "title": "Shared weapon energy_torpedo_mk2",
+      "text": "`energy_torpedo_mk2` (2x4, 727/cell, 8,000, by 2,600-2,700)",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "weapon-torp-mk2",
+        "title": "Shared weapon energy_torpedo_mk2",
+        "concept": "concept:weapon:energy_torpedo_mk2",
+        "span": [
+          988,
+          1047
+        ],
+        "textSha256": "323a19a5570d91d2994e5cfb458fa1ce580939dfb707016c780a340c7a27b26e",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:weapon:energy_torpedo_mk2"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:weapon:energy_torpedo_mk2"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbq_cbb947",
+      "kind": "weapon",
+      "title": "Shared weapon phased_cannon",
+      "text": "`phased_cannon` (2x2, 180°, 72/cell,\n4,000, by 150)",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "weapon-phased-cannon",
+        "title": "Shared weapon phased_cannon",
+        "concept": "concept:weapon:phased_cannon",
+        "span": [
+          1049,
+          1100
+        ],
+        "textSha256": "c424aceb7afbbc0f86a3f307346702b5f9a3abfdee7f0ba03ce637abd40b1858",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:weapon:phased_cannon"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "placement",
+            "dst": "concept:placement:flank"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:weapon:phased_cannon"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "placement",
+          "dst": "concept:placement:flank"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbr_110d63",
+      "kind": "weapon",
+      "title": "Shared weapon auto_turets_mk1",
+      "text": "`auto_turets_mk1` (2x4, 180°, 75/cell, 5,000) on the flanks",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "weapon-auto-turets",
+        "title": "Shared weapon auto_turets_mk1",
+        "concept": "concept:weapon:auto_turets_mk1",
+        "span": [
+          1105,
+          1164
+        ],
+        "textSha256": "2cd32b24b82400e2b88e8b06e071a834599c7ff4544d5af7fa95df726e4f2ce1",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:weapon:auto_turets_mk1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "placement",
+            "dst": "concept:placement:flank"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:weapon:auto_turets_mk1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "placement",
+          "dst": "concept:placement:flank"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbt_4c4a50",
+      "kind": "weapon",
+      "title": "Shared weapon particalPhasor_beam_mk1",
+      "text": "the 15°\n`particalPhasor_beam_mk1` (1x3, 80/cell, 6,000) as a bow gun",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "weapon-phasor",
+        "title": "Shared weapon particalPhasor_beam_mk1",
+        "concept": "concept:weapon:particalPhasor_beam_mk1",
+        "span": [
+          1166,
+          1234
+        ],
+        "textSha256": "7db98e1c0aa3b1a542204ad97b318fdec66dfdbd13082dd3e68bb417866582fc",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:weapon:particalPhasor_beam_mk1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "placement",
+            "dst": "concept:placement:bow"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:weapon:particalPhasor_beam_mk1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "placement",
+          "dst": "concept:placement:bow"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbu_d0a1d2",
+      "kind": "weapon",
+      "title": "Shared weapons Plasma_Thrower_Red/Purple",
+      "text": "`Plasma_Thrower_Red`/`Purple` as the\nknife fight",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "weapon-plasma",
+        "title": "Shared weapons Plasma_Thrower_Red/Purple",
+        "concept": "concept:weapon:Plasma_Thrower",
+        "span": [
+          1236,
+          1284
+        ],
+        "textSha256": "495277a4268403fd66eb44f564c7043dfdb148a6433f51edc24796dd450a94a8",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:weapon:Plasma_Thrower"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:weapon:Plasma_Thrower"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbv_84f44f",
+      "kind": "defence",
+      "title": "Shared defence ablative_ship_armor_Small",
+      "text": "`ablative_ship_armor_Small` (16,469 hp/cell at 19,330)",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "defence-armour",
+        "title": "Shared defence ablative_ship_armor_Small",
+        "concept": "concept:defence:ablative_ship_armor_Small",
+        "span": [
+          1286,
+          1340
+        ],
+        "textSha256": "5cddac72c47fd8e011a43c892d6008c84c011a3215df4035a0f2ce2c82439b16",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:defence:ablative_ship_armor_Small"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:defence:ablative_ship_armor_Small"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbx_845b10",
+      "kind": "defence",
+      "title": "Shared defence advanced_CanopyShields",
+      "text": "`advanced_CanopyShields`\n(14,000 shield/cell at 18,200)",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "defence-shields",
+        "title": "Shared defence advanced_CanopyShields",
+        "concept": "concept:defence:advanced_CanopyShields",
+        "span": [
+          1345,
+          1400
+        ],
+        "textSha256": "1d6e0f18713c33b3af16e5d6a4695037a170f0ceb9511872edf792a2e1a79f9f",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:defence:advanced_CanopyShields"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:defence:advanced_CanopyShields"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstby_f288c0",
+      "kind": "cheapest-hull-row",
+      "title": "Cheapest Cordrazine hulls by rung",
+      "text": "| Cordrazine | 100 Litving 36 | 480 Metving 88 | 1,380 Storving 214 | 4,880 Dodaving 422 | 11,380 Mordaving 971 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-cordrazine",
+        "title": "Cheapest Cordrazine hulls by rung",
+        "concept": "concept:race:Cordrazine",
+        "span": [
+          1554,
+          1667
+        ],
+        "textSha256": "d36b9f752aee3ab1b8b1833c3cd76ac19b9f110c56005dc7776d370143585a12",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Cordrazine"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Cordrazine"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstbz_dbefc8",
+      "kind": "cheapest-hull-row",
+      "title": "Cheapest Draylok hulls by rung",
+      "text": "| Draylok | 100 Crescent 40 | 480 Scythe 96 | 1,380 Bird of Prey 388 | 4,880 Warbird 1,154 | 11,380 Sentinel 2,576 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-draylok",
+        "title": "Cheapest Draylok hulls by rung",
+        "concept": "concept:race:Draylok",
+        "span": [
+          1668,
+          1784
+        ],
+        "textSha256": "5d4d2d77f3b62da47c7fddaf4e734a7139bd9d8515e68fd2c2ec89efa7706483",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Draylok"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Draylok"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstc0_5d5aa0",
+      "kind": "cheapest-hull-row",
+      "title": "Cheapest Human hulls by rung",
+      "text": "| Human | 0 Hunter 48 | 380 HeavyGunboat 98 | 1,280 LightCarrier 420 | 4,780 Battleship 780 | 11,280 Dreadnought 1,376 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-human",
+        "title": "Cheapest Human hulls by rung",
+        "concept": "concept:race:Terran",
+        "span": [
+          1785,
+          1905
+        ],
+        "textSha256": "d3ec2327370d7c91d81d1b0f114f93be2a3f826e2f5a4803e082103d5236e29c",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Terran"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Terran"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstc2_f393aa",
+      "kind": "cheapest-hull-row",
+      "title": "Cheapest Kulrathi hulls by rung",
+      "text": "| Kulrathi | 0 Razor 40 | 380 Claw 170 | 1,280 Mauler 336 | 4,780 Ravager 900 | 11,280 Yamamoto 1,616 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-kulrathi",
+        "title": "Cheapest Kulrathi hulls by rung",
+        "concept": "concept:race:Kulrathi",
+        "span": [
+          1906,
+          2009
+        ],
+        "textSha256": "55281d58ee5d344ae3472c640dcc23d309ae55b73e7befc5993036f55ed4e2e9",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Kulrathi"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Kulrathi"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstc3_5bab4d",
+      "kind": "cheapest-hull-row",
+      "title": "Cheapest Opteris hulls by rung",
+      "text": "| Opteris | 0 Worker 40 | 380 Soldier 104 | 1,280 Chitin 388 | 4,780 Hiver 818 | 11,280 Queen 1,686 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-opteris",
+        "title": "Cheapest Opteris hulls by rung",
+        "concept": "concept:race:Opteris",
+        "span": [
+          2010,
+          2111
+        ],
+        "textSha256": "6f923414cc0ebb3330afbbc7f9d2ceed3d50f4d2677e0bd178391903dbb064a3",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Opteris"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Opteris"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstc5_5dbff9",
+      "kind": "cheapest-hull-row",
+      "title": "Cheapest Pollops hulls by rung",
+      "text": "| Pollops | 100 Thicket 26 | 480 Fern 92 | 1,380 Chrysalis 242 | 4,880 Corpse Flower 592 | 11,380 Entangler 1,621 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-pollops",
+        "title": "Cheapest Pollops hulls by rung",
+        "concept": "concept:race:Pollops",
+        "span": [
+          2112,
+          2227
+        ],
+        "textSha256": "95de3df170daaf8a5a30e39eb6fc17b0e7217d8cc3da42c8d659b1e53a28b2d2",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Pollops"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Pollops"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstc7_73a812",
+      "kind": "cheapest-hull-row",
+      "title": "Cheapest Ralyeh hulls by rung",
+      "text": "| Ralyeh | 100 Missionary 18 | 480 Zion 66 | 1,380 Acolyte 268 | 4,880 Sceptre 447 | 11,380 Godcaller 1,202 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-ralyeh",
+        "title": "Cheapest Ralyeh hulls by rung",
+        "concept": "concept:race:Ralyeh",
+        "span": [
+          2228,
+          2337
+        ],
+        "textSha256": "c34e2cd60ffb7fb3aaacb4e0b638f076fb60147c0532bfbe8c2166e75072ea17",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Ralyeh"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Ralyeh"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcb_4ae793",
+      "kind": "cheapest-hull-row",
+      "title": "Cheapest Vulfen hulls by rung",
+      "text": "| Vulfen | 0 Type III 28 | 380 Type VII 142 | 1,280 Type X1 320 | 4,780 Type XIII 708 | 11,280 Type XIX1 1,411 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "hull-vulfen",
+        "title": "Cheapest Vulfen hulls by rung",
+        "concept": "concept:race:Vulfen",
+        "span": [
+          2338,
+          2450
+        ],
+        "textSha256": "1d6e4e515b2eed9b874be963f2e19bc16e852e8105c359f049904553141615e2",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Vulfen"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Vulfen"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcf_859b1e",
+      "kind": "theme",
+      "title": "C1 tactical pattern",
+      "text": "Torpedoes on the centreline, cannons on the flanks, the lance on the bow; `ShortRange` while the\nbattery is inside 5,000, `Artillery` once the mk2 and plasma arrive.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "theme-pattern",
+        "title": "C1 tactical pattern",
+        "concept": "concept:cluster:C1",
+        "span": [
+          2462,
+          2627
+        ],
+        "textSha256": "a4df9cedbeb46c7278d644e5375b78932fddf4c3b2153ca679eca79bd4e1dad0",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "uses_tactic",
+            "dst": "concept:tactic:ShortRange"
+          },
+          {
+            "rel": "uses_tactic",
+            "dst": "concept:tactic:Artillery"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "uses_tactic",
+          "dst": "concept:tactic:Artillery"
+        },
+        {
+          "rel": "uses_tactic",
+          "dst": "concept:tactic:ShortRange"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstck_a69946",
+      "kind": "dial",
+      "title": "Vulfen dial effect",
+      "text": "Vulfen assault (-20 % cost, +0.2 aim, -20 % module hp)",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "dial-vulfen",
+        "title": "Vulfen dial effect",
+        "concept": "concept:race:Vulfen",
+        "span": [
+          2662,
+          2716
+        ],
+        "textSha256": "a637d4dfd9d5dc25faaf75fd84e6df32751b3b46f92cad2a5be1c7828388918e",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Vulfen"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Vulfen"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcm_d08019",
+      "kind": "dial",
+      "title": "Kulrathi dial effect",
+      "text": "Kulrathi\nhouse (-20 %/+20 %)",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "dial-kulrathi",
+        "title": "Kulrathi dial effect",
+        "concept": "concept:race:Kulrathi",
+        "span": [
+          2718,
+          2746
+        ],
+        "textSha256": "8ce59e1a907ffb84adba0ccf708286d682841dec1be007e33aa5d73ebc3a758e",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Kulrathi"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Kulrathi"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcn_46b26e",
+      "kind": "dial",
+      "title": "Human dial effect",
+      "text": "Human plain Militaristic",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "dial-human",
+        "title": "Human dial effect",
+        "concept": "concept:race:Terran",
+        "span": [
+          2748,
+          2772
+        ],
+        "textSha256": "a49ef072fdae4b20d74773baa7c45b3750c51c04c63b7ca9d30ca15f5214d1a9",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Terran"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Terran"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstco_3e43a4",
+      "kind": "dial",
+      "title": "Opteris dial effect",
+      "text": "Opteris `Blind` (-0.2 aim, so a `Bridge` +6\n`TargetAccuracy` is worth most there)",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "dial-opteris",
+        "title": "Opteris dial effect",
+        "concept": "concept:race:Opteris",
+        "span": [
+          2774,
+          2855
+        ],
+        "textSha256": "9837b5843bb7e4702c4825eab35c1d2f365e568b4f6d2a6fe96ba07d64699e6d",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Opteris"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "countered_by",
+            "dst": "concept:module:Bridge"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "countered_by",
+          "dst": "concept:module:Bridge"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Opteris"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcp_2736e0",
+      "kind": "dial",
+      "title": "Cordrazine and Ralyeh dial effect",
+      "text": "Cordrazine and Ralyeh +20 % hp but start at 100",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "dial-cordrazine-ralyeh",
+        "title": "Cordrazine and Ralyeh dial effect",
+        "concept": "concept:race:Cordrazine",
+        "span": [
+          2857,
+          2904
+        ],
+        "textSha256": "cdacadb0e5b4e690008c18694d45eccfee151d38b10a4f5920c046d17579f598",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Cordrazine"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "about",
+            "dst": "concept:race:Ralyeh"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:race:Ralyeh"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Cordrazine"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcr_8c68e9",
+      "kind": "dial",
+      "title": "Draylok and Pollops dial effect",
+      "text": "Draylok -20 %\ncost, Pollops no dial at all",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "dial-draylok-pollops",
+        "title": "Draylok and Pollops dial effect",
+        "concept": "concept:race:Draylok",
+        "span": [
+          2906,
+          2948
+        ],
+        "textSha256": "8b82eb563293445d30d1782a828a387666e8f181bff6ee8bad2f706e95233314",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:race:Draylok"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "about",
+            "dst": "concept:race:Pollops"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:race:Pollops"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:race:Draylok"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstct_9e2776",
+      "kind": "ship-record",
+      "title": "First ship of record LLM-Hunter Lance mk1",
+      "text": "First ship of record: `LLM-Hunter Lance mk1` (Human, 48 cells, rung 560, build 436) 2W 0D 2L after the\nengine swap, tube lands 186,733 raw on the drone and cannot return fire from the 10,000-range gunship.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "first-ship",
+        "title": "First ship of record LLM-Hunter Lance mk1",
+        "concept": "concept:ship:LLM-Hunter Lance mk1",
+        "span": [
+          2951,
+          3156
+        ],
+        "textSha256": "837ebe02ce3a3fe611124223dc6ac1a3772424aac2fb377f5cf9a1fe6a15c8a0",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:ship:LLM-Hunter Lance mk1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "about",
+            "dst": "concept:race:Terran"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:race:Terran"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:ship:LLM-Hunter Lance mk1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcv_264a50",
+      "kind": "gaps",
+      "title": "C1 gaps",
+      "text": "466 designs sit on another race's hull, the largest foreign share in the mod; 43 are broken. Roles are\nall present. The corvette pass covered all eight races at rungs 600-700 with three fits each.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "gaps",
+        "title": "C1 gaps",
+        "concept": "concept:cluster:C1",
+        "span": [
+          3167,
+          3363
+        ],
+        "textSha256": "673fbd76c2c463de454c1f9289ae4f6f530ee0a3f0c4d27daddfa5c3545c86da",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C1"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C1"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcw_60e765",
+      "kind": "tool",
+      "title": "Tool for inventory: stsa-scan.py",
+      "text": "`python3 tools/stsa-scan.py --repo stardrives/stardrive1 --mod \"Star Trek\" --out docs` for the\ninventory",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "tool-scan",
+        "title": "Tool for inventory: stsa-scan.py",
+        "concept": "concept:tool:stsa-scan.py",
+        "span": [
+          3380,
+          3484
+        ],
+        "textSha256": "cfc759b6f92a478d86584451b53c663e0d82689ed687817b8db498d18b3082cc",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:tool:stsa-scan.py"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:tool:stsa-scan.py"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    },
+    {
+      "id": "n_mxofstcx_1e5aac",
+      "kind": "tool",
+      "title": "Tool for hulls and dials: race-brief.py",
+      "text": "`python3 tools/race-brief.py --race <race> --json` for the hulls and dials.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c1-cordrazine.md",
+        "source": "llm-plan",
+        "plan": "c1-cordrazine.graph.json",
+        "key": "tool-race-brief",
+        "title": "Tool for hulls and dials: race-brief.py",
+        "concept": "concept:tool:race-brief.py",
+        "span": [
+          3486,
+          3561
+        ],
+        "textSha256": "23a377ae825378f0f170bd8c4c085e392ea8e6c4427cd770eccc8cb048cf484f",
+        "fileSha256": "63a47538d2ce7f9f4f9410875e5dd857c423a3aa559befebb6655769916c096e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:tool:race-brief.py"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C1"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c1-cordrazine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxofstcz_245889"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:tool:race-brief.py"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+ "name": "LLM Opteris Chitin Beam",
+ "hull": "Opteris/Chitin",
+ "role": "cruiser",
+ "style": "Opteris",
+ "combatState": "Artillery",
+ "strict": false,
+ "seed": 5,
+ "slack": 0.0,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "Extreme Fusion Reactor",
+   14
+  ],
+  [
+   "WarpEngine_4x4",
+   1
+  ],
+  [
+   "WarpEngine_3x3",
+   1
+  ],
+  [
+   "CombatEngine_2x1",
+   5
+  ],
+  [
+   "Engine",
+   3
+  ],
+  [
+   "Shield_1KW",
+   2
+  ],
+  [
+   "PhasorTurret3x3",
+   4
+  ],
+  [
+   "PhasorTurret2x2",
+   12
+  ],
+  [
+   "CompositeAlloys Small",
+   220
+  ],
+  [
+   "Internal Bulkhead",
+   60
+  ]
+ ]
+}

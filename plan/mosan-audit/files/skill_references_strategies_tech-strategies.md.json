@@ -1,0 +1,974 @@
+{
+  "file_path": "skill/references/strategies/tech-strategies.md",
+  "file_node": {
+    "id": "n_mxok6li6_a3146b",
+    "kind": "resource-file-graph",
+    "text": "skill/references/strategies/tech-strategies.md as graph nodes (15 nodes, coverage 99.6%).",
+    "meta": {
+      "path": "skill/references/strategies/tech-strategies.md",
+      "sha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.6,
+      "coveredChars": 8050,
+      "nodes": [
+        {
+          "id": "n_mxok6lhe_504f58",
+          "key": "tech-strategies-what-the-evolution-logs-actually-m",
+          "title": "Tech strategies - what the evolution logs actually measured about research",
+          "kind": "resource-section",
+          "textSha256": "55dfbedf64e98fe0b324aa76b35692e1e59cc71e52ff86e32aa1883acab52746"
+        },
+        {
+          "id": "n_mxok6lhl_93acb6",
+          "key": "the-instrument",
+          "title": "The instrument",
+          "kind": "resource-section",
+          "textSha256": "ea6dcda608f61346de1df0fdc5f299dd80cd1c234936bf7c28fd70b5e95d5954"
+        },
+        {
+          "id": "n_mxok6lhn_2cb455",
+          "key": "the-strategies",
+          "title": "The strategies",
+          "kind": "resource-section",
+          "textSha256": "08e7f7ba903c20479fe23148b486d659c34d61bbaf2bd32b4bcf4c7528d108b0"
+        },
+        {
+          "id": "n_mxok6lho_30903b",
+          "key": "t1-buy-the-node-not-the-branch",
+          "title": "T1 - buy the node, not the branch",
+          "kind": "resource-section",
+          "textSha256": "c7fb412a862efe1f592f750a74d965ac4490543c97b1256f2d6d670fb78041ab"
+        },
+        {
+          "id": "n_mxok6lhq_4d5f32",
+          "key": "t2-research-arrives-as-a-cliff-so-buy-the-gun-that",
+          "title": "T2 - research arrives as a cliff, so buy the gun that names the rung",
+          "kind": "resource-section",
+          "textSha256": "68000a3fd41ca50c23f84a93c08fefe9e22f3c2fff3cede24670eb6ae84fbca3"
+        },
+        {
+          "id": "n_mxok6lhr_2d5bd3",
+          "key": "t3-production-before-research-at-fixed-tech",
+          "title": "T3 - production before research, at fixed tech",
+          "kind": "resource-section",
+          "textSha256": "33339193562fa1864b7986c2d2cfa5d1dab49f3424413fd2e4b15b9177fe2ee1"
+        },
+        {
+          "id": "n_mxok6lhs_59f832",
+          "key": "t4-steal-range-the-best-breeding-operator",
+          "title": "T4 - steal range (the best breeding operator)",
+          "kind": "resource-section",
+          "textSha256": "47ed02db95801662caefca72301e9bc2f9791d54de9cd9f47f6f8146c9d15e04"
+        },
+        {
+          "id": "n_mxok6lhu_faad7f",
+          "key": "t5-crossover-borrow-the-proven-part",
+          "title": "T5 - crossover (borrow the proven part)",
+          "kind": "resource-section",
+          "textSha256": "74dfb19d09caa4780776a864d75346499cfc8506b7be5c583d45de565822aab5"
+        },
+        {
+          "id": "n_mxok6lhv_6cdb1a",
+          "key": "t6-reach-speed-is-a-geometry-repair-not-a-combat-u",
+          "title": "T6 - reach (speed) is a geometry repair, not a combat upgrade",
+          "kind": "resource-section",
+          "textSha256": "5dee69a60df4dc93240673a7c5e0439e272a8a8cdd7da32cd584158bb9f56a00"
+        },
+        {
+          "id": "n_mxok6lhw_4994c4",
+          "key": "t7-more-guns-is-the-trap",
+          "title": "T7 - more guns is the trap",
+          "kind": "resource-section",
+          "textSha256": "935dbe2e891d28985a9dfbb6cd01b8956facad7a0e5dc7e6353b216a5f501112"
+        },
+        {
+          "id": "n_mxok6lhz_642da6",
+          "key": "t8-tech-reuse-is-the-corridor-and-the-off-path-bud",
+          "title": "T8 - tech reuse is the corridor, and the off-path budget is the tax",
+          "kind": "resource-section",
+          "textSha256": "7fa98d4024652cf9e0ade9d9d1cdc4ee81375403ead74cec3cf84f327a398105"
+        },
+        {
+          "id": "n_mxok6li0_18636e",
+          "key": "t9-a-hull-rung-is-not-a-tech-upgrade-buy-the-gun-b",
+          "title": "T9 - a hull rung is not a tech upgrade; buy the gun before the hull",
+          "kind": "resource-section",
+          "textSha256": "8d359ad4a033dd7d7b71f6d0e86ad1440ba5dafd48820c79e07f1811c42bcf41"
+        },
+        {
+          "id": "n_mxok6li2_37ab9d",
+          "key": "t10-the-installed-ship-set-is-the-research-plan",
+          "title": "T10 - the installed ship set is the research plan",
+          "kind": "resource-section",
+          "textSha256": "3793eac7011642a6a11eb03757a50e3b9b7b282734be419fe91453f8129753d5"
+        },
+        {
+          "id": "n_mxok6li3_43c04c",
+          "key": "how-the-ship-strategies-use-these",
+          "title": "How the ship strategies use these",
+          "kind": "resource-section",
+          "textSha256": "6843a1754f5343eaaed20f0a4820cf88f0d94193d6d22e39962f92fcb86685c7"
+        },
+        {
+          "id": "n_mxok6li5_d619d4",
+          "key": "what-the-logs-do-not-have",
+          "title": "What the logs do not have",
+          "kind": "resource-section",
+          "textSha256": "5f292b3dfda9798d3b3bc00e49fea653953b47cf1b24aaf7f9773017b203a246"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhe_504f58"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhl_93acb6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhn_2cb455"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lho_30903b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhq_4d5f32"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhr_2d5bd3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhs_59f832"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhu_faad7f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhv_6cdb1a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhw_4994c4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6lhz_642da6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6li0_18636e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6li2_37ab9d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6li3_43c04c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6li5_d619d4"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhe_504f58"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhl_93acb6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhn_2cb455"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lho_30903b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhq_4d5f32"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhr_2d5bd3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhs_59f832"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhu_faad7f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhv_6cdb1a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhw_4994c4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6lhz_642da6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6li0_18636e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6li2_37ab9d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6li3_43c04c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6li5_d619d4"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/strategies/tech-strategies.md"
+      }
+    ]
+  },
+  "section_count": 15,
+  "sections": [
+    {
+      "id": "n_mxok6lhe_504f58",
+      "kind": "resource-section",
+      "title": "Tech strategies - what the evolution logs actually measured about research",
+      "text": "# Tech strategies - what the evolution logs actually measured about research\n\nkind: tech-strategies\nscope: vanilla\nsources: `evolution/TECHLINES.md` (360 flights), `evolution/KINETIC-WALK.md` (36 flights),\n`evolution/FINDINGS.md` (b1-b5 breeding), `evolution/lessons.json` (operator means),\n`evolution/ARCHETYPES.md` §1 (production vs research), `evolution/FIELD.md` (cost columns).\n\nA **ship strategy** (S1-S3) spends cells. A **tech strategy** spends research. The register keeps\nthem apart because they fail separately: a good fit on the wrong rung loses to a worse fit that\nbought the right node.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "tech-strategies-what-the-evolution-logs-actually-m",
+        "title": "Tech strategies - what the evolution logs actually measured about research",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          0,
+          600
+        ],
+        "textSha256": "55dfbedf64e98fe0b324aa76b35692e1e59cc71e52ff86e32aa1883acab52746",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhl_93acb6",
+      "kind": "resource-section",
+      "title": "The instrument",
+      "text": "## The instrument\n\n`tools/techline.py rungs` walks the prerequisite closure of a champion's modules, rebuilds the ship\nonce per prefix with the best same-class part that budget can buy, and flies the ladder. That is how\n\"what does one more research band buy\" was measured: same hull, same stance, same gun counts, only\nthe parts the technology changes. `report` writes `evolution/TECHLINES.md` and `techlines.json`.\nThe second instrument is the breeder's operator table (`lessons.json`), which prices the four moves\nan operator can make to a losing design.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-instrument",
+        "title": "The instrument",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          602,
+          1158
+        ],
+        "textSha256": "ea6dcda608f61346de1df0fdc5f299dd80cd1c234936bf7c28fd70b5e95d5954",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhn_2cb455",
+      "kind": "resource-section",
+      "title": "The strategies",
+      "text": "## The strategies",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-strategies",
+        "title": "The strategies",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          1160,
+          1177
+        ],
+        "textSha256": "08e7f7ba903c20479fe23148b486d659c34d61bbaf2bd32b4bcf4c7528d108b0",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lho_30903b",
+      "kind": "resource-section",
+      "title": "T1 - buy the node, not the branch",
+      "text": "### T1 - buy the node, not the branch\n\n**Rule:** pay the union of a design's part technologies once and stop; points above the weapon node\nbuy a different ship, not a better one.\n\n- \"Completion: 810 research is the whole price of this ship - the union of its parts' technologies,\n  each paid once\" (kinetic; missile 2,410).\n- 710 extra research above the weapon node moved the exchange 1.15 -> 1.17: **+0.02** (ARCHETYPES §1).\n- Corollary: a design whose bill is far above its gun rung is paying for armour, shields and plant,\n  not for reach - price those as cells, not as tech.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t1-buy-the-node-not-the-branch",
+        "title": "T1 - buy the node, not the branch",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          1179,
+          1758
+        ],
+        "textSha256": "c7fb412a862efe1f592f750a74d965ac4490543c97b1256f2d6d670fb78041ab",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhq_4d5f32",
+      "kind": "resource-section",
+      "title": "T2 - research arrives as a cliff, so buy the gun that names the rung",
+      "text": "### T2 - research arrives as a cliff, so buy the gun that names the rung\n\n**Rule:** the ladder is flat below the weapon node and jumps at it. Spend the next block of research\non the node that changes the band, never on the nodes between.\n\n- Kinetic: 12.90 -> 4.99 -> 1.46 -> 0.50 -> **0.22** across reach 0 / 400 / 530 / 1,400 / 1,830, and\n  the top rung out-trades the 9,100 baseline (KINETIC-WALK).\n- Missile: 100/360/810 research are all inside one standard error of each other (259 Elo span);\n  2,410 research (`ArmoredMissile`, 18,000) is +291 Elo and 40-0 (TECHLINES).\n- So the cheapest rung that \"still trades like the champion\" is the **lowest** rung, and the only\n  step worth paying for is the one that crosses a range band. The 1,830 seam is a weapon seam\n  (M35), which is why the last kinetic gun is worth more than the hull that follows it.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t2-research-arrives-as-a-cliff-so-buy-the-gun-that",
+        "title": "T2 - research arrives as a cliff, so buy the gun that names the rung",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          1760,
+          2614
+        ],
+        "textSha256": "68000a3fd41ca50c23f84a93c08fefe9e22f3c2fff3cede24670eb6ae84fbca3",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhr_2d5bd3",
+      "kind": "resource-section",
+      "title": "T3 - production before research, at fixed tech",
+      "text": "### T3 - production before research, at fixed tech\n\n**Rule:** when a fit is weak but its band is right, buy tonnage (more of the same) before buying a\ntech step.\n\n- At 810 research, +143 production moved the exchange +0.86 (~**+0.5 per 100 production**); 710\n  research above the node bought +0.02 (ARCHETYPES §1, tonnage curve 145 -> 288 production).\n- The two are not substitutes: production adds cells of the same fight, research adds a band.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t3-production-before-research-at-fixed-tech",
+        "title": "T3 - production before research, at fixed tech",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          2616,
+          3061
+        ],
+        "textSha256": "33339193562fa1864b7986c2d2cfa5d1dab49f3424413fd2e4b15b9177fe2ee1",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhs_59f832",
+      "kind": "resource-section",
+      "title": "T4 - steal range (the best breeding operator)",
+      "text": "### T4 - steal range (the best breeding operator)\n\n**Rule:** when a design stalls, swap its gun for the same-class gun one range band up, holding hull,\ncells and counts.\n\n- Mean gain **+0.30 over 3 tries** (0.25, 0.35, 0.30), the largest positive mean of any operator in\n  `lessons.json`; every try was positive.\n- It is the design-side application of T2: the loss is \"outranged/stalemate\", the knob is the gun.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t4-steal-range-the-best-breeding-operator",
+        "title": "T4 - steal range (the best breeding operator)",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          3063,
+          3474
+        ],
+        "textSha256": "47ed02db95801662caefca72301e9bc2f9791d54de9cd9f47f6f8146c9d15e04",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhu_faad7f",
+      "kind": "resource-section",
+      "title": "T5 - crossover (borrow the proven part)",
+      "text": "### T5 - crossover (borrow the proven part)\n\n**Rule:** when a design loses for no named mechanism, take the part the leader of the field mounts.\n\n- Mean **+0.103 over 5 tries** (0.425, 0.25, -0.018, -0.018, -0.125) - second best, and the only\n  other positive operator. Half the tries worked, so treat it as a coin flip with a good mean, not\n  a fix.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t5-crossover-borrow-the-proven-part",
+        "title": "T5 - crossover (borrow the proven part)",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          3476,
+          3826
+        ],
+        "textSha256": "74dfb19d09caa4780776a864d75346499cfc8506b7be5c583d45de565822aab5",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhv_6cdb1a",
+      "kind": "resource-section",
+      "title": "T6 - reach (speed) is a geometry repair, not a combat upgrade",
+      "text": "### T6 - reach (speed) is a geometry repair, not a combat upgrade\n\n**Rule:** add an engine only when the flight says \"never closed\"; it buys contact time, not\nfirepower.\n\n- Mean **+0.049 over 4 tries** (0, 0.071, 0.018, 0.107) - positive but inside the noise floor.\n- It also fails the completion gate when paid for with armour (`b1c4`, `b4c0`: six armour cells for\n  one engine drops the hull under 75 %), and the chaser measured 0.23 with speed and still died at\n  8.5 s (ARCHETYPES §13). Speed closes the gap; it does not win the exchange.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t6-reach-speed-is-a-geometry-repair-not-a-combat-u",
+        "title": "T6 - reach (speed) is a geometry repair, not a combat upgrade",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          3828,
+          4370
+        ],
+        "textSha256": "5dee69a60df4dc93240673a7c5e0439e272a8a8cdd7da32cd584158bb9f56a00",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhw_4994c4",
+      "kind": "resource-section",
+      "title": "T7 - more guns is the trap",
+      "text": "### T7 - more guns is the trap\n\n**Rule:** do not answer a loss with another mount. It is the only operator with a negative mean at\nevery loss cause.\n\n- Stalemate: **-0.012 over 7 tries**; outgunned: **-0.146 over 2 tries**.\n- Mechanism: a mount costs armour or a reactor and does not change the band, so it makes the same\n  fight slightly worse (M10's 3x3 vs 2x2 is the same finding at cell level).",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t7-more-guns-is-the-trap",
+        "title": "T7 - more guns is the trap",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          4372,
+          4770
+        ],
+        "textSha256": "935dbe2e891d28985a9dfbb6cd01b8956facad7a0e5dc7e6353b216a5f501112",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6lhz_642da6",
+      "kind": "resource-section",
+      "title": "T8 - tech reuse is the corridor, and the off-path budget is the tax",
+      "text": "### T8 - tech reuse is the corridor, and the off-path budget is the tax\n\n**Rule:** buy rungs whose closures overlap; each rung's marginal should be small. Count the\ndead-end nodes rather than the design count.\n\n- The breeder's reuse column is exactly this ratio: the kept missile line reads 1.04-1.12, the\n  Gunboat branch 0.61-0.79, and the low-reuse branch is the one that died.\n- Measured on vanilla: 170 priceable Human designs are bought out of **68 techs**, and only **22**\n  (16 % of the sticker spend) sit off the top ship's path. The set is a corridor, not a tree.\n- Budget rule from the core skill: an off-path allowance per rung of about that rung's own bill,\n  and essential roles (bomber, carrier, troop, station) scheduled late, because a role-opening rung\n  is the largest detour a line can take.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t8-tech-reuse-is-the-corridor-and-the-off-path-bud",
+        "title": "T8 - tech reuse is the corridor, and the off-path budget is the tax",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          4772,
+          5583
+        ],
+        "textSha256": "7fa98d4024652cf9e0ade9d9d1cdc4ee81375403ead74cec3cf84f327a398105",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6li0_18636e",
+      "kind": "resource-section",
+      "title": "T9 - a hull rung is not a tech upgrade; buy the gun before the hull",
+      "text": "### T9 - a hull rung is not a tech upgrade; buy the gun before the hull\n\n**Rule:** step hulls only when the gun available at that reach is not a step down.\n\n- The 1,680 cruiser (`MagneticTurret_2x2`, 7,700) scored **0.65** where the 1,830 frigate\n  (`DualMassDriver_2x5`, 10,500) scored **0.22** - 18 short guns do not buy back 2,800 of range\n  (KINETIC-WALK). `Cruisers` 1,200 is real research, but it is a hull, not a band.\n- The E1 field repeats it: the 270-cell kinetic cruiser beat the beam cruiser and lost to the\n  13,000 launcher cruiser; the hull did not rescue the gun (M42).",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t9-a-hull-rung-is-not-a-tech-upgrade-buy-the-gun-b",
+        "title": "T9 - a hull rung is not a tech upgrade; buy the gun before the hull",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          5585,
+          6170
+        ],
+        "textSha256": "8d359ad4a033dd7d7b71f6d0e86ad1440ba5dafd48820c79e07f1811c42bcf41",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6li2_37ab9d",
+      "kind": "resource-section",
+      "title": "T10 - the installed ship set is the research plan",
+      "text": "### T10 - the installed ship set is the research plan\n\n**Rule:** control the picker by what is in `ShipDesigns`, in bill order.\n\n- `UseShipTechProgression` sorts researchable designs by their **locked** bill and researches the\n  cheapest ship's techs; a design two hull techs out is filtered out entirely\n  (`Ship_Game/AI/Research/ShipTechProgresion.cs`). The picker's research order is therefore the\n  ship list's ascending bill, and one cheap design undercuts the whole plan.\n- The picker chooses by cost, not by strength (`PickShipToResearch.FindCheapestShipInList`), so the\n  plan has to be cheap as well as ordered: the design the AI fields is the cheapest buildable one, and\n  that is what the next research block is spent to reach.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "t10-the-installed-ship-set-is-the-research-plan",
+        "title": "T10 - the installed ship set is the research plan",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          6172,
+          6910
+        ],
+        "textSha256": "3793eac7011642a6a11eb03757a50e3b9b7b282734be419fe91453f8129753d5",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6li3_43c04c",
+      "kind": "resource-section",
+      "title": "How the ship strategies use these",
+      "text": "## How the ship strategies use these\n\n| ship strategy | tech strategies it relies on | note |\n|---|---|---|\n| S1 kinetic wall | T1, T2, T3, T8, T9 | 810 buys the whole fit; the last gun at 1,830 beats the hull at 1,680 |\n| S2 ordnance standoff | T1, T2, T4, T8 | 2,410 is the cliff; `ArmoredMissile` is the same bill, one node up |\n| S3 beam gunline | T1 (fails T2) | 1,200 buys a 6,300 gun that names no band the fight happens in |",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "how-the-ship-strategies-use-these",
+        "title": "How the ship strategies use these",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          6912,
+          7344
+        ],
+        "textSha256": "6843a1754f5343eaaed20f0a4820cf88f0d94193d6d22e39962f92fcb86685c7",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6li5_d619d4",
+      "kind": "resource-section",
+      "title": "What the logs do not have",
+      "text": "## What the logs do not have\n\n- **Research and production are confounded in the ladders.** Every higher rung also carries better\n  parts, so the ladder measures the pair. Separating them needs rungs held at one tech level and\n  rebuilt at two gun counts - not flown.\n- **No off-path experiment.** The 22-node / 16 % figure is a census of the design set, not a flight\n  that bought a detour and measured the delay.\n- **No fleet-priced research.** One hull per side means \"buy the cheapest rung that trades\" is\n  measured in duels; the field's own note says two kinetic hulls cost less than one missile ship\n  and the arena cannot see it.\n- **The operators are 1-7 tries each.** T4 and T5 clear the noise floor; T6 and T7 are signals.",
+      "meta": {
+        "path": "skill/references/strategies/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-logs-do-not-have",
+        "title": "What the logs do not have",
+        "concept": "concept:file:skill__references__strategies__tech-strategies.md",
+        "span": [
+          7346,
+          8078
+        ],
+        "textSha256": "5f292b3dfda9798d3b3bc00e49fea653953b47cf1b24aaf7f9773017b203a246",
+        "fileSha256": "9dac8703e8581fccb1a83b7d2dd9d550af660d3d66851593e6f52531d2651358",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6li6_a3146b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__tech-strategies.md"
+        }
+      ]
+    }
+  ]
+}

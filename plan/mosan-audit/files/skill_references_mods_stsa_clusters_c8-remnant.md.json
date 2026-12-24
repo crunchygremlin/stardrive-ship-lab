@@ -1,0 +1,423 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c8-remnant.md",
+  "file_node": {
+    "id": "n_mxok27q1_1988fd",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c8-remnant.md as graph nodes (6 nodes, coverage 99.4%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c8-remnant.md",
+      "sha256": "f31176ef3b369718edfb13c2cc912651bcd7be92c2bfa9b6e4877042ef4f9419",
+      "source": "llm-plan",
+      "plan": "plan.json",
+      "coveragePct": 99.4,
+      "coveredChars": 1685,
+      "nodes": [
+        {
+          "id": "n_mxok27pk_70f9ce",
+          "key": "identity",
+          "title": "C8 cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "38eaf2973df0ba2961cff89832a8e91d330189d62426945aa764db3217f28a39"
+        },
+        {
+          "id": "n_mxok27pt_d388bd",
+          "key": "numbers",
+          "title": "C8 Numbers",
+          "kind": "inventory",
+          "textSha256": "08542b5c8906c2074a169572e3481669497b4187952ac0f5238571a499951942"
+        },
+        {
+          "id": "n_mxok27pv_673723",
+          "key": "catalogue",
+          "title": "C8 Catalogue",
+          "kind": "observation",
+          "textSha256": "2050edb88280d3e6df2532a38b135b2decd989a4aba04e461ee7b9932206c381"
+        },
+        {
+          "id": "n_mxok27px_4a66e6",
+          "key": "theme",
+          "title": "C8 Theme",
+          "kind": "theme",
+          "textSha256": "29a6e903dd4fbbd92b155654897fad09096dac2c9101990e54e6db5ff9f1b949"
+        },
+        {
+          "id": "n_mxok27py_11e9de",
+          "key": "gaps",
+          "title": "C8 Gaps",
+          "kind": "gaps",
+          "textSha256": "fcc32b40ee7b2f05330b90ed5d3bf15f09e6aed5ca08fb6c0a703bec2f519d0f"
+        },
+        {
+          "id": "n_mxok27pz_939a53",
+          "key": "printed-by",
+          "title": "C8 Printed by",
+          "kind": "tool",
+          "textSha256": "d6daa68ec17fb8e7d00020666b9edafffb81e84bd2d9774b563530542f92772c"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok27pk_70f9ce"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27pt_d388bd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27pv_673723"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27px_4a66e6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27py_11e9de"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27pz_939a53"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok27pk_70f9ce"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27pt_d388bd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27pv_673723"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27px_4a66e6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27py_11e9de"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27pz_939a53"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c8-remnant.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok27pk_70f9ce",
+      "kind": "cluster-scope",
+      "title": "C8 cluster identity and scope",
+      "text": "# STSA / C8 Remnant - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C8\nscope: Remnant\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c8-remnant.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "identity",
+        "title": "C8 cluster identity and scope",
+        "concept": "concept:cluster:C8",
+        "span": [
+          0,
+          151
+        ],
+        "textSha256": "38eaf2973df0ba2961cff89832a8e91d330189d62426945aa764db3217f28a39",
+        "fileSha256": "f31176ef3b369718edfb13c2cc912651bcd7be92c2bfa9b6e4877042ef4f9419",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C8"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c8-remnant.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27q1_1988fd"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C8"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27pt_d388bd",
+      "kind": "inventory",
+      "title": "C8 Numbers",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 22 |\n| broken | 22 |\n| on another race's hull | 0 |\n| by era (E1..E6) | 15 · 4 · 1 · 0 · 1 · 1 |\n| roles present | 11 of 19 |\n| race | Remnant (`ShipType Remnant`), 102 modules |\n\nAbsent roles: colony, construction, freighter, platform, prototype, scout, ssp, supply.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c8-remnant.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "numbers",
+        "title": "C8 Numbers",
+        "concept": "concept:cluster:C8",
+        "span": [
+          153,
+          461
+        ],
+        "textSha256": "08542b5c8906c2074a169572e3481669497b4187952ac0f5238571a499951942",
+        "fileSha256": "f31176ef3b369718edfb13c2cc912651bcd7be92c2bfa9b6e4877042ef4f9419",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C8"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C8"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c8-remnant.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27q1_1988fd"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C8"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C8"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27pv_673723",
+      "kind": "observation",
+      "title": "C8 Catalogue",
+      "text": "## Catalogue\n\nNo traits, no dials, no racial module. Early menu: `auto_turets_mk1` (75 dps/cell), `PlasmaThrower`\n(280/cell), `FusionTurret3x3`. First torpedo does not appear until the **11,380** rung, so a 480-rung\nfrigate has no tube at all.\n\nHulls are researchable at a 480 reach (`FrigateConstruction` unlocks `Remnant/AncientFrigate` for\n`<ShipType>Remnant</ShipType>`), and every Remnant hull also has a duplicate entry on a `Secret` tech\nnobody can buy - which is how the stock designs exist. A Remnant *player* ladder: `XenoGunship` 44 at\n700, `Xeno Cruiser` 368 at 1,380, `Mothership` 1,380 and `Behemoth` 4,096 at 11,380,\n`XenoHeavyCruiser` 474 at 14,881.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c8-remnant.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "catalogue",
+        "title": "C8 Catalogue",
+        "concept": "concept:cluster:C8",
+        "span": [
+          463,
+          1128
+        ],
+        "textSha256": "2050edb88280d3e6df2532a38b135b2decd989a4aba04e461ee7b9932206c381",
+        "fileSha256": "f31176ef3b369718edfb13c2cc912651bcd7be92c2bfa9b6e4877042ef4f9419",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C8"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C8"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C8"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:weapon:auto_turets_mk1"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c8-remnant.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27q1_1988fd"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C8"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C8"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27px_4a66e6",
+      "kind": "theme",
+      "title": "C8 Theme",
+      "text": "## Theme\n\nThe bench, and it should stay one. All 22 stock designs are broken (secret-tech hulls/modules), so C8\nis not a line; `Ancient Frigate` (144 cells, rung 4,570) and `Support Drone` are the two wall opponents\nthe race pass flies against. Nothing about it is tuned, which is what makes it fair.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c8-remnant.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "theme",
+        "title": "C8 Theme",
+        "concept": "concept:cluster:C8",
+        "span": [
+          1130,
+          1430
+        ],
+        "textSha256": "29a6e903dd4fbbd92b155654897fad09096dac2c9101990e54e6db5ff9f1b949",
+        "fileSha256": "f31176ef3b369718edfb13c2cc912651bcd7be92c2bfa9b6e4877042ef4f9419",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C8"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C8"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c8-remnant.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27q1_1988fd"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C8"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C8"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27py_11e9de",
+      "kind": "gaps",
+      "title": "C8 Gaps",
+      "text": "## Gaps\n\nEvery design is broken; no colonial, civilian or scout content. Do not build a Remnant line.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c8-remnant.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "gaps",
+        "title": "C8 Gaps",
+        "concept": "concept:cluster:C8",
+        "span": [
+          1432,
+          1533
+        ],
+        "textSha256": "fcc32b40ee7b2f05330b90ed5d3bf15f09e6aed5ca08fb6c0a703bec2f519d0f",
+        "fileSha256": "f31176ef3b369718edfb13c2cc912651bcd7be92c2bfa9b6e4877042ef4f9419",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C8"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C8"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c8-remnant.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27q1_1988fd"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C8"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C8"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27pz_939a53",
+      "kind": "tool",
+      "title": "C8 Printed by",
+      "text": "## Printed by\n\n`docs/status.md` (0017 snapshot, in deprecated `~/Code/STSA-Ship`; numbers in `00-index.md`); `python3 scripts/stsa/tech-line.py --race Remnant`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c8-remnant.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "printed-by",
+        "title": "C8 Printed by",
+        "concept": "concept:cluster:C8",
+        "span": [
+          1535,
+          1695
+        ],
+        "textSha256": "d6daa68ec17fb8e7d00020666b9edafffb81e84bd2d9774b563530542f92772c",
+        "fileSha256": "f31176ef3b369718edfb13c2cc912651bcd7be92c2bfa9b6e4877042ef4f9419",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C8"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C8"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c8-remnant.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27q1_1988fd"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C8"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C8"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

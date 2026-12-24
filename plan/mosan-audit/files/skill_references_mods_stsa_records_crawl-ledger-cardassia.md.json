@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/mods/stsa/records/crawl-ledger-cardassia.md",
+  "file_node": {
+    "id": "n_mxok6g36_4ff6a4",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/crawl-ledger-cardassia.md as graph nodes (5 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/crawl-ledger-cardassia.md",
+      "sha256": "f555f2fa18ad397a591eef5a4fb4f3bcbefb3d8884a7bf80903a4c616ab8a443",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 4494,
+      "nodes": [
+        {
+          "id": "n_mxok6g2s_bc84f4",
+          "key": "stsa-tech-crawl-damage-ledger-cardassia-2026-12-13",
+          "title": "STSA tech crawl - damage ledger (Cardassia, 2026-12-13)",
+          "kind": "result",
+          "textSha256": "dccc09ebc70c4d12d01cda7d943e23cf8ccc0a27ac3fed078ce4487c874500c2"
+        },
+        {
+          "id": "n_mxok6g30_ef267b",
+          "key": "cardassia",
+          "title": "Cardassia",
+          "kind": "resource-section",
+          "textSha256": "0c7c1482d0c160ff63574d644cc1992847280d4980678cf481f347b48682f43c"
+        },
+        {
+          "id": "n_mxok6g32_f2f13d",
+          "key": "flight-read-why-dealt-falls-at-r11280-and-r14781",
+          "title": "Flight read - why `dealt` falls at r11280 and r14781",
+          "kind": "resource-section",
+          "textSha256": "4e9a7ac43290c94512afc6b6e9e7037dd5ec4240a8e463e7a289f299beac62a2"
+        },
+        {
+          "id": "n_mxok6g33_4e3130",
+          "key": "against-the-0014-campaign",
+          "title": "Against the 0014 campaign",
+          "kind": "resource-section",
+          "textSha256": "407ce9cce20ecd4c1d72b85fe6a80566fa2e25f49586310a188b2d00fce6dbd2"
+        },
+        {
+          "id": "n_mxok6g35_dc438f",
+          "key": "artifacts",
+          "title": "Artifacts",
+          "kind": "resource-section",
+          "textSha256": "ca37b2ffbfcafbd7f18d03b042492bc36f40fb51155576f6c1498cb55bd91a7f"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6g2s_bc84f4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6g30_ef267b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6g32_f2f13d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6g33_4e3130"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6g35_dc438f"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6g2s_bc84f4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6g30_ef267b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6g32_f2f13d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6g33_4e3130"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6g35_dc438f"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/crawl-ledger-cardassia.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6g2s_bc84f4",
+      "kind": "result",
+      "title": "STSA tech crawl - damage ledger (Cardassia, 2026-12-13)",
+      "text": "# STSA tech crawl - damage ledger (Cardassia, 2026-12-13)\n\nFixed 60 s window, three Remnant opponents, both seats (6 flights per design).\n`taken/hp` is the share of the hull lost in the window; a step passes when `dealt`\ndoes not fall and `taken/hp` does not rise against the previous rung of the race.\n\nRun: STSA v1.60.0018, `stardrives/stardrive1..4`, 48 flights in 5.6 s (8.6 flights/s),\ntag `crawl-cardassia-<reach>`. Fit from `crawl/tech-crawl.py --build --races Cardassia`\n(log `crawl/specs/build-cardassia.log`); designs in `crawl/designs/cardassia/`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-cardassia.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stsa-tech-crawl-damage-ledger-cardassia-2026-12-13",
+        "title": "STSA tech crawl - damage ledger (Cardassia, 2026-12-13)",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md",
+        "span": [
+          0,
+          558
+        ],
+        "textSha256": "dccc09ebc70c4d12d01cda7d943e23cf8ccc0a27ac3fed078ce4487c874500c2",
+        "fileSha256": "f555f2fa18ad397a591eef5a4fb4f3bcbefb3d8884a7bf80903a4c616ab8a443",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6g36_4ff6a4"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6g30_ef267b",
+      "kind": "resource-section",
+      "title": "Cardassia",
+      "text": "## Cardassia\n\n| rung | design | hull | cells | fill | gun | gun dps | dealt | taken | taken/hp | exchange | hp % | median window | verdict |\n|---:|---|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Sabre Janissary r0 | Car_Janissary | 44 | 86 % | 4 x `FlakTurret` | 382 | 8,859 | 113,751 | 0.74 | 0.08 | 66 | 60.0 s | base |\n| 380 | LLM-Sabre Vasad r380 | Car_Vasad | 216 | 96 % | 8 x `auto_turets_mk1` | 2,539 | 557,263 | 363,921 | 0.46 | 1.53 | 90 | 60.0 s | ok |\n| 1280 | LLM-Sabre Makur r1280 | Car_Makur | 390 | 97 % | 34 x `Car_PhotonTorpedoMk1` | 102,003 | 2,988,202 | 491,495 | 0.22 | 6.08 | 94 | 60.0 s | ok |\n| 4780 | LLM-Sabre Loknar r4780 | Car_Loknar | 449 | 98 % | 26 x `Car_PhotonTorpedoMk2` | 115,263 | 3,498,342 | 93,057 | 0.04 | 37.59 | 100 | 60.0 s | ok |\n| 6600 | LLM-Sabre Kulinor r6600 | Car_Kulinor | 460 | 98 % | 14 x `Car_PhotonTorpedoMk3` | 160,150 | 4,913,303 | 75,255 | 0.03 | 65.29 | 100 | 40.7 s | ok |\n| 11280 | LLM-Sabre Hutet r11280 | Car_Hutet | 978 | 94 % | 34 x `Car_PhotonTorpedoMk3` | 388,871 | 4,286,674 | 46,458 | 0.01 | 92.27 | 100 | 40.7 s | dealt down (saturation) |\n| 14781 | LLM-Sabre Brinok r14781 | Car_Brinok | 1000 | 100 % | 34 x `Car_PhotonTorpedoMk3` | 388,901 | 3,807,822 | 36,540 | 0.01 | 104.21 | 100 | 9.5 s | dealt down (saturation) |\n| 23781 | LLM-Sabre Tonga r23781 | Car_Tonga | 1126 | 94 % | 39 x `Car_PhotonTorpedoMk3` | 446,074 | 4,051,159 | 36,540 | 0.00 | 110.87 | 100 | 9.5 s | ok |\n\n5 of 7 transitions grade `ok`; the two `dealt down` rows are the documented top-rung\nsaturation, not a worse ship (see the flight read below).",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-cardassia.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "cardassia",
+        "title": "Cardassia",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md",
+        "span": [
+          560,
+          2172
+        ],
+        "textSha256": "0c7c1482d0c160ff63574d644cc1992847280d4980678cf481f347b48682f43c",
+        "fileSha256": "f555f2fa18ad397a591eef5a4fb4f3bcbefb3d8884a7bf80903a4c616ab8a443",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6g36_4ff6a4"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6g32_f2f13d",
+      "kind": "resource-section",
+      "title": "Flight read - why `dealt` falls at r11280 and r14781",
+      "text": "## Flight read - why `dealt` falls at r11280 and r14781\n\nPer rung, all 12 flights, split by bench opponent (median of 4 per opponent per rung):\n\n| rung | vs Ancient Frigate | vs Medium Ancient Bomber | vs Support Drone | median window | fights ended by a kill |\n|---:|---:|---:|---:|---:|---:|\n| 4780 | 319,572 | 1,011,456 | 152,709 | 60.0 s | 12 of 12 |\n| 6600 | 345,635 | 1,057,178 | 177,566 | 40.7 s | 12 of 12 |\n| 11280 | 335,319 | 968,877 | 154,610 | 40.7 s | 12 of 12 |\n| 14781 | 325,741 | 1,026,268 | 176,731 | 9.5 s | 12 of 12 |\n| 23781 | 341,710 | 1,116,341 | 144,639 | 9.5 s | 12 of 12 |\n\n1. **From r4780 up, every flight ends by a kill**, so `dealt` is the target's hull plus\n   overkill, not the ship's output. Per opponent the number is flat across four rungs\n   (Frigate 319-346 k, Bomber 969 k-1.12 M, Drone 145-178 k): the bench caps it.\n2. **The window, not the ratio, carries the top of the line**: 60 s (r4780) -> 40.7 s\n   (r6600, r11280) -> 9.5 s (r14781, r23781). Kill time is the only measure that\n   separates the top rungs, and it improves 6x from r4780 to r14781.\n3. **r11280 is level with r6600, not above it.** Same 40.7 s window, and its\n   per-opponent dealt is 3-9 % lower on all three. The Hutet carries 34 Mk3 tubes\n   (388,871 dps) where the Kulinor carries 14 (160,150) on half the hull, for no faster\n   kill. Why a 2.4x battery does not shorten a kill at the same window is **OPEN** -\n   the candidate mechanism is torpedo flight time (12,000 range: more rounds still in\n   the air when the target dies), and it is not yet measured.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-cardassia.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flight-read-why-dealt-falls-at-r11280-and-r14781",
+        "title": "Flight read - why `dealt` falls at r11280 and r14781",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md",
+        "span": [
+          2174,
+          3743
+        ],
+        "textSha256": "4e9a7ac43290c94512afc6b6e9e7037dd5ec4240a8e463e7a289f299beac62a2",
+        "fileSha256": "f555f2fa18ad397a591eef5a4fb4f3bcbefb3d8884a7bf80903a4c616ab8a443",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6g36_4ff6a4"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6g33_4e3130",
+      "kind": "resource-section",
+      "title": "Against the 0014 campaign",
+      "text": "## Against the 0014 campaign\n\nThe 0014 crawl (2026-12-03) failed Cardassia at **1,280** and **6,600**, both\n`hp share up`. On 0018 neither reproduces: `taken/hp` falls 0.46 -> 0.22 at 1,280 and\n0.04 -> 0.03 at 6,600. The 0017 content change (513 modules re-costed, `UseVanillaRaces:\nfalse`, hull plates on) is the one thing that differs, so those two cells are measured\non 0018 and the 0014 rows are superseded.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-cardassia.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "against-the-0014-campaign",
+        "title": "Against the 0014 campaign",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md",
+        "span": [
+          3745,
+          4156
+        ],
+        "textSha256": "407ce9cce20ecd4c1d72b85fe6a80566fa2e25f49586310a188b2d00fce6dbd2",
+        "fileSha256": "f555f2fa18ad397a591eef5a4fb4f3bcbefb3d8884a7bf80903a4c616ab8a443",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6g36_4ff6a4"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6g35_dc438f",
+      "kind": "resource-section",
+      "title": "Artifacts",
+      "text": "## Artifacts\n\n- designs: `crawl/designs/cardassia/*.design` (8), installed into all 4 installs\n- layouts: `crawl/specs/layouts/crawl-llm-sabre-*.layout`\n- spec: `crawl/specs/crawl/crawl-cardassia.txt` (48 flights)\n- build log: `crawl/specs/build-cardassia.log`\n- raw flights: `<install>/combat-data/duel-*-<stamp>.json`, tag `crawl-cardassia-*`",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-cardassia.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "artifacts",
+        "title": "Artifacts",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md",
+        "span": [
+          4158,
+          4502
+        ],
+        "textSha256": "ca37b2ffbfcafbd7f18d03b042492bc36f40fb51155576f6c1498cb55bd91a7f",
+        "fileSha256": "f555f2fa18ad397a591eef5a4fb4f3bcbefb3d8884a7bf80903a4c616ab8a443",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6g36_4ff6a4"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md"
+        }
+      ]
+    }
+  ]
+}

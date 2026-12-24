@@ -69,7 +69,7 @@ const fleet = nodesDb.findFileNode([fleetLabel]);
 ok(fleet && fleet.body.meta.path === fleetLabel && (fleet.body.meta.coveragePct || 0) >= 95, "fleet-design file node exists with portable label and coverage >= 95%");
 ok(fleet && fleet.body.meta.archived === true && typeof fleet.body.meta.title === "string" && fleet.body.meta.title.length > 0, "fleet-design file node is archived with a title");
 const fkids = nodesDb.fileNodeChildren(fleet.fileNode.id, fleet.body);
-ok(fkids.length === 556 && fkids.filter((k) => k.kind === "skill-map").length === 23, "fleet-design has 556 units and 23 heading maps");
+ok(fkids.length === 560 && fkids.filter((k) => k.kind === "skill-map").length === 23, "fleet-design has 560 units and 23 heading maps");
 
 // --- graph queries ---
 ok(nodesDb.queryNodes({ concept: "concept:mod:stsa", limit: 50 }).nodes.length > 0, "concept:mod:stsa returns nodes");

@@ -1,0 +1,470 @@
+{
+  "file_path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+  "file_node": {
+    "id": "n_mxok6hu3_4b14cf",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/klingon-pack-readme.md as graph nodes (7 nodes, coverage 99.7%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+      "sha256": "3422cddb1c00375e555cd8b3436036004e26df3c081b8b82e87c3fa2dd57f93c",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.7,
+      "coveredChars": 4677,
+      "nodes": [
+        {
+          "id": "n_mxok6hth_c32221",
+          "key": "the-klingon-line-install-and-replacement-notes",
+          "title": "The Klingon line — install and replacement notes",
+          "kind": "resource-section",
+          "textSha256": "7fddac29bf67e69d8bcc1b2c23cb49868356fae9f6404466f60a9545b7dc24ae"
+        },
+        {
+          "id": "n_mxok6htp_0a18e0",
+          "key": "what-is-in-the-pack",
+          "title": "What is in the pack",
+          "kind": "resource-section",
+          "textSha256": "633e1b49ed43f9cd43d4d13c0255ede637bd80ec2a54ca1616a15280d0f12610"
+        },
+        {
+          "id": "n_mxok6htt_335334",
+          "key": "install-add-them",
+          "title": "Install (add them)",
+          "kind": "resource-section",
+          "textSha256": "ae608df2ee74867649e8ed3bb6f9004dc355c684732c4efa40d3eb9916b2f4a9"
+        },
+        {
+          "id": "n_mxok6htv_668ae9",
+          "key": "replace-the-mod-s-klingon-ships-klingons-only-for-",
+          "title": "Replace the mod's Klingon ships (Klingons only, for now)",
+          "kind": "resource-section",
+          "textSha256": "1e4ba9e0b34225d38ac04d805df36828a22ca92f5a39f3446d95d69fbe141699"
+        },
+        {
+          "id": "n_mxok6htw_1c265c",
+          "key": "what-the-ai-will-do-with-it",
+          "title": "What the AI will do with it",
+          "kind": "resource-section",
+          "textSha256": "e9bbcff2c48e4cee7b087fdbf4b55dda0afc91875bb4191a1d35d4798e9e4b0e"
+        },
+        {
+          "id": "n_mxok6hty_3f4863",
+          "key": "undo",
+          "title": "Undo",
+          "kind": "resource-section",
+          "textSha256": "397a1d2f2d990ad643842edfd6e0e04e2f933ac642151d67ba2610a36873d549"
+        },
+        {
+          "id": "n_mxok6hu1_7d5bf7",
+          "key": "notes-and-limits",
+          "title": "Notes and limits",
+          "kind": "resource-section",
+          "textSha256": "802f65299fd10d43a6f76d736668245cc7f1a2faaa2ec93819ea641d37f0799c"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hth_c32221"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6htp_0a18e0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6htt_335334"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6htv_668ae9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6htw_1c265c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hty_3f4863"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hu1_7d5bf7"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hth_c32221"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6htp_0a18e0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6htt_335334"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6htv_668ae9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6htw_1c265c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hty_3f4863"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hu1_7d5bf7"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/klingon-pack-readme.md"
+      }
+    ]
+  },
+  "section_count": 7,
+  "sections": [
+    {
+      "id": "n_mxok6hth_c32221",
+      "kind": "resource-section",
+      "title": "The Klingon line — install and replacement notes",
+      "text": "# The Klingon line — install and replacement notes\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\n36 hand-built `.design` files for **Star Trek: Shattered Alliance** (StarDrive mod\nv1.60.0017): the 35-ship Klingon research line, plus the era-4 Qeh'Ral carrier.\nEvery file is named `LLM-…` and its `Name=` field matches, so nothing collides\nwith a design the mod ships.\n\nThey were built for the mod's own modules and hulls. No new tech, no new module,\nno re-priced node: each ship is a loadout you could assemble in the yard at the\nresearch its own row costs.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-klingon-line-install-and-replacement-notes",
+        "title": "The Klingon line — install and replacement notes",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md",
+        "span": [
+          0,
+          671
+        ],
+        "textSha256": "7fddac29bf67e69d8bcc1b2c23cb49868356fae9f6404466f60a9545b7dc24ae",
+        "fileSha256": "3422cddb1c00375e555cd8b3436036004e26df3c081b8b82e87c3fa2dd57f93c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-pack-readme.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hu3_4b14cf"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6htp_0a18e0",
+      "kind": "resource-section",
+      "title": "What is in the pack",
+      "text": "## What is in the pack\n\n    designs/   36 .design files\n    README.md  this file\n\nThe line is documented, with every ship's guns, rung and flight record, at\n<https://crunchygremlin.github.io/STSA-Ship/klingon-line.html>.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-is-in-the-pack",
+        "title": "What is in the pack",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md",
+        "span": [
+          673,
+          893
+        ],
+        "textSha256": "633e1b49ed43f9cd43d4d13c0255ede637bd80ec2a54ca1616a15280d0f12610",
+        "fileSha256": "3422cddb1c00375e555cd8b3436036004e26df3c081b8b82e87c3fa2dd57f93c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-pack-readme.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hu3_4b14cf"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6htt_335334",
+      "kind": "resource-section",
+      "title": "Install (add them)",
+      "text": "## Install (add them)\n\n1. Close the game.\n2. Find the mod folder:\n\n       <StarDrive>/Mods/Star Trek/ShipDesigns/klingons/\n\n   In a default Windows install that is\n   `C:\\Program Files (x86)\\Steam\\steamapps\\common\\StarDrive\\Mods\\Star Trek\\ShipDesigns\\klingons\\`\n   (or `%USERPROFILE%\\Documents\\My Games\\StarDrive\\Mods\\...` on the GoG build).\n3. Copy the `designs/*.design` files into that folder.\n4. Start the game with the Star Trek mod active. The ships appear in the ship\n   yard, each at the research in the Rung column of the roster page.\n\nIf your install keeps designs under `game/Content/ShipDesigns/klingons/`\ninstead — that is where the headless arena reads them — copy them there too.\nCopying to both does no harm; the loaders index by file name.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "install-add-them",
+        "title": "Install (add them)",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md",
+        "span": [
+          895,
+          1651
+        ],
+        "textSha256": "ae608df2ee74867649e8ed3bb6f9004dc355c684732c4efa40d3eb9916b2f4a9",
+        "fileSha256": "3422cddb1c00375e555cd8b3436036004e26df3c081b8b82e87c3fa2dd57f93c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-pack-readme.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hu3_4b14cf"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6htv_668ae9",
+      "kind": "resource-section",
+      "title": "Replace the mod's Klingon ships (Klingons only, for now)",
+      "text": "## Replace the mod's Klingon ships (Klingons only, for now)\n\nThe mod ships **146 designs in `ShipDesigns/klingons/`**, and only 22 of the\narmed ones are priceable: 70 mount modules no Klingon tech unlocks, so the AI\ncan research them forever and never build them. Replacing that roster is the\npoint of this pack, but do it with a backup, and keep the civil hulls.\n\n1. Close the game.\n2. Make a backup **outside** `ShipDesigns/`:\n\n       <StarDrive>/Mods/Star Trek/ShipDesigns-backup/klingons-original/\n\n   Moving the files out of `ShipDesigns/` is what disables them — the loader\n   reads every `.design` under it, subfolders included, so renaming a folder\n   inside `ShipDesigns/` does not help.\n3. Move the **combat** designs into the backup. That is every file in\n   `klingons/` whose name starts with `Klingon-S-`, `Klingon-Kling`, `D7 `,\n   `D11`, `D12`, `D4`, `C9`, `Fek`, `Kron`, `Negh`, `Qeh`, `SuQ`, `K'vort`,\n   `Kvek`, `Komo`, `Vorcha`, `VoDleh`, `L24`, `JoH`, `BirdOfDeath`, `D1 `,\n   `TekEt`, `Shuttle`, or one of the other races' hull names the mod left in\n   this folder (`Brinock`, `Demolisher`, `Vultres`).\n4. **Keep** the civil defaults, which the AI needs at every era:\n   `Klingon basic mining station`, the colony/constructor/troop designs\n   (`D10Riskadh troop transport*`, `SuQ'Jagh Class troop transport*`), the star\n   base and the supply/scout designs. If you are unsure, keep anything with\n   `basic`, `colony`, `constructor`, `troop`, `supply`, `scout` or `mining` in\n   the name.\n5. Copy the pack's `designs/*.design` into `klingons/`.\n6. Start the game. The Klingon yard now offers the line: a rung-0 turret boat,\n   frigate and corvette rungs through the D7, the carriers, and the capitals up\n   to the 23,781-point Negh'Var.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "replace-the-mod-s-klingon-ships-klingons-only-for-",
+        "title": "Replace the mod's Klingon ships (Klingons only, for now)",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md",
+        "span": [
+          1653,
+          3409
+        ],
+        "textSha256": "1e4ba9e0b34225d38ac04d805df36828a22ca92f5a39f3446d95d69fbe141699",
+        "fileSha256": "3422cddb1c00375e555cd8b3436036004e26df3c081b8b82e87c3fa2dd57f93c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-pack-readme.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hu3_4b14cf"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6htw_1c265c",
+      "kind": "resource-section",
+      "title": "What the AI will do with it",
+      "text": "### What the AI will do with it\n\nThe mod runs with `DisableShipPicker: true` and `EnableShipTechLineFocusing:\nfalse`, so the AI researches the cheapest researchable design and builds what\nthat unlocks. The line is ordered for exactly that: 33 research groups, each\nbuying only what it mounts, no single-use detours on the way up. Removing the\nold roster is what makes the AI follow it.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-ai-will-do-with-it",
+        "title": "What the AI will do with it",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md",
+        "span": [
+          3411,
+          3796
+        ],
+        "textSha256": "e9bbcff2c48e4cee7b087fdbf4b55dda0afc91875bb4191a1d35d4798e9e4b0e",
+        "fileSha256": "3422cddb1c00375e555cd8b3436036004e26df3c081b8b82e87c3fa2dd57f93c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-pack-readme.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hu3_4b14cf"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hty_3f4863",
+      "kind": "resource-section",
+      "title": "Undo",
+      "text": "### Undo\n\nMove the files back from `ShipDesigns-backup/klingons-original/` into\n`ShipDesigns/klingons/` and delete the `LLM-…` files.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "undo",
+        "title": "Undo",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md",
+        "span": [
+          3798,
+          3931
+        ],
+        "textSha256": "397a1d2f2d990ad643842edfd6e0e04e2f933ac642151d67ba2610a36873d549",
+        "fileSha256": "3422cddb1c00375e555cd8b3436036004e26df3c081b8b82e87c3fa2dd57f93c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-pack-readme.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hu3_4b14cf"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hu1_7d5bf7",
+      "kind": "resource-section",
+      "title": "Notes and limits",
+      "text": "## Notes and limits\n\n- **Built and flown in a headless arena, not in a campaign.** Every ship has\n  flight records against the mod's own designs at the same research bill; the\n  records are on the roster page. Balance in a real campaign — production pace,\n  Naval Tradition's -20% build cost, AI difficulty — is untested.\n- **Two designs still carry no PD.** Most of the line mounts no point defence;\n  the capitals carry `EnergyPDHeavy`.\n- **Rung is research, not build.** Build cost is the module sum and is much\n  cheaper than the research step: the whole line is 79,155 build against\n  130,691 research.\n- **Not a mod.** This pack changes no tech, no module and no hull — only which\n  `.design` files exist. Remove it and the mod is exactly as shipped.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-pack-readme.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "notes-and-limits",
+        "title": "Notes and limits",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md",
+        "span": [
+          3933,
+          4689
+        ],
+        "textSha256": "802f65299fd10d43a6f76d736668245cc7f1a2faaa2ec93819ea641d37f0799c",
+        "fileSha256": "3422cddb1c00375e555cd8b3436036004e26df3c081b8b82e87c3fa2dd57f93c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-pack-readme.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hu3_4b14cf"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md"
+        }
+      ]
+    }
+  ]
+}

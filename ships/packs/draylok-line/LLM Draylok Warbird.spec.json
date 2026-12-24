@@ -5,25 +5,147 @@
  "style": "Draylok",
  "combatState": "BroadsideRight",
  "strict": false,
+ "preplace": [
+  [
+   13,
+   36,
+   "WarpEngine_4x4"
+  ],
+  [
+   17,
+   36,
+   "WarpEngine_4x4"
+  ],
+  [
+   22,
+   36,
+   "WarpEngine_4x4"
+  ],
+  [
+   26,
+   36,
+   "WarpEngine_4x4"
+  ],
+  [
+   30,
+   36,
+   "WarpEngine_1x1"
+  ],
+  [
+   30,
+   37,
+   "WarpEngine_1x1"
+  ],
+  [
+   30,
+   38,
+   "WarpEngine_1x1"
+  ],
+  [
+   30,
+   39,
+   "WarpEngine_1x1"
+  ],
+  [
+   18,
+   40,
+   "CombatEngine_2x2"
+  ],
+  [
+   20,
+   40,
+   "Engine"
+  ],
+  [
+   20,
+   41,
+   "Engine"
+  ],
+  [
+   18,
+   42,
+   "Engine"
+  ],
+  [
+   19,
+   42,
+   "Engine"
+  ],
+  [
+   20,
+   42,
+   "Engine"
+  ],
+  [
+   21,
+   42,
+   "Engine"
+  ],
+  [
+   22,
+   40,
+   "CombatEngine_2x2"
+  ],
+  [
+   24,
+   40,
+   "CombatEngine_2x2"
+  ],
+  [
+   22,
+   42,
+   "Engine"
+  ],
+  [
+   23,
+   42,
+   "Engine"
+  ],
+  [
+   24,
+   42,
+   "CombatEngine_2x1"
+  ]
+ ],
  "modules": [
+  [
+   "WarpEngine_4x4",
+   4
+  ],
+  [
+   "WarpEngine_1x1",
+   4
+  ],
+  [
+   "CombatEngine_2x2",
+   3
+  ],
+  [
+   "CombatEngine_2x1",
+   1
+  ],
+  [
+   "Engine",
+   8
+  ],
+  [
+   "Fusion Reactor",
+   9
+  ],
   [
    "Cockpit",
    1
   ],
   [
-   "Fusion Reactor",
-   4
-  ],
-  [
-   "FrigateEngine",
-   4
+   "Bridge",
+   1
   ],
   [
    "Sensor1x2",
    1
   ],
   [
-   "ArmoredTurret",
+   "HVTurret_2x2",
    10
   ],
   [
@@ -35,20 +157,32 @@
    46
   ],
   [
-   "OrdnanceLockerSmall",
-   28
+   "FlakAA Cannon",
+   4
+  ],
+  [
+   "MarineBarracks2x2",
+   3
   ],
   [
    "OrdnanceSupplyBay",
    1
   ],
   [
+   "OrdnanceLockerSmall",
+   28
+  ],
+  [
    "CompositeAlloys Small",
-   1154
+   1200
   ],
   [
    "Internal Bulkhead",
-   230
+   400
+  ],
+  [
+   "Structure",
+   300
   ]
  ]
 }

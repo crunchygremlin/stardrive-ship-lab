@@ -1,0 +1,1415 @@
+{
+  "file_path": "skill/references/fleet/f1-scenarios.md",
+  "file_node": {
+    "id": "n_mxok71he_a4e8ef",
+    "kind": "resource-file-graph",
+    "text": "skill/references/fleet/f1-scenarios.md as graph nodes (22 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/fleet/f1-scenarios.md",
+      "sha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 40540,
+      "nodes": [
+        {
+          "id": "n_mxok71g8_b3f1d0",
+          "key": "fleet-vs-fleet-in-the-planet-harness",
+          "title": "Fleet-vs-fleet in the planet harness",
+          "kind": "resource-section",
+          "textSha256": "4ca4bf3f1118a0b060266fbc26b1a35ee98e645091f4f450a7274c6b11450555"
+        },
+        {
+          "id": "n_mxok71gh_9c139a",
+          "key": "running-it",
+          "title": "Running it",
+          "kind": "resource-section",
+          "textSha256": "0f33d5a036d1a112bddc366b8fe409398ffa59b811366f33c2f5b2adf54514b6"
+        },
+        {
+          "id": "n_mxok71gj_d1934d",
+          "key": "what-is-decided-where",
+          "title": "What is decided where",
+          "kind": "resource-section",
+          "textSha256": "2ca0a609c0473b3ae6afd8be2ee49e719a41d653cdcd2890520b247f84586339"
+        },
+        {
+          "id": "n_mxok71gk_ca5959",
+          "key": "the-fleet-is-chosen-not-listed",
+          "title": "The fleet is chosen, not listed",
+          "kind": "resource-section",
+          "textSha256": "beea4572adb82e8055202517f6e1d898baf0be04477320e286a672179d146b73"
+        },
+        {
+          "id": "n_mxok71gm_02a0fb",
+          "key": "positions-five-flanks-then-squads",
+          "title": "Positions: five flanks, then squads",
+          "kind": "resource-section",
+          "textSha256": "ec7122fcd89134925bac9562b3538c0d8241bb607e6982d3edd1b8b2f3f41187"
+        },
+        {
+          "id": "n_mxok71gn_b56dcf",
+          "key": "the-task-is-the-fleet-s-brain",
+          "title": "The task is the fleet's brain",
+          "kind": "resource-section",
+          "textSha256": "773c2810e887da3d0997b62293b1bc0c5df327332a675ca5e32c7d4b7ccf297c"
+        },
+        {
+          "id": "n_mxok71go_21b436",
+          "key": "what-the-harness-has-to-drive",
+          "title": "What the harness has to drive",
+          "kind": "resource-section",
+          "textSha256": "ba23c292af99eae5e318b30092bf6a89c3e5054eab21a367f10147b0a3e20973"
+        },
+        {
+          "id": "n_mxok71gq_e11e4e",
+          "key": "first-readings-2026-12-01-three-flights-180-s-bare",
+          "title": "First readings (2026-12-01, three flights, 180 s, bare planet)",
+          "kind": "resource-section",
+          "textSha256": "2798c9b42417cf931d4a6eb01c5c4ff274c7d705fba79ad695c059b67bf7bc60"
+        },
+        {
+          "id": "n_mxok71gr_f0131f",
+          "key": "the-fleets-as-flown",
+          "title": "The fleets, as flown",
+          "kind": "resource-section",
+          "textSha256": "b5b078099366f03f766640c2449ab806cc3d2890b065558af501869a12441cc7"
+        },
+        {
+          "id": "n_mxok71gt_c6bf89",
+          "key": "knobs-re-flown-2026-12-02-orders-radius-untouched",
+          "title": "Knobs (re-flown 2026-12-02, orders radius untouched)",
+          "kind": "resource-section",
+          "textSha256": "379395758d0c79dc1018b9279ee9323ce77f23363f9b0eb16fac452c2921356e"
+        },
+        {
+          "id": "n_mxok71gu_07d24f",
+          "key": "defect-1-the-orders-radius-starts-at-0",
+          "title": "Defect 1: the orders radius starts at 0",
+          "kind": "resource-section",
+          "textSha256": "2533000eafdd8b6a572f96f3cad2c6efb47ca6b73f82b545c4b4d1bb81f07442"
+        },
+        {
+          "id": "n_mxok71gw_cfa6e6",
+          "key": "defect-2-the-spec-file-moves-the-battle",
+          "title": "Defect 2: the spec file moves the battle",
+          "kind": "resource-section",
+          "textSha256": "daea7d32a24f2b9f881d513545d2584fe6c9e636f7879d4b75bc3958c88feea5"
+        },
+        {
+          "id": "n_mxok71gx_40082f",
+          "key": "the-method-that-works-one-line-per-file",
+          "title": "The method that works: one line per file",
+          "kind": "resource-section",
+          "textSha256": "c71071fd5302200727f979a8d6d7f96fe78b622160f97228aedb4cc9f7055a6a"
+        },
+        {
+          "id": "n_mxok71gz_8d1de9",
+          "key": "what-helps",
+          "title": "What helps",
+          "kind": "resource-section",
+          "textSha256": "499328321796480864c776ac8e9090d0f434c215e16cfdc52779fa2e980ca0b7"
+        },
+        {
+          "id": "n_mxok71h0_faa0cf",
+          "key": "reach-flip-re-flown-solo-seed-12345",
+          "title": "Reach flip, re-flown solo (seed 12345)",
+          "kind": "resource-section",
+          "textSha256": "2eb206d49d60c114349f22fd84eb573a0df92de7513eabc2de040d21c870f9c4"
+        },
+        {
+          "id": "n_mxok71h1_4416ae",
+          "key": "baseline-v1-vanilla-2026-12-02",
+          "title": "Baseline v1 (vanilla, 2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "487c224c0b195883ac613947b9bc519cb8fe94c533106fb9f4ee4478cca55171"
+        },
+        {
+          "id": "n_mxok71h3_e8c518",
+          "key": "baseline-v2-vanilla-2026-12-03-the-era-ladder",
+          "title": "Baseline v2 (vanilla, 2026-12-03): the era ladder",
+          "kind": "resource-section",
+          "textSha256": "dd209ed35395a778a3667418f4e10a2c8db43074f4feee88a43ab92941407306"
+        },
+        {
+          "id": "n_mxok71h4_c345b7",
+          "key": "fleet-lab-2026-12-03-stance-carriers-support-tacti",
+          "title": "Fleet lab (2026-12-03): stance, carriers, support, tactics",
+          "kind": "resource-section",
+          "textSha256": "66eb935cf97fa95760c84a059fc0c77a6b875fb827c84b9649a3ed788f330d7b"
+        },
+        {
+          "id": "n_mxok71h6_f8c8f7",
+          "key": "fleet-lab-follow-ups-2026-12-03-length-your-own-fl",
+          "title": "Fleet lab follow-ups (2026-12-03): length, your own fleet, the support curve",
+          "kind": "resource-section",
+          "textSha256": "667a8ce8d92b2469fc27cf2bbe212bcf66586d8e1e77be8fede9d14c8852877c"
+        },
+        {
+          "id": "n_mxok71h7_73d945",
+          "key": "design-stance-in-an-ai-fleet-2026-12-03-the-fleet-",
+          "title": "Design stance in an AI fleet (2026-12-03): the fleet writes over most of it",
+          "kind": "resource-section",
+          "textSha256": "37dec3462379f22bb676825f56cf33d673282ec5f6d3366e73e3728ce8477241"
+        },
+        {
+          "id": "n_mxok71h8_74c7a5",
+          "key": "flank-target-range-2026-12-03-guardmode-on-the-fla",
+          "title": "Flank target range (2026-12-03): GuardMode on the flanks is the one change that pays",
+          "kind": "resource-section",
+          "textSha256": "f17a6e35197ce2c527bfb7b475cdf13857d1993caa1b30dcd2fb04dfd30fb884"
+        },
+        {
+          "id": "n_mxok71ha_585397",
+          "key": "next",
+          "title": "Next",
+          "kind": "resource-section",
+          "textSha256": "8573984c83f7b35322c7cb88eb44c695ae98bb559eb9753ba03aa5974a16abd4"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok71g8_b3f1d0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gh_9c139a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gj_d1934d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gk_ca5959"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gm_02a0fb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gn_b56dcf"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71go_21b436"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gq_e11e4e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gr_f0131f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gt_c6bf89"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gu_07d24f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gw_cfa6e6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gx_40082f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71gz_8d1de9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71h0_faa0cf"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71h1_4416ae"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71h3_e8c518"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71h4_c345b7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71h6_f8c8f7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71h7_73d945"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71h8_74c7a5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71ha_585397"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok71g8_b3f1d0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gh_9c139a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gj_d1934d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gk_ca5959"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gm_02a0fb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gn_b56dcf"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71go_21b436"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gq_e11e4e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gr_f0131f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gt_c6bf89"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gu_07d24f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gw_cfa6e6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gx_40082f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71gz_8d1de9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71h0_faa0cf"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71h1_4416ae"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71h3_e8c518"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71h4_c345b7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71h6_f8c8f7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71h7_73d945"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71h8_74c7a5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71ha_585397"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/fleet/f1-scenarios.md"
+      }
+    ]
+  },
+  "section_count": 22,
+  "sections": [
+    {
+      "id": "n_mxok71g8_b3f1d0",
+      "kind": "resource-section",
+      "title": "Fleet-vs-fleet in the planet harness",
+      "text": "# Fleet-vs-fleet in the planet harness\n\nfile: F1\nstatus: measured\ntopic: fleet-vs-fleet in the planet harness\n\n\nThe `planet` verb builds a planet, a bare preset and a list of ours ships; it has no fleet on\neither side. This adds one: a **defender's own AI fleet**, built and tasked the way the game does\nit. What it answers is not \"which ship wins\" (the arena does that) but **what a fleet does**: how\nthe AI assigns ships to positions, which task it runs them under, and what a group of our ships\ndoes when it meets that.\n\nEverything here is read from the checkout on 2026-12-01 (vanilla `main`, commit `59ace0d70`).",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fleet-vs-fleet-in-the-planet-harness",
+        "title": "Fleet-vs-fleet in the planet harness",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          0,
+          617
+        ],
+        "textSha256": "4ca4bf3f1118a0b060266fbc26b1a35ee98e645091f4f450a7274c6b11450555",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gh_9c139a",
+      "kind": "resource-section",
+      "title": "Running it",
+      "text": "## Running it\n\n```bash\n/mnt/fire/.dotnet8/dotnet build UnitTests/SDUnitTests.csproj -p:EnableWindowsTargeting=true -v q\ncd UnitTests/bin/Debug\nSTARDRIVE_LOG_FILE=/tmp/blackbox-$$.log \\\nSTARDRIVE_PLANET_SPEC=/mnt/fire/StarDrive/combat-data/planet-fleet.txt \\\nSTARDRIVE_PLANET_DATA=/tmp/fleet-data \\\nWINEPREFIX=/mnt/fire/.wine-stardrive WINEDEBUG=-all \\\n  wine 'C:\\Program Files\\dotnet\\dotnet.exe' TestRunner.dll planet \\\n       /mnt/fire/StarDrive/combat-data/planet-fleet.txt\n```\n\n`STARDRIVE_LOG_FILE` is not optional: the game opens `game/blackbox.log` exclusively, and any other\nrun holding it aborts the harness before a scenario starts.\n\nSpec lines are the planet format; the new override is `defend=`:\n\n```\nattackers(csv) | preset | seconds | wing | tag | key=value;key=value\n```\n\n| override | what it does |\n|---|---|\n| `defend=a,b,c` | the planet owner's own warships, spawned as one group, formed into a `Fleet` and given a `ClearAreaOfEnemies` task |\n| `escort=a,b` | our warships, ordered to orbit the planet aggressively (this is the fighting slot) |\n\n**Put the attacking ships in `escort=`, not in the attacker slot.** The attacker slot orders each\nship to *bombard*; a gun ship with no bombs sits at the drop point for the whole run and never\nengages. That mistake made the first three flights measure nothing.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "running-it",
+        "title": "Running it",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          619,
+          1942
+        ],
+        "textSha256": "0f33d5a036d1a112bddc366b8fe409398ffa59b811366f33c2f5b2adf54514b6",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gj_d1934d",
+      "kind": "resource-section",
+      "title": "What is decided where",
+      "text": "## What is decided where",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-is-decided-where",
+        "title": "What is decided where",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          1944,
+          1968
+        ],
+        "textSha256": "2ca0a609c0473b3ae6afd8be2ee49e719a41d653cdcd2890520b247f84586339",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gk_ca5959",
+      "kind": "resource-section",
+      "title": "The fleet is chosen, not listed",
+      "text": "### The fleet is chosen, not listed\n\n`defend=` is a **pool**, not a roster. The harness spawns the ships, then runs the requisition the\nAI planner runs (`MilitaryTask.CreateTaskFleet` → `FindKeptForce` → `FormFleetFromPool` →\n`FleetShips.ExtractShipSet`, `FleetShips.cs:305`). What that keeps out:\n\n- **A ship with no warp range never joins a fleet.** `FleetShips.AddShip` calls\n  `ShipIsGoodForGoals()` → `IsWarpRangeGood(MinAcceptableShipWarpRange)` (`Ship.cs:2202`). Eight\n  spawned defenders gave a pool of four; fighters and short-range hulls were dropped outright.\n- **The ratio table decides the tiers.** `FleetRatios.SetFleetRatios` picks the highest table the\n  empire's build flags reach (`CanBuildCapitals` … `CanBuildFighters`), and those flags are set by\n  `MarkShipRolesUsableForEmpire` (`Empire.cs:1485`) as designs become usable. In a harness empire\n  with no turn the flags stay false, so the harness sets them from `defend=` — else the fleet is\n  drawn from the fighter table and nothing fits.\n- **One core set per fleet, not every ship.** `GetCoreFleet` takes `Ratios.GetWanted(role)` ships\n  per role, one ship minimum where a role is wanted, and `ExtractShipSet` stops once the strength\n  minimum is met. Measured: six spawned cruisers/frigates made a four-ship fleet; the two\n  `LLM KIN R6 Dual` (role `cruiser`) were left out at the \"can build cruisers\" tier while two\n  frigates and two of another role went in. The console line prints pool, `in=[…]` and `out=[…]`.\n\nSo a fleet's composition is the ratio table's opinion, and the spec's list bounds it only from\nabove. Two lines that name the same designs can produce different fleets once the build flags move.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-fleet-is-chosen-not-listed",
+        "title": "The fleet is chosen, not listed",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          1970,
+          3655
+        ],
+        "textSha256": "beea4572adb82e8055202517f6e1d898baf0be04477320e286a672179d146b73",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gm_02a0fb",
+      "kind": "resource-section",
+      "title": "Positions: five flanks, then squads",
+      "text": "### Positions: five flanks, then squads\n\n`Fleet.AutoArrange` (`Fleet.cs:533`) sorts every ship into one flank, then into squads, then gives\neach ship its offset. The flank rule is one function, `SortIntoFlanks` (`Fleet.cs:397`), applied in\nthis order:\n\n1. **not a warship → Rear.** Carriers, troop ships, support, platforms.\n   *Trap:* the `DesignRole == carrier → Left/Right` branch below it is unreachable for a carrier\n   hull — a carrier's `RoleType` is `Carrier`, not `Warship`, so it is caught by rule 1 first and\n   goes to the **Rear**. Measured: `LLM Kestrel CV16` sat in `rear=1` in every flight.\n2. **the command ship → Center.**\n3. **tougher than the fleet average → Screen.** `ScreenShip(ship) = ArmorMax + ShieldMax >=\n   average` (`ShipAI.Combat.cs:287`). The screen is the *tank* flank, not the fast one.\n4. **longer-ranged than the fleet average → Center.** `LongRange(ship) = WeaponsMaxRange >=\n   average` (`ShipAI.Combat.cs:288`).\n5. **everything else alternates Left / Right**, whichever side has fewer so far.\n\nRows are laid out from the middle out: screen at `y = -1000`, center at `y = +1000`, rear behind\nthe center's back edge (`Fleet.cs:515-527`), wings to the outside of the centre and the rear\n(`FlankToCenterOffset`), squad spacing `FlockingSeparation + 100` (`Fleet.cs:3377`). A squad's\nships are placed up/left/right/down around the squad centre in declaration order.\n\n**Stance is set by the AI, for AI fleets only** (`SetAIDefaultTactics`, `Fleet.cs:591`): Center is\n`Artillery`; Screen is `Artillery` if the ship is faster than the fleet average, else `ShortRange`;\nthe orders radius becomes the fleet's longest sensor range. A player fleet gets none of this — its\nslots keep whatever stance the design or the player chose.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "positions-five-flanks-then-squads",
+        "title": "Positions: five flanks, then squads",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          3657,
+          5414
+        ],
+        "textSha256": "ec7122fcd89134925bac9562b3538c0d8241bb607e6982d3edd1b8b2f3f41187",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gn_b56dcf",
+      "kind": "resource-section",
+      "title": "The task is the fleet's brain",
+      "text": "### The task is the fleet's brain\n\n`Fleet.UpdateAI` (`Fleet.cs:2904`) dispatches on `MilitaryTask.TaskType`\n(`MilitaryTask.cs:467`, 19 types) through `EvaluateTask` (`Fleet.cs:785`). Only these are fleet\ncombat tasks: `AssaultPlanet`, `ReclaimPlanet`, `StrikeForce` (one shared handler),\n`ClearAreaOfEnemies`, `StageFleet`, `GlassPlanet`, `DefendPostInvasion`, `DefendClaim`,\n`DefendVsRemnants`, `RemnantEngagement`, `AssaultPirateBase`, `Patrol`.\n\n`ClearAreaOfEnemies` (`Fleet.cs:1995`) is the defender's task, and its steps are the whole story:\n\n| step | what it means |\n|---|---|\n| 0 | if already inside the target system's projector radius, gather at the AO; else go to a rally planet or straight to the AO |\n| 1 | at the rally planet until the majority of the fleet is assembled |\n| 2 | **gather at the combat rally point** — `ArrivedAtCombatRally(FinalPosition)` gates the next step |\n| 3 | **dispatch**: `AttackEnemyStrengthClumpsInAO` sends ships at threat clusters, strongest first at Insane |\n| 4 | orbit the best planet in the system, then back to 3 while enemy strength remains; enemy strength `< 1` moves to 5 (nothing left) or 6 (a parked threat) |\n| 5 | look for an enemy station, else end; a planet of an enemy sends a reclaim fleet instead |\n| 6 | hunt the fleet the empire's threat list points at |\n\nStep 3 is the only step that issues **fleet** orders, and it is where the group behaviour lives:\n\n- `FindHostileClustersByDist(task.AO, task.AORadius)` — the cluster comes from the empire's\n  `ThreatMatrix`, which is fed by what its ships have *seen* (`SetSeen`), not by what exists.\n- Ships are fed in until their summed strength reaches the cluster's strength; each batch gets\n  `OrderAttackMoveTo` at the cluster centre (`SendAtGroup`, `Fleet.Flank.cs:148`).\n- **Splitting is difficulty- and empire-gated**: `Flanks(empire)` is false for the player and for\n  factions (`Fleet.Flank.cs:46`), and `canSplit` needs `Difficulty > Normal`. When it splits, Left\n  and Right ships go round the group's side (`PlanRounds`), the fastest third of them to the rear at\n  Brutal+, long-range Centre ships to the rear at Brutal+, and at Insane a side covered by enemy\n  planet guns is barred. The split needs `freeStr >= clusterStrength * 1.5` (`SplitAtStrength`).\n- Anything left over escorts the rear ships (troop carriers); the rest just moves to the AO.\n\n**The fight gate** is `CanTakeWeightedFight` (`Fleet.cs:2518`): a fleet on task weighs the enemy at\n`StayInFightEnemyShare = 0.75` of its value against\n`PersonalityModifiers.CanWeTakeThisFightMultiplier`. Lose a fight and the empire's\n`FleetStrEmpireMultiplier` rises for that opponent, so the next task asks for more ships.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-task-is-the-fleet-s-brain",
+        "title": "The task is the fleet's brain",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          5416,
+          8106
+        ],
+        "textSha256": "773c2810e887da3d0997b62293b1bc0c5df327332a675ca5e32c7d4b7ccf297c",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71go_21b436",
+      "kind": "resource-section",
+      "title": "What the harness has to drive",
+      "text": "### What the harness has to drive\n\nA scenario has no empire turn, so `Empire.UpdateFleets` never runs and nobody tells the empire's\n`ThreatMatrix` what it can see. The harness therefore, every step: marks each of our active ships\n`Enemy.Threats.SetSeen(...)`, rebuilds the clusters once a second with `Threats.Update`, and calls\n`fleet.Update` + `fleet.UpdateAI` itself. Anything that only happens inside `Empire.Update` —\n`ShipsReadyForFleet`, rally points, build flags, `UpdateIdleFleets`, the kept-fleet cap — is either\nset up by hand here or does not happen at all.\n\nAlso: **the same universe runs every line of a spec**, so a fleet left over from line 1 is still an\nidle fleet that line 2's requisition will find. The harness resets every existing `Enemy` fleet\nbefore it builds a new one.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-harness-has-to-drive",
+        "title": "What the harness has to drive",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          8108,
+          8902
+        ],
+        "textSha256": "ba23c292af99eae5e318b30092bf6a89c3e5054eab21a367f10147b0a3e20973",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gq_e11e4e",
+      "kind": "resource-section",
+      "title": "First readings (2026-12-01, three flights, 180 s, bare planet)",
+      "text": "## First readings (2026-12-01, three flights, 180 s, bare planet)\n\n| flight | attackers (escort) | fleet formed | task | attackers at 180 s | defenders at 180 s |\n|---|---|---|---|---|---|\n| fleet-a | R6, Hellstorm, Broadside, Intcept PD | 2x Broadside LRM, 2x Hellstorm | step 2 → 3 at 68 s | 2/4, both at 50-60 % | 4/4 at 100 % |\n| fleet-b | 2x R6, 2x Hellstorm | 2x Hellstorm | step 2 all run | 4/4, one at 60 % | 2/2 at 100 % (a 3rd joined at 150 s) |\n| fleet-c | R6, Hellstorm, Broadside, 2x Intcept PD | Broadside, 2x Hellstorm, CV16 | step 2 all run | 3/5 | 4/4, carrier at 70 % |\n\nWhat they already say:\n\n- **A defending fleet can spend the whole fight in step 2.** Two of three flights never satisfied\n  `ArrivedAtCombatRally` — the fleet's formation centre never reached the rally point — so no fleet\n  order was ever issued. The ships still fought: `ShipAI` acquires targets on its own. So \"the\n  fleet fought\" and \"the fleet gave an order\" are different claims, and only the `step` column\n  separates them.\n- **Reach decides these fights, not numbers.** The defenders were 4 x 100 % while killing two\n  attackers: `LLM Broadside LRM` (13,000 range missiles) and the Hellstorm sat outside the reach of\n  the short-range attackers, which stayed at 9,500 from the planet and never closed. The one\n  attacker that flew in (`LLM Broadside LRM`, 9,500 → 1,500) died.\n- **The carrier is a rear-flank hull**: CV16 went to `rear`, launched four fighters inside 90 s\n  (system ships 6 → 10), and took 30 % damage without ever leaving the flank.\n- Left out of every fleet: the two `LLM KIN R6 Dual` (`role cruiser`) — the ratio table at the\n  \"build cruisers\" tier does not want them.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "first-readings-2026-12-01-three-flights-180-s-bare",
+        "title": "First readings (2026-12-01, three flights, 180 s, bare planet)",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          8904,
+          10589
+        ],
+        "textSha256": "2798c9b42417cf931d4a6eb01c5c4ff274c7d705fba79ad695c059b67bf7bc60",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gr_f0131f",
+      "kind": "resource-section",
+      "title": "The fleets, as flown",
+      "text": "## The fleets, as flown\n\nEach `fleetSamples` entry carries, per ship, the flank it was sorted into and the slot the layout\ngave it (`RelativeFleetOffset`, fleet frame, unrotated). Printed from one run of the three lines\nabove, `at` = 0 s. **`y-` is ahead of the fleet, `y+` astern**: screen row at `-1000`, centre row\nat `+1000`, the rear one row behind the centre's back edge. The layout does not change over the\nrun; only who is alive in it does.\n\n```\nflight a  strength 26247   attackers: KIN R6 Dual, Hellstorm, Broadside LRM, Intcept PD\n        ahead   y=-1375  Hellstorm (screen)            <- the screen row\n                y=-1000  Hellstorm (screen) -375 x\n        centre  y=+1036  Broadside LRM (center)\n                y=+1288  Broadside LRM (center) -252 x\n  end   3 alive, step 3, 19443: screen pair in Combat vs 'LLM KIN R6 Dual', the surviving\n        centre Broadside at 6970 and never engaged\n\nflight b  strength 12638   attackers: 2x KIN R6 Dual, 2x Hellstorm\n        ahead   y=-1375  Hellstorm (screen)\n                y=-1000  Hellstorm (screen) -375 x\n        (no centre, no rear: both survivors are tanks, so the whole fleet is one screen row)\n  end   2 alive, step 2, 12638: both in Combat, both targeting 'LLM M10R Hellstorm PD4'\n\nflight c  strength 31406   attackers: KIN R6 Dual, Hellstorm, Broadside LRM, 2x Intcept PD\n        ahead   y=-1375  Hellstorm (screen)\n                y=-1000  Hellstorm (screen) -375 x\n        centre  y=+1036  Broadside LRM (center)\n        astern  y=+2091  Kestrel CV16 (rear)\n  end   4 alive, step 2, 27091: screen pair in Combat, CV16 at 67 % still in the rear row,\n        Broadside in `Resupply`\n```\n\nWhat the slots say:\n\n- **Flank is a property of the ship, not of the fight.** `Hellstorm` is a cruiser by role but the\n  toughest hull present, so it takes the *screen* (tank) row; `Broadside LRM` has the longest\n  reach, so it takes the *centre*; both are `Artillery` by `SetAIDefaultTactics`. Nothing about\n  the enemy moves a ship between rows.\n- **Only two rows exist in practice.** Across the 10 fleet-ships of the three flights, `left` and `right`\n  were never occupied: a ship only reaches a wing if it is neither the toughest nor the longest\n  ranged, and the ratio tables drawn above always sent the frigates to the centre and the cruisers\n  to the screen. Wing behaviour (`PlanRounds`, the split) needs a mixed fleet that this roster does\n  not produce.\n- **The centre sits 700 units behind the screen** (`+1036` against `-1000`) and the rear 1000 more\n  behind the centre: the formation is a line, not a blob, so a ship's reach and the row it stands\n  in are the same decision.\n- **The fleet's own step is not the ships' states.** Flight a is on step 3 with two ships in\n  `Combat` and one in `FormationMoveTo` at 6970 from the planet; flight c is on step 2 with three\n  ships fighting and the carrier damaged. `Fleet.TaskStep` says what the fleet is *trying* to do;\n  `ShipAI.State` says what is actually happening.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-fleets-as-flown",
+        "title": "The fleets, as flown",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          10591,
+          13580
+        ],
+        "textSha256": "b5b078099366f03f766640c2449ab806cc3d2890b065558af501869a12441cc7",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gt_c6bf89",
+      "kind": "resource-section",
+      "title": "Knobs (re-flown 2026-12-02, orders radius untouched)",
+      "text": "## Knobs (re-flown 2026-12-02, orders radius untouched)\n\nThe dials the game exposes, as spec keys. All optional, all applied **after** the fleet is formed so\nthey overwrite the AI's defaults:\n\n| key | what it sets | where it lives |\n|---|---|---|\n| `stance=Artillery` | `AI.CombatState` on every **attacker** (`escort=`) | `Ship.SetCombatStance` |\n| `fleetstance=Artillery` | `AI.CombatState` on every **defender** ship, after `AutoArrange` | overwrites `Fleet.SetAIDefaultTactics` |\n| `tactic=offensive\\|defensive` | the per-slot target weights (Vulture/Defender/DPS/Size/Assist/Armored/Shield) | `Fleet.OffensiveTactic` / `DefensiveTactic` → `CombatPreferences` |\n| `difficulty=Insane` | `Universe.P.Difficulty`, that line only | gates the wing split in `Fleet.Flank.cs` |\n| `seed=12345` | every RNG the line uses | without it line *i* is seeded `12345+i` and two equal lines differ |\n| `orders=20000` | `FleetNode.OrdersRadius` on every slot | **diagnostic only — no measured line uses it.** It overwrites a value the game leaves at 0 by a defect, so a line carrying it measures a patched game, not vanilla |",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "knobs-re-flown-2026-12-02-orders-radius-untouched",
+        "title": "Knobs (re-flown 2026-12-02, orders radius untouched)",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          13582,
+          14693
+        ],
+        "textSha256": "379395758d0c79dc1018b9279ee9323ce77f23363f9b0eb16fac452c2921356e",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gu_07d24f",
+      "kind": "resource-section",
+      "title": "Defect 1: the orders radius starts at 0",
+      "text": "### Defect 1: the orders radius starts at 0\n\n`Fleet.AutoArrange` → `SetAIDefaultTactics` sets each slot's leash to\n`AverageFleetAttributes.MaxSensorRange`, but that struct is only filled by `Fleet.Update`, which has\nnever run on a brand-new fleet. Measured: `radius=0` on every slot at every sample, and\n`CombatPreferences.ChangeNodeWeight` cannot repair it (it only writes when the value is ≈0.5).\n\nThat is a bug, not a dial. The runs below leave it alone and print the value they used\n(`knobs ... orders=0 ... radius=0`). With leash 0 the fleet still fights — `ShipAI` acquires targets\non its own — but it never pulls back to its own missile range.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "defect-1-the-orders-radius-starts-at-0",
+        "title": "Defect 1: the orders radius starts at 0",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          14695,
+          15345
+        ],
+        "textSha256": "2533000eafdd8b6a572f96f3cad2c6efb47ca6b73f82b545c4b4d1bb81f07442",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gw_cfa6e6",
+      "kind": "resource-section",
+      "title": "Defect 2: the spec file moves the battle",
+      "text": "### Defect 2: the spec file moves the battle\n\n`Grid(lines.Length)` (`PlanetScenarioTests.cs:141`) sizes a scenario grid from the number of lines in\nthe spec, and the loop places line *i* at `301001 + (i % cols - (cols-1)/2) * Spacing` with\n`Spacing = 600_000` (`:61`, `:167`). A line's world position therefore depends on **how many lines\nshare the file**, and the fight is not translation-invariant at that precision:\n\n| file | the same control line, seed 12345 | attackers | fleet | fleet strength |\n|---|---|---|---|---|\n| 1 line | index 0 | 2/4 | 4/6 | 26247 |\n| 2 lines (2x1) | index 0 | 2/4 | 4/6 | 26247 |\n| 12 lines (4x3) | index 0 | 2/4 | 4/6 | 26247 |\n| 5 lines (3x2) | index 0 | 3/4 | 3/6 | 19443 |\n| 17 lines (5x4) | index 0 | 3/4 | 3/6 | 19443 |\n\nSame designs, same seed, same knobs; only the position moved (escorts spawn at\n`planet.Position + (radius + 9000)` along their orbit angle). The sensitivity is not monotone, so it\ncannot be corrected for after the fact.\n\nConsequence: **a sweep inside one file compares battle positions, not knob settings.** Everything in\nround one — `planet-fleet-knobs.txt` (17 lines), `planet-fleet-knobs2.txt` (9 lines),\n`planet-fleet-knobs3.txt` (4 lines) — is an artefact of that, including its headline (\"a leash ≥20k\ncosts the attackers a ship\", \"a fleet of Artillery kills one more\"). Those files stay on disk as\nrecords; none of their numbers is reproduced here.\n\nThe 3-line baseline `planet-fleet.txt` still reproduces exactly (flight a 2/4, fleet 3/6, 19443), so\nthe \"First readings\" section stands as a record of that file's layout, not as a general result.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "defect-2-the-spec-file-moves-the-battle",
+        "title": "Defect 2: the spec file moves the battle",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          15347,
+          16960
+        ],
+        "textSha256": "daea7d32a24f2b9f881d513545d2584fe6c9e636f7879d4b75bc3958c88feea5",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gx_40082f",
+      "kind": "resource-section",
+      "title": "The method that works: one line per file",
+      "text": "### The method that works: one line per file\n\nA one-line spec is always a 1x1 map at `301001, 302003`, so every run sits in the same place and the\nonly difference between two runs is the knob. `combat-data/fleet-solo.sh` flies a variant that way:\n\n```bash\n./fleet-solo.sh stanceart 777 ';stance=Artillery'\n```\n\nSix seeds, flight a's lineup, leash untouched. Attackers alive are listed in seed order\n(12345, 777, 9, 42, 2024, 31337); `defence` is the system's ships at the end — the fleet plus the\nlaunch-pad platforms:\n\n| variant | attackers alive | mean | fleet lost a ship | fleet strength at 180 s |\n|---|---|---|---|---|\n| control | 2,2,2,2,2,2 | 2.0 | 0/6 | 26247 in all six |\n| `fleetstance=Artillery` | 2,2,2,2,2,2 | 2.0 | 0/6 | 26247 in all six — identical to control |\n| `stance=Artillery` (attackers) | 3,2,3,2,3,3 | 2.7 | 4/6 | 19928 ×4, 26235, 26247 |\n| `stance=ShortRange` (attackers) | 2,2,3,2,3,3 | 2.5 | 2/6 | 26197, 26217, 19443, 26241, 26220, 19928 |\n\n`tactic=offensive`, `tactic=defensive` and `difficulty=Insane` were flown solo at seeds 12345 and 777:\nall three returned the control's numbers exactly (2/4, fleet 4/6, 26247, step 3).",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-method-that-works-one-line-per-file",
+        "title": "The method that works: one line per file",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          16962,
+          18116
+        ],
+        "textSha256": "c71071fd5302200727f979a8d6d7f96fe78b622160f97228aedb4cc9f7055a6a",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71gz_8d1de9",
+      "kind": "resource-section",
+      "title": "What helps",
+      "text": "### What helps\n\n- **The attackers' own stance is the only dial that moves this fight.** Anything but the designs'\n  default keeps one more attacker alive on average (2.0 → 2.5-2.7 of 4) and costs the defender a ship\n  in 2-4 of 6 seeds; the control never loses one. Artillery and ShortRange are within noise of each\n  other here (both 3/4 on three seeds), so this lineup does not separate them.\n- **Fleet-level dials are inert.** `fleetstance`, both tactic presets and `difficulty=Insane` gave\n  byte-identical fights at every seed flown: the leash is 0, the fleet ends on `step 3` either way,\n  and the weights are only read when it dispatches a batch at a threat cluster, which these runs do\n  not.\n- **The old leash result does not survive.** It came from `orders=`, which repairs defect 1, and it\n  was compared across positions, which defect 2 moves. Whether a repaired radius helps is untested,\n  not settled.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-helps",
+        "title": "What helps",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          18118,
+          19033
+        ],
+        "textSha256": "499328321796480864c776ac8e9090d0f434c215e16cfdc52779fa2e980ca0b7",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71h0_faa0cf",
+      "kind": "resource-section",
+      "title": "Reach flip, re-flown solo (seed 12345)",
+      "text": "### Reach flip, re-flown solo (seed 12345)\n\n2x Broadside LRM (13,000) + 2x Intcept PD against 3x Hellstorm (9,000), one line per file:\n\n| variant | attackers | fleet | fleet strength |\n|---|---|---|---|\n| control | 1/4 | 3/3 | 17695 |\n| `stance=Artillery` on the long-reach attackers | **0/4** | 3/3 | 15909 |\n| `fleetstance=Artillery` on the short-reach fleet | 1/4 | 3/3 | 17695 |\n\nThe short-reach fleet is unchanged by the stance (its 9,000 cannot reach anyway), and giving Artillery\nto the long-reach attackers cost their last ship at this position. One flight each: enough to refute\nthe old \"Artillery belongs to the longer-reach side\" line, not enough to replace it with a new one.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "reach-flip-re-flown-solo-seed-12345",
+        "title": "Reach flip, re-flown solo (seed 12345)",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          19035,
+          19722
+        ],
+        "textSha256": "2eb206d49d60c114349f22fd84eb573a0df92de7513eabc2de040d21c870f9c4",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71h1_4416ae",
+      "kind": "resource-section",
+      "title": "Baseline v1 (vanilla, 2026-12-02)",
+      "text": "## Baseline v1 (vanilla, 2026-12-02)\n\n`combat-data/baseline-v1/` is the pinned instrument the ship builder scores against. A baseline is\nthree things, the same shape on every install: **a fixed opponent ladder with a win rule**, **pinned\ninstrument settings**, and **a reference group the builder must keep reproducing**. This one is\nvanilla, blackbox: no game code changed, every number read out of the harness.\n\nPinned: 180 s, seeds `12345 777 9 42 2024 31337`, preset `bare`, one line per file, one process per\nflight, and none of `orders` / `stance` / `fleetstance` / `tactic` / `difficulty`. Reference group is\nflight a of `planet-fleet.txt` (`KIN R6 Dual`, `Hellstorm PD4`, `Broadside LRM`, `Intcept PD`) in\n`escort=`. Every flight writes its own JSON into `data/<rung>/<seed>/`; `score.py` flattens it to\n`results.csv`, one row per (rung, seed).\n\n**Win rule: `escortsEnd > 0`** — the reference group survives. Survival only, on purpose: the\nharness records no attribution and the fleet can lose ships with the reference group untouched\n(`r1_spearhead` seeds 9/42/777: both defenders gone, escort hp still 4.0/4.0), so \"the fleet lost a\nship\" is not the reference group's kill.\n\nFlown 2026-12-02: 36 flights, 30 + 6 re-flown after the ladder changed, 0 failures, 0 hangs, 93 s\nfor the full 30.\n\n| rung | `defend=` pool | ref alive | ref hp | fleet out | fleet strength | step | won |\n|---|---|---|---|---|---|---|---|\n| `control` | 2x KIN R6 Dual, 2x Hellstorm, 2x Broadside | 2,2,2,2,2,2 | 1.59-1.69 | 2 every seed | 26248 every seed | 3 | 6/6 |\n| `r1_spearhead` | 2x Spearhead mk1-a | 4 every seed | 3.90-4.00 | 1 or 2 | 0-650 | 0, 2 | 6/6 |\n| `r2_hellmaker` | 2x Hellmaker mk1-a | 4 every seed | 4.00 | 1 or 2 | 0 | 0 | 6/6 |\n| `r3_mixed` | Apollo mk1-a + Hellmaker mk1-a | 1,2,2,2,2,3 | 0.60-2.10 | 1 every seed | 18224-21150 | 2 | 6/6 |\n| `r4_apollo` | 2x Apollo mk1-a | 0 every seed | 0.00 | 0 every seed | 42254-42308 | 2 | 0/6 |\n| `r5_dreadnought` | 2x Dreadnought mk1-a | 0 every seed | 0.00 | 0 or 2 | 0-216441 | 0, 2 | 0/6 |\n\nWhat the ladder is worth:\n\n- **The anchor is exact.** `control` at seed 12345 is escorts 2/4, fleet 4/6, step 3, strength\n  26247.457 — the 2026-12-01 flight-a number — and it is identical at all six seeds. Only escort hp\n  moves (1.59-1.69): ships, fleet strength and step do not.\n- **`r3_mixed` is the rung with spread.** 1-3 of 4 alive across the six seeds, fleet loses exactly\n  one every time, strength 18-21k. It is the only rung where a design change has room to show.\n- **`r1`/`r2` give no gradient** (reference group takes 0-0.1 hp of damage in 11 of 12 flights) and\n  **`r4`/`r5` have no spread** (both wipe it at 0/4 every seed). They bracket the ladder, they do\n  not measure a design.\n- **A rung is not just a design name.** Two corvettes pooled 601 against a 625 requisition minimum\n  (`FailedToCreateAFleet`); `Sweeper` (bomber), `ManOfWar` (troopShip) and three Hellmakers formed\n  no fleet at all. The `pool=` line in `console.log` is the proof a rung exists.\n- **`IronMaiden mk1` hangs the harness.** Two of them ran 3.5 minutes of wall clock past a 180 s\n  duration, spamming `ThreatMatrix.SetSeen does not accept our own ships!` with no JSON written. It\n  is excluded and `run.sh` times out every flight at 120 s. A hang looks like a slow run: check for\n  a missing `PASS` and a log full of `(!) Error:`.\n\nStill open on this baseline: the ladder is Human-military only and rung order is outcome at one\nseed; nothing here has been flown at another duration, and the `r3_mixed` spread (1-3 of 4 over six\nseeds) is too wide to call a difference between two designs without more seeds.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "baseline-v1-vanilla-2026-12-02",
+        "title": "Baseline v1 (vanilla, 2026-12-02)",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          19724,
+          23368
+        ],
+        "textSha256": "487c224c0b195883ac613947b9bc519cb8fe94c533106fb9f4ee4478cca55171",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71h3_e8c518",
+      "kind": "resource-section",
+      "title": "Baseline v2 (vanilla, 2026-12-03): the era ladder",
+      "text": "## Baseline v2 (vanilla, 2026-12-03): the era ladder\n\n`combat-data/baseline-v2/` keeps v1's instrument and reference group, and replaces the design rungs\nwith **era rungs**: one full fleet per vanilla build tier, 10–30 ships instead of 1–4. The rung shape\nis not invented — `FleetShips.GetCoreFleet` pulls one ship set per role and the counts come from\n`game/Content/FleetBuildRatios.yaml`, chosen by the best hull the pool can build. With\n`EnableRandomizedAIFleetSizes` off the AI takes the minimum of every range, so `CanBuildFrigates` is\n6 corvettes + 4 frigates (10 ships), `CanBuildCruisers` adds 3 cruisers (18), `CanBuildBattleships`\nadds 2 battleships (19), `CanBuildCapitals` fills out to 30. Pools are pruned to exactly that roster.\n\nProduction costs are measured, not read: each design was flown against itself in the arena and\n`costA` is the harness's own `GetCost` — Hunter 104, Spearhead 222, Apollo 1,656, Hades 3,302,\nDreadnought 7,578 (full table in the baseline README).\n\nThe colony output was measured too, and it is the reason the budget is the fleet table rather than\nproduction income: the harness planet prints `Prod.GrossIncome` = **0.04–0.15 per turn** at 1–2 B\npop (yield 0.111/colonist, worker split not a knob), so the cheapest hull is a 700-turn build.\n\nFlown 2026-12-03: 36 flights, 6 seeds, 180 s, 0 failures, 0 hangs, 2 min. `control` reproduces v1\nexactly (escorts 2/4, fleet 4/6, step 3, strength 26247.457).\n\n| rung | fleet | ships | production | ref alive | ref survived | won |\n|---|---|---|---|---|---|---|\n| `control` | v1 pool → 2 Broadside + 2 Hellstorm | 4 | 5,086 | 2.00/4 | 180 s | 6/6 |\n| `e1_frigate` | 6 Hunter + 4 Spearhead | 10 | 1,512 | 3.83/4 | 180 s | 6/6 |\n| `e1b_cruisers` | + 2 Apollo | 12 | 4,824 | 0.50/4 | 142 s | 1/6 |\n| `e2_cruiser` | 9 Hunter + 6 Spearhead + 3 Apollo | 18 | 7,236 | 0.00/4 | 118 s | 0/6 |\n| `e3_battleship` | + 2 Hades | 19 | 13,736 | 0.00/4 | 70 s | 0/6 |\n| `e4_capital` | 4 Hunter + 6 Spearhead + 8 Apollo + 8 Hades + 4 Dreadnought | 30 | 71,724 | 0.00/4 | 52 s | 0/6 |\n\n- **x5 per era holds twice, then is clipped.** 1,512 → 7,236 (4.8x) → 13,736 (1.9x) → 71,724\n  (5.2x). The battleship tier is a two-battleship step, not a new ladder; its full ratio fill is\n  19,776 (2.7x), so 5x there is a `FleetBuildRatios.yaml` change. The capital ceiling is 107,586.\n- **More ships is not more production.** `e1_frigate` puts ten ships in the fight for 1,512 — a\n  third of `control`'s four ships — and the reference group finishes at 3.83 of 4 alive, untouched.\n- **Hull quality outranks count and total strength.** `e1b_cruisers` fields 46,700 strength against\n  `control`'s 26,247 and loses the group in 5 of 6 flights; `control` never loses it.\n- **The ladder saturates at the cruiser era.** From `e2` up the group dies at every seed, so above\n  `e1b` the usable signal is survival seconds (142 / 118 / 70 / 52), not win/lose.\n\n`rm -rf data specs` before re-running the sweep: `run.sh` stamps each flight's JSON into the same\nper-rung directory, so a second pass doubles the rows `score.py` reads.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "baseline-v2-vanilla-2026-12-03-the-era-ladder",
+        "title": "Baseline v2 (vanilla, 2026-12-03): the era ladder",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          23370,
+          26443
+        ],
+        "textSha256": "dd209ed35395a778a3667418f4e10a2c8db43074f4feee88a43ab92941407306",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71h4_c345b7",
+      "kind": "resource-section",
+      "title": "Fleet lab (2026-12-03): stance, carriers, support, tactics",
+      "text": "## Fleet lab (2026-12-03): stance, carriers, support, tactics\n\n`combat-data/fleet-lab/` is the knob bench: `ladder.tsv` (one knob per rung), `run.sh`,\n`score.py`, `README.md` with the mechanics and the full tables. 76 flights, 0 fail, 0 hang;\none line per file, the `control` pool as the defender, the reference group as the attackers.\n\n- **A stance is a range and a movement plan, not a damage modifier.** `Ship.cs:1137` gives\n  Artillery 0.9x max range, ShortRange 0.9x *min*, HoldPosition max, GuardMode 0.9x max, and\n  **0.9x average** to everything else — which includes BroadsideLeft/Right and OrbitLeft/Right,\n  despite the enum comment saying \"max weapons range\". Guard/Hold also join a fight only inside\n  their own short range (`ShipAI.Combat.cs:835`), and a player ship on HoldPosition never enters\n  combat from an Aggressive move order (`:811`).\n- **Over three seeds the stance spread inside one stance is as large as between stances.** The\n  reference group keeps 2-4 of 4 whatever it flies; `AttackRuns` is the only stance that never\n  reached 3/4 (2/4 at every seed), `Evade` is the only stable one (3/4 at every seed, first loss\n  37-39 s) and it killed no defenders at all.\n- **The fleet tactic buttons are inert on an AI-formed fleet.** `CombatPreferences.ChangeNodeWeight`\n  only rewrites a weight still at exactly 0.5, and the requisition already wrote its own tactics:\n  `tactic=offensive`, `tactic=defensive` and no tactic produce byte-identical flights and identical\n  slot weights. `fleetstance=ShortRange` cost the defender two of four ships; `HoldPosition` cost it\n  nothing and let the attackers close.\n- **Carriers did not pay in a 2-3 minute fight.** The light carrier group (7,613, +48 %) kept 2/4\n  like the 5,146 head group; the heavy carrier group (10,770, +109 %) kept 2/3. Bays worked —\n  peak attackers 4+8 and 3+12 — including a heavy carrier with its railers pinned to a `Spearhead\n  mk1-a` frigate, so this is the 80/120 s bay cooldown and the wing's own dps, not a failed launch.\n  The cheaper gun groups (5,388 and 9,408) kept 4/5 and killed defenders in the same flights.\n- **One more hull is the biggest lever measured.** Adding any ~2.7k hull to the head group moved\n  survival from 2/4 to 4-5 of 5-6 and put the attackers past 180 s with nobody lost.\n- **A missile boat is a magazine.** `LLM Broadside LRM` holds 72 ordnance, empties in 15-40 s and\n  never recovers (four of them end at 0.08 with the defender fleet untouched at 4/4). With a\n  `Kwark support mk1` in the group the same boat runs `1.00 -> 0.08 -> 1.00` at 60 s: 50 ordnance\n  per supply shuttle, one shuttle per bay per 60 s (`OrdnanceSupplyBay.xml`).\n- **The support hull was the best single addition but not provably for its abilities.** ref +\n  Kwark support (7,927) reached 5/5 alive on both seeds, the only arm that did; the gun group at the\n  same cost (2 KIN + Hellstorm + LRM, 7,265) stayed 2/4, and ref + KIN + PD (7,749) reached 5/6 once\n  and 4/6 once. In-combat\n  repair is switched off by `Ship.CanRepair` (5 s since the last hit), so the survival edge is the\n  hull soaking alpha; the resupply refill is the part this lab can attribute.\n- Harness: `wing=` was added to the untracked `PlanetScenarioTests.cs` (unlocks all designs for\n  both sides, pins every hangar, same as the arena's `PinHangars`). Without it a Dynamic bay\n  launches nothing in a test empire and every carrier reads as a gun ship.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fleet-lab-2026-12-03-stance-carriers-support-tacti",
+        "title": "Fleet lab (2026-12-03): stance, carriers, support, tactics",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          26445,
+          29871
+        ],
+        "textSha256": "66eb935cf97fa95760c84a059fc0c77a6b875fb827c84b9649a3ed788f330d7b",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71h6_f8c8f7",
+      "kind": "resource-section",
+      "title": "Fleet lab follow-ups (2026-12-03): length, your own fleet, the support curve",
+      "text": "## Fleet lab follow-ups (2026-12-03): length, your own fleet, the support curve\n\n58 more flights in `combat-data/fleet-lab/` (0 fail), the three open questions from the section above.\nTwo harness additions in the untracked `PlanetScenarioTests.cs`: `seconds=` (a rung's own length) and\n`fleet=clear|glass|assault` (the attackers as a real player `Fleet` on that task, so `tactic=` and\n`orders=` act on your side and `stance=` on your ships after the fleet arranged).\n\n- **A carrier's deck survives and its wing does nothing, at any length.** The 7,613 deck at 120, 300\n  and 600 s: sent hulls 2-3/4, then 1/4, then 1/4; ships in the air 10-11, 9 and 7-9 of 12, so the\n  bay does refill; the defender fleet stays at 4/6 at **full hp in all six flights**. Pinning a real\n  fighter wing (`wing=LLM Wasp Interceptor`) changes nothing. The 5,388 gun group killed 3, 3-4 and\n  3-5 defender ships over the same lengths. Score a carrier in ships in the air, not in sent hulls.\n- **Your own fleet fights like your loose ships, and its tactic buttons are inert too.** `ref` loose\n  and `af_clear` (the same 4 hulls on `ClearAreaOfEnemies`) are identical on both seeds, and so are\n  the `tactic=offensive`/`defensive` arms even though `OffensiveTactic()` really does rewrite the\n  slots (`def=1,dps=0.25,assist=0,...`, because `SetAIDefaultTactics` leaves a player's fleet alone).\n  `stance=` after the fleet arranged is the one knob that bites: `af_glass_short` ends 8/8, 8/8 with\n  the defender down to 1/6 and 3/6 where the same 8 hulls loose leave it at 4/6. A gun fleet cannot\n  hold a planet task at all (`DoGlassPlanet` ends itself on `bombOk`), and a `LLM Hammer Bomber`\n  fleet holds the task and has still dropped no bomb by 120 s.\n- **Support is a 1x purchase.** At 1x, ref + 1 Kwark (7,927, +54 %) keeps 5/5 and costs the defender\n  a ship, where cost-matched guns (7,265, +41 %) do nothing at all. At 2x the arms are level (10,482\n  guns 7/8+6/8 against 10,708 support 5/6+5/6, the same 3 defender ships); at 3x guns nearly wipe the\n  defender fleet (1/6, hp 1.00) while support keeps all 8 hulls and leaves 1-2 defender ships. Above\n  1x the support hull is the arm that keeps its ships, not the arm that wins.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fleet-lab-follow-ups-2026-12-03-length-your-own-fl",
+        "title": "Fleet lab follow-ups (2026-12-03): length, your own fleet, the support curve",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          29873,
+          32086
+        ],
+        "textSha256": "667a8ce8d92b2469fc27cf2bbe212bcf66586d8e1e77be8fede9d14c8852877c",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71h7_73d945",
+      "kind": "resource-section",
+      "title": "Design stance in an AI fleet (2026-12-03): the fleet writes over most of it",
+      "text": "## Design stance in an AI fleet (2026-12-03): the fleet writes over most of it\n\n33 more flights in `combat-data/fleet-lab/` (0 fail) on the question the stance sections above left\nopen: not whether a *runtime* stance helps, but whether the stance an AI empire's ships are **built**\nwith (`ShipDesign.DefaultCombatState`) helps in the fleet fights that are most of the AI's offence.\nOne harness addition, `designstance=` (rewrite that field on the defenders' designs before their\nhulls exist - a yard building the design that way; untracked `PlanetScenarioTests.cs`), and\n`score.py` now carries `stanceMix` / `stanceEnd`, the stance each fleet ship actually flies.\n\n- **An AI fleet restances its screen and its centre; only left, right and rear keep the design\n  stance.** `Fleet.SetAIDefaultTactics` (`Fleets/Fleet.cs:591`) writes Artillery on the centre and\n  Artillery or ShortRange on the screen at arrange, `SortIntoFlanks` (`:397`) decides who goes where,\n  and `ClearOrders` (`:2230`) would put the design stance back on every ship - but the fleet never\n  clears its orders in these fights. Measured: `designstance=ShortRange` on the whole 8-ship pool\n  flies 4 of 8 ships on ShortRange and leaves the two Broadsides and two Hellstorms on Artillery from\n  t=1 to t=180 on all three seeds.\n- **Where it survives it matters: `ShortRange` cost the AI no flanker.** Flank-ship flights lost (the\n  two Intcept PD in left/right, six flights per stance): ShortRange **0**, Artillery 2, AttackRuns 2,\n  OrbitLeft 3, Evade 4, GuardMode 5. The samples show the mechanism - on AttackRuns the flankers\n  orbit out to 24 km and one is caught alone (dead at 72 and 81 s); on ShortRange both hold at 9-11 km\n  with the fleet and keep firing to 180 s at hp 0.61 and 0.79.\n- **The whole-fleet size of it is one hull.** Best arm (design ShortRange) keeps 7, 7, 7 of 8, kills\n  6.0 of 12 attackers and ends at 6.25 fleet hp; the shipped mix keeps 6, 6, 7, kills 4.7 and ends at\n  5.60. The spread inside any arm is two hulls, so the flanker count is the part that repeats.\n- **Forcing that stance on all eight is worse than leaving the missile boats alone.**\n  `fleetstance=ShortRange` keeps 5, 6, 7 at 5.64 hp, against the design arm's 7, 7, 7 and 6.25: the\n  fleet's own habit of holding the Broadsides at Artillery is worth more than the stance it discards,\n  so build the *flankers* for the stance rather than overriding the fleet.\n- **Evade is a duel result that does not transfer.** The only stance stable across seeds in the duel\n  table (it was never in the fight) is the worst fleet arm on ships kept, 5, 5, 6: one flanker dies\n  at 19-26 s on the way out and the other parks at 30.1 km on `AwaitingOrders`, holding a target it\n  never fires at again.\n- **A one-design fleet has no design stance at all.** 8 identical Hellstorms: every hull is the fleet\n  average, so all land in the screen and all get Artillery. The samples read `screen:Artillery=3`\n  whether the design says ShortRange or not - 0 of 3 ships kept it (the requisition took 3 of the 8).",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "design-stance-in-an-ai-fleet-2026-12-03-the-fleet-",
+        "title": "Design stance in an AI fleet (2026-12-03): the fleet writes over most of it",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          32088,
+          35137
+        ],
+        "textSha256": "37dec3462379f22bb676825f56cf33d673282ec5f6d3366e73e3728ce8477241",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71h8_74c7a5",
+      "kind": "resource-section",
+      "title": "Flank target range (2026-12-03): GuardMode on the flanks is the one change that pays",
+      "text": "## Flank target range (2026-12-03): GuardMode on the flanks is the one change that pays\n\n106 more flights in `combat-data/fleet-lab/` (1 fail, a wine config race, reflew clean), on the\nfollow-up the design-stance section\nleaves open: the stance is the target range (`DesiredCombatRange` = min/avg/max of the ship's own\nweapons x 0.9, `Ships/Ship.cs:1153`), so what the *flanks* fly is the only range knob an AI fleet\nleaves free. New knob `flankstance=` sets `AI.CombatState` on the left and right ships after the\narrange and re-applies it after a cleared order - the same thing a change in\n`Fleet.SetAIDefaultTactics` would do, with no game-code change. 6 defender fleets x 5 stances x 3\nseeds; `score.py` now samples `DesiredCombatRange` and the gap to the target per ship.\n\n- **GuardMode on the flanks never loses and wins twice.** PD wall fleet (3 Hellstorm, 4 Intcept, 2\n  Broadside): 9.0 of 9 kept and 8.20 hp against the shipped stance's 6.7 and 5.79, all four flankers\n  alive. Swarm fleet (8 Intcept, 2 Hellstorm, carrier): 4.7 of 9 against 1.7. Heavy fleet +0.7. Flat\n  in the mix, the 4-tank and the LRM-only fleet. It costs kills once, in the mix (4.0 against 4.7).\n- **Over 7 seeds in those two fleets the win holds.** PD wall ships kept: 79 % under the shipped\n  stance (two seeds at 56 %) against 95 % under flank `GuardMode` (worst seed 89 %), for about one\n  attacker kill (6.4 -> 5.6 killed). Swarm: 14 % against 43 % (five seed-wipes against three), and\n  more attackers killed (3.1 -> 3.7).\n- **Artillery on the flanks is the one arm that reliably loses** - it wiped both the 4-tank and the\n  swarm fleets and cost the PD wall 1.7 hulls. `ShortRange` and `AttackRuns` are flat or help only\n  the one pool where the flankers are expendable frigates.\n- **Composition is the bigger lever.** On the shipped stances the six fleets keep 0-79 % of what\n  they field; the best (PD hulls in numbers) kills 6.3 of 12 attackers, the LRM-only fleet is wiped\n  in all five arms and kills 0.3-0.7.\n- **The requisition refused every `LLM KIN R6 Dual` in every flight whose pool had one (75 of the\n  90)** while taking `LLM M10R Hellstorm PD4`, also a cruiser, in the same pools. Leftover pool ships never fight, so a hull's\n  role/ratio fit comes before any stance question.\n- **Correction to the section above:** `fw_mix_base` reproduces `ds_base` exactly, and moving only\n  the flanks to `ShortRange` keeps 7, 7, 5 at 5.82 hp where `designstance=ShortRange` kept 7, 7, 7 at\n  6.25 - that arm also put the carrier and support (the rear) on `ShortRange`. Read 7, 7, 7 as its\n  upper edge; the flanker count moved from 0 of 6 lost to 1 of 6 once the rear was left alone.\n- **No military task chooses a stance.** The only task-side write is `Fleet.InvadeTactics`\n  (`Fleets/Fleet.cs:2666`) resetting ships to the design default; `CombatPreferences` (what\n  `OffensiveTactic`/`DefensiveTactic` call) changes target weights and `OrdersRadius` only. A runtime\n  flank stance is therefore a change at `SetAIDefaultTactics` or in the task itself.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flank-target-range-2026-12-03-guardmode-on-the-fla",
+        "title": "Flank target range (2026-12-03): GuardMode on the flanks is the one change that pays",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          35139,
+          38183
+        ],
+        "textSha256": "f17a6e35197ce2c527bfb7b475cdf13857d1993caa1b30dcd2fb04dfd30fb884",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71ha_585397",
+      "kind": "resource-section",
+      "title": "Next",
+      "text": "## Next\n\n- Make the flank change in game code (`Fleet.SetAIDefaultTactics` writing `GuardMode` on the left and\n  right squads) and re-fly these 90 flights against it, so the measurement and the shipped rule are\n  the same code path.\n- Fly the stance rule against a real STSA AI fleet built to it (mid-line skirmishers at ShortRange),\n  not a lab pool, and check the requisition's role cap has not reshaped the fleet.\n- A carrier stance arm with a real wing: `ShortRange`/`AttackRuns` change both a carrier's movement\n  and its bays' launch range (`Ships/CarrierBays.cs:779`), and only the movement half is measured.\n\n- Print each fleet's role table (wanted vs. taken) once, so \"why was that ship left out\" is\n  answered by the run instead of by reading `FleetShips`.\n- Longer runs and a second line with the same fleet but the enemy at 0.5x / 2x strength, to find\n  the point where `CanTakeWeightedFight` refuses and the fleet retreats instead of fighting.\n- Difficulty sweep (`Universe.P.Difficulty`): Normal / Hard / Brutal / Insane to switch the split\n  and the flank rounds on — that is the only code path in `Fleet.Flank.cs` that nobody has flown.\n- A line per role pair on the same hull to see whether the *flank* (not the ship) decides the\n  damage, the way the capital flights did for arcs.\n- Fix the scenario placement so a line's world position depends on nothing but itself (`Grid` /\n  `Spacing`, `PlanetScenarioTests.cs:141-168`); until then sweep with `fleet-solo.sh`, one line per\n  file.\n- Stance over 20+ seeds with the fixed-position method, so 2.5 / 2.7 of 4 becomes a count with an\n  interval instead of six numbers.\n- Whether a repaired orders radius (defect 1) helps at all, once the placement no longer moves the\n  battle.\n- A both-sides-Hellstorm line (equal reach) to see whether stance still moves the result once reach\n  is not the deciding factor.\n- A wing-filling roster (ships neither the toughest nor the longest-ranged) so the Insane split and\n  `PlanRounds` can be flown at all.\n- A bombing measurement at all: no flight in the fleet lab has ever put a bomb on the planet (0 in\n  every arm, shield never moved), so a bomber-only setup with a docked, undefended colony is\n  unmeasured.\n- Wings that fight: the wing the bay launches (PD drone or `LLM Wasp Interceptor`) kills nothing in\n  any of 12 flights, so whether a *real* wing's dps pays at 600 s is still open.",
+      "meta": {
+        "path": "skill/references/fleet/f1-scenarios.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "next",
+        "title": "Next",
+        "concept": "concept:file:skill__references__fleet__f1-scenarios.md",
+        "span": [
+          38185,
+          40582
+        ],
+        "textSha256": "8573984c83f7b35322c7cb88eb44c695ae98bb559eb9753ba03aa5974a16abd4",
+        "fileSha256": "8a94017651eddaded532221162d49bc87c9a229b68dd13c4ae376bfb43d8ea98",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/f1-scenarios.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71he_a4e8ef"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__f1-scenarios.md"
+        }
+      ]
+    }
+  ]
+}

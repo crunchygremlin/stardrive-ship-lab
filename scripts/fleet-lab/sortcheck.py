@@ -16,6 +16,7 @@ import argparse
 import glob
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -64,10 +65,13 @@ def report(d, out):
     mean_armor = sum(s["armor"] for s in ships) / n
     mean_range = sum(s["maxRange"] for s in ships) / n
     mean_speed = sum(s["maxSpeed"] for s in ships) / n
-    biggest = max(ships, key=lambda s: s["area"])
     print(f"means over {n} hulls: defence {mean_armor:,.0f}  range {mean_range:,.0f}  "
           f"speed {mean_speed:,.2f}")
-    print(f"command ship: {d.get('_command') or biggest['design']} ({biggest['area']} cells)")
+    m = re.search(r"command=\[([^\]]*)\]\s+slot=\[([^\]]*)\]", out)
+    if m:
+        print(f"command ship: {m.group(1)}  (billet slot: {m.group(2)})")
+    else:
+        print("command ship: not named in the console log")
     print(f"{'design':42} {'flank':7} {'defence':>10} {'range':>8} {'speed':>7} {'area':>6}  fired")
     for s in ships:
         fired = []

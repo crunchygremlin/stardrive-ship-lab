@@ -1,0 +1,722 @@
+{
+  "file_path": "skill/references/evolution/FINDINGS.md",
+  "file_node": {
+    "id": "n_mxok719s_fb7972",
+    "kind": "resource-file-graph",
+    "text": "skill/references/evolution/FINDINGS.md as graph nodes (11 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/evolution/FINDINGS.md",
+      "sha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 16975,
+      "nodes": [
+        {
+          "id": "n_mxok7190_41f8a6",
+          "key": "breeding-findings",
+          "title": "Breeding findings",
+          "kind": "resource-section",
+          "textSha256": "1c094a5875c5f6c359d8d3783ecf3906e1060a724fa5cc8eacde59a8181d6c44"
+        },
+        {
+          "id": "n_mxok719a_919e5b",
+          "key": "b1-generation-1-from-arena-20261128-005446-json",
+          "title": "b1 (generation 1) — from arena-20261128-005446.json",
+          "kind": "resource-section",
+          "textSha256": "f9c2056c97c08db4af131f2cf7f9c52f5525cfd026ced940b30d647263397128"
+        },
+        {
+          "id": "n_mxok719d_029524",
+          "key": "b2-generation-2-from-arena-20261128-005625-json",
+          "title": "b2 (generation 2) — from arena-20261128-005625.json",
+          "kind": "resource-section",
+          "textSha256": "a25bc092be0bd56def161bdc84d9617e8d779a884b4f3bf7ace91a933acc4b3d"
+        },
+        {
+          "id": "n_mxok719f_07ef4a",
+          "key": "b3-generation-3-from-arena-20261128-005649-json",
+          "title": "b3 (generation 3) — from arena-20261128-005649.json",
+          "kind": "resource-section",
+          "textSha256": "178ce8184c31570f5b99f7ff573e089ff142354d60cc8cf235e0c5e89105f7c7"
+        },
+        {
+          "id": "n_mxok719g_e90467",
+          "key": "b4-generation-4-from-arena-20261128-005731-json",
+          "title": "b4 (generation 4) — from arena-20261128-005731.json",
+          "kind": "resource-section",
+          "textSha256": "15bb8c02063fe4c7dd2dc4c36018b37382c9933b0ff0513f2553a0b388b0b361"
+        },
+        {
+          "id": "n_mxok719i_1e69d1",
+          "key": "b5-verification-of-the-leader-5-flights-per-side",
+          "title": "b5 — verification of the leader, 5 flights per side",
+          "kind": "resource-section",
+          "textSha256": "456f8c26ff493d9b1f505d106af8104ca7f45b338b5594234a75fbaac54c0e5b"
+        },
+        {
+          "id": "n_mxok719k_e46f82",
+          "key": "what-this-field-converged-to-and-why-it-cannot-fin",
+          "title": "What this field converged to, and why it cannot finish",
+          "kind": "resource-section",
+          "textSha256": "e607428575048ce9f8af43db28731a212dfc01d0b0f077b2dd0588d27d773e96"
+        },
+        {
+          "id": "n_mxok719m_8a0aa6",
+          "key": "reusable-lessons-recorded-so-far",
+          "title": "Reusable lessons recorded so far",
+          "kind": "resource-section",
+          "textSha256": "060dd8aa13b600b14847e21b8cc5992357a7ab0ed08ac6a31eec3c138d1362c0"
+        },
+        {
+          "id": "n_mxok719n_baef62",
+          "key": "production-cost",
+          "title": "Production cost",
+          "kind": "resource-section",
+          "textSha256": "3d2d2b31a4b6cbbe7d3bbb03bcfbe4412cc252b6f9bf1b367bac79cdcd4e2a2d"
+        },
+        {
+          "id": "n_mxok719p_757aeb",
+          "key": "what-the-price-says",
+          "title": "What the price says",
+          "kind": "resource-section",
+          "textSha256": "f9b6e704f87321576554b79f79609ebfae38d054b102a6f61346413fa8747834"
+        },
+        {
+          "id": "n_mxok719q_75a758",
+          "key": "e1-the-strategy-field-2026-12-04",
+          "title": "E1 - the strategy field (2026-12-04)",
+          "kind": "resource-section",
+          "textSha256": "d930c36f7a944366f3060329d51cb65e7c5802e3a34794a12a18efb2b4e8f4ed"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok7190_41f8a6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719a_919e5b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719d_029524"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719f_07ef4a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719g_e90467"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719i_1e69d1"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719k_e46f82"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719m_8a0aa6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719n_baef62"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719p_757aeb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok719q_75a758"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok7190_41f8a6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719a_919e5b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719d_029524"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719f_07ef4a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719g_e90467"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719i_1e69d1"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719k_e46f82"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719m_8a0aa6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719n_baef62"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719p_757aeb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok719q_75a758"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/evolution/FINDINGS.md"
+      }
+    ]
+  },
+  "section_count": 11,
+  "sections": [
+    {
+      "id": "n_mxok7190_41f8a6",
+      "kind": "resource-section",
+      "title": "Breeding findings",
+      "text": "# Breeding findings\n\nReasons are named from the flight numbers. An operator that paid for a reason is remembered and reused next generation.\n\nThe field as a boxing record — KO wins, double KOs, bell decisions, evolutions, signature groups and a seat-free rating — is in `FIELD.md`, generated by `tools/field.py <arena index>`. The evolution path behind any chart row: `python3 tools/path.py <row>`.",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "breeding-findings",
+        "title": "Breeding findings",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          0,
+          398
+        ],
+        "textSha256": "1c094a5875c5f6c359d8d3783ecf3906e1060a724fa5cc8eacde59a8181d6c44",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719a_919e5b",
+      "kind": "resource-section",
+      "title": "b1 (generation 1) — from arena-20261128-005446.json",
+      "text": "## b1 (generation 1) — from arena-20261128-005446.json\n\n| design | W-L | rate | research | tech reuse | field overlap | loses because |\n|---|---|---|---|---|---|---|\n| H1 HvyGB brawl | 9-1 | 90% | 810 | 1.12 | 0.74 | stalemate |\n| H1 Gunboat shield brawl | 8-2 | 80% | 2,490 | 0.79 | 0.69 | outgunned |\n| H1 HvyGB kinetic artillery | 7-3 | 70% | 810 | 1.12 | 0.74 | stalemate |\n| H1 Gunboat brawl | 4-6 | 40% | 1,490 | 0.61 | 0.84 | outgunned |\n| H1 Gunboat kinetic artillery | 1-9 | 10% | 1,490 | 0.61 | 0.84 | outgunned |\n| H1 Gunboat fast artillery | 0-10 | 0% | 1,490 | 0.61 | 0.84 | outgunned |\n\nreasons seen: outgunned x22, stalemate x7\n\nchildren:\n- `b1c0` <- H1 HvyGB brawl [more_guns for stalemate] +1 ArmoredTurret, -4 SteelArmorSmall - research 810, kept\n- `b1c1` <- H1 HvyGB brawl [steal_range for stalemate] ArmoredTurret x8 -> ArmoredMissile (range 9100->18000) - research 2,410, kept\n- `b1c2` <- H1 Gunboat shield brawl [more_guns for outgunned] +1 ArmoredTurret, -4 SteelArmorSmall - research 2,490, kept\n- `b1c3` <- H1 Gunboat shield brawl [crossover for outgunned] borrowed ArmoredTurret from H1 HvyGB brawl - research 2,490, kept\n- `b1c4` <- H1 Gunboat shield brawl [reach for outgunned] -6 SteelArmorSmall, +1 Engine - research 2,490, completion under 75% - the shipyard will not judge it\n- `b1c5` <- H1 HvyGB kinetic artillery [crossover for stalemate] borrowed ArmoredTurret from H1 HvyGB brawl - research 810, kept\n- `b1c6` <- H1 HvyGB kinetic artillery [more_guns for stalemate] +1 ArmoredTurret, -4 SteelArmorSmall - research 810, kept\n- `b1c7` <- H1 Gunboat brawl [more_guns for outgunned] +1 ArmoredTurret, -4 SteelArmorSmall - research 1,490, kept\n\nwhat has worked (reason -> operator, mean gain):\n- outgunned -> reach: +0% over 0 tries",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "b1-generation-1-from-arena-20261128-005446-json",
+        "title": "b1 (generation 1) — from arena-20261128-005446.json",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          400,
+          2163
+        ],
+        "textSha256": "f9c2056c97c08db4af131f2cf7f9c52f5525cfd026ced940b30d647263397128",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719d_029524",
+      "kind": "resource-section",
+      "title": "b2 (generation 2) — from arena-20261128-005625.json",
+      "text": "## b2 (generation 2) — from arena-20261128-005625.json\n\n| design | W-L | rate | research | tech reuse | field overlap | loses because |\n|---|---|---|---|---|---|---|\n| b1c1 | 22-2 | 92% | 2,410 | 1.04 | 0.53 | won or drew |\n| H1 HvyGB brawl | 16-8 | 67% | 810 | 1.12 | 0.76 | stalemate |\n| H1 HvyGB kinetic artillery | 15-9 | 62% | 810 | 1.12 | 0.76 | stalemate |\n| b1c6 | 15-9 | 62% | 810 | 1.12 | 0.76 | stalemate |\n| H1 Gunboat shield brawl | 12-12 | 50% | 2,490 | 0.79 | 0.69 | outgunned |\n| b1c5 | 12-12 | 50% | 810 | 1.12 | 0.76 | stalemate |\n| b1c0 | 11-13 | 46% | 810 | 1.12 | 0.76 | stalemate |\n| b1c2 | 11-13 | 46% | 2,490 | 0.79 | 0.69 | outgunned |\n| H1 Gunboat brawl | 10-14 | 42% | 1,490 | 0.61 | 0.78 | outgunned |\n| b1c3 | 10-14 | 42% | 2,490 | 0.79 | 0.69 | outgunned |\n| b1c7 | 4-20 | 17% | 1,490 | 0.61 | 0.78 | stalemate |\n| H1 Gunboat fast artillery | 1-23 | 4% | 1,490 | 0.61 | 0.78 | outgunned |\n| H1 Gunboat kinetic artillery | 1-23 | 4% | 1,490 | 0.61 | 0.78 | outgunned |\n\nreasons seen: outgunned x76, stalemate x41, outranged x15, never-closed x7, outtanked x1\n\nchildren:\n- `b2c0` <- b1c1 [more_guns for won or drew] +1 ArmoredMissile, -4 SteelArmorSmall - research 2,410, kept\n- `b2c1` <- H1 HvyGB brawl [steal_range for stalemate] ArmoredTurret x8 -> ArmoredMissile (range 9100->18000) - research 2,410, kept\n- `b2c2` <- H1 HvyGB brawl [more_guns for stalemate] +1 ArmoredTurret, -4 SteelArmorSmall - research 810, kept\n- `b2c3` <- H1 HvyGB brawl [crossover for stalemate] borrowed ArmoredMissile from b1c1 - research 2,410, kept\n- `b2c4` <- H1 HvyGB kinetic artillery [steal_range for stalemate] ArmoredTurret x8 -> ArmoredMissile (range 9100->18000) - research 2,410, kept\n- `b2c5` <- H1 HvyGB kinetic artillery [more_guns for stalemate] +1 ArmoredTurret, -4 SteelArmorSmall - research 810, kept\n- `b2c6` <- H1 HvyGB kinetic artillery [crossover for stalemate] borrowed ArmoredMissile from b1c1 - research 2,410, kept\n- `b2c7` <- H1 HvyGB kinetic artillery [reach for stalemate] -6 SteelArmorSmall, +1 Engine - research 810, kept\n\nwhat has worked (reason -> operator, mean gain):\n- outgunned -> reach: +0% over 0 tries\n- outgunned -> crossover: -8% over 1 tries\n- outgunned -> more_guns: -15% over 2 tries\n- stalemate -> steal_range: +25% over 1 tries\n- stalemate -> more_guns: -10% over 2 tries\n- stalemate -> crossover: -12% over 1 tries",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "b2-generation-2-from-arena-20261128-005625-json",
+        "title": "b2 (generation 2) — from arena-20261128-005625.json",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          2165,
+          4535
+        ],
+        "textSha256": "a25bc092be0bd56def161bdc84d9617e8d779a884b4f3bf7ace91a933acc4b3d",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719f_07ef4a",
+      "kind": "resource-section",
+      "title": "b3 (generation 3) — from arena-20261128-005649.json",
+      "text": "## b3 (generation 3) — from arena-20261128-005649.json\n\n| design | W-L | rate | research | tech reuse | field overlap | loses because |\n|---|---|---|---|---|---|---|\n| b2c6 | 33-7 | 82% | 2,410 | 1.04 | 0.66 | stalemate |\n| b2c1 | 32-8 | 80% | 2,410 | 1.04 | 0.66 | stalemate |\n| b2c0 | 31-9 | 78% | 2,410 | 1.04 | 0.66 | stalemate |\n| b1c1 | 28-12 | 70% | 2,410 | 1.04 | 0.66 | stalemate |\n| b2c3 | 28-12 | 70% | 2,410 | 1.04 | 0.66 | stalemate |\n| b2c4 | 28-12 | 70% | 2,410 | 1.04 | 0.66 | stalemate |\n| b2c5 | 20-20 | 50% | 810 | 1.12 | 0.76 | outranged |\n| H1 HvyGB brawl | 18-22 | 45% | 810 | 1.12 | 0.76 | outranged |\n| b1c5 | 17-23 | 42% | 810 | 1.12 | 0.76 | stalemate |\n| b1c6 | 17-23 | 42% | 810 | 1.12 | 0.76 | stalemate |\n| H1 HvyGB kinetic artillery | 16-24 | 40% | 810 | 1.12 | 0.76 | stalemate |\n| b2c7 | 16-24 | 40% | 810 | 1.12 | 0.76 | outranged |\n| H1 Gunboat brawl | 13-27 | 32% | 1,490 | 0.61 | 0.70 | outgunned |\n| H1 Gunboat shield brawl | 13-27 | 32% | 2,490 | 0.79 | 0.60 | outgunned |\n| b1c0 | 13-27 | 32% | 810 | 1.12 | 0.76 | stalemate |\n| b1c3 | 13-27 | 32% | 2,490 | 0.79 | 0.60 | outgunned |\n| b1c2 | 12-28 | 30% | 2,490 | 0.79 | 0.60 | outgunned |\n| b2c2 | 12-28 | 30% | 810 | 1.12 | 0.76 | stalemate |\n| b1c7 | 5-35 | 12% | 1,490 | 0.61 | 0.70 | outgunned |\n| H1 Gunboat fast artillery | 1-39 | 2% | 1,490 | 0.61 | 0.70 | outgunned |\n| H1 Gunboat kinetic artillery | 1-39 | 2% | 1,490 | 0.61 | 0.70 | outgunned |\n\nreasons seen: outranged x112, outgunned x110, stalemate x89, never-closed x52, outtanked x4\n\nchildren:\n- `b3c0` <- b2c6 [reach for stalemate] -6 SteelArmorSmall, +1 Engine - research 2,410, kept\n- `b3c1` <- b2c6 [more_guns for stalemate] +1 ArmoredMissile, -4 SteelArmorSmall - research 2,410, kept\n- `b3c2` <- b2c1 [crossover for stalemate] borrowed ArmoredMissile from b2c6 - research 2,410, kept\n- `b3c3` <- b2c1 [reach for stalemate] -6 SteelArmorSmall, +1 Engine - research 2,410, kept\n- `b3c4` <- b2c1 [more_guns for stalemate] +1 ArmoredMissile, -4 SteelArmorSmall - research 2,410, kept\n- `b3c5` <- b2c0 [crossover for stalemate] borrowed ArmoredMissile from b2c6 - research 2,410, kept\n- `b3c6` <- b2c0 [reach for stalemate] -6 SteelArmorSmall, +1 Engine - research 2,410, kept\n- `b3c7` <- b2c0 [more_guns for stalemate] +1 ArmoredMissile, -4 SteelArmorSmall - research 2,410, kept\n\nwhat has worked (reason -> operator, mean gain):\n- outgunned -> reach: +0% over 0 tries\n- outgunned -> crossover: -8% over 1 tries\n- outgunned -> more_guns: -15% over 2 tries\n- stalemate -> steal_range: +30% over 3 tries\n- stalemate -> crossover: +18% over 3 tries\n- stalemate -> reach: +0% over 1 tries\n- stalemate -> more_guns: -6% over 4 tries\n- won or drew -> more_guns: +8% over 1 tries",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "b3-generation-3-from-arena-20261128-005649-json",
+        "title": "b3 (generation 3) — from arena-20261128-005649.json",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          4537,
+          7268
+        ],
+        "textSha256": "178ce8184c31570f5b99f7ff573e089ff142354d60cc8cf235e0c5e89105f7c7",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719g_e90467",
+      "kind": "resource-section",
+      "title": "b4 (generation 4) — from arena-20261128-005731.json",
+      "text": "## b4 (generation 4) — from arena-20261128-005731.json\n\n| design | W-L | rate | research | tech reuse | field overlap | loses because |\n|---|---|---|---|---|---|---|\n| b3c6 | 43-13 | 77% | 2,410 | 1.04 | 0.76 | stalemate |\n| b3c1 | 41-15 | 73% | 2,410 | 1.04 | 0.76 | stalemate |\n| b2c4 | 38-18 | 68% | 2,410 | 1.04 | 0.76 | stalemate |\n| b2c0 | 37-19 | 66% | 2,410 | 1.04 | 0.76 | stalemate |\n| b3c5 | 36-20 | 64% | 2,410 | 1.04 | 0.76 | stalemate |\n| b3c7 | 35-21 | 62% | 2,410 | 1.04 | 0.76 | stalemate |\n| b2c3 | 34-22 | 61% | 2,410 | 1.04 | 0.76 | stalemate |\n| b3c3 | 34-22 | 61% | 2,410 | 1.04 | 0.76 | stalemate |\n| b1c1 | 33-23 | 59% | 2,410 | 1.04 | 0.76 | stalemate |\n| b2c1 | 33-23 | 59% | 2,410 | 1.04 | 0.76 | stalemate |\n| b3c0 | 33-23 | 59% | 2,410 | 1.04 | 0.76 | stalemate |\n| b3c4 | 33-23 | 59% | 2,410 | 1.04 | 0.76 | stalemate |\n| b3c2 | 32-24 | 57% | 2,410 | 1.04 | 0.76 | stalemate |\n| b2c6 | 29-27 | 52% | 2,410 | 1.04 | 0.76 | stalemate |\n| H1 HvyGB kinetic artillery | 21-35 | 38% | 810 | 1.12 | 0.72 | outranged |\n| b1c5 | 18-38 | 32% | 810 | 1.12 | 0.72 | outranged |\n| b2c5 | 18-38 | 32% | 810 | 1.12 | 0.72 | never-closed |\n| H1 HvyGB brawl | 16-40 | 29% | 810 | 1.12 | 0.72 | outranged |\n| b2c7 | 16-40 | 29% | 810 | 1.12 | 0.72 | outranged |\n| b1c3 | 15-41 | 27% | 2,490 | 0.79 | 0.55 | outranged |\n| b2c2 | 15-41 | 27% | 810 | 1.12 | 0.72 | outranged |\n| b1c6 | 14-42 | 25% | 810 | 1.12 | 0.72 | stalemate |\n| H1 Gunboat brawl | 13-43 | 23% | 1,490 | 0.61 | 0.65 | outranged |\n| H1 Gunboat shield brawl | 13-43 | 23% | 2,490 | 0.79 | 0.55 | outranged |\n| b1c0 | 13-43 | 23% | 810 | 1.12 | 0.72 | outranged |\n| b1c2 | 11-45 | 20% | 2,490 | 0.79 | 0.55 | outranged |\n| b1c7 | 5-51 | 9% | 1,490 | 0.61 | 0.65 | outgunned |\n| H1 Gunboat fast artillery | 1-55 | 2% | 1,490 | 0.61 | 0.65 | outgunned |\n| H1 Gunboat kinetic artillery | 1-55 | 2% | 1,490 | 0.61 | 0.65 | outgunned |\n\nreasons seen: outranged x232, stalemate x182, never-closed x139, outgunned x123, outtanked x5\n\nchildren:\n- `b4c0` <- b3c6 [reach for stalemate] -6 SteelArmorSmall, +1 Engine - research 2,410, completion under 75% - the shipyard will not judge it\n- `b4c1` <- b3c6 [more_guns for stalemate] +1 ArmoredMissile, -4 SteelArmorSmall - research 2,410, kept\n\nwhat has worked (reason -> operator, mean gain):\n- outgunned -> reach: +0% over 0 tries\n- outgunned -> crossover: -8% over 1 tries\n- outgunned -> more_guns: -15% over 2 tries\n- stalemate -> steal_range: +30% over 3 tries\n- stalemate -> crossover: +10% over 5 tries\n- stalemate -> reach: +5% over 4 tries\n- stalemate -> more_guns: -1% over 7 tries\n- won or drew -> more_guns: +8% over 1 tries",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "b4-generation-4-from-arena-20261128-005731-json",
+        "title": "b4 (generation 4) — from arena-20261128-005731.json",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          7270,
+          9921
+        ],
+        "textSha256": "15bb8c02063fe4c7dd2dc4c36018b37382c9933b0ff0513f2553a0b388b0b361",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719i_1e69d1",
+      "kind": "resource-section",
+      "title": "b5 — verification of the leader, 5 flights per side",
+      "text": "## b5 — verification of the leader, 5 flights per side\n\n`b3c6` against its seven blockers as both attacker and defender: **22W-23L-25T**. The round-robin podium was one flight per pair, so the 22-of-29 \"beats\" was noise; with five flights the leader is a coin flip and a third of the fights never resolve.\n\n| opponent | W-L-T |\n|---|---|\n| b2c0 | 5-4-1 |\n| b3c2 | 5-1-4 |\n| b3c1 | 4-3-3 |\n| b3c4 | 4-3-3 |\n| b3c0 | 2-5-3 |\n| b3c3 | 1-2-7 |\n| b4c1 | 1-5-4 |",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "b5-verification-of-the-leader-5-flights-per-side",
+        "title": "b5 — verification of the leader, 5 flights per side",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          9923,
+          10379
+        ],
+        "textSha256": "456f8c26ff493d9b1f505d106af8104ca7f45b338b5594234a75fbaac54c0e5b",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719k_e46f82",
+      "kind": "resource-section",
+      "title": "What this field converged to, and why it cannot finish",
+      "text": "### What this field converged to, and why it cannot finish\n\nFour generations walked every design onto one idea: `ArmoredMissile` at 18,000 range on the Heavy Gunboat, research 2,410, tech reuse 1.04, field overlap 0.76. It beats the 9,100 kinetic ships and the 6,000 energy artillery every time, because it shoots first and from outside their reach. It cannot beat a copy of itself: same range, same damage, both firing from the start, and the 60 s limit arrives before either dies.\n\nThe honest stop condition is not \"wins every fight\". It is \"no design can be beaten by anything the field can still build\": the remaining axis is closing speed, and every attempt to buy it failed the shipyard completion gate (trading six armour for one engine leaves the hull under 75 %).",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-this-field-converged-to-and-why-it-cannot-fin",
+        "title": "What this field converged to, and why it cannot finish",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          10381,
+          11153
+        ],
+        "textSha256": "e607428575048ce9f8af43db28731a212dfc01d0b0f077b2dd0588d27d773e96",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719m_8a0aa6",
+      "kind": "resource-section",
+      "title": "Reusable lessons recorded so far",
+      "text": "### Reusable lessons recorded so far\n\n- **outgunned -> crossover**: -8% mean over 1 tries\n- **outgunned -> more_guns**: -15% mean over 2 tries\n- **stalemate -> steal_range**: +30% mean over 3 tries\n- **stalemate -> crossover**: +10% mean over 5 tries\n- **stalemate -> reach**: +5% mean over 4 tries\n- **stalemate -> more_guns**: -1% mean over 7 tries\n- **won or drew -> more_guns**: +8% mean over 1 tries",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "reusable-lessons-recorded-so-far",
+        "title": "Reusable lessons recorded so far",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          11155,
+          11559
+        ],
+        "textSha256": "060dd8aa13b600b14847e21b8cc5992357a7ab0ed08ac6a31eec3c138d1362c0",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719n_baef62",
+      "kind": "resource-section",
+      "title": "Production cost",
+      "text": "## Production cost\n\nThe shipyard bills the sum of the module `Cost` of the ship that actually flies; the arena records it per flight as `costA`/`costB`, and that is what is quoted here, because where the packer dropped a module the design file is the truth and the spec is not. Research is the root-cumulative tech price. Damage per 100 production is measured inside each design's home round, so different rows faced different opponents: compare the multipliers, not the column.\n\n| design | production | research | W-L-T | home round | damage/100 production |\n|---|---|---|---|---|---|\n| H1 Gunboat fast artillery | 163 | 1,490 | 2-113-1 | b2 | 9,486 |\n| H1 Gunboat kinetic artillery | 165 | 1,490 | 3-112-1 | b2 | 9,745 |\n| H1 Gunboat brawl | 211 | 1,490 | 31-77-8 | b2 | 14,925 |\n| b1c7 | 231 | 1,490 | 6-49-3 | b4 | 10,687 |\n| H1 Gunboat shield brawl | 275 | 2,490 | 39-69-8 | b2 | 15,608 |\n| b1c2 | 276 | 2,490 | 11-41-6 | b4 | 13,762 |\n| b1c3 | 280 | 2,490 | 12-42-4 | b4 | 13,887 |\n| b2c7 | 288 | 810 | 16-35-7 | b4 | 12,226 |\n| H1 HvyGB brawl | 294 | 810 | 58-40-18 | b2 | 10,030 |\n| H1 HvyGB kinetic artillery | 294 | 810 | 56-44-16 | b2 | 9,226 |\n| b1c5 | 312 | 810 | 18-25-15 | b4 | 10,953 |\n| b1c6 | 312 | 810 | 17-27-14 | b4 | 11,472 |\n| b2c5 | 312 | 810 | 22-27-9 | b4 | 10,667 |\n| b1c0 | 315 | 810 | 14-34-10 | b4 | 11,584 |\n| b2c2 | 315 | 810 | 15-38-5 | b4 | 11,150 |\n| b1c1 | 656 | 2,410 | 34-7-17 | b4 | 3,899 |\n| b2c1 | 656 | 2,410 | 35-13-10 | b4 | 4,020 |\n| b2c3 | 656 | 2,410 | 28-9-21 | b4 | 3,597 |\n| b3c0 | 656 | 2,410 | 36-9-13 | b4 | 4,150 |\n| b2c4 | 659 | 2,410 | 30-10-18 | b4 | 4,613 |\n| b2c6 | 659 | 2,410 | 30-11-17 | b4 | 4,650 |\n| b3c3 | 659 | 2,410 | 32-10-16 | b4 | 4,868 |\n| b3c1 | 726 | 2,410 | 39-7-12 | b4 | 3,546 |\n| b3c6 | 726 | 2,410 | 22-23-25 | b5-final | 5,943 |\n| b2c0 | 729 | 2,410 | 40-8-10 | b4 | 3,920 |\n| b3c2 | 729 | 2,410 | 34-9-15 | b4 | 3,992 |\n| b3c4 | 729 | 2,410 | 36-7-15 | b4 | 3,848 |\n| b3c5 | 729 | 2,410 | 31-9-18 | b4 | 3,992 |\n| b3c7 | 729 | 2,410 | 35-12-11 | b4 | 3,826 |",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "production-cost",
+        "title": "Production cost",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          11560,
+          13599
+        ],
+        "textSha256": "3d2d2b31a4b6cbbe7d3bbb03bcfbe4412cc252b6f9bf1b367bac79cdcd4e2a2d",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719p_757aeb",
+      "kind": "resource-section",
+      "title": "What the price says",
+      "text": "### What the price says\n\n`b3c6` costs **726 production**. The best hand-designed kinetic ship, `H1 HvyGB kinetic artillery`, costs **294**; the cheapest brawler, `H1 Gunboat brawl`, **211**. That is 2.5x to 3.4x the hull, 3.0x the research (2,410 against 810).\n\nWhere the production goes differs more than the total: `b3c6` spends 89% on guns and 8% on power; the kinetic gunboat spends 71% on turret and 20% on power. The missile ship is not paying for armour it does not use, it is paying for eight launchers and the reactor and cells to feed them.\n\nOn damage per production the missile ships are clearly worse: 5,943 per 100 production against 9,226 for the kinetic gunboat and 14,925 for the brawler. Those rows faced different opponents, so this is indicative rather than controlled, but the direction matches the mechanics: 18,000 range buys the first shot, and a first shot from outside the other ship's reach wins the duel without ever converting production into damage efficiently.\n\nSo the field evolved toward the **most expensive ship that wins a 1v1**, not the cheapest one that does. Two brawlers (422) cost less than one missile ship (726), and the duel arena cannot see that because it never flies more than one hull per side. Any real statement about production efficiency needs multi-ship fights.",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-price-says",
+        "title": "What the price says",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          13601,
+          14914
+        ],
+        "textSha256": "f9b6e704f87321576554b79f79609ebfae38d054b102a6f61346413fa8747834",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok719q_75a758",
+      "kind": "resource-section",
+      "title": "E1 - the strategy field (2026-12-04)",
+      "text": "## E1 - the strategy field (2026-12-04)\n\nFirst evolution built from the strategy register (`/home/danny/Code/stardrive-ship-lab/skill/references/strategies/`), not from a breeding round: three\nstrategies x two rungs, six designs, every ordered pair once (both seats) at 60 s, plus the two bench\nopponents each way. 54 flights, tag `e1` / `e1bench`, arena `arena-20261204-071817.json`.\n\n| strategy | frigate (108 cells) | same-rung L | cruiser (270 cells) | same-rung L |\n|---|---|---:|---|---:|\n| S1 kinetic wall | `LLM E1 Brawler` | **0.27** (3/4) | `LLM KIN R6 Cruiser` | 0.30 (2/4) |\n| S2 ordnance standoff | `LLM E1 Standoff` | 1.37 (1/4) | `LLM E1 Missile Cruiser` | **0.00 (4/4)** |\n| S3 beam gunline | `LLM E1 Gunline` | 2.27 (0/4) | `LLM E1 Beam Cruiser` | 6.07 (0/4) |\n\n- **Only the launcher line scales with the hull.** The missile cruiser took zero damage in two of four\n  same-rung fights and beat `b2c5` 0.00 in both seats; the frigate version lost the exchange because six\n  launchers give 35 s of fire, and the brawler needs ~30 s to close.\n- **The beam line is dropped.** It fired (16-104 shots a flight), so this is not power or acquisition:\n  a 6,300 gun aims at 5,670, inside every rival's envelope, and lost to the missile cruiser with zero\n  damage dealt at a closest approach of 10,532.\n- **Gate 1 caught the beam power budget twice** - `LowWeaponPowerTime` and `LowBurstPowerTime` Critical on\n  both beam hulls. Fix was store before flow (`CombatEngine_2x1` pairs = 2,000 store each) plus reactors\n  in place of two shields; an energy fit that passes the yard can still fail to fire (M23).\n- **The picker is the research plan.** `UseShipTechProgression` sorts the installed designs by locked bill,\n  so the E1 install order is the buy order: frigate 810 -> cruiser hull -> launcher frigate 2,410 ->\n  launcher cruiser. Adding a design cheaper than the intended first rung moves the whole plan.\n\nFiles: `strategies/E1.md` (field record), `strategies/s1-kinetic-wall.md`, `s2-ordnance-standoff.md`,\n`s3-beam-gunline.md`, spec `e1-field.txt`; matrix row M42.",
+      "meta": {
+        "path": "skill/references/evolution/FINDINGS.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "e1-the-strategy-field-2026-12-04",
+        "title": "E1 - the strategy field (2026-12-04)",
+        "concept": "concept:file:skill__references__evolution__FINDINGS.md",
+        "span": [
+          14916,
+          16994
+        ],
+        "textSha256": "d930c36f7a944366f3060329d51cb65e7c5802e3a34794a12a18efb2b4e8f4ed",
+        "fileSha256": "34b5554f0b743c6a2a7016485c6545663151b8fa3f4d81f5d2c6bb4a6105ff15",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FINDINGS.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok719s_fb7972"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FINDINGS.md"
+        }
+      ]
+    }
+  ]
+}

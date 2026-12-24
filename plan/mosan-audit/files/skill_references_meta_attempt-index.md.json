@@ -1,0 +1,84 @@
+{
+  "file_path": "skill/references/meta/attempt-index.md",
+  "file_node": {
+    "id": "n_mxok6c8x_014a87",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/attempt-index.md as graph nodes (1 nodes, coverage 100%).",
+    "meta": {
+      "path": "skill/references/meta/attempt-index.md",
+      "sha256": "a5e9831b68262ce9c97aea9e72d24e25fef281e27e2622b4a4dd49bee8253b2e",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 100,
+      "coveredChars": 5716,
+      "nodes": [
+        {
+          "id": "n_mxok6c8o_68ff3e",
+          "key": "content",
+          "title": "skill/references/meta/attempt-index.md",
+          "kind": "resource-section",
+          "textSha256": "41515ef0825aad5319eec93b037aa76f49dc8fb670091a0d1f9c61874f066965"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c8o_68ff3e"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c8o_68ff3e"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/attempt-index.md"
+      }
+    ]
+  },
+  "section_count": 1,
+  "sections": [
+    {
+      "id": "n_mxok6c8o_68ff3e",
+      "kind": "resource-section",
+      "title": "skill/references/meta/attempt-index.md",
+      "text": "# Attempt index — ship lab\n\nkind: attempt-index\ntopic: what was changed, why, and what it measured (lab-core SPEC §3)\nscope: whole skill — one row per attempt; failed probes stay OPEN\n\n| date | baseline → variant | the one knob | hypothesis | n / seats | result | verdict | evidence |\n|---|---|---|---|---|---|---|---|\n| 2026-11-29 | LLM Kestrel CV v1 → v2 | 12 armour columns → 12× 1x3 `MicroTorpedo` (turrets kept) | flank battery adds damage in unused cells | 112 flights vs 28 stock carriers | ratio 0.56→**0.81**, dealt +47%, 5 fewer losses | keeps — overturned if re-flight at 300 s inverts it | `SKILL.md` §7b (measured table) |\n| 2026-11-29 | Kestrel CV v2 → v3 | 4 → 6 `Raider Bay` (two turrets traded) | more bays, more launches | 112 flights | ratio 0.81→0.55, launches 2,496→2,295 | drops — bay count saturates; the 30 s timer gates, not bays | `SKILL.md` §7b |\n| 2026-12-11 | Species8472 (0017, 9/13 defaults unbuildable) → local patch | +5 tech unlock rows (no new designs) | gating borrowed hulls in unblocks loading | static check only, no flights | 13/13 defaults pass hull+module gates | superseded-by 0018 row below | `runs/2026-12-12-species8472-adoption.ledger.md` |\n| 2026-12-12 | Species8472 0017 + local patch → upstream v1.60.0018 | adopt upstream's own auxiliaries (8 repointed defaults) | upstream fix is the correct form (own ships, not borrowed) | static check only, no flights | 13/13 defaults pass in all 4 installs | keeps — in-game load test still outstanding | `runs/2026-12-12-species8472-adoption.ledger.md`; cluster `references/mods/stsa/clusters/c11-species8472.md` |\n| 2026-12-12 | lab process (no attempt ledger, whole-tree loads) → lab-core | add chronicle + attempt index + run ledgers + T0/T1/T2 routing | recorded attempts + tiered loading cut context waste and reconstruction | n/a (process change) | unrecorded — first measured by the next build run | OPEN — overturned if next run loads whole registers anyway | `runs/2026-12-12-lab-core-redesign.ledger.md` |\n\n| 2026-12-12 | no standing audit → two-pass audit register + `mcp/audit.js` | event-triggered A/B audit with RED deep-eval trigger (SPEC §8) | gaps found ad hoc (calendar review would miss) | n/a (process) | first run GREEN A:6/6 B:3/3; A4 caught 2 prose citations | OPEN — overturned if next real gap surfaces outside an audit run | `runs/2026-12-12-audit.ledger.md` |\n| 2026-12-12 | compaction reload only in shiplab (SENTINEL `SHIPLAB-MCP-v1`) → hub + SPEC | add hub `HUB-COMPACT-v1` sentinel+reload, SPEC §9, audit B4 | compacted session won't keep acting on stale memory if sentinel is gone | n/a (process) | hub AGENTS.md + SPEC §9 + B4 check added; verified by audit GREEN and test suites | OPEN — overturned if a compaction occurs and the reload is not actually followed / misses a needed artefact | `runs/2026-12-12-hub-compaction.ledger.md` |\n\n| 2026-12-12 | `ships/LLM-8472 Venom mk1.design` | S8472_Frigate hull | Gate1 PASS worst Major (keeps) replaced generic laser | `skill/references/meta/runs/2026-12-12-species8472-functional-set.ledger.md` |\n| 2026-12-13 | Species8472, no crawl → 6 rungs (Raider r0 … Titan r28350) | first tech crawl for the race, generator fit, Remnant bench 60 s both seats | the curve should improve every rung (crawl definition) | 36 flights, n=6 per rung | 4 of 5 transitions pass; exchange 0.03 → 0.51 → 5.47 → 77.93; r380 fails `hp share up` 0.57 → 0.66; both Titan rungs saturate (`taken 0`) | keeps for the race, r380 OPEN — overturned by an armour-floor fit clearing r380, or by a peer-race bench inverting the curve | `runs/2026-12-13-species8472-crawl.ledger.md`; `mods/stsa/records/crawl-ledger-species8472.md` |\n| 2026-12-13 | Romulan, no crawl → 6 rungs (GallantWing r0 … DDeridex r23781) | first tech crawl for the race, generator fit, Remnant bench 60 s both seats | the line should improve every rung (crawl definition) | 36 flights, n=6 per rung | 5 of 5 transitions pass; exchange 0.09 → 0.44 → 0.43 → 3.85 → 78.61 → 64.22; `taken/hp` 0.85 → 0.00; both top rungs deal 0 to the Support Drone (`plasma_torpedo` `ExcludesCorvettes`, Drone HullRole corvette) | keeps for the race, r1280 and the top-rung flat OPEN — overturned by a second gun type adding the Drone to `dealt` | `runs/2026-12-13-romulan-crawl.ledger.md`; `mods/stsa/records/crawl-ledger-romulan.md` |\n| 2026-12-13 | Cardassia, 0014 crawl (8 rungs, fails at 1,280 + 6,600) → 0018 crawl (8 rungs) | re-fly the race on 0018, one design a rung, Remnant bench 60 s both seats | the 0014 `hp share up` failures should reproduce if hulls and `fit()` are unchanged | 48 flights, n=6 per rung | 7 of 7 transitions clear `taken/hp` (0.74→0.00); 2 rows read `dealt down`, both saturation (all flights kill, per-opponent dealt flat); exchange 0.08→110.87 | keeps — the 0014 cells are superseded on 0018; r11280 is a level step, OPEN | `runs/2026-12-13-cardassia-crawl.ledger.md`; `mods/stsa/records/crawl-ledger-cardassia.md` |\n| 2026-12-13 | FreeBorg, no crawl → 8 rungs (`Scout` r100 … `Cube` r28350) | first tech crawl for the race; the fit gains a block core sized to the guns | the curve should improve every rung, and every hull above the Corvette should pass Gate 1 | 48 flights, n=6 per rung, both seats | 6 of 7 transitions clear; exchange 0.01 → 1.17 → 1.53 → 2.22, `taken 0` from r11380; all 8 rungs `errors: 0`, no Critical (was `PowerBudget` 16-33 % Critical on 4 rungs) | keeps for the race; r480 OPEN (`hp share up` 0.22→0.53, `CantTargetFighters`), Cube r23881 `dealt down` OPEN | `runs/2026-12-13-freeborg-crawl.ledger.md`; `mods/stsa/records/crawl-ledger-freeborg.md` |\nRules: `unrecorded` is honest; failed probes stay OPEN; a claim-id\nhypothesis links both ways with `evidence.md`.",
+      "meta": {
+        "path": "skill/references/meta/attempt-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "content",
+        "title": "skill/references/meta/attempt-index.md",
+        "concept": "concept:file:skill__references__meta__attempt-index.md",
+        "span": [
+          0,
+          5716
+        ],
+        "textSha256": "41515ef0825aad5319eec93b037aa76f49dc8fb670091a0d1f9c61874f066965",
+        "fileSha256": "a5e9831b68262ce9c97aea9e72d24e25fef281e27e2622b4a4dd49bee8253b2e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__attempt-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/attempt-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c8x_014a87"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__attempt-index.md"
+        }
+      ]
+    }
+  ]
+}

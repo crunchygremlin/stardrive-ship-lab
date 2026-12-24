@@ -1,0 +1,281 @@
+{
+  "file_path": "skill/references/fleet/SCHEMA.md",
+  "file_node": {
+    "id": "n_mxok6bot_43aa5c",
+    "kind": "resource-file-graph",
+    "text": "skill/references/fleet/SCHEMA.md as graph nodes (4 nodes, coverage 99.7%).",
+    "meta": {
+      "path": "skill/references/fleet/SCHEMA.md",
+      "sha256": "2e63fc41955d3948f08a6dff3d7e552cea0799488af49268164fd1ea5075ab01",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.7,
+      "coveredChars": 2296,
+      "nodes": [
+        {
+          "id": "n_mxok6bof_a60266",
+          "key": "fleet-register-and-schema",
+          "title": "Fleet - register and schema",
+          "kind": "resource-section",
+          "textSha256": "9b2af0c95f330fbd5e1136418a10ace75d47c080ae17ee5122374676288968de"
+        },
+        {
+          "id": "n_mxok6boo_8b0e9a",
+          "key": "file-shape",
+          "title": "File shape",
+          "kind": "resource-section",
+          "textSha256": "e204eb6d0f71d8fe3e57d03f0b3bb85b63acd2bb26f484e9a98e6b846dd0c9f7"
+        },
+        {
+          "id": "n_mxok6boq_8eb375",
+          "key": "why-the-lines-not-the-numbers",
+          "title": "Why the lines, not the numbers",
+          "kind": "inventory",
+          "textSha256": "fa2faba7317853ad974fd09d6ad6bd3ab19c08e5c979ca9dff29fae837af00ba"
+        },
+        {
+          "id": "n_mxok6bor_8b5e05",
+          "key": "files",
+          "title": "Files",
+          "kind": "resource-section",
+          "textSha256": "20f22ae4d339db4b431a8db84333fe870e6e197fa6c46a3b0533ad3f020c4dfb"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bof_a60266"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6boo_8b0e9a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6boq_8eb375"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bor_8b5e05"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bof_a60266"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6boo_8b0e9a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6boq_8eb375"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bor_8b5e05"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/fleet/SCHEMA.md"
+      }
+    ]
+  },
+  "section_count": 4,
+  "sections": [
+    {
+      "id": "n_mxok6bof_a60266",
+      "kind": "resource-section",
+      "title": "Fleet - register and schema",
+      "text": "# Fleet - register and schema\n\nkind: schema\nscope: vanilla (a mod adds hull numbers, not these mechanics)\n\nA **fleet file** is one mechanism of how a group of hulls is sorted, placed, stamped and ordered,\nread out of the checkout and quoted with its lines, plus the flights that measured it. It is a\nresource file, not a law: the method is `../SKILL.md`, the hull half is that file's laws (§1, §5,\n§6), the role-by-role design question is the `fleet-design` skill in the hub, and the hull itself is\nauthored in the ship lab (`~/Code/stardrive-ship-lab`) by `../SKILL.md`'s steps.\nA fleet file only says what the engine does with a group of ships, and what a design can do about it.\n\nThis directory is the living register. Add a file when a new mechanism is read; update the existing\nfile when a code change or a flight moves its numbers. Do not delete a mechanism that stopped\nmattering - mark it `status: retired` and keep the reading that retired it.",
+      "meta": {
+        "path": "skill/references/fleet/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fleet-register-and-schema",
+        "title": "Fleet - register and schema",
+        "concept": "concept:file:skill__references__fleet__SCHEMA.md",
+        "span": [
+          0,
+          952
+        ],
+        "textSha256": "9b2af0c95f330fbd5e1136418a10ace75d47c080ae17ee5122374676288968de",
+        "fileSha256": "2e63fc41955d3948f08a6dff3d7e552cea0799488af49268164fd1ea5075ab01",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bot_43aa5c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6boo_8b0e9a",
+      "kind": "resource-section",
+      "title": "File shape",
+      "text": "## File shape\n\nOne file per mechanism, `f<N>-<slug>.md`:\n\n```\nfile: F1                       # stable label, never renumbered\nstatus: read | measured | open | retired\ntopic: fleet-vs-fleet          # the one question the file answers\n\nengine:   what the fleet does, in the engine's own words\ntrigger:  the condition that sorts, stamps or moves it\ndesign:   what a hull can spend cells on to change it\nevidence: file:line for every claim, and the flight that measured it\nopen:     what is still unknown, and the flight that would close it\n```",
+      "meta": {
+        "path": "skill/references/fleet/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "file-shape",
+        "title": "File shape",
+        "concept": "concept:file:skill__references__fleet__SCHEMA.md",
+        "span": [
+          954,
+          1495
+        ],
+        "textSha256": "e204eb6d0f71d8fe3e57d03f0b3bb85b63acd2bb26f484e9a98e6b846dd0c9f7",
+        "fileSha256": "2e63fc41955d3948f08a6dff3d7e552cea0799488af49268164fd1ea5075ab01",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bot_43aa5c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6boq_8eb375",
+      "kind": "inventory",
+      "title": "Why the lines, not the numbers",
+      "text": "## Why the lines, not the numbers\n\nA fleet mechanism is a code path, not a balance dial. The same ten hulls either screen and hold or\nscatter and die depending on which flank the mean arithmetic puts them on, which stance the arrange\nstamps, and what speed they leave warp at. Quote the function and the line, and name the fleet the\nmeasurement was taken in - a number without its fleet (\"the screen takes 33 % of the damage\") is\nonly true while the mix that produced it is the mix under test.",
+      "meta": {
+        "path": "skill/references/fleet/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "why-the-lines-not-the-numbers",
+        "title": "Why the lines, not the numbers",
+        "concept": "concept:file:skill__references__fleet__SCHEMA.md",
+        "span": [
+          1497,
+          1990
+        ],
+        "textSha256": "fa2faba7317853ad974fd09d6ad6bd3ab19c08e5c979ca9dff29fae837af00ba",
+        "fileSha256": "2e63fc41955d3948f08a6dff3d7e552cea0799488af49268164fd1ea5075ab01",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bot_43aa5c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bor_8b5e05",
+      "kind": "resource-section",
+      "title": "Files",
+      "text": "## Files\n\n- `f1-scenarios.md` - fleet-vs-fleet in the planet harness: how `defend=` becomes a fleet through the\n  AI's own requisition, the five flanks and the squad grid, the task that is the fleet's brain, and\n  the 2026-12-01 to 2026-12-03 campaigns over stance, reach, design stance and flank target range.",
+      "meta": {
+        "path": "skill/references/fleet/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "files",
+        "title": "Files",
+        "concept": "concept:file:skill__references__fleet__SCHEMA.md",
+        "span": [
+          1992,
+          2302
+        ],
+        "textSha256": "20f22ae4d339db4b431a8db84333fe870e6e197fa6c46a3b0533ad3f020c4dfb",
+        "fileSha256": "2e63fc41955d3948f08a6dff3d7e552cea0799488af49268164fd1ea5075ab01",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bot_43aa5c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet__SCHEMA.md"
+        }
+      ]
+    }
+  ]
+}

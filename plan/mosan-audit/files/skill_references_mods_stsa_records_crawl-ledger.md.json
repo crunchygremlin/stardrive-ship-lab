@@ -1,0 +1,1163 @@
+{
+  "file_path": "skill/references/mods/stsa/records/crawl-ledger.md",
+  "file_node": {
+    "id": "n_mxok6gtw_4ce4f1",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/crawl-ledger.md as graph nodes (18 nodes, coverage 99.7%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+      "sha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.7,
+      "coveredChars": 11172,
+      "nodes": [
+        {
+          "id": "n_mxok6gt1_cd4b2a",
+          "key": "stsa-tech-crawl-damage-ledger",
+          "title": "STSA tech crawl - damage ledger",
+          "kind": "result",
+          "textSha256": "05e58622908a5cec4edf9abe4f5b3c28a36ec74c0dba4938c6d7d0c5e94fd22c"
+        },
+        {
+          "id": "n_mxok6gt9_fe6876",
+          "key": "cardassia",
+          "title": "Cardassia",
+          "kind": "resource-section",
+          "textSha256": "2ccfb0cd0abf537857a62a6665316779486c57cb7089f9afe9a1fc3df25fe9de"
+        },
+        {
+          "id": "n_mxok6gta_237dd9",
+          "key": "cordrazine",
+          "title": "Cordrazine",
+          "kind": "resource-section",
+          "textSha256": "e9e9094817141e9384fca17cf035b0cea2d5e416bbe740ce76e3414333174b1c"
+        },
+        {
+          "id": "n_mxok6gtc_19aba1",
+          "key": "corsairs",
+          "title": "Corsairs",
+          "kind": "resource-section",
+          "textSha256": "b28f94f9ef6190919c09c136af22e3a78d39d6b44f07070566f4044cce4de115"
+        },
+        {
+          "id": "n_mxok6gtd_1dc612",
+          "key": "dominion",
+          "title": "Dominion",
+          "kind": "resource-section",
+          "textSha256": "ede17cb89353b9c0617a6631d3e9b9df678d25ae481294b8c9387e6f3a9afd56"
+        },
+        {
+          "id": "n_mxok6gtf_2da615",
+          "key": "draylok",
+          "title": "Draylok",
+          "kind": "resource-section",
+          "textSha256": "0bba4de2c51c7321765f6972c3d81624b43d044199502c9570bd0967472bac0d"
+        },
+        {
+          "id": "n_mxok6gtg_7625ba",
+          "key": "freeborg",
+          "title": "FreeBorg",
+          "kind": "resource-section",
+          "textSha256": "1fc92f9962f308b05acb7c312f39191fde777d885d75a5cdabd146c60e2ec186"
+        },
+        {
+          "id": "n_mxok6gth_ad910a",
+          "key": "human",
+          "title": "Human",
+          "kind": "resource-section",
+          "textSha256": "2aa97dd7c306d19381add56f3e9aa4ef1615bdeb91598fa7e7d2d912ddff8c38"
+        },
+        {
+          "id": "n_mxok6gtj_c0223a",
+          "key": "klingon",
+          "title": "Klingon",
+          "kind": "resource-section",
+          "textSha256": "595d9410e058878a11f331454b1e5b4463c0103f1dfc85b3fe980b5d121c2840"
+        },
+        {
+          "id": "n_mxok6gtl_1423fa",
+          "key": "kulrathi",
+          "title": "Kulrathi",
+          "kind": "resource-section",
+          "textSha256": "932be67eca44d0658c761b449031a5cb4a481c5348972e94b2b4ae108cdce88a"
+        },
+        {
+          "id": "n_mxok6gtm_981c49",
+          "key": "opteris",
+          "title": "Opteris",
+          "kind": "resource-section",
+          "textSha256": "e4f525116ff67c7cf0bf7fe620def756abba982411ae8301880e26312973007d"
+        },
+        {
+          "id": "n_mxok6gtn_eec11c",
+          "key": "orion-syndicate",
+          "title": "Orion Syndicate",
+          "kind": "resource-section",
+          "textSha256": "0e9d61a8db4832ee97d87d145086d5f100a76c4dfe2d731428c2db1185659f74"
+        },
+        {
+          "id": "n_mxok6gto_29cd7f",
+          "key": "pollops",
+          "title": "Pollops",
+          "kind": "resource-section",
+          "textSha256": "27f95e600fe893d690514773521814c9ca1a339a5d34db5b7ffef077060f64d4"
+        },
+        {
+          "id": "n_mxok6gtq_a38045",
+          "key": "ralyeh",
+          "title": "Ralyeh",
+          "kind": "resource-section",
+          "textSha256": "a3b323e920f6fc62c5f0917eac18889c31d4825b1f82a6b84c8010fe2cbe0fba"
+        },
+        {
+          "id": "n_mxok6gtr_122e38",
+          "key": "romulan",
+          "title": "Romulan",
+          "kind": "resource-section",
+          "textSha256": "f8453e71b074fff0327c5172cd992446686239205fa4c53fe81693b04026d8e8"
+        },
+        {
+          "id": "n_mxok6gts_7313a9",
+          "key": "starfleet",
+          "title": "StarFleet",
+          "kind": "resource-section",
+          "textSha256": "29718172080d7d977132d0eb59a2cd64fe64403be00c8041d423d4a15f8abd28"
+        },
+        {
+          "id": "n_mxok6gtu_d197d5",
+          "key": "vulfen",
+          "title": "Vulfen",
+          "kind": "resource-section",
+          "textSha256": "9bc430243177a4f48db1047a13a0b6e609729a7b9d6d9d06ecc58f35c7e8b05a"
+        },
+        {
+          "id": "n_mxok6gtv_a9923c",
+          "key": "vulcan",
+          "title": "vulcan",
+          "kind": "resource-section",
+          "textSha256": "0f56f05963a5687da176f486a5d23229610952a6a2f5bb07d2a32954f58b1af3"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gt1_cd4b2a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gt9_fe6876"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gta_237dd9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtc_19aba1"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtd_1dc612"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtf_2da615"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtg_7625ba"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gth_ad910a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtj_c0223a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtl_1423fa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtm_981c49"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtn_eec11c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gto_29cd7f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtq_a38045"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtr_122e38"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gts_7313a9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtu_d197d5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gtv_a9923c"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gt1_cd4b2a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gt9_fe6876"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gta_237dd9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtc_19aba1"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtd_1dc612"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtf_2da615"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtg_7625ba"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gth_ad910a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtj_c0223a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtl_1423fa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtm_981c49"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtn_eec11c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gto_29cd7f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtq_a38045"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtr_122e38"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gts_7313a9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtu_d197d5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gtv_a9923c"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+      }
+    ]
+  },
+  "section_count": 18,
+  "sections": [
+    {
+      "id": "n_mxok6gt1_cd4b2a",
+      "kind": "result",
+      "title": "STSA tech crawl - damage ledger",
+      "text": "# STSA tech crawl - damage ledger\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nFixed 60 s window, three Remnant opponents, both seats (6 flights per design).\n`taken/hp` is the share of the hull lost in the window; a step passes when `dealt`\ndoes not fall and `taken/hp` does not rise against the previous rung of the race.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stsa-tech-crawl-damage-ledger",
+        "title": "STSA tech crawl - damage ledger",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          0,
+          437
+        ],
+        "textSha256": "05e58622908a5cec4edf9abe4f5b3c28a36ec74c0dba4938c6d7d0c5e94fd22c",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gt9_fe6876",
+      "kind": "resource-section",
+      "title": "Cardassia",
+      "text": "## Cardassia\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Sabre Janissary r0 | 6 | 9932 | 85353 | 0.67 | 0.12 | 61 | base |\n| 380 | LLM-Sabre Vasad r380 | 6 | 554983 | 419790 | 0.64 | 1.32 | 89 | ok |\n| 1280 | LLM-Sabre Makur r1280 | 6 | 1587631 | 948912 | 0.69 | 1.67 | 81 | hp share up |\n| 4780 | LLM-Sabre Loknar r4780 | 6 | 2811329 | 34839 | 0.01 | 80.69 | 100 | ok |\n| 6600 | LLM-Sabre Kulinor r6600 | 6 | 2896975 | 44409 | 0.02 | 65.23 | 100 | hp share up |\n| 11280 | LLM-Sabre Hutet r11280 | 6 | 3199072 | 47807 | 0.01 | 66.92 | 100 | ok |\n| 14781 | LLM-Sabre Brinok r14781 | 6 | 3219825 | 33134 | 0.00 | 97.18 | 100 | ok |\n| 23781 | LLM-Sabre Tonga r23781 | 6 | 3069107 | 33794 | 0.00 | 90.82 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "cardassia",
+        "title": "Cardassia",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          439,
+          1246
+        ],
+        "textSha256": "2ccfb0cd0abf537857a62a6665316779486c57cb7089f9afe9a1fc3df25fe9de",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gta_237dd9",
+      "kind": "resource-section",
+      "title": "Cordrazine",
+      "text": "## Cordrazine\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 100 | LLM-Ward Litving r100 | 6 | 4200 | 159524 | 0.48 | 0.03 | 68 | base |\n| 480 | LLM-Ward Metving r480 | 6 | 124558 | 237337 | 0.44 | 0.52 | 72 | ok |\n| 1380 | LLM-Ward Storving r1380 | 6 | 765154 | 571443 | 0.58 | 1.34 | 84 | hp share up |\n| 4880 | LLM-Ward Dodaving r4880 | 6 | 1605940 | 613289 | 0.13 | 2.62 | 98 | ok |\n| 11380 | LLM-Ward Mordaving r11380 | 6 | 2398850 | 585868 | 0.05 | 4.09 | 99 | ok |\n| 23881 | LLM-Ward Tornaving r23881 | 6 | 1350304 | 634692 | 0.01 | 2.13 | 100 | dealt down |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "cordrazine",
+        "title": "Cordrazine",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          1248,
+          1897
+        ],
+        "textSha256": "e9e9094817141e9384fca17cf035b0cea2d5e416bbe740ce76e3414333174b1c",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtc_19aba1",
+      "kind": "resource-section",
+      "title": "Corsairs",
+      "text": "## Corsairs\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 480 | LLM-Wake Corsair r480 | 6 | 365422 | 344385 | 0.36 | 1.06 | 81 | base |\n| 28350 | LLM-Wake Corsair r28350 | 6 | 901606 | 554950 | 0.12 | 1.62 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "corsairs",
+        "title": "Corsairs",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          1899,
+          2202
+        ],
+        "textSha256": "b28f94f9ef6190919c09c136af22e3a78d39d6b44f07070566f4044cce4de115",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtd_1dc612",
+      "kind": "resource-section",
+      "title": "Dominion",
+      "text": "## Dominion\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Chain Dominator r0 | 6 | 15628 | 113083 | 0.89 | 0.14 | 63 | base |\n| 380 | LLM-Chain Chimera r380 | 6 | 297953 | 410571 | 0.75 | 0.73 | 65 | ok |\n| 1280 | LLM-Chain Leviathan r1280 | 6 | 1098808 | 954582 | 0.51 | 1.15 | 86 | ok |\n| 4780 | LLM-Chain Enslaver r4780 | 6 | 1857114 | 621165 | 0.13 | 2.99 | 97 | ok |\n| 11280 | LLM-Chain Devastator r11280 | 6 | 1996294 | 537041 | 0.10 | 3.72 | 98 | ok |\n| 23781 | LLM-Chain Reaper r23781 | 6 | 2370673 | 107301 | 0.01 | 22.09 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "dominion",
+        "title": "Dominion",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          2204,
+          2840
+        ],
+        "textSha256": "ede17cb89353b9c0617a6631d3e9b9df678d25ae481294b8c9387e6f3a9afd56",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtf_2da615",
+      "kind": "resource-section",
+      "title": "Draylok",
+      "text": "## Draylok\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 100 | LLM-Talon Crescent r100 | 6 | 7350 | 184991 | 0.40 | 0.04 | 63 | base |\n| 480 | LLM-Talon Scythe r480 | 6 | 158077 | 170094 | 0.32 | 0.93 | 78 | ok |\n| 1380 | LLM-Talon Bird of Prey r1380 | 6 | 1267766 | 786748 | 0.37 | 1.61 | 88 | hp share up |\n| 4880 | LLM-Talon Warbird r4880 | 6 | 2227999 | 689471 | 0.04 | 3.23 | 98 | ok |\n| 11380 | LLM-Talon Sentinel r11380 | 6 | 2528425 | 139956 | 0.00 | 18.07 | 100 | ok |\n| 23881 | LLM-Talon Aferka r23881 | 6 | 1712718 | 297997 | 0.00 | 5.75 | 100 | dealt down |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "draylok",
+        "title": "Draylok",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          2842,
+          3496
+        ],
+        "textSha256": "0bba4de2c51c7321765f6972c3d81624b43d044199502c9570bd0967472bac0d",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtg_7625ba",
+      "kind": "resource-section",
+      "title": "FreeBorg",
+      "text": "## FreeBorg\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 100 | LLM-Node Scout r100 | 6 | 23700 | 295793 | 0.35 | 0.08 | 73 | base |\n| 480 | LLM-Node Coffin r480 | 6 | 396331 | 436479 | 0.50 | 0.91 | 82 | hp share up |\n| 1380 | LLM-Node Cylinder r1380 | 6 | 1937278 | 754033 | 0.24 | 2.57 | 92 | ok |\n| 4880 | LLM-Node Sphere r4880 | 6 | 2355297 | 527517 | 0.03 | 4.46 | 99 | ok |\n| 11380 | LLM-Node Pyramid r11380 | 6 | 2433005 | 110673 | 0.00 | 21.98 | 100 | ok |\n| 14881 | LLM-Node TacticalPyramid r14881 | 6 | 2492159 | 147360 | 0.00 | 16.91 | 100 | ok |\n| 23881 | LLM-Node Cube r23881 | 6 | 2452409 | 120638 | 0.00 | 20.33 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "freeborg",
+        "title": "FreeBorg",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          3498,
+          4223
+        ],
+        "textSha256": "1fc92f9962f308b05acb7c312f39191fde777d885d75a5cdabd146c60e2ec186",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gth_ad910a",
+      "kind": "resource-section",
+      "title": "Human",
+      "text": "## Human\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Charger Hunter r0 | 6 | 14325 | 100702 | 0.55 | 0.14 | 79 | base |\n| 380 | LLM-Charger HeavyGunboat r380 | 6 | 210672 | 348351 | 0.80 | 0.60 | 64 | hp share up |\n| 1280 | LLM-Charger LightCarrier r1280 | 6 | 1404126 | 954448 | 0.64 | 1.47 | 84 | ok |\n| 4780 | LLM-Charger Battleship r4780 | 6 | 2395948 | 535043 | 0.07 | 4.48 | 99 | ok |\n| 11280 | LLM-Charger Dreadnought r11280 | 6 | 2660846 | 260839 | 0.02 | 10.20 | 100 | ok |\n| 23781 | LLM-Charger Scarlet r23781 | 6 | 1726143 | 189351 | 0.00 | 9.12 | 100 | dealt down |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "human",
+        "title": "Human",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          4225,
+          4897
+        ],
+        "textSha256": "2aa97dd7c306d19381add56f3e9aa4ef1615bdeb91598fa7e7d2d912ddff8c38",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtj_c0223a",
+      "kind": "resource-section",
+      "title": "Klingon",
+      "text": "## Klingon\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Blade Brel r0 | 6 | 19290 | 169608 | 1.08 | 0.11 | 58 | base |\n| 380 | LLM-Blade Riskadh r380 | 6 | 358376 | 613469 | 0.73 | 0.58 | 65 | ok |\n| 1280 | LLM-Blade Vorcha r1280 | 6 | 2041316 | 1129074 | 0.31 | 1.81 | 86 | ok |\n| 4780 | LLM-Blade Kron r4780 | 6 | 2060807 | 543344 | 0.06 | 3.79 | 97 | ok |\n| 11280 | LLM-Blade Warblood r11280 | 6 | 2690557 | 445221 | 0.03 | 6.04 | 99 | ok |\n| 14781 | LLM-Blade QehRal r14781 | 6 | 2602271 | 392801 | 0.04 | 6.62 | 98 | hp share up |\n| 23781 | LLM-Blade NeghVar r23781 | 6 | 2541636 | 61278 | 0.00 | 41.48 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "klingon",
+        "title": "Klingon",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          4899,
+          5613
+        ],
+        "textSha256": "595d9410e058878a11f331454b1e5b4463c0103f1dfc85b3fe980b5d121c2840",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtl_1423fa",
+      "kind": "resource-section",
+      "title": "Kulrathi",
+      "text": "## Kulrathi\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Claw Razor r0 | 6 | 14601 | 74239 | 0.49 | 0.20 | 78 | base |\n| 380 | LLM-Claw Claw r380 | 6 | 431360 | 557867 | 0.55 | 0.77 | 76 | hp share up |\n| 1280 | LLM-Claw Mauler r1280 | 6 | 955879 | 668951 | 0.49 | 1.43 | 87 | ok |\n| 4780 | LLM-Claw Ravager r4780 | 6 | 2321204 | 588462 | 0.08 | 3.94 | 99 | ok |\n| 11280 | LLM-Claw Yamamoto r11280 | 6 | 2386125 | 380771 | 0.02 | 6.27 | 100 | ok |\n| 14781 | LLM-Claw Yamamoto r14781 | 6 | 2567761 | 434558 | 0.01 | 5.91 | 99 | ok |\n| 23781 | LLM-Claw Protector r23781 | 6 | 1354837 | 365897 | 0.01 | 3.70 | 100 | dealt down |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "kulrathi",
+        "title": "Kulrathi",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          5615,
+          6334
+        ],
+        "textSha256": "932be67eca44d0658c761b449031a5cb4a481c5348972e94b2b4ae108cdce88a",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtm_981c49",
+      "kind": "resource-section",
+      "title": "Opteris",
+      "text": "## Opteris\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Chitin Worker r0 | 6 | 10168 | 56996 | 0.26 | 0.18 | 86 | base |\n| 380 | LLM-Chitin Soldier r380 | 6 | 268646 | 360533 | 0.64 | 0.75 | 75 | hp share up |\n| 1280 | LLM-Chitin Chitin r1280 | 6 | 1112929 | 849375 | 0.39 | 1.31 | 90 | ok |\n| 4780 | LLM-Chitin Hiver r4780 | 6 | 2421538 | 219978 | 0.02 | 11.01 | 100 | ok |\n| 11280 | LLM-Chitin Queen r11280 | 6 | 2430268 | 103984 | 0.00 | 23.37 | 100 | ok |\n| 23781 | LLM-Chitin Queen r23781 | 6 | 2324499 | 348504 | 0.00 | 6.67 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "opteris",
+        "title": "Opteris",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          6336,
+          6973
+        ],
+        "textSha256": "e4f525116ff67c7cf0bf7fe620def756abba982411ae8301880e26312973007d",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtn_eec11c",
+      "kind": "resource-section",
+      "title": "Orion Syndicate",
+      "text": "## Orion Syndicate\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 480 | LLM-Ledger Corsair r480 | 6 | 360548 | 309312 | 0.43 | 1.17 | 83 | base |\n| 28350 | LLM-Ledger Corsair r28350 | 6 | 876617 | 584137 | 0.12 | 1.50 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "orion-syndicate",
+        "title": "Orion Syndicate",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          6975,
+          7289
+        ],
+        "textSha256": "0e9d61a8db4832ee97d87d145086d5f100a76c4dfe2d731428c2db1185659f74",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gto_29cd7f",
+      "kind": "resource-section",
+      "title": "Pollops",
+      "text": "## Pollops\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 100 | LLM-Bloom Thicket r100 | 6 | 2325 | 57967 | 0.18 | 0.04 | 84 | base |\n| 480 | LLM-Bloom Fern r480 | 6 | 152525 | 162380 | 0.36 | 0.94 | 77 | hp share up |\n| 1380 | LLM-Bloom Chrysalis r1380 | 6 | 915412 | 528548 | 0.46 | 1.73 | 90 | hp share up |\n| 4880 | LLM-Bloom Corpse Flower r4880 | 6 | 2320004 | 428495 | 0.06 | 5.41 | 100 | ok |\n| 11380 | LLM-Bloom Entangler r11380 | 6 | 2405925 | 616609 | 0.02 | 3.90 | 99 | ok |\n| 23881 | LLM-Bloom Eldritch r23881 | 6 | 1377404 | 386573 | 0.00 | 3.56 | 100 | dealt down |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "pollops",
+        "title": "Pollops",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          7291,
+          7954
+        ],
+        "textSha256": "27f95e600fe893d690514773521814c9ca1a339a5d34db5b7ffef077060f64d4",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtq_a38045",
+      "kind": "resource-section",
+      "title": "Ralyeh",
+      "text": "## Ralyeh\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 100 | LLM-Psalm Missionary r100 | 6 | 2300 | 67725 | 0.47 | 0.03 | 68 | base |\n| 480 | LLM-Psalm Zion r480 | 6 | 73939 | 160129 | 0.58 | 0.46 | 73 | hp share up |\n| 1380 | LLM-Psalm Acolyte r1380 | 6 | 659209 | 702109 | 0.49 | 0.94 | 86 | ok |\n| 4880 | LLM-Psalm Sceptre r4880 | 6 | 2063835 | 404976 | 0.07 | 5.10 | 100 | ok |\n| 11380 | LLM-Psalm Godcaller r11380 | 6 | 2560071 | 139836 | 0.01 | 18.31 | 100 | ok |\n| 23881 | LLM-Psalm Pious r23881 | 6 | 1379172 | 484391 | 0.01 | 2.85 | 100 | dealt down; hp share up |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "ralyeh",
+        "title": "Ralyeh",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          7956,
+          8615
+        ],
+        "textSha256": "a3b323e920f6fc62c5f0917eac18889c31d4825b1f82a6b84c8010fe2cbe0fba",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtr_122e38",
+      "kind": "resource-section",
+      "title": "Romulan",
+      "text": "## Romulan\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Talon GallantWing r0 | 6 | 19820 | 159579 | 1.18 | 0.12 | 51 | base |\n| 380 | LLM-Talon Veles r380 | 6 | 327496 | 415447 | 0.60 | 0.79 | 84 | ok |\n| 1280 | LLM-Talon Griffin r1280 | 6 | 1499610 | 783322 | 0.40 | 1.91 | 86 | ok |\n| 4780 | LLM-Talon Noraxan r4780 | 6 | 1859200 | 564128 | 0.11 | 3.30 | 98 | ok |\n| 11280 | LLM-Talon Venator r11280 | 6 | 2422410 | 236972 | 0.01 | 10.22 | 100 | ok |\n| 23781 | LLM-Talon DDeridex r23781 | 6 | 1340343 | 529407 | 0.02 | 2.53 | 99 | dealt down; hp share up |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "romulan",
+        "title": "Romulan",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          8617,
+          9269
+        ],
+        "textSha256": "f8453e71b074fff0327c5172cd992446686239205fa4c53fe81693b04026d8e8",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gts_7313a9",
+      "kind": "resource-section",
+      "title": "StarFleet",
+      "text": "## StarFleet\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 100 | LLM-Sabre Oberth r100 | 6 | 5502 | 225336 | 0.67 | 0.02 | 59 | base |\n| 480 | LLM-Sabre Miranda r480 | 6 | 304577 | 285384 | 0.33 | 1.07 | 82 | ok |\n| 1380 | LLM-Sabre Excelsior r1380 | 6 | 1572849 | 1027668 | 0.36 | 1.53 | 90 | hp share up |\n| 4880 | LLM-Sabre Akira r4880 | 6 | 1679282 | 386770 | 0.06 | 4.34 | 99 | ok |\n| 11380 | LLM-Sabre Sovereign r11380 | 6 | 2168051 | 618843 | 0.05 | 3.50 | 98 | ok |\n| 23881 | LLM-Sabre Galaxy Class r23881 | 6 | 2434395 | 106576 | 0.00 | 22.84 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "starfleet",
+        "title": "StarFleet",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          9271,
+          9920
+        ],
+        "textSha256": "29718172080d7d977132d0eb59a2cd64fe64403be00c8041d423d4a15f8abd28",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtu_d197d5",
+      "kind": "resource-section",
+      "title": "Vulfen",
+      "text": "## Vulfen\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Fang Type III r0 | 6 | 8730 | 103763 | 0.82 | 0.08 | 69 | base |\n| 380 | LLM-Fang Type VII r380 | 6 | 385220 | 386013 | 0.45 | 1.00 | 77 | ok |\n| 1280 | LLM-Fang Type X r1280 | 6 | 1176872 | 911273 | 0.44 | 1.29 | 81 | ok |\n| 4780 | LLM-Fang Type XIII r4780 | 6 | 2354890 | 381349 | 0.05 | 6.18 | 100 | ok |\n| 11280 | LLM-Fang Type XIX r11280 | 6 | 2559914 | 109999 | 0.00 | 23.27 | 100 | ok |\n| 23781 | LLM-Fang Type XVI r23781 | 6 | 1624526 | 295637 | 0.00 | 5.49 | 100 | dealt down |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "vulfen",
+        "title": "Vulfen",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          9922,
+          10557
+        ],
+        "textSha256": "9bc430243177a4f48db1047a13a0b6e609729a7b9d6d9d06ecc58f35c7e8b05a",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gtv_a9923c",
+      "kind": "resource-section",
+      "title": "vulcan",
+      "text": "## vulcan\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 100 | LLM-Sehlat Hellis r100 | 6 | 12400 | 205515 | 0.37 | 0.06 | 78 | base |\n| 480 | LLM-Sehlat Taurik r480 | 6 | 428138 | 722261 | 0.37 | 0.59 | 79 | ok |\n| 1380 | LLM-Sehlat Mirres r1380 | 6 | 935598 | 734030 | 0.41 | 1.27 | 88 | hp share up |\n| 4880 | LLM-Sehlat Tran r4880 | 6 | 2498119 | 371434 | 0.04 | 6.73 | 100 | ok |\n| 11380 | LLM-Sehlat Trankis r11380 | 6 | 2592750 | 176478 | 0.01 | 14.69 | 100 | ok |\n| 23881 | LLM-Sehlat Tokra r23881 | 6 | 2355698 | 320587 | 0.01 | 7.35 | 100 | dealt down |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "vulcan",
+        "title": "vulcan",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md",
+        "span": [
+          10559,
+          11206
+        ],
+        "textSha256": "0f56f05963a5687da176f486a5d23229610952a6a2f5bb07d2a32954f58b1af3",
+        "fileSha256": "4a4af8fb000401102f0e3ae85fd17b3ead52263488803ceed72cdda925325826",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gtw_4ce4f1"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger.md"
+        }
+      ]
+    }
+  ]
+}

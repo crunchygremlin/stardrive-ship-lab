@@ -1,0 +1,423 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c10-fed.md",
+  "file_node": {
+    "id": "n_mxok2841_3fd3e8",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c10-fed.md as graph nodes (6 nodes, coverage 99.6%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c10-fed.md",
+      "sha256": "e095c7cf088d779a3150e6c413197f62e2f67dbd39493f4e2cd5620c6fd0a022",
+      "source": "llm-plan",
+      "plan": "plan.json",
+      "coveragePct": 99.6,
+      "coveredChars": 3096,
+      "nodes": [
+        {
+          "id": "n_mxok283l_240716",
+          "key": "identity",
+          "title": "C10 cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "d6a1d8b4aa291236fce060350180d083327bbd4871d3011e60dad93496a810d6"
+        },
+        {
+          "id": "n_mxok283u_34d894",
+          "key": "numbers",
+          "title": "C10 Numbers",
+          "kind": "inventory",
+          "textSha256": "14e7cbebd170012cacd2339aa9ec45bdaa04d531fe4ecc711097daa1695341fc"
+        },
+        {
+          "id": "n_mxok283v_9965c0",
+          "key": "catalogue",
+          "title": "C10 Catalogue",
+          "kind": "observation",
+          "textSha256": "ebfae44fe1122fe05cb5f6a587d35f96bfc170e95a0a22f466b84da9fcf1e3d9"
+        },
+        {
+          "id": "n_mxok283x_fba403",
+          "key": "theme",
+          "title": "C10 Theme",
+          "kind": "theme",
+          "textSha256": "e6c61d5c6e84764d504a6f6c1a38b61766c2ab2eaba3c0e1345414848f2356bc"
+        },
+        {
+          "id": "n_mxok283y_736b09",
+          "key": "gaps",
+          "title": "C10 Gaps",
+          "kind": "gaps",
+          "textSha256": "3fd8c245a4f94a505f6710df8868df9fa5fcc91202bb59a4fefa9840ad0892e9"
+        },
+        {
+          "id": "n_mxok283z_d115e4",
+          "key": "printed-by",
+          "title": "C10 Printed by",
+          "kind": "tool",
+          "textSha256": "2df2160d1bc0a5ea0961961c1a6bc707e2f9e1c5fbe8377fb4f3de589b122f23"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok283l_240716"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok283u_34d894"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok283v_9965c0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok283x_fba403"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok283y_736b09"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok283z_d115e4"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok283l_240716"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok283u_34d894"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok283v_9965c0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok283x_fba403"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok283y_736b09"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok283z_d115e4"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c10-fed.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok283l_240716",
+      "kind": "cluster-scope",
+      "title": "C10 cluster identity and scope",
+      "text": "# STSA / C10 StarFleet - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C10\nscope: StarFleet\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c10-fed.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "identity",
+        "title": "C10 cluster identity and scope",
+        "concept": "concept:cluster:C10",
+        "span": [
+          0,
+          157
+        ],
+        "textSha256": "d6a1d8b4aa291236fce060350180d083327bbd4871d3011e60dad93496a810d6",
+        "fileSha256": "e095c7cf088d779a3150e6c413197f62e2f67dbd39493f4e2cd5620c6fd0a022",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C10"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c10-fed.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok2841_3fd3e8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C10"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok283u_34d894",
+      "kind": "inventory",
+      "title": "C10 Numbers",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 199 |\n| broken | 17 |\n| on another race's hull | 43 |\n| by era (E1..E6) | 145 · 11 · 13 · 2 · 19 · 9 |\n| roles present | 16 of 19 |\n| race | StarFleet (`ShipType fed`), 168 modules |\n\nAbsent roles: bomber, construction, ssp.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c10-fed.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "numbers",
+        "title": "C10 Numbers",
+        "concept": "concept:cluster:C10",
+        "span": [
+          159,
+          424
+        ],
+        "textSha256": "14e7cbebd170012cacd2339aa9ec45bdaa04d531fe4ecc711097daa1695341fc",
+        "fileSha256": "e095c7cf088d779a3150e6c413197f62e2f67dbd39493f4e2cd5620c6fd0a022",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C10"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C10"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c10-fed.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok2841_3fd3e8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C10"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C10"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok283v_9965c0",
+      "kind": "observation",
+      "title": "C10 Catalogue",
+      "text": "## Catalogue\n\n**Phasers, and only the cannon family has wide arcs**: free `Fed_PhaserCannon` 90°, the 2x2 180° at\n150, the 3x3 **360°** at 2,210, the 4x4 heavy 180° at 6,070. `Phasor_Beam_mk1/2/3` are 15/45/90° bow\nlances; mk3 is 3x8, 11,000, and only fits the bow triangle. **Photons** are the signature: Mk1 (1x3,\n45°) and Mk2 (2x6, 45°) as a massed forward rake, Heavy Mk1 (3x6, 90°) and Heavy Mk2 (3x8, **180°**,\n8,593 dps, 11,000) as the standoff battery. Quantum is skipped: 5,480 and 12,340 buy range and cells,\nnot the photon identity.\n\n**Shields**: `Fed_Shield_1KW` (600 research, 12,665 hp in 4 cells) tiles; `Fed_CanopyShield` (10,700,\n100,556 in a 3x6) is the bow wall, two side by side for 6x6; `Fed_ArmoredShield4x4` (5,200) is bought\nas the canopy gate, not for 2,155 hp/cell. `Fed_Shield_10KW` (1,978/cell) is not bought.\n`Fed_frigate_shealds` is FrigateModule-only.\n\n**Armour**: steel 210 -> plastic 660 -> ceramic 1,760 -> `Fed_Organic_Bioplates_Small` (18,810 hp/cell\nat 4,260) -> `Fed_Organic_cristal_Small` (25,080 at 9,360). Composite, crystal and ablative ship plate\n(20,652 at 19,330) are dominated.\n\n**Engines** are warp-heavy and STL-light: `WarpEngine_2x2` (360, 468k warp) fits the Excelsior,\n`WarpEngine_3x3` (960, 1.37M) starts at the Akira (38 origins), `WarpEngine_4x4` (2,960, 3.17M) fits\nonly the Sovereign and Galaxy. Hulls: Oberth, Miranda, Excelsior (450 cells), Akira (642), Sovereign\n(1,096).",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c10-fed.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "catalogue",
+        "title": "C10 Catalogue",
+        "concept": "concept:cluster:C10",
+        "span": [
+          426,
+          1857
+        ],
+        "textSha256": "ebfae44fe1122fe05cb5f6a587d35f96bfc170e95a0a22f466b84da9fcf1e3d9",
+        "fileSha256": "e095c7cf088d779a3150e6c413197f62e2f67dbd39493f4e2cd5620c6fd0a022",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C10"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C10"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C10"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:module:WarpEngine_2x2"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c10-fed.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok2841_3fd3e8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C10"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C10"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok283x_fba403",
+      "kind": "theme",
+      "title": "C10 Theme",
+      "text": "## Theme\n\nDefence is the identity; the Federation closes once and volleys, it does not attack-run. `ShortRange`\nwhile the battery is 45° photons, `Artillery` from the 90° heavy photon and the 11,000-range beam.\nExcelsior ordering of record: plate first, then arcs, then interceptors, then block shields, canopy\nlast. A detached nacelle needs a relay: `BosonTransmiter` is a 1x1 `PowerPlant` with `Restrictions IOE`\nand `PowerRadius 4`, so it carries power onto an engine cell and relays light each other.\n\nThe line's rungs 210-10,700 are built in `designs/fed/` (16 files): Cutter, Sabre, Bulwark, Flak,\nHalberd, Rampart, Aegis, Sentinel, Shield, Phalanx, and the Akiras Spear and Lance. `LLM-Sovereign\nVanguard mk1` (1,096 cells, build 8,350, rung 11,380) adds eight 3x8 heavy photon Mk2 and 70,637 dps,\n4W 4D 2L at 90 s. The corvette pass is `LLM-Sabre Defiant` mk1-mk3 at rung 700, 1.24x / 1.20x / 1.50x.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c10-fed.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "theme",
+        "title": "C10 Theme",
+        "concept": "concept:cluster:C10",
+        "span": [
+          1859,
+          2766
+        ],
+        "textSha256": "e6c61d5c6e84764d504a6f6c1a38b61766c2ab2eaba3c0e1345414848f2356bc",
+        "fileSha256": "e095c7cf088d779a3150e6c413197f62e2f67dbd39493f4e2cd5620c6fd0a022",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C10"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C10"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c10-fed.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok2841_3fd3e8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C10"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C10"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok283y_736b09",
+      "kind": "gaps",
+      "title": "C10 Gaps",
+      "text": "## Gaps\n\nNo bomber, construction or ssp design; only 5 battleships; E4 is two carriers. 43 designs sit on\nanother race's hull.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c10-fed.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "gaps",
+        "title": "C10 Gaps",
+        "concept": "concept:cluster:C10",
+        "span": [
+          2768,
+          2894
+        ],
+        "textSha256": "3fd8c245a4f94a505f6710df8868df9fa5fcc91202bb59a4fefa9840ad0892e9",
+        "fileSha256": "e095c7cf088d779a3150e6c413197f62e2f67dbd39493f4e2cd5620c6fd0a022",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C10"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C10"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c10-fed.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok2841_3fd3e8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C10"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C10"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok283z_d115e4",
+      "kind": "tool",
+      "title": "C10 Printed by",
+      "text": "## Printed by\n\n`python3 tools/race-brief.py --race StarFleet --json`; `python3 tools/design-bill.py designs/*.design --race\nStarFleet` (on the default Klingon race every Fed module reads DEAD and every rung 0).",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c10-fed.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "printed-by",
+        "title": "C10 Printed by",
+        "concept": "concept:cluster:C10",
+        "span": [
+          2896,
+          3106
+        ],
+        "textSha256": "2df2160d1bc0a5ea0961961c1a6bc707e2f9e1c5fbe8377fb4f3de589b122f23",
+        "fileSha256": "e095c7cf088d779a3150e6c413197f62e2f67dbd39493f4e2cd5620c6fd0a022",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C10"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C10"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c10-fed.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok2841_3fd3e8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C10"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C10"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

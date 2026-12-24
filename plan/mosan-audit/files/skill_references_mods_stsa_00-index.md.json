@@ -1,0 +1,533 @@
+{
+  "file_path": "skill/references/mods/stsa/00-index.md",
+  "file_node": {
+    "id": "n_mxok6f66_683db8",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/00-index.md as graph nodes (8 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/00-index.md",
+      "sha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 12309,
+      "nodes": [
+        {
+          "id": "n_mxok6f5m_60623d",
+          "key": "star-trek-shattered-alliance-index",
+          "title": "Star Trek: Shattered Alliance - index",
+          "kind": "resource-section",
+          "textSha256": "d13b5936afcec57169d7eb161e4ca2f9cf40c810268cce6acbaf9b47f630b58f"
+        },
+        {
+          "id": "n_mxok6f5v_fd8822",
+          "key": "scope",
+          "title": "Scope",
+          "kind": "resource-section",
+          "textSha256": "866fc2bb35348f18ca956d6db41df0f0648821bb2cf4fae6848aabc1106621f3"
+        },
+        {
+          "id": "n_mxok6f5w_32de9d",
+          "key": "divergences",
+          "title": "Divergences",
+          "kind": "resource-section",
+          "textSha256": "20edea6c24f4e12a92bc22f637d2b1128417caa1c8e6b2a9a771dca361ba47f6"
+        },
+        {
+          "id": "n_mxok6f5z_27d926",
+          "key": "flags",
+          "title": "Flags",
+          "kind": "resource-section",
+          "textSha256": "cb3a8284663f969c39aac7f820371ca11a09975cbbbe2a8835824cb78d611067"
+        },
+        {
+          "id": "n_mxok6f60_565dbc",
+          "key": "where-the-data-lives",
+          "title": "Where the data lives",
+          "kind": "resource-section",
+          "textSha256": "f9ac684d58a746ee9d7b0515a51a0c25b4d41e2eb0b7301453428f4fba8e486b"
+        },
+        {
+          "id": "n_mxok6f61_8ded41",
+          "key": "inventory",
+          "title": "Inventory",
+          "kind": "inventory",
+          "textSha256": "145b06554af6e2c8f1795c6b169241459eb2b8d2af0ff211fff8392fa5c092da"
+        },
+        {
+          "id": "n_mxok6f63_6cf52a",
+          "key": "races",
+          "title": "Races",
+          "kind": "resource-section",
+          "textSha256": "247a3bb33eef0d572d47aad85572637dc3995fc5b18ecff3277bdf63cbc21869"
+        },
+        {
+          "id": "n_mxok6f64_80a5f8",
+          "key": "files",
+          "title": "Files",
+          "kind": "resource-section",
+          "textSha256": "3b6db7a51c8bb911567c242f51e6bfeebbe46d63714c71583656db3bb19084a4"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6f5m_60623d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6f5v_fd8822"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6f5w_32de9d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6f5z_27d926"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6f60_565dbc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6f61_8ded41"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6f63_6cf52a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6f64_80a5f8"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6f5m_60623d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6f5v_fd8822"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6f5w_32de9d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6f5z_27d926"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6f60_565dbc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6f61_8ded41"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6f63_6cf52a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6f64_80a5f8"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/00-index.md"
+      }
+    ]
+  },
+  "section_count": 8,
+  "sections": [
+    {
+      "id": "n_mxok6f5m_60623d",
+      "kind": "resource-section",
+      "title": "Star Trek: Shattered Alliance - index",
+      "text": "# Star Trek: Shattered Alliance - index\n\nmod: Star Trek: Shattered Alliance\nkind: index\nid: -\nscope: whole mod\n\nThe method lives in `../../../SKILL.md` (published as\n`https://crunchygremlin.github.io/stardrive-ship-lab/skill.html`). This file is data and routing only.\nIt is the mod's single entry point; read it, then the one cluster file the brief names, plus\n`ladder.md` when a price or a rung matters, and `tech-strategies.md` when the plan is the question.\n\n**Loads when:** `<game>/Mods/Star Trek/Globals.yaml` exists and its `Globals: Mod: Name:` reads\n`\"Star Trek\"` (`UseVanillaShips: false`, `UseVanillaTechs: false`). A checkout whose `Mods/` holds only\n`ExampleMod` is vanilla, and this directory does not apply to it. The check is core §10b.",
+      "meta": {
+        "path": "skill/references/mods/stsa/00-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "star-trek-shattered-alliance-index",
+        "title": "Star Trek: Shattered Alliance - index",
+        "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+        "span": [
+          0,
+          752
+        ],
+        "textSha256": "d13b5936afcec57169d7eb161e4ca2f9cf40c810268cce6acbaf9b47f630b58f",
+        "fileSha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6f66_683db8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6f5v_fd8822",
+      "kind": "resource-section",
+      "title": "Scope",
+      "text": "## Scope\n\n**Rebuild only races that can research ships.** The set is the races with a hull reach in the tree\nin v1.60.0017 (16 races); the 0014 crawl's 17-race / 99-design set is pre-0017 and must be re-flown\nbefore quoting (513 modules changed Cost/HP, see below). Four race files\nare out, and none of them gets a line:\n\n| race | why it is out |\n|---|---|\n| Remnant | the bench, not a line: it has hulls (480 and up) and its own techs, but all stock designs are broken and it flies against every rung instead of holding one (C9) |\n| Draugar | designs but no hull any reach unlocks, so it cannot build one |\n| Unknown | no designs, modules or hulls at all |\n\nDo not author a design for a race this scope excludes just to fill a table or a gap count.",
+      "meta": {
+        "path": "skill/references/mods/stsa/00-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "scope",
+        "title": "Scope",
+        "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+        "span": [
+          754,
+          1503
+        ],
+        "textSha256": "866fc2bb35348f18ca956d6db41df0f0648821bb2cf4fae6848aabc1106621f3",
+        "fileSha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6f66_683db8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6f5w_32de9d",
+      "kind": "resource-section",
+      "title": "Divergences",
+      "text": "## Divergences\n\nFive, all content.\n\n| # | what STSA changes | flags and numbers | where |\n|---|---|---|---|\n| 1 | ships and techs are the mod's own | `UseVanillaShips: false`, `UseVanillaTechs: false`: 16 races, 290 hulls, 1,979 mod + 1,916 vanilla-loadable designs (v1.60.0017). Every hull gate and every `reach` is STSA's | `notes.md`, `ladder.md` |\n| 2 | modules, weapons, buildings and races are inherited | `UseVanillaModules/Weapons/Buildings: true`, but `UseVanillaRaces: false` (0017 flipped this): a plain vanilla UID is valid and its cells, dps, mass and cost are the skill's, but its unlocking tech is STSA's, so its `reach` is not | `notes.md`, `ladder.md` |\n| 3 | each people gets a prefixed variant beside the plain UID | `Kli_`, `Fed_`, `Car_`, `Vul_`, `Bor_`, `dom_`, `Rom_`, `S8472_`: `SteelArmorSmall` 2,000 hp against `Vul_` 3,000 and `Fed_` 3,045; Klingon steel is 950 (Kli_Pla 1,045). A design names the prefixed one | `ladder.md` |\n| 4 | a tech row unlocks one module per people | `PhotonTorpedo_Mk1` hands each race a different module, so \"a tech\" is not one module and a rung is not one bill | `ladder.md`, each cluster |\n| 5 | the AI picker is off | `DisableShipPicker: true`: the AI fields its cheapest buildable ship, not its best, and that is what a design is measured against | `notes.md` |",
+      "meta": {
+        "path": "skill/references/mods/stsa/00-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "divergences",
+        "title": "Divergences",
+        "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+        "span": [
+          1505,
+          2824
+        ],
+        "textSha256": "20edea6c24f4e12a92bc22f637d2b1128417caa1c8e6b2a9a771dca361ba47f6",
+        "fileSha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6f66_683db8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6f5z_27d926",
+      "kind": "resource-section",
+      "title": "Flags",
+      "text": "## Flags\n\n`game/Mods/Star Trek/Globals.yaml`, or\n`~/Code/STSA-Ship/stardrives/stardrive1/game/Mods/Star Trek/Globals.yaml`:\n\n```\ngrep -E 'UseVanilla|DisableShipPicker|ResearchCost|LineFocusing|EnableHullPlates' \\\n  \"$HOME/Code/STSA-Ship/stardrives/stardrive1/game/Mods/Star Trek/Globals.yaml\"\n```\n\n| flag | value | consequence |\n|---|---|---|\n| `UseVanillaShips` | false | every vanilla hull UID is invalid; only the 290 STSA hulls exist (0017) |\n| `UseVanillaTechs` | false | the tech tree is STSA's; every vanilla `reach` is wrong |\n| `UseVanillaModules` | true | plain vanilla module UIDs are valid; cells, dps, mass and cost are the skill's |\n| `UseVanillaWeapons` | true | same, for weapon-type data |\n| `UseVanillaBuildings` | true | planet and station buildings are vanilla's |\n| `UseVanillaRaces` | false | race files, defaults and traits are the mod's (0017 changed from true) |\n| `EnableHullPlates` | true | hull plates enabled (0017) |\n| `MaxOpponents` | 10 | (0017; was 12) |\n| `DisableShipPicker` | true | the AI fields its cheapest buildable ship, not its best |\n| `ChangeResearchCostBasedOnSize` | true | a bigger hull costs more research, so a rung's price depends on the hull |\n| `EnableShipTechLineFocusing` | false | no line focusing; the cheapest design's bill drives research |\n\nLoading and spawn rules: `notes.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/00-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flags",
+        "title": "Flags",
+        "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+        "span": [
+          2826,
+          4162
+        ],
+        "textSha256": "cb3a8284663f969c39aac7f820371ca11a09975cbbbe2a8835824cb78d611067",
+        "fileSha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6f66_683db8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6f60_565dbc",
+      "kind": "resource-section",
+      "title": "Where the data lives",
+      "text": "## Where the data lives\n\nThe working copy is `~/Code/STSA-Ship` (deprecated repo since 2026-12-10; knowledge and tools migrated here - see `records/` below and `scripts/stsa/`). `/mnt/fire/StarDrive` is the pristine vanilla checkout and is\nnever modified. Modded installs live in `stardrives/stardriveN/` (gitignored); the committed product is\n`designs/`.\n\n| path | what it is |\n|---|---|\n| `docs/stsa-data.json` | merged dataset: designs, races, hulls, clusters, checks |\n| `docs/roster.md` | clusters x eras x roles, generated (snapshot left in the deprecated repo; inventory below carries the 0017 numbers) |\n| `docs/status.md` | broken ships, foreign hulls, dead modules, missing defaults (snapshot left in the deprecated repo; inventory below carries the 0017 numbers) |\n| `docs/lines.html` | per-race line results and the damage exchange |\n| `records/cluster-board.md` | what each cluster has, what is dead, what is next |\n| `records/race-lines.md` | the era-2 corvette pass: 18 races, 52 designs, 256 flights |\n| `records/tech-crawl.md` | the 17-race crawl: rules, bench, 99 designs, result table |\n| `records/crawl-ledger.md` | the crawl rung by rung, 99 rows across 17 races |\n| `records/*-line-plan.md` | per-race plans |\n| `~/Code/STSA-Ship/specs/bench-races.txt` | the 256-line Remnant bench spec |\n| `~/Code/STSA-Ship/specs/layouts/` | 95 `.layout` sources; `~/Code/STSA-Ship/specs/matrix/` has 7 step specs (left in the deprecated repo) |\n| `records/instrumentation-knobs.md` | every harness knob, its default and what it allows |\n| `designs/` | the committed product, by race folder (left in the deprecated repo; not migrated) |\n| `docs/designs/` | 40 published designs |\n\nCommands run from the `stardrive-ship-lab` checkout root (the `scripts/stsa/` tools take the STSA working copy as `STSA_SHIP_REPO`, default `~/Code/STSA-Ship`):\n\n```bash\npython3 scripts/stsa/stsa-scan.py --repo stardrives/stardrive1 --mod \"Star Trek\" --out docs\npython3 scripts/stsa/build-page.py                       # status page from stsa-data.json\npython3 scripts/stsa/build-lines-page.py                 # lines.html\npython3 scripts/stsa/tech-line.py --switches             # flags, gates, free set\npython3 scripts/stsa/tech-line.py --races                # every race's first rung per role\npython3 scripts/stsa/tech-line.py --race Klingon --fruit 900 --role frigate\npython3 scripts/stsa/tech-walk.py --json ~/Code/STSA-Ship/specs/tech-walk.json      # 149 budget steps\npython3 scripts/stsa/step-matrix.py --walk ~/Code/STSA-Ship/specs/tech-walk.json --steps 1-9\npython3 scripts/stsa/race-brief.py --race Cardassia --json /tmp/car.json\npython3 scripts/stsa/race-fill.py --all --dry            # the race-pass plan, no files\npython3 scripts/stsa/design-bill.py designs/*.design --race StarFleet\npython3 scripts/stsa/line-groups.py                      # research-cost groups\npython3 scripts/stsa/aar.py <run-root> --race Klingon    # after-action, per opponent\npython3 scripts/stsa/race-record.py                      # the race pass, rolled up\nbash scripts/stsa/arena-parallel.sh ~/Code/STSA-Ship/specs/matrix/step-001.txt 32 60 4\n```\n\nArena spec: one line per flight, `Attacker|Defender|tag[|wing]`, comments allowed, minimum two lines\nper map.",
+      "meta": {
+        "path": "skill/references/mods/stsa/00-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "where-the-data-lives",
+        "title": "Where the data lives",
+        "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+        "span": [
+          4164,
+          7403
+        ],
+        "textSha256": "f9ac684d58a746ee9d7b0515a51a0c25b4d41e2eb0b7301453428f4fba8e486b",
+        "fileSha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6f66_683db8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6f61_8ded41",
+      "kind": "inventory",
+      "title": "Inventory",
+      "text": "## Inventory\n\nScan of 2026-12-08, v1.60.0017 (`docs/status.md`, `docs/roster.md`):\n\n| | |\n|---|---:|\n| races | 16 |\n| hulls | 290 (291 files) |\n| mod designs | 1,979 (+1,916 vanilla) |\n| techs | 380 scanned, **368 runtime** (292 tree + 46 secret + 14 hidden + 16 free, `tech-line.py --switches`) |\n| clusters | 13 |\n| eras | 8 (`era_edges` [[0,9000],[9600,10570],[12000,12350],[13000,13000],[16000],[18000],[20000],[21000]]) |\n\nEra edges (0017, 8 eras): E1 0-9,000 · E2 9,600-10,570 · E3 12,000-12,350 · E4 13,000 · E5 16,000 · E6 18,000 · E7 20,000 · E8 21,000. (0014 had 6 eras to 21,000; era-band prose in `tech-strategies.md` predates this.)\n\nCluster numbering changed in 0017 (module-catalogue Jaccard re-scan); counts below are the 0017 scan.\nPer-cluster files `clusters/cN-*.md` still carry 0014 numbering/content — renumber/re-scan before quoting them.\n\n| cluster | races | file (0014 numbering, stale) |\n|---|---|---|\n| C1 Cordrazine | Cordrazine, Human, Vulfen | `clusters/c1-cordrazine.md` |\n| C2 Cardassia | Cardassia | `clusters/c3-cardassia.md` |\n| C3 Corsair | Corsairs | `clusters/c2-corsair.md` (shared with Draugar in 0014) |\n| C4 dominion | Dominion | `clusters/c4-dominion.md` |\n| C5 Draugar | Draugar | `clusters/c2-corsair.md` |\n| C6 FreeBorg | FreeBorg | `clusters/c5-freeborg.md` |\n| C7 Klingon | Klingon | `clusters/c6-klingon.md` |\n| C8 Orion | Orion Syndicate | `clusters/c7-orion.md` |\n| C9 Remnant | Remnant | `clusters/c8-remnant.md` |\n| C10 Romulan | Romulan | `clusters/c9-romulan.md` |\n| C11 Species8472 | Species8472 | `clusters/c11-species8472.md` |\n| C12 fed | StarFleet | `clusters/c10-fed.md` |\n| C13 vulcan | vulcan | `clusters/c11-vulcan.md` |\n\nMod-wide (0017): 189 broken designs (68 over cells + 92 unbuildable for own race, 69 overlap on removed hulls), 243 on another race's hull, 33 hulls with no unlocking tech, 9 dead\nmodules (unchanged set), 0 missing race defaults. Detail in `notes.md`.\n\nDesigns by role, all designs including broken (`role_totals`, 0017): corvette 394, frigate 315,\nstation 320, cruiser 235, capital 116, carrier 107, platform 140, battleship 81, fighter 93,\ntroop 46, freighter 42, scout 22, support 15, colony 13, bomber 16, supply 9, prototype 10,\nconstruction 4, ssp 1.\n\nRoles array (0017): colony13 battleship81 capital116 freighter42 troop46 cruiser235 carrier107\ncorvette394 frigate315 fighter93 station320 platform140 bomber16 scout22 supply9 construction4\nsupport15 prototype10 ssp1.",
+      "meta": {
+        "path": "skill/references/mods/stsa/00-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "inventory",
+        "title": "Inventory",
+        "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+        "span": [
+          7405,
+          9865
+        ],
+        "textSha256": "145b06554af6e2c8f1795c6b169241459eb2b8d2af0ff211fff8392fa5c092da",
+        "fileSha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6f66_683db8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6f63_6cf52a",
+      "kind": "resource-section",
+      "title": "Races",
+      "text": "## Races\n\n| race | `ShipType` | cluster | designs (0017) | modules (0017) |\n|---|---|---|---:|---:|\n| Cardassia | `Cardassia` | C2 | 164 | 144 |\n| Cordrazine | `Cordrazine` | C1 | 153 | 151 |\n| Corsairs | `Corsair` | C3 | 13 | 86 |\n| Dominion | `dominion` | C4 | 147 | 153 |\n| Draugar | `Draug` | C5 | 16 | 77 |\n| FreeBorg | `FreeBorg` | C6 | 192 | 170 |\n| Human | `Terran` | C1 | 374 | 210 |\n| Klingon | `Klingon` | C7 | 208 | 168 |\n| Orion Syndicate | `Corsair` | C8 | 42 | 106 |\n| Remnant | `Remnant` | C9 | 26 | 107 |\n| Romulan | `Romulan` | C10 | 124 | 157 |\n| Species8472 | `Species8472` | C11 | 77 | 102 |\n| StarFleet | `fed` | C12 | 223 | 185 |\n| Vulfen | `Vulfen` | C1 | 89 | 133 |\n| vulcan | `vulcan` | C13 | 131 | 135 |\n| Unknown | `Unknown` | - | 0 | 0 |\n\nA cluster is a **module catalogue**, not a hull family: hulls are gated per people by `UnlockedHull`\n`<ShipType>`. C1 (0017) is three races (Cordrazine, Human, Vulfen) sharing a catalogue but not chassis; 0014's C1 also held Draylok/Kulrathi/Opteris/Pollops/Ralyeh (removed in 0017).",
+      "meta": {
+        "path": "skill/references/mods/stsa/00-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "races",
+        "title": "Races",
+        "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+        "span": [
+          9867,
+          10918
+        ],
+        "textSha256": "247a3bb33eef0d572d47aad85572637dc3995fc5b18ecff3277bdf63cbc21869",
+        "fileSha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6f66_683db8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6f64_80a5f8",
+      "kind": "resource-section",
+      "title": "Files",
+      "text": "## Files\n\n| file | kind | scope |\n|---|---|---|\n| `00-index.md` | index | this file: flags, divergences, paths, inventory, races |\n| `ladder.md` | ladder | rungs, what a rung buys, cost/hp dials, plate, the built line |\n| `clusters/c1-cordrazine.md` | cluster | C1, eight races on one catalogue |\n| `clusters/c2-corsair.md` | cluster | C2, Corsairs and Draugar |\n| `clusters/c3-cardassia.md` | cluster | C3 |\n| `clusters/c4-dominion.md` | cluster | C4 |\n| `clusters/c5-freeborg.md` | cluster | C5 |\n| `clusters/c6-klingon.md` | cluster | C6 |\n| `clusters/c7-orion.md` | cluster | C7 |\n| `clusters/c8-remnant.md` | cluster | C8, the bench |\n| `clusters/c9-romulan.md` | cluster | C9 |\n| `clusters/c10-fed.md` | cluster | C10, StarFleet |\n| `clusters/c11-vulcan.md` | cluster | C11 in 0014 numbering (0017 C13), stale |\n| `clusters/c11-species8472.md` | cluster | C11 in 0017 numbering, Species8472 (written 2026-12-11) |\n| `tech-strategies.md` | tech-strategies | the mod's research strategies ST1-ST11, from the crawl and line logs |\n| `notes.md` | notes | loading, dataset caveats, dead content, what is missing |\n| `records/*.md` | records | full STSA-Ship knowledge migrated 2026-12-10 (crawl, line plans, orbital lines/doctrine, planet rig, instrumentation knobs, bridge/backfill rule in `line-variance.md`, E4 fill, feature request #568); designs/layouts left in the deprecated `~/Code/STSA-Ship` |",
+      "meta": {
+        "path": "skill/references/mods/stsa/00-index.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "files",
+        "title": "Files",
+        "concept": "concept:file:skill__references__mods__stsa__00-index.md",
+        "span": [
+          10920,
+          12323
+        ],
+        "textSha256": "3b6db7a51c8bb911567c242f51e6bfeebbe46d63714c71583656db3bb19084a4",
+        "fileSha256": "107919c11c7f16e00a774930dda0278ffeb4d9eeb6fa6d9ad2d96b1be2a91b64",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/00-index.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6f66_683db8"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__00-index.md"
+        }
+      ]
+    }
+  ]
+}

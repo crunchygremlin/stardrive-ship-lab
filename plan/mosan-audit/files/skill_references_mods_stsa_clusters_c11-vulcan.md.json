@@ -1,0 +1,419 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c11-vulcan.md",
+  "file_node": {
+    "id": "n_mxok28hl_774f97",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c11-vulcan.md as graph nodes (6 nodes, coverage 99.5%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c11-vulcan.md",
+      "sha256": "1c762b78da38dd90e11ef48c2c15c699262a4431c00c6c3fe3f9fd3109c1d330",
+      "source": "llm-plan",
+      "plan": "plan.json",
+      "coveragePct": 99.5,
+      "coveredChars": 2048,
+      "nodes": [
+        {
+          "id": "n_mxok28h6_c3100a",
+          "key": "identity",
+          "title": "C11 cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "a8a47b54de86d321870b94c52b6435d00b91e59d2769a89981a21d796704b0a8"
+        },
+        {
+          "id": "n_mxok28he_6a2d60",
+          "key": "numbers",
+          "title": "C11 Numbers",
+          "kind": "inventory",
+          "textSha256": "2f022f8be12d7b754cc32b102b5e2253f4acccb7eaee41ac8e875f0048a8288f"
+        },
+        {
+          "id": "n_mxok28hg_8227f0",
+          "key": "catalogue",
+          "title": "C11 Catalogue",
+          "kind": "observation",
+          "textSha256": "c0fa89ab8a4a90ef2c73fe07349c3a225cb2376a1d65a87e1f0667bda9961858"
+        },
+        {
+          "id": "n_mxok28hh_894a4a",
+          "key": "theme",
+          "title": "C11 Theme",
+          "kind": "theme",
+          "textSha256": "5fbe772ab40c2946ced1b2cc63dd8ff1a21a964515b99820dc61b12390553c3e"
+        },
+        {
+          "id": "n_mxok28hj_1432fb",
+          "key": "gaps",
+          "title": "C11 Gaps",
+          "kind": "gaps",
+          "textSha256": "ce8518ad223ee6cf621ce43a1563523b4834bd0376feff0fb8bdc8d4071d79c7"
+        },
+        {
+          "id": "n_mxok28hk_75bf20",
+          "key": "printed-by",
+          "title": "C11 Printed by",
+          "kind": "tool",
+          "textSha256": "d7ef2499676788ae798606e878ec809ad4f8dd0d47eeef1d6d67be5c42c321f9"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok28h6_c3100a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok28he_6a2d60"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok28hg_8227f0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok28hh_894a4a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok28hj_1432fb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok28hk_75bf20"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok28h6_c3100a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok28he_6a2d60"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok28hg_8227f0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok28hh_894a4a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok28hj_1432fb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok28hk_75bf20"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c11-vulcan.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok28h6_c3100a",
+      "kind": "cluster-scope",
+      "title": "C11 cluster identity and scope",
+      "text": "# STSA / C11 vulcan - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C11\nscope: vulcan\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c11-vulcan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "identity",
+        "title": "C11 cluster identity and scope",
+        "concept": "concept:cluster:C11",
+        "span": [
+          0,
+          151
+        ],
+        "textSha256": "a8a47b54de86d321870b94c52b6435d00b91e59d2769a89981a21d796704b0a8",
+        "fileSha256": "1c762b78da38dd90e11ef48c2c15c699262a4431c00c6c3fe3f9fd3109c1d330",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C11"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c11-vulcan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok28hl_774f97"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C11"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok28he_6a2d60",
+      "kind": "inventory",
+      "title": "C11 Numbers",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 113 |\n| broken | 0 |\n| on another race's hull | 46 |\n| by era (E1..E6) | 85 · 6 · 4 · 2 · 14 · 2 |\n| roles present | 14 of 19 |\n| race | vulcan (`ShipType vulcan`), 125 modules |\n\nAbsent roles: bomber, construction, prototype, ssp, supply.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c11-vulcan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "numbers",
+        "title": "C11 Numbers",
+        "concept": "concept:cluster:C11",
+        "span": [
+          153,
+          433
+        ],
+        "textSha256": "2f022f8be12d7b754cc32b102b5e2253f4acccb7eaee41ac8e875f0048a8288f",
+        "fileSha256": "1c762b78da38dd90e11ef48c2c15c699262a4431c00c6c3fe3f9fd3109c1d330",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C11"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C11"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c11-vulcan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok28hl_774f97"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C11"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C11"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok28hg_8227f0",
+      "kind": "observation",
+      "title": "C11 Catalogue",
+      "text": "## Catalogue\n\nThe armour race: `Vul_ablative_ship_armor_Small` 21,739 hp/cell at 19,330; even\n`Vul_Ceramic_Armor_Small` is 4,290/cell at 1,760 against the generic 3,250, with Skilled Engineers\n(+20 % module hp) and no cost modifier.\n\nGuns are cannon-first: `vul_phased_cannon` (2x2, **180°**, 92 dps/cell, 4,400) is the wide-arc mount by\nthe 480 rung. `vul_particalPhasor_beam_mk1` is 103 dps/cell at 6,600 but **15°** - a bow lance only;\nmk2 110/cell, 8,800, same 15°. `vul_energy_torpedo_mk1` 870/cell at 700.\n\n21 hulls, the most of any race: Hellis 68 / Minta 46 at 100, Taurik 196 and Ktra 188 at 480, Mirres 342\nat 1,380, Tran 678 at 4,880, Trankis 962 at 11,380.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c11-vulcan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "catalogue",
+        "title": "C11 Catalogue",
+        "concept": "concept:cluster:C11",
+        "span": [
+          435,
+          1103
+        ],
+        "textSha256": "c0fa89ab8a4a90ef2c73fe07349c3a225cb2376a1d65a87e1f0667bda9961858",
+        "fileSha256": "1c762b78da38dd90e11ef48c2c15c699262a4431c00c6c3fe3f9fd3109c1d330",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C11"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C11"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C11"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c11-vulcan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok28hl_774f97"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C11"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C11"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok28hh_894a4a",
+      "kind": "theme",
+      "title": "C11 Theme",
+      "text": "## Theme\n\nCeramo-plated 180° cannon ships at `ShortRange`, closing to 4,400 and holding; the lance is a refit for\na bow-on hull, torpedoes the finisher, and neither replaces the cannon. `Logic and Discipline` is +10 %\nresearch, -10 % maintenance, so the quicker lab goes on plate, not a second gun family.\n\nBuilt: `LLM-Minta Vanguard mk1` (46 cells, rung 510, build 230) 0W 0D 4L; `LLM-Taurik Lance mk1` (196\ncells, rung 510, build 1,278) 0W 0D 4L with 5,121 dps; `LLM-Taurik Lance mk2` (25 x\n`MissileLauncher1x3`, 1,312 dps at 13,000, rung 510) 69.7 % against the Ancient Frigate but zero damage\nto either opponent. Corvette pass `LLM-Sehlat Sovar` mk1-mk3 at rung 700, 1.98x / 1.33x / 1.18x.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c11-vulcan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "theme",
+        "title": "C11 Theme",
+        "concept": "concept:cluster:C11",
+        "span": [
+          1105,
+          1798
+        ],
+        "textSha256": "5fbe772ab40c2946ced1b2cc63dd8ff1a21a964515b99820dc61b12390553c3e",
+        "fileSha256": "1c762b78da38dd90e11ef48c2c15c699262a4431c00c6c3fe3f9fd3109c1d330",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C11"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C11"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c11-vulcan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok28hl_774f97"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C11"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C11"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok28hj_1432fb",
+      "kind": "gaps",
+      "title": "C11 Gaps",
+      "text": "## Gaps\n\nNo bomber, construction, supply or prototype design; E4 has two ships. 46 designs sit on another\nrace's hull, the largest foreign share after C1 and C5.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c11-vulcan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "gaps",
+        "title": "C11 Gaps",
+        "concept": "concept:cluster:C11",
+        "span": [
+          1800,
+          1961
+        ],
+        "textSha256": "ce8518ad223ee6cf621ce43a1563523b4834bd0376feff0fb8bdc8d4071d79c7",
+        "fileSha256": "1c762b78da38dd90e11ef48c2c15c699262a4431c00c6c3fe3f9fd3109c1d330",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C11"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C11"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c11-vulcan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok28hl_774f97"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C11"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C11"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok28hk_75bf20",
+      "kind": "tool",
+      "title": "C11 Printed by",
+      "text": "## Printed by\n\n`python3 tools/race-brief.py --race vulcan --json`; `specs/vulcan-line-plan.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c11-vulcan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "printed-by",
+        "title": "C11 Printed by",
+        "concept": "concept:cluster:C11",
+        "span": [
+          1963,
+          2058
+        ],
+        "textSha256": "d7ef2499676788ae798606e878ec809ad4f8dd0d47eeef1d6d67be5c42c321f9",
+        "fileSha256": "1c762b78da38dd90e11ef48c2c15c699262a4431c00c6c3fe3f9fd3109c1d330",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C11"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C11"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c11-vulcan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok28hl_774f97"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C11"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C11"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

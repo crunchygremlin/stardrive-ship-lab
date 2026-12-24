@@ -1,0 +1,84 @@
+{
+  "file_path": "skill/references/strategies/s2-ordnance-standoff.md",
+  "file_node": {
+    "id": "n_mxok6l4w_95d11f",
+    "kind": "resource-file-graph",
+    "text": "skill/references/strategies/s2-ordnance-standoff.md as graph nodes (1 nodes, coverage 100%).",
+    "meta": {
+      "path": "skill/references/strategies/s2-ordnance-standoff.md",
+      "sha256": "0d23407d3c9139e360439de871580f37ffb06e2da4caf23d5bd4894949a4fc1e",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 100,
+      "coveredChars": 4337,
+      "nodes": [
+        {
+          "id": "n_mxok6l4q_35d908",
+          "key": "content",
+          "title": "skill/references/strategies/s2-ordnance-standoff.md",
+          "kind": "resource-section",
+          "textSha256": "8140b0c9eef3d445610d81c63a24405e0441fbf3e44c20befbaec524c935328b"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6l4q_35d908"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6l4q_35d908"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/strategies/s2-ordnance-standoff.md"
+      }
+    ]
+  },
+  "section_count": 1,
+  "sections": [
+    {
+      "id": "n_mxok6l4q_35d908",
+      "kind": "resource-section",
+      "title": "skill/references/strategies/s2-ordnance-standoff.md",
+      "text": "# S2 - ordnance standoff\n\nstrategy: S2\nstatus: measured (E1 flown 2026-12-04) - the best strategy in the E1 field\nconcept: refuse contact. Buy the longest launcher the tree has and shoot from outside the other ship's envelope.\n\nprimary:   ordnance\nsecondary: defence\ntertiary:  power (and the magazine, which is bought with cells, not research)\n\nratios (frigate, `LLM E1 Standoff`, 108 cells):\n\n| cluster | cells | share |\n|---|---:|---:|\n| ordnance (6 x `LRMmk1`) | 24 | 22 % |\n| magazine (2 x `OrdnanceLockerSmall`) | 2 | 2 % |\n| defence (4 x `Shield_1KW` + armour) | 44 | 41 % |\n| power (3 x `Fusion Reactor`) | 12 | 11 % |\n| engines + command + conduit | 15 | 14 % |\n\nwhy\n- **Range is the one lever that beats tonnage**: the 18,000 launcher beats the 13,000 alpha ship\n  (0.53), which beats the 9,100 brawler without being hit. The missile boat lands 100 % of its damage\n  from beyond 8,000 in 24 of 25 fights. (ARCHETYPES §2, M5.)\n- **The magazine is a cell budget, not research**: `ordMax 72` empties six `LRMmk1` in 22 s, so the\n  first E1 change is two lockers (44 ordnance) in place of two armour cells - ammo time 21.8 s ->\n  35.2 s on the same hull.\n- **Defence is a time purchase**: four shields hold the flank the `BroadsideLeft` stance presents,\n  and the ship's own damage is unchanged by them. (ARCHETYPES §11-12.)\n- **The launcher hull scales while the gun hull does not**: adding cells to a gun cruiser buys more\n  of the same 7,700-9,100 exchange; adding cells to a launcher cruiser buys more salvoes from outside\n  every gun envelope.\n\nships\n\n| rung | design | hull | cells | bill (locked) | status | E1 same-rung L |\n|---|---|---|---:|---|---|---|\n| frigate | `LLM E1 Standoff` | Terran/Heavy Gunboat | 108 | 2,410 (`MissileTurret` set) | flown | 1.37 (1/4) |\n| frigate+ | `LLM Broadside LRM` | Terran/Heavy Gunboat | 108 | 2,410 | measured earlier: 0.92 vs `b3c6` | not in E1 |\n| cruiser | `LLM E1 Missile Cruiser` | Terran/LightCruiser | 270 | 1,680 hull + 820 launcher node | flown | **0.00 (4/4)** |\n\nresearch order (the picker's order, cheapest locked bill first)\n1. `SpaceWeapons` 50 -> `RocketLauncher`; `MissileTheory` 380 -> `MissileLauncher1x3`.\n2. `OrdnanceDevelopment` 500 + `LargeOrdStorage` 650 -> the launcher's ammo plumbing; `MissileTurret`\n   820 -> `LRMmk1` (13,000). Lands `LLM E1 Standoff` at 2,410.\n3. `Cruisers` 1,200 -> `Terran/LightCruiser` (reach 1,680). Lands `LLM E1 Missile Cruiser`.\n4. `WarheadDevelopment` 800 -> the warhead step; `HeavyShields` 1,500 -> `Shield_10KW` for the next\n   hull, not this one (3x3 does not fit the frigate wall).\n5. `Fleet Supply` 500 -> the supply bay (logistics, not a combat rung).\n6. `MicroTorpedo` 860 -> `MicroTorpedo` (14,000); no ship built yet - the next launcher rung after\n   `LRMmk1` and the one that competes with `ArmoredMissile` (18,000).\n7. `ArmoredMissile` at reach 2,410, one node up from the launcher set - the same bill, no extra\n   research, and the ship E2 installs.\n\nmeasured (E1 field, tag `e1` / `e1bench`, arena `arena-20261204-071817.json`)\n- `LLM E1 Standoff`: same-rung 1.37 median, 1 of 4 won. It beat the brawler 0.00 (killed it before it\n  closed) and lost the return 1.73; it beat the gunline 0.68 / 0.78. vs `b2c5` 1.35 L / 0.24 W;\n  vs `b3c6` 1.40 L / 0.93 L.\n- `LLM E1 Missile Cruiser`: same-rung **0.00 median, 4 of 4 won**, and 0 damage taken in two of them.\n  Beat the kinetic cruiser 0.00 / 0.50 and the beam cruiser 0.00 / 0.00. vs `b2c5` 0.00 / 0.00 W;\n  vs `b3c6` 0.60 L / 0.54 L.\n- Reading: at 108 cells the launcher line is a coin flip - the brawler closed and won the exchange in\n  one seat, the launcher killed it before it closed in the other; at 270 cells it is a shutout. The\n  frigate's limit is salvoes, not range: 6 launchers and 116 ordnance is 35 s of fire.\n\nevolution\n- **Next build is a bigger magazine, not a bigger gun**: the cruiser carries 18 x `LRMmk1` and 1,096\n  ordnance; the E2 should trade 4-6 launchers for `OrdnanceLocker` blocks and re-fly the brawler\n  pair. The mechanism to beat is the one loss: the brawler that closes.\n- **The `ArmoredMissile` rung (18,000, 2,410) has not been flown in E1.** Install it as the third\n  ship of the line once the picker would buy it - it is the same cluster and one node up.\n- Re-open if `LRMmk1` range, `OrdnanceLocker` capacity or the shields move.",
+      "meta": {
+        "path": "skill/references/strategies/s2-ordnance-standoff.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "content",
+        "title": "skill/references/strategies/s2-ordnance-standoff.md",
+        "concept": "concept:file:skill__references__strategies__s2-ordnance-standoff.md",
+        "span": [
+          0,
+          4337
+        ],
+        "textSha256": "8140b0c9eef3d445610d81c63a24405e0441fbf3e44c20befbaec524c935328b",
+        "fileSha256": "0d23407d3c9139e360439de871580f37ffb06e2da4caf23d5bd4894949a4fc1e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__s2-ordnance-standoff.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/s2-ordnance-standoff.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6l4w_95d11f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__s2-ordnance-standoff.md"
+        }
+      ]
+    }
+  ]
+}

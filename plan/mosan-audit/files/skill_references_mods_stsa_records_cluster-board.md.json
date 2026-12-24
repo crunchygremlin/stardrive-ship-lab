@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/mods/stsa/records/cluster-board.md",
+  "file_node": {
+    "id": "n_mxok6fwp_aa28d2",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/cluster-board.md as graph nodes (5 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/cluster-board.md",
+      "sha256": "c595b76ef7e93c3367b0167f16444f7094ac14b70f832f3a63bd8c5661bf5d04",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 7861,
+      "nodes": [
+        {
+          "id": "n_mxok6fwa_2553b8",
+          "key": "cluster-build-board",
+          "title": "Cluster build board",
+          "kind": "resource-section",
+          "textSha256": "8409838a982d8ed2ad0a81c9eb7a9ab65299a5387d626fddb78099682260851c"
+        },
+        {
+          "id": "n_mxok6fwj_2d8884",
+          "key": "what-exists",
+          "title": "What exists",
+          "kind": "resource-section",
+          "textSha256": "633a56984e3c47fdd555e842dba68cf3ff646c4f27675cf3891337bb72392504"
+        },
+        {
+          "id": "n_mxok6fwl_6c465a",
+          "key": "era-is-a-reach-cost-not-a-tech-s-own-price",
+          "title": "Era is a reach cost, not a tech's own price",
+          "kind": "resource-section",
+          "textSha256": "8179df5ad8912aff5b0cce89abd81920b117a4885ca4cb6978d176e33d9fa87c"
+        },
+        {
+          "id": "n_mxok6fwm_f58a64",
+          "key": "build-order",
+          "title": "Build order",
+          "kind": "resource-section",
+          "textSha256": "0bec22e1e1e1c9842acf59af7c70b0e4a89bf4a3af8a04d839ed73a1266840a2"
+        },
+        {
+          "id": "n_mxok6fwn_4a5bcb",
+          "key": "blocker-there-is-no-stsa-packer",
+          "title": "Blocker: there is no STSA packer",
+          "kind": "resource-section",
+          "textSha256": "79a479dbb3ba99bed72935529606ad287e3ae22263353dafc9f59126406e774a"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fwa_2553b8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fwj_2d8884"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fwl_6c465a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fwm_f58a64"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fwn_4a5bcb"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fwa_2553b8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fwj_2d8884"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fwl_6c465a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fwm_f58a64"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fwn_4a5bcb"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/cluster-board.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6fwa_2553b8",
+      "kind": "resource-section",
+      "title": "Cluster build board",
+      "text": "# Cluster build board\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\n> **0017 superseded (2026-12-08).** The STSA mod moved 0014 → 0017: races 21→16\n> (Draylok/Kulrathi/Opteris/Pollops/Ralyeh removed, Species8472 added), hulls\n> 352→290, clusters 11→13, techs 380 scanned / 368 runtime, eras 6→8, and 513\n> modules changed Cost/HP (rebalance). Counts and per-era tables below are the\n> 0014 crawl. Do not quote them as current; regenerate with\n> `scripts/stsa/stsa-scan.py` + `scripts/stsa/build-page.py` and re-fly crawl/race-line/orbital\n> results before trusting any price, rung, or exchange figure on this page.\n> (`docs/stsa-data.json` / `docs/status.md` / `docs/roster.md` are the 0017 survey.)\n\nExamination of the mod as shipped (2,099 designs, 21 races, 352 hulls), from\n`docs/stsa-data.json`, plus the tech files. This is the map for building: what each\ncluster already has, what is dead, and what to build next.\n\nRegenerate the numbers with `scripts/stsa/stsa-scan.py` + `scripts/stsa/build-page.py`; do not quote\nthis page after content changes.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cluster-board.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "cluster-build-board",
+        "title": "Cluster build board",
+        "concept": "concept:file:skill__references__mods__stsa__records__cluster-board.md",
+        "span": [
+          0,
+          1169
+        ],
+        "textSha256": "8409838a982d8ed2ad0a81c9eb7a9ab65299a5387d626fddb78099682260851c",
+        "fileSha256": "c595b76ef7e93c3367b0167f16444f7094ac14b70f832f3a63bd8c5661bf5d04",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cluster-board.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fwp_aa28d2"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fwj_2d8884",
+      "kind": "resource-section",
+      "title": "What exists",
+      "text": "## What exists\n\nBuildable designs only (broken = unbuildable for its own race, or over its hull's cells).\n\n| cluster | races | designs | broken | foreign | buildable by era (E1..E6) |\n|---|---|---|---|---|---|\n| C1 Cordrazine | 8 vanilla | 1152 | 43 | 466 | 737 · 85 · 33 · 7 · 164 · 83 |\n| C2 Corsair | Corsairs, Draugar | 29 | 25 | 28 | 3 · 1 · – · – · – · – |\n| C3 Cardassia | Cardassia | 134 | 1 | 10 | 87 · 14 · 6 · 0 · 24 · 2 |\n| C4 dominion | Dominion | 116 | 1 | 6 | 86 · 5 · 2 · 0 · 15 · 7 |\n| C5 FreeBorg | FreeBorg | 164 | 1 | 164 | 106 · 12 · 10 · 3 · 25 · 7 |\n| C6 Klingon | Klingon | 89 | 1 | 5 | 58 · 10 · 5 · 0 · 9 · 6 |\n| C7 Corsair | Orion Syndicate | 17 | 9 | 14 | 4 · – · 2 · – · 1 · 1 |\n| C8 Remnant | Remnant | 22 | 22 | 0 | none |\n| C9 Romulan | Romulan | 97 | 1 | 7 | 66 · 2 · 5 · 2 · 18 · 3 |\n| C10 fed | StarFleet | 170 | 17 | 43 | 107 · 6 · 12 · 2 · 17 · 9 |\n| C11 vulcan | vulcan | 109 | 0 | 46 | 83 · 6 · 4 · 0 · 14 · 2 |\n\nMod-wide, buildable designs by role and era:\n\n```\nrole            E1   E2   E3   E4   E5   E6  total\nbattleship      28    2    3    4   25   14     76\nbomber          10    0    0    0    1    1     12\ncapital          3    1   26    3   23   33     89\ncarrier         40   20    5    6   39   43    153\ncolony          21    0    0    0    0    0     21\nconstruction     9    0    0    0    0    0      9\ncorvette       324    0    4    1   26    8    363\ncruiser        119   55    7    0   57    9    247\nfighter        103    0    0    0    5    0    108\nfreighter       63    0    0    0    0    0     63\nfrigate        255   13    5    0   50    7    330\nplatform        70   13    3    0   11    0     97\nscout           27    0    0    0    0    0     27\nstation        180   25   25    0   45    4    279\nsupply          19    0    0    0    0    0     19\nsupport         20    0    0    0    0    0     20\ntroop           17    0    0    0    0    0     17\ntroopShip       24   12    1    0    5    0     42\n```\n\nThree facts drive the whole plan:\n\n1. **E4 is the empty rung.** 18 buildable designs across the entire mod, and only 7 of\n   them in a major cluster (C5 3, C9 2, C10 2). Klingon, Cardassia, Dominion and vulcan\n   have **none**.\n2. **Every civil role stops at E1.** Bomber (10 of 12 at E1), scout (27, all E1), supply\n   (19, all E1), construction (9, all E1), colony (21, all E1), troop (17, all E1). No\n   cluster ever builds a second-era one.\n3. **C8 is not broken, it is event content.** All 22 Remnant designs mount\n   `AncientArmor*`, `AncientShield*`, `Remnant*` — the `Technology/Secret/` branch. A\n   secret tech is not on the research tree at all (it arrives by event/derelict), so\n   \"unbuildable for its race\" is the wrong label for Remnant. Do not \"fix\" these by\n   swapping modules; Remnant is meant to field what nobody can research.\n   C2 (25 of 29) and C7 (9 of 17) are the genuinely broken ones, for the same reason:\n   their Corsair/Draugar/Orion designs mount other factions' modules (Ancient, Crystal\n   Armour, DarkMatterCannon, `Pirate*`).",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cluster-board.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-exists",
+        "title": "What exists",
+        "concept": "concept:file:skill__references__mods__stsa__records__cluster-board.md",
+        "span": [
+          1171,
+          4208
+        ],
+        "textSha256": "633a56984e3c47fdd555e842dba68cf3ff646c4f27675cf3891337bb72392504",
+        "fileSha256": "c595b76ef7e93c3367b0167f16444f7094ac14b70f832f3a63bd8c5661bf5d04",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cluster-board.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fwp_aa28d2"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fwl_6c465a",
+      "kind": "resource-section",
+      "title": "Era is a reach cost, not a tech's own price",
+      "text": "## Era is a reach cost, not a tech's own price\n\n`last` in the scan is the **reach cost of the deepest tech in the design's bill** — the\ncheapest cumulative research path to it from the free nodes, with secret nodes costing\nnothing on that axis (`reach_costs` in `era-scan.py`). Designs are then banded with the\nsix seams `[0–9600] [9600–13000] [13000–16000] [16000–20000] [20000–21000] [21000+]`.\n\nConsequences for building:\n\n- A design does not become E4 by being expensive. It becomes E4 when its bill contains a\n  node whose reach is 16,000–19,999. Existing examples: `BirdOfDeath mk4a` last 19,120,\n  Klingon star base last 19,720.\n- The E4 step is a **signature-weapon tier**, not a hull tier: every researchable hull\n  unlocks inside E1 (304 of 318 unlocked hulls are E1 by unlock tech). Observed reach\n  tiers: 12,340 (`Kling_TriTorpedoMk2`, `Fed_QuantumTorpedo_Mk2`, `dom_advanced_energy_torpoedo_mk2`),\n  14,400 (`AC`), 15,200 (`Hellstorm`), 16,350 (`Assault_Cannon_Type20`),\n  **18,200 (`Fed_Photonstorm`, `Klingon_cloaked_torpedo`, `cardassian_prototype_torpedo`,\n  `dom_torpedo_BARAGE`, `vul_torpedo_BARAGE`, `gravametric_torpedo_mk3`, `singlarity_torpedo`)**,\n  20,900 (`ACAP`), 21,700 (`LightningStormMiss`), 22,600+ (endgame).\n- `Klingon_cloaked_torpedo` (2x6, `O`, 1,000 ordnance) is mounted by **zero** designs.\n  So are most of the 18,200 tier. The races' own signature weapons are sitting unused\n  while their lines jump E3 → E5.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cluster-board.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "era-is-a-reach-cost-not-a-tech-s-own-price",
+        "title": "Era is a reach cost, not a tech's own price",
+        "concept": "concept:file:skill__references__mods__stsa__records__cluster-board.md",
+        "span": [
+          4210,
+          5658
+        ],
+        "textSha256": "8179df5ad8912aff5b0cce89abd81920b117a4885ca4cb6978d176e33d9fa87c",
+        "fileSha256": "c595b76ef7e93c3367b0167f16444f7094ac14b70f832f3a63bd8c5661bf5d04",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cluster-board.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fwp_aa28d2"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fwm_f58a64",
+      "kind": "resource-section",
+      "title": "Build order",
+      "text": "## Build order\n\n1. **C6 Klingon, E4 battleship (`BirdOfDeath mk2b`).** The BirdOfDeath line is\n   mk2 (E3) → mk3/mk4 (E5) with nothing between; the hull is the right one and the\n   cloaked torpedo is its own tier weapon and unused. First target.\n2. **C3 Cardassia, C4 Dominion, C11 vulcan — any E4 combat ship.** All three have zero\n   E4. Cardassia has no battleship at all; Dominion and vulcan no bomber; each one's\n   18,200-tier torpedo gives the step.\n3. **C10 StarFleet, E4 non-carrier.** E4 is two carriers (`Terran-Fed-Nebula mk2/mk2a`).\n   StarFleet has no bomber, no construction ship and no troop design at any era, and 5\n   battleships total.\n4. **C2 Corsair rebuild.** 25 of 29 broken, only 4 buildable, stops at E2. This is\n   content policy first (which modules a pirate faction may mount once the `Pirate*` and\n   Ancient modules are removed), design second. Also the only cluster that never built\n   10 of the roles.\n5. **Civil roles at E2+.** One line each, in the cluster with the most hulls to spare —\n   nothing anywhere covers scout/supply/construction/colony/troop/bomber after E1.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cluster-board.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "build-order",
+        "title": "Build order",
+        "concept": "concept:file:skill__references__mods__stsa__records__cluster-board.md",
+        "span": [
+          5660,
+          6764
+        ],
+        "textSha256": "0bec22e1e1e1c9842acf59af7c70b0e4a89bf4a3af8a04d839ed73a1266840a2",
+        "fileSha256": "c595b76ef7e93c3367b0167f16444f7094ac14b70f832f3a63bd8c5661bf5d04",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cluster-board.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fwp_aa28d2"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fwn_4a5bcb",
+      "kind": "resource-section",
+      "title": "Blocker: there is no STSA packer",
+      "text": "## Blocker: there is no STSA packer\n\nDoing (1) by hand hits two walls:\n\n- **Hulls are packed to 100%.** `BirdOfDeath mk2` is 178 modules on 724 of 725 cells,\n  `Vorcha` 358/358, `SuQ'Jagh` 280/280, `Fek'Lhr` 438/438. A refit therefore has to be an\n  equal-footprint swap: `Klingon_cloaked_torpedo` is 2x6 and nothing on the hull is 2x6\n  (the closest are `Kling_TriTorpedoMk1` 2x3, `Kling_PhotonTorpedoMk2` 2x5,\n  `Kling_HeavyPhotonTorpedoMk1` 3x6). Layout and power routing have to be redone.\n- **`mkdesign.py` cannot be reused.** It is hardcoded to `/mnt/fire/StarDrive`\n  (`ROOT`, `game/Content/Hulls`, `game/Content/ShipDesigns/Prototypes`) and reads\n  `combat-data/catalog.txt`, dumped from vanilla content, so it has no STSA module\n  footprints. It would need a catalogue generated from `Mods/Star Trek/ShipModules`\n  and a mod-aware content root.\n\nUntil one of those exists, author in the in-game yard (`scripts/stsa/launch.sh 1`) and copy the\nresult out of the prefix's `Saved Designs` into `Mods/Star Trek/ShipDesigns/<race>/` —\nthat is the only path that keeps placement, power and fit honest.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cluster-board.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "blocker-there-is-no-stsa-packer",
+        "title": "Blocker: there is no STSA packer",
+        "concept": "concept:file:skill__references__mods__stsa__records__cluster-board.md",
+        "span": [
+          6766,
+          7869
+        ],
+        "textSha256": "79a479dbb3ba99bed72935529606ad287e3ae22263353dafc9f59126406e774a",
+        "fileSha256": "c595b76ef7e93c3367b0167f16444f7094ac14b70f832f3a63bd8c5661bf5d04",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cluster-board.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fwp_aa28d2"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__cluster-board.md"
+        }
+      ]
+    }
+  ]
+}

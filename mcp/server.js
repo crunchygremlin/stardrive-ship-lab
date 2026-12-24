@@ -22,7 +22,7 @@ const liveLog = require("./live-log");
 let live = null;
 
 const PROTOCOL_VERSION = "2024-11-05";
-const SERVER_INFO = { name: "stardrive-ship-lab", version: "0.3.0" };
+const SERVER_INFO = { name: "stardrive-ship-lab", version: "0.5.0" };
 const SENTINEL = "SHIPLAB-MCP-v1";
 const DEFAULT_GAME_DIR = "/mnt/fire/StarDrive/game";
 
@@ -33,7 +33,7 @@ const ROUTE = [
   "2. Call shiplab_mod_detect before reading any number.",
   "3. Read the shipbuild process: shiplab_query tag=shipbuild-process (the hub), then shiplab_query related_to=<hub id> depth=2 limit=50. Follow the steps in order; the process is nodes, not this text.",
   "4. Search Mosan first before you wing a decision: query the hull, cluster or module you work on and read kind=rule, kind=gotcha and kind=decision, or call shiplab_step_check step=<slug>. Tool descriptions are the hard rules; nodes are working suggestions/WIP. If no node covers the case and you wing it, save a node tagged wip with what you did and the result, linked to the step.",
-  "5. Save each discovery and build decision with shiplab_rule, shiplab_note (kind=decision: the choice, why, the rejected option), shiplab_check_log or shiplab_state as soon as it is kept, during the work; NODE RULE: one idea, one command, one concept or one query per node - split a multi-point rule into separate nodes; attach each node to a step with step=<slug> or edges=[{rel,dst}]. Keep the live plan current with shiplab_plan at the start and whenever the plan changes: write the plan steps and name the Mosan information used or added (live log IDs like q1, nr1 or nw1, and node IDs n_...), and pass refs=[...] so the log marks those entries. Every shiplab call is recorded in the live log (.mosan/live/current.md; watch with tail -f; last 3 logs kept).",
+  "5. Save each discovery and build decision with shiplab_rule, shiplab_note (kind=decision: the choice, why, the rejected option), shiplab_check_log or shiplab_state as soon as it is kept, during the work; NODE RULE: one idea, one command, one concept or one query per node - split a multi-point rule into separate nodes; attach each node to a step with step=<slug> or edges=[{rel,dst}]. Keep the live plan current with shiplab_plan at the start and whenever the plan changes: write the plan steps and name the Mosan information used or added (live log IDs like q1, nr1 or nw1, and node IDs n_...), and pass refs=[...] so the log marks those entries. Every shiplab call is recorded in the live log (.mosan/live/current.md; watch with tail -f; last 3 logs kept). Plan mode: for a multi-step build or idea, write plan and milestones (done_when proof, status) in shiplab_state before work; work the current milestone and mark it done only when its done_when proof passes. Role calls: the final state with a current milestone includes playtest {goals, achieved, evidence} then director {decision: advance|hold, reason}. ",
   "6. Change the process by adding nodes and edges: new step = shiplab_note kind=procedure with tag step:<slug> and a part_of edge to the hub; connect existing nodes with shiplab_link; replace a node with a new node that supersedes it.",
   "7. End with the lab closeout and review notes.",
 ].join(" ");
@@ -119,7 +119,7 @@ function buildTools() {
     {
       name: "shiplab_state",
       description:
-        "Saves your current build state so the next session can resume. Without this, the next session starts blind and repeats work. NODE RULE: one idea, one command, one concept or one query per node; a design-state node holds one design's state only, so keep rules and notes in their own nodes. Fields: step, next, last_result, active_files, invariants, open_questions, goal, blocked, meta. Ship fields: hull, race, cluster, design_name, gate. Use design arg for per-design state.",
+        "Saves your current build state so the next session can resume. Without this, the next session starts blind and repeats work. NODE RULE: one idea, one command, one concept or one query per node; a design-state node holds one design's state only, so keep rules and notes in their own nodes. Fields: step, next, last_result, active_files, invariants, open_questions, goal, blocked, meta, plan, milestones, playtest, director. Plan mode: plan is a short plan; milestones is an ordered list of {id, title, done_when, status} where status is open, active, done or dropped and done_when is the proof or check; only one can be active (id defaults m1.., status defaults open). Work the current milestone (active or first open) and mark it done only when its proof passes; do not call the goal done while milestones are open. Role calls: playtest {goals, achieved, evidence} says whether this run achieved its playtest goals; director {decision: advance|hold, reason} decides whether the plan moves to the next step; advance needs achieved=true and moves the current milestone to done with the next open active. Ship fields: hull, race, cluster, design_name, gate. Use design arg for per-design state.",
       inputSchema: {
         type: "object",
         properties: {
@@ -130,6 +130,40 @@ function buildTools() {
           invariants: { type: "array", items: { type: "string" } },
           open_questions: { type: "array", items: { type: "string" } },
           goal: { type: "string" },
+          plan: { type: "string", description: "Plan mode: short plan for the project or idea." },
+          milestones: {
+            type: "array",
+            description: "Plan mode: ordered milestones. Each needs title and done_when (the proof or check); status defaults to open and id to m1, m2.",
+            items: {
+              type: "object",
+              properties: {
+                id: { type: "string" },
+                title: { type: "string" },
+                done_when: { type: "string", description: "The proof or check that shows the milestone is done." },
+                status: { type: "string", enum: ["open", "active", "done", "dropped"] },
+              },
+              required: ["title", "done_when"],
+            },
+          },
+          playtest: {
+            type: "object",
+            description: "Playtester call: says whether this run achieved its playtest goals.",
+            properties: {
+              goals: { anyOf: [{ type: "string" }, { type: "array", items: { type: "string" } }], description: "The playtest goal(s) for this run." },
+              achieved: { type: "boolean", description: "True when the run achieved the playtest goals." },
+              evidence: { type: "string", description: "Short proof or result from the run." },
+            },
+            required: ["goals", "achieved"],
+          },
+          director: {
+            type: "object",
+            description: "Director call: decides whether the plan moves to the next step.",
+            properties: {
+              decision: { type: "string", enum: ["advance", "hold"] },
+              reason: { type: "string" },
+            },
+            required: ["decision", "reason"],
+          },
           blocked: { type: "object" },
           meta: { type: "object" },
           hull: { type: "string" },
@@ -381,6 +415,12 @@ function handleStatus() {
     `route: ${ROUTE}`,
   ];
   if (state.goal) lines.push(`goal: ${state.goal}`);
+  if (state.plan) lines.push(`plan: ${state.plan}`);
+  const cur = currentMilestone(state);
+  if (cur) lines.push(`current milestone: ${cur.id} — ${cur.title} (done_when: ${cur.done_when})`);
+  else if ((state.goal || state.plan) && !(Array.isArray(state.milestones) && state.milestones.length)) lines.push(`plan hint: ${PLAN_HINT}`);
+  if (state.playtest) lines.push(`playtest: achieved=${state.playtest.achieved}; goals=${Array.isArray(state.playtest.goals) ? state.playtest.goals.join("; ") : state.playtest.goals}${state.playtest.evidence ? "; evidence=" + state.playtest.evidence : ""}`);
+  if (state.director) lines.push(`director: ${state.director.decision} — ${state.director.reason}`);
   lines.push(
     `state: step=${state.step || "none"}; next=${state.next || "none"}; last_result=${state.last_result || "none"}`,
     `last audit: ${last}`,
@@ -491,9 +531,73 @@ function handleModDetect(args) {
   return textResult(lines.join("\n"));
 }
 
+const PLAN_HINT = "Plan mode: a goal or plan is set but state has no milestones. Write plan and milestones (id, title, done_when, status: open|active|done|dropped) in shiplab_state before the next work step.";
+const MILESTONE_STATUSES = ["open", "active", "done", "dropped"];
+function normalizeMilestones(v) {
+  if (!Array.isArray(v)) return { error: "milestones must be an array of {id, title, done_when, status}" };
+  const out = [];
+  const seen = new Set();
+  let active = 0;
+  for (let i = 0; i < v.length; i++) {
+    const m = v[i];
+    if (!m || typeof m !== "object" || Array.isArray(m)) return { error: "milestone " + (i + 1) + " must be an object {id, title, done_when, status}" };
+    const id = String(m.id == null ? "" : m.id).trim() || ("m" + (i + 1));
+    const title = String(m.title == null ? "" : m.title).trim();
+    const doneWhen = String(m.done_when == null ? "" : m.done_when).trim();
+    const status = String(m.status == null ? "" : m.status).trim().toLowerCase() || "open";
+    if (!title) return { error: "milestone " + id + " needs a title" };
+    if (!doneWhen) return { error: "milestone " + id + " needs done_when: the proof or check that shows it is done" };
+    if (!MILESTONE_STATUSES.includes(status)) return { error: "milestone " + id + " status must be one of open, active, done, dropped" };
+    if (seen.has(id)) return { error: "duplicate milestone id: " + id };
+    seen.add(id);
+    if (status === "active") active++;
+    out.push({ id, title, done_when: doneWhen, status });
+  }
+  if (active > 1) return { error: "only one milestone can be active" };
+  return { milestones: out };
+}
+function currentMilestone(state) {
+  const list = state && Array.isArray(state.milestones) ? state.milestones : [];
+  return list.find((m) => m.status === "active") || list.find((m) => m.status === "open") || null;
+}
+
+// Role calls (v0.24.0): playtester and director calls in state.
+function normalizePlaytest(v) {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return { error: "playtest must be an object {goals, achieved, evidence}" };
+  let goals = v.goals;
+  if (typeof goals === "string") goals = [goals];
+  if (!Array.isArray(goals)) return { error: "playtest needs goals: a string or a non-empty array of strings" };
+  const cleanGoals = goals.map((g) => String(g == null ? "" : g).trim()).filter(Boolean);
+  if (!cleanGoals.length) return { error: "playtest needs goals: a string or a non-empty array of strings" };
+  let achieved = v.achieved;
+  if (achieved === "true") achieved = true; else if (achieved === "false") achieved = false;
+  if (typeof achieved !== "boolean") return { error: "playtest needs achieved: true or false" };
+  const evidence = v.evidence == null ? "" : String(v.evidence).trim();
+  return { playtest: { goals: cleanGoals, achieved, evidence } };
+}
+function normalizeDirector(v) {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return { error: "director must be an object {decision: advance|hold, reason}" };
+  const decision = String(v.decision == null ? "" : v.decision).trim().toLowerCase();
+  if (decision !== "advance" && decision !== "hold") return { error: "director decision must be advance or hold" };
+  const reason = String(v.reason == null ? "" : v.reason).trim();
+  if (!reason) return { error: "director needs a reason" };
+  return { director: { decision, reason } };
+}
+function advanceMilestones(milestones) {
+  const out = milestones.map((m) => ({ ...m }));
+  const cur = out.find((m) => m.status === "active") || out.find((m) => m.status === "open");
+  if (!cur) return out;
+  cur.status = "done";
+  const next = out.find((m) => m.status === "open");
+  if (next) next.status = "active";
+  return out;
+}
+
+// Plan mode: plan + milestones with done_when proof, current milestone in status: (mosan: p_mxzyjnso_7deb15).
 function handleState(args) {
   const a = args || {};
   const patch = {};
+  const oldState = store.getState("shiplab") || {};
   if (a.step) patch.step = String(a.step);
   if (a.next) patch.next = String(a.next);
   if (a.last_result) patch.last_result = String(a.last_result);
@@ -501,6 +605,38 @@ function handleState(args) {
   if (Array.isArray(a.invariants)) patch.invariants = a.invariants.map(String);
   if (Array.isArray(a.open_questions)) patch.open_questions = a.open_questions.map(String);
   if (a.goal) patch.goal = String(a.goal);
+  if (a.plan !== undefined) patch.plan = String(a.plan);
+  if (a.milestones !== undefined) {
+    const nm = normalizeMilestones(a.milestones);
+    if (nm.error) throw new Error(nm.error);
+    patch.milestones = nm.milestones;
+  }
+  if (a.playtest !== undefined) {
+    const np = normalizePlaytest(a.playtest);
+    if (np.error) throw new Error(np.error);
+    patch.playtest = np.playtest;
+  }
+  if (a.director !== undefined) {
+    const nd = normalizeDirector(a.director);
+    if (nd.error) throw new Error(nd.error);
+    patch.director = nd.director;
+    const pt = patch.playtest || oldState.playtest;
+    if (!pt || typeof pt !== "object" || Array.isArray(pt)) throw new Error("director call needs a playtest call first: set playtest {goals, achieved, evidence}");
+    if (patch.director.decision === "advance") {
+      if (pt.achieved !== true) throw new Error("director cannot advance when playtest.achieved is false; use decision hold");
+      if (patch.milestones !== undefined) {
+        const prevCur = currentMilestone(oldState);
+        if (prevCur) {
+          const hit = patch.milestones.find((m) => m.id === prevCur.id);
+          if (hit && (hit.status === "open" || hit.status === "active")) throw new Error("director advance needs the current milestone " + prevCur.id + " marked done or dropped (or omit milestones so the server advances it)");
+        }
+      } else if (Array.isArray(oldState.milestones) && oldState.milestones.length) {
+        const nm = normalizeMilestones(advanceMilestones(oldState.milestones));
+        if (nm.error) throw new Error(nm.error);
+        patch.milestones = nm.milestones;
+      }
+    }
+  }
   if (a.blocked) patch.blocked = a.blocked;
   if (a.meta && typeof a.meta === "object") patch.meta = a.meta;
   const meta = { ...(patch.meta || {}) };

@@ -38,6 +38,11 @@ served by an MCP server.
     shipyard stats. Race banners are in `assets/races/`.
 - `ships/` — pack READMEs, pile specs (`*.spec.json`), `RACE-SCHEME.md` and
   the vulfen-all-hulls README. See `ships/README.md`.
+- `mods/llm-ships/` — our test mod, **LLM Ships**: vanilla BlackBox content with
+  `UseVanillaShips: false` and only our designs (all of `content/vanilla/`) in
+  its `ShipDesigns`; `scripts/tools/make-mod.py` builds it into
+  `game/Mods/LLM Ships/`, and the harness reads it with
+  `STARDRIVE_TEST_MOD="Mods/LLM Ships"`. See `mods/llm-ships/README.md`.
 - `crawl/` — the tech-crawl tool and its specs (the crawl designs are in
   `content/stsa/<race>/c1..c11/designs/ships/`).
 - `scripts/` — tools, arena specs and fleet lab. `scripts/tools/` holds the

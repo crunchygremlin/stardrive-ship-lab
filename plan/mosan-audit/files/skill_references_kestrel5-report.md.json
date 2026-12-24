@@ -1,0 +1,596 @@
+{
+  "file_path": "skill/references/kestrel5-report.md",
+  "file_node": {
+    "id": "n_mxok6c2g_2da4cb",
+    "kind": "resource-file-graph",
+    "text": "skill/references/kestrel5-report.md as graph nodes (9 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/kestrel5-report.md",
+      "sha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 8579,
+      "nodes": [
+        {
+          "id": "n_mxok6c1w_16206d",
+          "key": "llm-kestrel-cv2-wings-only-near-bracket-5-game-min",
+          "title": "LLM Kestrel CV2 - wings only, near bracket, 5 game minutes",
+          "kind": "resource-section",
+          "textSha256": "44bf0a852f245d8073ca4eabefd4a395ced9d8081a6648e7b579d4e4b5332ecb"
+        },
+        {
+          "id": "n_mxok6c24_0cbfcf",
+          "key": "what-was-held-and-what-was-moved",
+          "title": "What was held and what was moved",
+          "kind": "resource-section",
+          "textSha256": "21229bbeb0395b33be27524e25610561b5c2ce19667637b3f0fcf55c6f08b9ec"
+        },
+        {
+          "id": "n_mxok6c26_bc8b46",
+          "key": "the-tech-bracket",
+          "title": "The tech bracket",
+          "kind": "resource-section",
+          "textSha256": "0afbc8aae8f594c631aca25a9f9094449f4df827e97f7315b92d8a6c28e0b5ec"
+        },
+        {
+          "id": "n_mxok6c27_d1d6d8",
+          "key": "the-four-wings-all-12-12-cells-on-terran-shuttle",
+          "title": "The four wings (all 12/12 cells on `Terran/Shuttle`)",
+          "kind": "resource-section",
+          "textSha256": "029239d5f01bc7a9b535674073f5db1e7fe0b6e04fc55a02ff95e5e458321a79"
+        },
+        {
+          "id": "n_mxok6c29_0b97f1",
+          "key": "the-ladder-11-flights-a-wing-300-s-each",
+          "title": "The ladder, 11 flights a wing, 300 s each",
+          "kind": "resource-section",
+          "textSha256": "9de208914d0501caa49a70d4b9df8df4ef2868de32b258bf22281cd71ef270f6"
+        },
+        {
+          "id": "n_mxok6c2a_fc396c",
+          "key": "what-5-minutes-changed",
+          "title": "What 5 minutes changed",
+          "kind": "resource-section",
+          "textSha256": "dbbb73a7b0e437941f10a681ecda04b087c4af0e7a9d64774ab01c8ffb09d6a9"
+        },
+        {
+          "id": "n_mxok6c2b_11bb1d",
+          "key": "per-opponent-dealt-taken-300-s-one-flight-each",
+          "title": "Per opponent (dealt / taken, 300 s, one flight each)",
+          "kind": "resource-section",
+          "textSha256": "ad507757ad33f4f95e5299c4a9802f5e070d0f49d68c4c82a97d799acc36886b"
+        },
+        {
+          "id": "n_mxok6c2d_8c07fa",
+          "key": "artifacts",
+          "title": "Artifacts",
+          "kind": "resource-section",
+          "textSha256": "3d0facd5be148fb67a210bbac2ab17411c6b1b5138920b0a48555f7b1df4f023"
+        },
+        {
+          "id": "n_mxok6c2e_1fd342",
+          "key": "next-cell",
+          "title": "Next cell",
+          "kind": "resource-section",
+          "textSha256": "19bc427de216e0fe2464e83cc2bcc2159b1aff29cc68b7207fba12f059560b51"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c1w_16206d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c24_0cbfcf"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c26_bc8b46"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c27_d1d6d8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c29_0b97f1"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c2a_fc396c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c2b_11bb1d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c2d_8c07fa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6c2e_1fd342"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c1w_16206d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c24_0cbfcf"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c26_bc8b46"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c27_d1d6d8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c29_0b97f1"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c2a_fc396c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c2b_11bb1d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c2d_8c07fa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6c2e_1fd342"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/kestrel5-report.md"
+      }
+    ]
+  },
+  "section_count": 9,
+  "sections": [
+    {
+      "id": "n_mxok6c1w_16206d",
+      "kind": "resource-section",
+      "title": "LLM Kestrel CV2 - wings only, near bracket, 5 game minutes",
+      "text": "# LLM Kestrel CV2 - wings only, near bracket, 5 game minutes\n\n**44 flights**, one carrier held fixed, four wings as the only knob, eleven stock opponents drawn from\nthe Kestrel's own cost bracket, **300 s** a flight instead of 90 s. Written 2026-11-29 by the\n`llm-ship-construction` procedure (§7b, §9). No era cap.",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "llm-kestrel-cv2-wings-only-near-bracket-5-game-min",
+        "title": "LLM Kestrel CV2 - wings only, near bracket, 5 game minutes",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          0,
+          315
+        ],
+        "textSha256": "44bf0a852f245d8073ca4eabefd4a395ced9d8081a6648e7b579d4e4b5332ecb",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6c24_0cbfcf",
+      "kind": "resource-section",
+      "title": "What was held and what was moved",
+      "text": "## What was held and what was moved\n\n| element | value |\n|---|---|\n| carrier (fixed) | `LLM Kestrel CV2` - Terran/LightCarrier, 249 modules / 418 cells, 4 `Raider Bay`, 4 `ArmoredTurret` + 1 `ArmoredMissile` + 12 `MicroTorpedo`, 2 `Shield_10KW`, one `Sensor1x2` (70 k), flow 1,240 / demand 854, **ordMax 490**, `Artillery` |\n| the knob | the wing: which `Terran/Shuttle` design the bays launch |\n| opponents | 11, see the bracket below |\n| clock | `STARDRIVE_COMBAT_SECONDS=300` (18,002 steps), `SECONDS_LIMIT=300` on the chunk driver |\n\nGate 1 on the carrier: completion 99 %, power 145 % coverage, weapons 20, `LowOrdnance` Minor,\n`LowWarpTime` Critical (5,260 warp endurance; the arena never warps).",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-was-held-and-what-was-moved",
+        "title": "What was held and what was moved",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          317,
+          1019
+        ],
+        "textSha256": "21229bbeb0395b33be27524e25610561b5c2ce19667637b3f0fcf55c6f08b9ec",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6c26_bc8b46",
+      "kind": "resource-section",
+      "title": "The tech bracket",
+      "text": "## The tech bracket\n\nCost is the bracket. The 28 stock Human carriers fall into three groups with a wide gap between them:\n\n| bracket | cost | carriers |\n|---|---|---|\n| light | 2,927 - 3,511 | 5 x `Light Carrier mk1-a`/`mk2-a..d`, 5 x `HeavyCarrier mk1-a`/`mk2-a..c`, `HeavyCarrier mk3` |\n| heavy | 7,679 - 9,244 | `Sparta-Class carrier` + 16 x `Heavy Carrier mk*` + 3 x `Hydra mk1-*` |\n| super | 13,991 | `Perseverence SuperCarrier` |\n\nThe Kestrel is **3,153**, so its bracket is the light one: all ten of those opponents are within 12 %\nof its cost, and the nearest heavy (`Sparta`, 7,679) is 2.4x it. This run flew the ten light carriers\nplus `Sparta` as the bracket-edge control - the previous 28-opponent matrix mixed a 1.0x fight with a\n4.4x one and averaged them.\n\nCluster placement: the carrier is a **shell** build (hull rung `LightCruiser`/`Light Carrier` at\n`Cruisers` 1,200 -> reach 1,680; `ArmoredTurret` and `PowerConduit` from the shell entry at 50) with two\nparts borrowed from measured clusters - `MicroTorpedo` (**ordnance**, reach 1,240) and `Shield_10KW`\n(**defence**, reach 2,150). The design's whole reach is therefore **2,150**, the shield, and nothing in\nit is above the shell band edge.",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-tech-bracket",
+        "title": "The tech bracket",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          1021,
+          2233
+        ],
+        "textSha256": "0afbc8aae8f594c631aca25a9f9094449f4df827e97f7315b92d8a6c28e0b5ec",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6c27_d1d6d8",
+      "kind": "resource-section",
+      "title": "The four wings (all 12/12 cells on `Terran/Shuttle`)",
+      "text": "## The four wings (all 12/12 cells on `Terran/Shuttle`)\n\n| tag | design | the one thing that differs | range | ordMax | ammoTime | Gate 1 |\n|---|---|---|---|---|---|---|\n| `k5-w1` | `LLM Wasp Interceptor` | baseline: 3 x `HVVulcanCannon` (1x2), 2 `Engine`, 1 locker | 3,100 | 25 | 59 s | SlowWarp Major |\n| `k5-w1s` | `LLM Wasp Short` | `DefaultCombatState` `AttackRuns` -> `ShortRange`, nothing else | 3,100 | 25 | 59 s | SlowWarp Major |\n| `k5-w2` | `LLM Wasp Duo` | 2 guns + 3 lockers instead of 3 guns + 1 (gun count / magazine) | 3,100 | 68 | 242 s | SlowWarp Major |\n| `k5-hb` | `LLM Hammer Bomber` | 5 x `RocketLauncher` instead of cannon (gun rung) | 12,000 | 59 | 63 s | SlowWarp Major |",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-four-wings-all-12-12-cells-on-terran-shuttle",
+        "title": "The four wings (all 12/12 cells on `Terran/Shuttle`)",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          2235,
+          2931
+        ],
+        "textSha256": "029239d5f01bc7a9b535674073f5db1e7fe0b6e04fc55a02ff95e5e458321a79",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6c29_0b97f1",
+      "kind": "resource-section",
+      "title": "The ladder, 11 flights a wing, 300 s each",
+      "text": "## The ladder, 11 flights a wing, 300 s each\n\n`our wing` / `their wing` split comes from the `Carriers[]` block; the harness pins **both** sides'\nhangars to the spec's wing, so every flight contains the same design on both carriers.\n\n| wing | W-L-D | dealt | taken | ratio | our launches | our wing dealt | per launch | their wing dealt | our guns, last hit | their guns, last hit |\n|---|---|---|---|---|---|---|---|---|---|---|\n| `k5-w2` Duo | 0-0-11 | 1.85 M | 3.29 M | **0.56** | 76 | 0.05 M | 690 | 0.19 M | 118 s | 291 s |\n| `k5-w1` Wasp | 0-0-11 | 1.86 M | 3.60 M | 0.52 | 73 | 0.07 M | 960 | 0.36 M | 167 s | 291 s |\n| `k5-w1s` Short | 0-0-11 | 1.97 M | 4.40 M | 0.45 | 78 | 0.07 M | 900 | 1.14 M | 69 s | 290 s |\n| `k5-hb` Hammer | 0-0-11 | 1.82 M | 4.55 M | 0.40 | 89 | 0.17 M | 1,910 | 1.43 M | 77 s | 290 s |\n\nMedian L: Duo 1.64, Wasp 1.79, Short 2.17, Hammer 2.24. One flight in 44 out-traded (Duo vs\n`Light Carrier mk1-a`, 1.03).",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-ladder-11-flights-a-wing-300-s-each",
+        "title": "The ladder, 11 flights a wing, 300 s each",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          2933,
+          3875
+        ],
+        "textSha256": "9de208914d0501caa49a70d4b9df8df4ef2868de32b258bf22281cd71ef270f6",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6c2a_fc396c",
+      "kind": "resource-section",
+      "title": "What 5 minutes changed",
+      "text": "## What 5 minutes changed\n\n**1. The carrier's magazine, not the wing, is what the clock exposes.** `LLM Kestrel CV2` carries\n490 ordnance; the stock light carriers carry 1,210 and finish a 300 s flight with 770 - 900 unspent.\nThe Kestrel is at 0.4 - 4.5 at the bell, and in three of the four arms it crossed into an empty\nmagazine at a median of **48 - 50 s**. The stock carrier's guns land their last hit at **290 - 291 s**;\nthe Kestrel's at 69 - 167 s. So two thirds of the flight is a hull that cannot shoot being worked\nover - the same fight that reads 0.81 at 90 s reads 0.52 at 300 s because at 90 s the magazine nearly\ncovers the flight. `LowOrdnance` was already Minor on Gate 1; this is what Minor costs.\n\n**2. The bay module out-sorties the bay count 15x.** Four `Raider Bay` launch 6.6 - 8.1 ships in 300 s\n(1.6 - 2.0 per bay). One stock `FighterBay` launches 14 - 32 ships in the same flight, on the same\nclock and the same pinned wing. Four designed bays against one stock bay lose the sortie count by 3 - 4x\noverall and 8 - 16x per bay, which is the opposite of what bay count suggests and puts a floor under\nwhat any wing can contribute from our side.\n\n**3. Under this harness the wing is mostly a defensive knob.** Our wing is 3 - 10 % of our dealt\n(0.05 - 0.17 M of 1.82 - 1.97 M) because we only ever get ~7 ships into the air. The identical design\non the stock carrier's `FighterBay` is 5 - 31 % of what we take, and it is the difference between the\nbest and worst arm: 0.19 M (Duo) against 1.43 M (Hammer). The wing choice moves our scoreboard mainly\nby how much the enemy's copy of it hurts us.\n\n**4. Still no kills.** 44 of 44 flights ended on the clock with both carriers alive, at 300 s as at\n90 s. Carrier-versus-carrier remains an attrition measurement (M43).\n\n**5. Wing verdicts.** The deep magazine wins: 2 guns + 3 lockers (Duo, 242 s of fire) beats 3 guns +\n1 locker by 0.04 in ratio and deals 30 % less to the enemy's wing. `ShortRange` on the wing is the only\nclean one-knob ablation in the set and it is a loss (0.52 -> 0.45, damage per launch 960 -> 900, our\nguns dry at 50 s instead of 167 s): an interceptor's stance belongs on `AttackRuns`. The rocket bomber\nis the worst arm despite the best wing damage per launch (1,910), because the same rockets on their\nside out-damage everything 3.2x - 12,000 range is a gift to the carrier that launches 4x more often.",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-5-minutes-changed",
+        "title": "What 5 minutes changed",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          3877,
+          6273
+        ],
+        "textSha256": "dbbb73a7b0e437941f10a681ecda04b087c4af0e7a9d64774ab01c8ffb09d6a9",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6c2b_11bb1d",
+      "kind": "resource-section",
+      "title": "Per opponent (dealt / taken, 300 s, one flight each)",
+      "text": "## Per opponent (dealt / taken, 300 s, one flight each)\n\n| opponent | cost | Duo | Wasp | Short | Hammer |\n|---|---:|---:|---:|---:|---:|\n| Light Carrier mk1-a | 2,927 | **1.03** | 0.83 | 0.69 | 0.59 |\n| HeavyCarrier mk1-a | 3,058 | 0.77 | 0.66 | 0.66 | 0.50 |\n| HeavyCarrier mk2-a | 3,106 | 0.70 | 0.54 | 0.46 | 0.45 |\n| Light Carrier mk2-a | 2,961 | 0.50 | 0.68 | 0.44 | 0.43 |\n| HeavyCarrier mk2-c | 3,170 | 0.62 | 0.56 | 0.41 | 0.59 |\n| Light Carrier mk2-d | 3,511 | 0.61 | 0.59 | 0.47 | 0.40 |\n| Light Carrier mk2-b | 2,971 | 0.64 | 0.47 | 0.46 | 0.45 |\n| Light Carrier mk2-c | 3,415 | 0.58 | 0.68 | 0.54 | 0.45 |\n| HeavyCarrier mk2-b | 3,143 | 0.50 | 0.48 | 0.36 | 0.35 |\n| HeavyCarrier mk3 | 3,285 | 0.48 | 0.44 | 0.42 | 0.36 |\n| *Sparta-Class carrier* (edge) | 7,679 | 0.19 | 0.18 | 0.20 | 0.07 |\n\nThe bracket edge is a cliff, not a slope: every light carrier is a 0.35 - 1.03 exchange, and the one\ncarrier 2.4x the Kestrel's cost is 0.07 - 0.20 whatever the wing.",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "per-opponent-dealt-taken-300-s-one-flight-each",
+        "title": "Per opponent (dealt / taken, 300 s, one flight each)",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          6275,
+          7247
+        ],
+        "textSha256": "ad507757ad33f4f95e5299c4a9802f5e070d0f49d68c4c82a97d799acc36886b",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6c2d_8c07fa",
+      "kind": "resource-section",
+      "title": "Artifacts",
+      "text": "## Artifacts\n\n```\nspec      combat-data/arena-kestrel5.txt        (44 lines: carrier|opponent|tag|wing)\nrun       ROOT=/mnt/fire/sdrun-kestrel5 SECONDS_LIMIT=300 \\\n          bash /home/danny/Code/stardrive-ship-lab/scripts/tools/fly-chunks.sh combat-data/arena-kestrel5.txt 12 4\noutput    /mnt/fire/sdrun-kestrel5/inst{1..4}/combat-data/{arena,duel}-20261129-065052*.json\ncost      wall 22.7 s for 4 chunks of 12 flights at 18,002 steps (sim 10.1 - 14.6 s a chunk)\ndesigns   game/Content/ShipDesigns/Prototypes/LLM Wasp Short.design, LLM Wasp Duo.design\n          (plus the existing LLM Wasp Interceptor, LLM Hammer Bomber, LLM Kestrel CV2)\n```\n\nFor comparison, the 90 s generation was 5,400 steps and 16.3 - 17.9 s of sim per 28-flight chunk:\n112 flights took ~19 s wall with four installs, 44 at 300 s took 22.7 s, because the chunk was cut\nfrom 28 flights to 12. A 300 s corpus at the old chunk size is 3.3x the sim time per chunk.",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "artifacts",
+        "title": "Artifacts",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          7249,
+          8183
+        ],
+        "textSha256": "3d0facd5be148fb67a210bbac2ab17411c6b1b5138920b0a48555f7b1df4f023",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6c2e_1fd342",
+      "kind": "resource-section",
+      "title": "Next cell",
+      "text": "## Next cell\n\nThe magazine is now the measured bottleneck on this carrier and it is one knob (knob 10, ordnance\ndepth): `LLM Kestrel CV2` carries 490 against the stock 1,210. Either more `OrdnanceLocker`-equivalent\ncells or a gun that does not spend ordnance per shot - the `MicroTorpedo` flank battery is 10.5 a shot,\nwhich is most of the drain. That is the flight that would make the 5-minute clock readable.",
+      "meta": {
+        "path": "skill/references/kestrel5-report.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "next-cell",
+        "title": "Next cell",
+        "concept": "concept:file:skill__references__kestrel5-report.md",
+        "span": [
+          8185,
+          8595
+        ],
+        "textSha256": "19bc427de216e0fe2464e83cc2bcc2159b1aff29cc68b7207fba12f059560b51",
+        "fileSha256": "faed72f24c0176227f605b8b50c81bf8deab5b434d75632a76ed123319d694b2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__kestrel5-report.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/kestrel5-report.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6c2g_2da4cb"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__kestrel5-report.md"
+        }
+      ]
+    }
+  ]
+}

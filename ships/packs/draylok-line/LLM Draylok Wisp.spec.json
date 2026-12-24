@@ -3,32 +3,29 @@
  "hull": "Draylok/Wisp",
  "role": "fighter",
  "style": "Draylok",
- "combatState": "AttackRuns",
+ "combatState": "Artillery",
  "strict": false,
+ "seed": 5,
+ "slack": 0.0,
+ "preplace": [
+  [1, 1, "NuclearReactorSmall"],
+  [2, 1, "NuclearReactorSmall"],
+  [2, 2, "WarpEngine_1x1"],
+  [3, 2, "Engine"],
+  [4, 1, "HVVulcanCannon"],
+  [0, 2, "Cockpit"],
+  [1, 0, "RocketLauncher"],
+  [4, 0, "OrdnanceLockerSmall"],
+  [1, 2, "OrdnanceLockerSmall"],
+  [5, 2, "OrdnanceLockerSmall"]
+ ],
  "modules": [
-  [
-   "Cockpit",
-   1
-  ],
-  [
-   "NuclearReactorSmall",
-   2
-  ],
-  [
-   "Engine",
-   2
-  ],
-  [
-   "HVVulcanCannon",
-   2
-  ],
-  [
-   "OrdnanceLockerSmall",
-   4
-  ],
-  [
-   "SteelArmorSmall",
-   20
-  ]
+  ["Cockpit", 1],
+  ["NuclearReactorSmall", 2],
+  ["WarpEngine_1x1", 1],
+  ["Engine", 1],
+  ["HVVulcanCannon", 1],
+  ["RocketLauncher", 1],
+  ["OrdnanceLockerSmall", 3]
  ]
 }

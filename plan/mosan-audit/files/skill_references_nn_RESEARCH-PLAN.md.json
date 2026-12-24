@@ -1,0 +1,533 @@
+{
+  "file_path": "skill/references/nn/RESEARCH-PLAN.md",
+  "file_node": {
+    "id": "n_mxok6k8d_3513d9",
+    "kind": "resource-file-graph",
+    "text": "skill/references/nn/RESEARCH-PLAN.md as graph nodes (8 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/nn/RESEARCH-PLAN.md",
+      "sha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 8164,
+      "nodes": [
+        {
+          "id": "n_mxok6k7u_a07c8b",
+          "key": "role-is-the-axis-success-is-the-adjacency",
+          "title": "Role is the axis, success is the adjacency",
+          "kind": "resource-section",
+          "textSha256": "be12d1b8ff4326151540b7b1d1c90fca56fbfe23aeded8929bf5c6102d0ea85f"
+        },
+        {
+          "id": "n_mxok6k81_7e8aef",
+          "key": "1-already-enforced",
+          "title": "1. Already enforced",
+          "kind": "resource-section",
+          "textSha256": "11f854fd32252ba4017aea4bfe353c2d820af9c3a05fb66e5c0904211a29355b"
+        },
+        {
+          "id": "n_mxok6k83_fa50df",
+          "key": "2-nodes-role-not-hull",
+          "title": "2. Nodes: role, not hull",
+          "kind": "resource-section",
+          "textSha256": "c5e72bbf80afabb3ad2e58915765872c7d753e98b002a55a83dd04c61e9dfe17"
+        },
+        {
+          "id": "n_mxok6k85_58d10c",
+          "key": "3-edges-fights-are-a-schedule-success-is-the-struc",
+          "title": "3. Edges: fights are a schedule, success is the structure",
+          "kind": "resource-section",
+          "textSha256": "3c104395ddeb4988bf9e711ee978d691efc59aaaefe2e713df03ac859b04a038"
+        },
+        {
+          "id": "n_mxok6k86_504b46",
+          "key": "4-how-many-designs-authored-with-enumeration-as-th",
+          "title": "4. How many designs: authored, with enumeration as the floor",
+          "kind": "resource-section",
+          "textSha256": "558cb46c373167e60a1a58087210963bf30c4f516c0da78dbdda09a7b21504a2"
+        },
+        {
+          "id": "n_mxok6k88_1dc50d",
+          "key": "5-cost-matched-opponent",
+          "title": "5. Cost-matched opponent",
+          "kind": "resource-section",
+          "textSha256": "b71230db579dcad67a95c83a53cd062353ca994f9df2ab9d65829db7df993de4"
+        },
+        {
+          "id": "n_mxok6k89_020109",
+          "key": "6-arrangement-is-still-the-mutation-axis",
+          "title": "6. Arrangement is still the mutation axis",
+          "kind": "resource-section",
+          "textSha256": "7a6b728aa9808bc5e3099bb28328d435fb8b1db312501f43eb5dafca2273026b"
+        },
+        {
+          "id": "n_mxok6k8b_153240",
+          "key": "7-order-of-work",
+          "title": "7. Order of work",
+          "kind": "resource-section",
+          "textSha256": "16a49f9d3ccae8675e74b780fab59242bc80e00ed51084dbf4cf970db0c83583"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k7u_a07c8b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k81_7e8aef"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k83_fa50df"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k85_58d10c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k86_504b46"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k88_1dc50d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k89_020109"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k8b_153240"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k7u_a07c8b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k81_7e8aef"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k83_fa50df"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k85_58d10c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k86_504b46"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k88_1dc50d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k89_020109"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k8b_153240"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+      }
+    ]
+  },
+  "section_count": 8,
+  "sections": [
+    {
+      "id": "n_mxok6k7u_a07c8b",
+      "kind": "resource-section",
+      "title": "Role is the axis, success is the adjacency",
+      "text": "# Role is the axis, success is the adjacency\n\nOwner reframe (2026-11-27), in three parts:\n\n> use role instead of hull, and use the role assignment logic in the game, not the shipyard.\n> normally role includes hull.\n> we don't need adjacency any more — maybe the adjacency is not physical distance to a battle but\n> adjacency to the success of all the designs: a group of successful designs by module sig without\n> role, looking at which module combinations tend to win, and those are adjacent.\n\nSo: a node is a **role + a pile + a stance**; the hull is implied by the role; the role is what the\ngame computes from the pile; and the edge that matters is **co-occurrence among winners**, not a\nmap. Design proposals are authored, not evolved and not exhaustively crossed.",
+      "meta": {
+        "path": "skill/references/nn/RESEARCH-PLAN.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "role-is-the-axis-success-is-the-adjacency",
+        "title": "Role is the axis, success is the adjacency",
+        "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+        "span": [
+          0,
+          769
+        ],
+        "textSha256": "be12d1b8ff4326151540b7b1d1c90fca56fbfe23aeded8929bf5c6102d0ea85f",
+        "fileSha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k8d_3513d9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6k81_7e8aef",
+      "kind": "resource-section",
+      "title": "1. Already enforced",
+      "text": "## 1. Already enforced\n\n- **Unlockable only.** `erapool.legal()` refuses modules no technology unlocks; 17 have no path, 2\n  were flying. Pool: 162 nodes, 6 failed, `check` all zero.\n- **Cost from the root.** `tech_parents()` inverts `leads`; `design_research()` charges each\n  prerequisite tech once. Pool median 21,550, max 35,480, cheapest 6,210.\n- **Attackers too.** `arena-spec.unlockable()` + `find_hull()` resolve spaced duplicates to their\n  gated twins: 244 of 244 Terran AI designs pass.",
+      "meta": {
+        "path": "skill/references/nn/RESEARCH-PLAN.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "1-already-enforced",
+        "title": "1. Already enforced",
+        "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+        "span": [
+          771,
+          1268
+        ],
+        "textSha256": "11f854fd32252ba4017aea4bfe353c2d820af9c3a05fb66e5c0904211a29355b",
+        "fileSha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k8d_3513d9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6k83_fa50df",
+      "kind": "resource-section",
+      "title": "2. Nodes: role, not hull",
+      "text": "## 2. Nodes: role, not hull\n\n`ShipDesign.Role` is not the hull's role. `ShipDesign_Stats.InitializeCommonStats` sets it to\n`HullRole`, then overwrites it with `new RoleData(this, modules).DesignRole`, which is a function of\nthe pile: surface-area shares of colony (any), troop bays + landing (>10%), bombs (>5%), fighter\nhangars (>10%), supply/troop hangars (>10%), support modules (>10%), then a `fixRole` clamp onto the\nhull role (gunboat/corvette → corvette, carrier → battleship, destroyer/frigate → frigate).\n\n`tools/roleof.py` is that method, in Python, reading `enum RoleName` from source so the ordering is\nnever hardcoded:\n\n```\npython3 tools/roleof.py check     # the port against the Role= of every stock design\npython3 tools/roleof.py pool      # hull role vs derived role across the pool\n```\n\nMeasured: **1,778 of 1,807 stock designs (98.4%)** agree with their declared `Role=`; the 29\ndifferences are the shipyard being wrong, e.g. Corsair/Draug slavers declared `troopShip` while\ncarrying fighter hangars, and the Ling line declared `frigate` while over 10% support modules.\n\n**The honest caveat:** in the current 162-design pool every pile derives the same role as its hull,\nbecause no pile carries a hangar, bomb, troop or colony module. So swapping the key from hull to\nrole changes nothing until authored designs include role modules. That is the point of doing it now,\nwhile the key is cheap to change.\n\nRole includes hull: a `capital` design is built on a capital hull, a carrier is a hull with hangars.\nSo `signature.py` now has `module_signature()` (pile only, no hull, no role) and\n`role_signature()` (role + pile), and `signature()` stays hull-first only for older tools.",
+      "meta": {
+        "path": "skill/references/nn/RESEARCH-PLAN.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "2-nodes-role-not-hull",
+        "title": "2. Nodes: role, not hull",
+        "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+        "span": [
+          1270,
+          2965
+        ],
+        "textSha256": "c5e72bbf80afabb3ad2e58915765872c7d753e98b002a55a83dd04c61e9dfe17",
+        "fileSha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k8d_3513d9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6k85_58d10c",
+      "kind": "resource-section",
+      "title": "3. Edges: fights are a schedule, success is the structure",
+      "text": "## 3. Edges: fights are a schedule, success is the structure\n\nThe duel graph has **no starting adjacency**. A design pair is adjacent because a spec put them on a\nmap, which is a statement about the schedule. `SCHEMA.md` already carries the fight graph (one\ndirected edge per flight); what was missing is the relation the net should actually learn.\n\n`tools/success.py` measures it:\n\n```\npython3 tools/success.py --edges set.edges.csv --pool pool-full.json --win 0.6 --min-flights 3\n```\n\nEvery winner is projected onto its pile with role stripped, then module pairs are ranked by\n\n    lift = P(a and b in a winner) / (P(a) P(b))\n\nsupport = number of winning designs holding both. Lift > 1 means the modules win together; lift < 1\nmeans they are alternatives (a kinetic battery *or* a beam battery). Verified against a planted rule\non 810 synthetic flights: 44 designs cleared 60%, and the top pairs were the armour + kinetic gun\ncombination the rule rewarded (lift 2.3-2.8 against 1.0 for chance), while ubiquitous pairs\n(Armour × Engine × Plant) sat at exactly 1.00.\n\nThis is what replaces geometric adjacency. A design never has to meet a design for its modules to be\nadjacent to it.\n\n**Stance is part of the key, not a footnote.** `signature.py` now parses `DefaultCombatState` and\nexposes `stance_signature()` (`stance|module xN;...`) and `role_signature()` (`role|stance|pile`).\nWinners are grouped by stance before the pairs are counted, because the same pile brawling at 600 and\nkiting at 11,000 are different ships and mixing them would average the reason away. `success.py`\nalso reports the lift of each module *within* a stance, which is the direct measurement of \"the stance\nis why this signature works\". On the planted-rule test the 44 winners split 15/15/14 across the three\nstances and the per-stance tables already differ (BigCannon x Crystal Armor is 1.88 in Artillery,\n1.75 in AttackRuns).\n\n**Pairing fallback.** `arena-spec.py --match sig` walks `same pile + stance` -> `same pile, any\nstance` -> `any design with the same role`. Measured on the current sets (244 AI attackers, 162 FULL\ndefenders): **244 matched at the role rung, 0 at either signature rung**, because the AI's piles and\nthe pool's piles never coincide. So today the chain is effectively \"same role\"; the signature rungs\nstart working the moment attackers and defenders come from one design space.",
+      "meta": {
+        "path": "skill/references/nn/RESEARCH-PLAN.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "3-edges-fights-are-a-schedule-success-is-the-struc",
+        "title": "3. Edges: fights are a schedule, success is the structure",
+        "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+        "span": [
+          2967,
+          5348
+        ],
+        "textSha256": "3c104395ddeb4988bf9e711ee978d691efc59aaaefe2e713df03ac859b04a038",
+        "fileSha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k8d_3513d9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6k86_504b46",
+      "kind": "resource-section",
+      "title": "4. How many designs: authored, with enumeration as the floor",
+      "text": "## 4. How many designs: authored, with enumeration as the floor\n\n| what you enumerate | count |\n|---|---|\n| exact pile over the 21 types in use | 6.8 × 10^34 |\n| one module free per axis at full budget | 55,036,800 per hull |\n| stratified templates (family × count × plate × plant × engine × stance) | 589,680 over 7 hulls |\n| flyable cut (plants/engines collapsed to classes, 4 gun counts) | ~3,000 signatures |\n\nNone of those is what we want to fly. The design space is written down instead - a proposal is a\nrole, a pile and a stance - and the builder and `erapool.py check` decide whether it is legal,\npowered and fed. The stratified grid stays as the **floor**: if authored coverage leaves a hole (no\nguided escort at 8k research, say), the grid fills it mechanically.",
+      "meta": {
+        "path": "skill/references/nn/RESEARCH-PLAN.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "4-how-many-designs-authored-with-enumeration-as-th",
+        "title": "4. How many designs: authored, with enumeration as the floor",
+        "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+        "span": [
+          5350,
+          6123
+        ],
+        "textSha256": "558cb46c373167e60a1a58087210963bf30c4f516c0da78dbdda09a7b21504a2",
+        "fileSha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k8d_3513d9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6k88_1dc50d",
+      "kind": "resource-section",
+      "title": "5. Cost-matched opponent",
+      "text": "## 5. Cost-matched opponent\n\nPairing is by research points, not by outcome: K nearest defenders at hull rung ±1 (1,952 pairs for\n244 attackers at K=8). When there is no signature to match on, fall back to any design with the same\nrole (`--match sig`), which is the widest useful set before cost is even considered. Equal budget leaves efficiency as the only edge, so the label is the exchange\nratio normalised by research cost rather than \"who won\". Measured asymmetry to absorb: attackers\nmedian 7,120 points, defenders median 21,550, no defender below 6,210 while a third of attackers sit\nunder it - so the rule is *nearest*, not a hard band (bands leave 69 attackers unmatched).",
+      "meta": {
+        "path": "skill/references/nn/RESEARCH-PLAN.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "5-cost-matched-opponent",
+        "title": "5. Cost-matched opponent",
+        "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+        "span": [
+          6125,
+          6806
+        ],
+        "textSha256": "b71230db579dcad67a95c83a53cd062353ca994f9df2ab9d65829db7df993de4",
+        "fileSha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k8d_3513d9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6k89_020109",
+      "kind": "resource-section",
+      "title": "6. Arrangement is still the mutation axis",
+      "text": "## 6. Arrangement is still the mutation axis\n\nA pile no longer determines the ship once placement is free. Two mechanisms, measured:\n\n- **Seeded scatter** (`seed`/`slack` in `mkdesign`): complete ships are rare - Dreadnought 0/24\n  seeds, Battleship 4/24, LightCruiser 2/24, Gunboat 6/24 - because scattering strands a 4×4 mount.\n  Dead end for large hulls.\n- **Mirror** (`mirror: true`): an isometry, so packed-and-powered stays packed-and-powered and only\n  facing changes. Valid on 7/7 hulls (identity + mirror-x), 153/162 pool nodes directly; refusals are\n  re-packed, not dropped. Arrangement is therefore ×2 per signature at no cost.\n\nCombat effect of arrangement is **unmeasured**: identity vs mirror on the same pile has to be flown\nbefore it is multiplied into the dataset.",
+      "meta": {
+        "path": "skill/references/nn/RESEARCH-PLAN.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "6-arrangement-is-still-the-mutation-axis",
+        "title": "6. Arrangement is still the mutation axis",
+        "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+        "span": [
+          6808,
+          7590
+        ],
+        "textSha256": "7a6b728aa9808bc5e3099bb28328d435fb8b1db312501f43eb5dafca2273026b",
+        "fileSha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k8d_3513d9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6k8b_153240",
+      "kind": "resource-section",
+      "title": "7. Order of work",
+      "text": "## 7. Order of work\n\n1. `roleof.py` at every build and export, so every node carries the game's role rather than the\n   hull's.\n2. Author signature proposals (role + pile + stance), builder-validated; keep the stratified grid as\n   the coverage floor.\n3. Fly; export; run `success.py` for the success adjacency alongside the fight graph.\n4. Export `research_points`, role and arrangement id as node features - `nnshape.py` does not emit\n   them yet, and a matched run is not trainable without them.\n5. `evolve.py` and `grid.py` stop generating data; they stay for debugging one lineage.",
+      "meta": {
+        "path": "skill/references/nn/RESEARCH-PLAN.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "7-order-of-work",
+        "title": "7. Order of work",
+        "concept": "concept:file:skill__references__nn__RESEARCH-PLAN.md",
+        "span": [
+          7592,
+          8178
+        ],
+        "textSha256": "16a49f9d3ccae8675e74b780fab59242bc80e00ed51084dbf4cf970db0c83583",
+        "fileSha256": "6bb2f0beca44c56a8e0db4815425ff964cb35195b95e2074903f93f00e2fef45",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/nn/RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k8d_3513d9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__nn__RESEARCH-PLAN.md"
+        }
+      ]
+    }
+  ]
+}

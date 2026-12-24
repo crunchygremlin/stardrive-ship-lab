@@ -1,0 +1,596 @@
+{
+  "file_path": "skill/references/evolution/STANCES.md",
+  "file_node": {
+    "id": "n_mxok6bbc_0feada",
+    "kind": "resource-file-graph",
+    "text": "skill/references/evolution/STANCES.md as graph nodes (9 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/evolution/STANCES.md",
+      "sha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 12283,
+      "nodes": [
+        {
+          "id": "n_mxok6bar_a7bfea",
+          "key": "combat-stances-what-the-code-actually-does",
+          "title": "Combat stances: what the code actually does",
+          "kind": "resource-section",
+          "textSha256": "0ac2bf6351b0b24c963813f991f2db5c14068f8cb224708f8adb6fa10681ee17"
+        },
+        {
+          "id": "n_mxok6bb0_4bbd36",
+          "key": "1-the-stance-picks-one-number-desiredcombatrange",
+          "title": "1. The stance picks one number: `DesiredCombatRange`",
+          "kind": "inventory",
+          "textSha256": "699dc91f35ddecec801480aa02f252417583e0cff330497fee2da704d2caa411"
+        },
+        {
+          "id": "n_mxok6bb2_cf7911",
+          "key": "2-what-each-plan-does-with-that-number",
+          "title": "2. What each plan does with that number",
+          "kind": "inventory",
+          "textSha256": "c64f4ea67c0f2b688e8656894131928f35238a2ddc3c298942944628c8988b02"
+        },
+        {
+          "id": "n_mxok6bb3_82042c",
+          "key": "3-shared-movement-layer-combatmovement",
+          "title": "3. Shared movement layer (`CombatMovement`)",
+          "kind": "resource-section",
+          "textSha256": "babfa396d21860e8fedd6e80c67c70b2a0a43b795d905934e0dcc7a9a486c357"
+        },
+        {
+          "id": "n_mxok6bb5_e54209",
+          "key": "4-what-this-means-for-weapon-layout-analysis-befor",
+          "title": "4. What this means for weapon layout (analysis, before measurement)",
+          "kind": "resource-section",
+          "textSha256": "0d24753a0b89c91f9289a89e28e73fdcf7f7eff7d43053ca0c756527ccabe0b9"
+        },
+        {
+          "id": "n_mxok6bb6_fc51a5",
+          "key": "5-measured-rounds-arena-20261128-1005xx-1006xx-100",
+          "title": "5. Measured (rounds `arena-20261128-1005xx`, `-1006xx`, `-1007xx`)",
+          "kind": "resource-section",
+          "textSha256": "a7b4644a030389e36e999976ad86f752f663f936fd504fec30909d5f69b3b420"
+        },
+        {
+          "id": "n_mxok6bb8_c63011",
+          "key": "6-the-range-math-exactly-ship-cs-1141-1154",
+          "title": "6. The range math, exactly (`Ship.cs:1141-1154`)",
+          "kind": "resource-section",
+          "textSha256": "11cabf2a5f757981e28c4aee6d21c3045262f50ab6e30c2578d89cd8db76991a"
+        },
+        {
+          "id": "n_mxok6bb9_5d7c6b",
+          "key": "limits",
+          "title": "Limits",
+          "kind": "resource-section",
+          "textSha256": "125edcfb075f0fe766e2372ee8e13e639a0c69fd6280a03645b50fb393b34937"
+        },
+        {
+          "id": "n_mxok6bba_5512a6",
+          "key": "broadside-heading-code-measured",
+          "title": "Broadside heading (code + measured)",
+          "kind": "resource-section",
+          "textSha256": "3b4bec511e6af6520bcfd3584c063a828f0e6bffb5768e9250bc2accaa6a9591"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bar_a7bfea"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bb0_4bbd36"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bb2_cf7911"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bb3_82042c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bb5_e54209"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bb6_fc51a5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bb8_c63011"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bb9_5d7c6b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6bba_5512a6"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bar_a7bfea"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bb0_4bbd36"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bb2_cf7911"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bb3_82042c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bb5_e54209"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bb6_fc51a5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bb8_c63011"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bb9_5d7c6b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6bba_5512a6"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/evolution/STANCES.md"
+      }
+    ]
+  },
+  "section_count": 9,
+  "sections": [
+    {
+      "id": "n_mxok6bar_a7bfea",
+      "kind": "resource-section",
+      "title": "Combat stances: what the code actually does",
+      "text": "# Combat stances: what the code actually does\n\nRead from `Ship_Game/AI/CombatTactics/*`, `Ship_Game/AI/ShipMovement/CombatManeuvers/CombatMovement.cs`\nand `Ship_Game/Ships/Ship.cs` on 2026-11-28. Everything in *Code* sections is a fact about the\nsource; everything under **Measured** comes from an arena round and names the run.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "combat-stances-what-the-code-actually-does",
+        "title": "Combat stances: what the code actually does",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          0,
+          328
+        ],
+        "textSha256": "0ac2bf6351b0b24c963813f991f2db5c14068f8cb224708f8adb6fa10681ee17",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bb0_4bbd36",
+      "kind": "inventory",
+      "title": "1. The stance picks one number: `DesiredCombatRange`",
+      "text": "## 1. The stance picks one number: `DesiredCombatRange`\n\n`Ship.CalcDesiredDesiredCombatRange(ranges, state)` runs on spawn/when the stance changes and is the\nonly place a stance touches the ship's geometry. `ranges` are the actual ranges of **active, damage-\ndealing** weapons - utility, repair and true-PD weapons are excluded:\n\n| state | DesiredCombatRange |\n|---|---|\n| `Artillery` | `WeaponsMaxRange * 0.9` |\n| `GuardMode` | `WeaponsMaxRange * 0.9` |\n| `HoldPosition` | `WeaponsMaxRange` |\n| `ShortRange` | `WeaponsMinRange * 0.9` |\n| `AttackRuns` | `WeaponsAvgRange * 0.9`, then overridden to `WeaponsMaxRange * 0.8` by the plan |\n| `AssaultShip` | `WeaponsAvgRange * 0.9` |\n| `BroadsideLeft/Right`, `OrbitLeft/Right` | fall through to the default: `WeaponsAvgRange * 0.9` |\n| `Evade` | `UnarmedRange` = 10,000 (it runs) |\n| `None` / `OrbitalDefense` | no combat movement |\n\nThree consequences that drive everything else:\n\n* **`ShortRange` is the only stance keyed to the *minimum* range.** It is the \"everything fires at\n  once\" stance: it drives the ship inside its shortest gun, so every longer gun is comfortably in\n  band. It pays for that in closing time and in standing inside the enemy's reach.\n* **`Artillery` is keyed to the *maximum*.** A mixed loadout therefore parks where only the longest\n  gun reaches. The short guns do not fire, and - worse - the ship has paid tonnage and power for\n  them.\n* **Broadside and Orbit are keyed to the *average*,** not the max. That is a third regime: a\n  broadside ship with one long gun parks *inside* that gun's reach and outside a pure-max standoff.\n  Same ship, same guns, different stance, different fight.\n\n`AttackRuns` is the only stance that re-decides its range every frame (`WeaponsMaxRange * 0.8`), and\nit is the only one that intends to leave.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "1-the-stance-picks-one-number-desiredcombatrange",
+        "title": "1. The stance picks one number: `DesiredCombatRange`",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          330,
+          2138
+        ],
+        "textSha256": "699dc91f35ddecec801480aa02f252417583e0cff330497fee2da704d2caa411",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bb2_cf7911",
+      "kind": "inventory",
+      "title": "2. What each plan does with that number",
+      "text": "## 2. What each plan does with that number\n\n**Artillery** (`Artillery.cs`). Face the target, reverse-thrust to hold station.\n`maxDistance = DesiredCombatRange - ceil(Radius/10)`, `minDistance = max(range-500, range*0.9)`,\nboth clamped up to the collision distance `ourRadius + targetRadius` (+150). It starts braking when\nthe remaining gap to standoff is within `1.2 * GetMinDecelerationDistance(closingSpeed)`, so it\ncoasts to a stop at the standoff instead of ploughing through it. Too close ⇒ reverse. It\n**never disengages** (`AllowDisengage => false`): the anti-chase turn-and-burn fights its own\nface-the-target logic and drives the ship into the enemy.\n\n**ShortRange** uses the same Artillery plan. The only difference is the number it holds.\n\n**HoldPosition** (`HoldPosition.cs`). Reverse-thrust to a stop, rotate onto the lead point, and\nnever translate again. Because it is keyed to max range it starts shooting at the extreme edge of\nits reach and then loses the range race as the other ship closes. It is a turret emplacement, not a\nship.\n\n**AttackRuns** (`ShipAI.AttackRun.cs`). Three states: `Strafing` → `Disengage1` → `Disengage2` →\n`Strafing`. Strafing flies at an offset attack point, `target.Position + targetFacing.Rotated(±90°) *\ntargetRadius` - i.e. over the *side* of the hull, not into the nose. Inside 500 it stops thrusting and\njust points at `Target.Center`. It disengages when it is not firing at its main target (the gate\n`IsFiringAtMainTarget && !EnginesKnockedOut` returns \"keep going\"), when it is inside\n`OwnerRadius + TargetRadius`, when it is closer than 25 % of its desired range, or when it would\novershoot during the current weapon cooldown (`InterceptSpeed * cooldown > distance`). Disengage1\nflies to a point `(0.25*range + spacer)` off the target's rotated axis; on arrival it picks a new\nattack quadrant (left or right) and does Disengage2 out to `maxSTL * maxCooldown`, then re-enters.\nThis is the only plan with a rear arc by design: after a pass, the ship is pointing away from the\ntarget and re-approaching from a new quarter.\n\n**Broadside** (`BroadSides.cs`). Stops, then rotates to hold the target 90° off the nose; drift is\ncancelled with reverse thrust. It does not orbit - it pivots on the spot, so a broadside ship\npresents one flank and its forward guns are pointed at nothing.\n\n**Orbit** (`OrbitTarget.cs`). Maintains the desired range on a circle around the *predicted* target\nposition, thrust-capped at 300 so it cannot overshoot the orbit point. Good for a rotating mount set,\npoor for a ship that needs a fixed nose on target.\n\n**Evade** (`Evade.cs`). Runs 7,500 units directly away from the average hostile direction. It has no\nweapon logic at all; a ship in Evade that shoots does so by accident of the rotate-to-aim in other\nplans.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "2-what-each-plan-does-with-that-number",
+        "title": "2. What each plan does with that number",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          2140,
+          4932
+        ],
+        "textSha256": "c64f4ea67c0f2b688e8656894131928f35238a2ddc3c298942944628c8988b02",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bb3_82042c",
+      "kind": "resource-section",
+      "title": "3. Shared movement layer (`CombatMovement`)",
+      "text": "## 3. Shared movement layer (`CombatMovement`)\n\n* `SpacerDistance = ourRadius + targetRadius`, recomputed every frame. Every \"too close\" test is\n  relative to it.\n* `TargetIsMighty = (target.TotalDps * 5) / ((ourShieldMax + ourArmorMax) * healthPercent) >= ratio`\n  - the AI's own read of \"that thing outguns me\".\n* Anti-chase disengage: when the ship cannot catch its target (speed ratio < 1 and distance ratio >\n  0.9) and it is level 2+, or a mighty target is chasing it, non-Artillery plans turn sideways and\n  burn away. `AllowDisengage` is `true` for everything except Artillery.\n* `ChaseStates` needs both ships moving and roughly aligned; a stationary target is never \"chased\",\n  so a standoff ship against a HoldPosition target never enters the chase branches.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "3-shared-movement-layer-combatmovement",
+        "title": "3. Shared movement layer (`CombatMovement`)",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          4934,
+          5703
+        ],
+        "textSha256": "babfa396d21860e8fedd6e80c67c70b2a0a43b795d905934e0dcc7a9a486c357",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bb5_e54209",
+      "kind": "resource-section",
+      "title": "4. What this means for weapon layout (analysis, before measurement)",
+      "text": "## 4. What this means for weapon layout (analysis, before measurement)\n\n1. **A short-range gun on an Artillery ship is dead tonnage.** It sets nothing, because max dominates\n   - and it does not even set the minimum, because `minDistance` is `range - 500` clamped to 0.9× the\n   *desired* range, not to the shortest gun.\n2. **A long-range gun on a ShortRange ship is free damage** - it is inside its band the whole time -\n   but the ship still has to close to the *shortest* gun to fire everything, which is a pure loss\n   against anything that out-ranges it.\n3. **Mixed loadouts only make sense when the short gun is genuinely defensive** (PD or a\n   close-in deterrent) *or* when the stance is `AttackRuns`, which ignores the average and flies to\n   `0.8 * max` with a terminal pass regardless.\n4. **`AttackRuns` is the only way to use a 1,000-range weapon on a ship that also has long guns**,\n   because the terminal run closes to 500 independently of the weapons. That is the drive-by plasma\n   question, and it is measurable: the hit log records the weapon, so we can count whether the\n   thrower ever fired.\n5. **Broadside is the one stance where flank placement pays**, because the ship holds 90° off the\n   nose; every forward-facing gun is wasted and every side-facing gun gets a firing solution. Without\n   facing control in the packer, today's prototypes cannot express it - see Limits.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "4-what-this-means-for-weapon-layout-analysis-befor",
+        "title": "4. What this means for weapon layout (analysis, before measurement)",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          5705,
+          7102
+        ],
+        "textSha256": "0d24753a0b89c91f9289a89e28e73fdcf7f7eff7d43053ca0c756527ccabe0b9",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bb6_fc51a5",
+      "kind": "resource-section",
+      "title": "5. Measured (rounds `arena-20261128-1005xx`, `-1006xx`, `-1007xx`)",
+      "text": "## 5. Measured (rounds `arena-20261128-1005xx`, `-1006xx`, `-1007xx`)\n\nSame hull, same four 9,100-range turrets, same seed, only the stance changed. Desired range 8,190 in\nevery row; exchange is dealt/taken.\n\n| stance | fought at | vs stationary | vs b2c5 (9,100) | vs b3c6 (18,000) |\n|---|---|---|---|---|\n| Artillery | 5,969-6,030 | 1.00 | **0.48** | **0.18** |\n| AttackRuns | 5,962-5,994 | 1.15 (WIN) | 0.44 | 0.00 |\n| BroadsideLeft | 5,969-6,040 | 1.12 (WIN) | 0.38 | 0.00 |\n| OrbitLeft | ~5,970 | 1.20 (WIN) | 0.38 | 0.00 |\n| GuardMode | ~5,970 | 1.19 (WIN) | 0.36 | 0.00 |\n| ShortRange | 5,970-6,090 | 0.69 | 0.34 | 0.00 |\n\nFindings that correct the reading above:\n\n* **No stance holds its desired range.** Every row fought at ~0.73x of the 8,190 it asked for. The\n  plans overshoot the standoff and settle inside it. Treat `DesiredCombatRange` as an aim point, not\n  a position.\n* **Movement stances win the static fight and lose the closing one.** Orbit 1.20 and GuardMode 1.19\n  beat Artillery 1.00 against a target that cannot respond; both lose to it badly (0.36-0.38 vs\n  0.48) against one that can.\n* **Only Artillery draws blood from a standoff ship** (0.18 vs 0.00 for every other stance): it is\n  already inside its own gun at the 10,300 start, so it banks the approach window the others spend.\n* **AttackRuns closes as designed**: against a stationary target the closest approach was 94 units\n  (inside the hull), with 1,000-range plasma firing at a median 442 and a minimum of 24. Against the\n  standoff ship it never got closer than 9,244 and dealt nothing - a run cannot cross the envelope.\n* **Point-defence guns are excluded from the range calculation and never fire at ships**: four\n  `AF_Repeater` (4,600, `TruePD`) left the desired range at exactly 0.9 x 9,100 and appear zero times\n  in the hit log - including twelve fights against a missile ship (see `ARCHETYPES.md` §9). They exist\n  for missiles only, and this telemetry cannot see an interception.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "5-measured-rounds-arena-20261128-1005xx-1006xx-100",
+        "title": "5. Measured (rounds `arena-20261128-1005xx`, `-1006xx`, `-1007xx`)",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          7104,
+          9082
+        ],
+        "textSha256": "a7b4644a030389e36e999976ad86f752f663f936fd504fec30909d5f69b3b420",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bb8_c63011",
+      "kind": "resource-section",
+      "title": "6. The range math, exactly (`Ship.cs:1141-1154`)",
+      "text": "## 6. The range math, exactly (`Ship.cs:1141-1154`)\n\n`DesiredCombatRange` is one `switch` on `CombatState`, computed from the battery's ranges:\n\n| stance | formula | what decides it |\n|---|---|---|\n| `HoldPosition` | `WeaponsMaxRange` | the longest gun, no discount |\n| `Artillery` | `WeaponsMaxRange * 0.9` | the longest gun |\n| `GuardMode` | `WeaponsMaxRange * 0.9` | the longest gun |\n| `ShortRange` | **`WeaponsMinRange * 0.9`** | the **shortest** gun |\n| `AttackRuns` / `AssaultShip` / default | **`WeaponsAvgRange * 0.9`** | the **average** gun |\n| `Evade` | `UnarmedRange` | not a firing stance |\n\n`AttackRun.cs:36` overrides this with `WeaponsMaxRange * 0.8` while a run is executing.\n\nConsequences that have now bitten twice in measurement:\n\n* **A mixed battery changes the stance, not just the ship.** `ShortRange` is the only stance driven by the\n  *shortest* weapon, so it is the only reliable way to force a close. Measured on the same hull with four\n  4,600 `AF_Repeater` beside two 1,000 plasma: `AttackRuns` came no closer than **5,705** to the kiter, while\n  `ShortRange` closed to **788** and spent 78 % of the fight inside 5,000.\n* **PD is range-neutral, and so is anything else `TruePD`.** `Ship.ActiveWeapons` (`Ship.cs:1043`) filters\n  `!w.TruePD` before the ranges are measured, so a `VulcanCannon` or `PDLaser` can never lengthen a stance -\n  the S5 note holds for every stance. What does lengthen it is an **offensive** gun with long reach:\n  `AF_Repeater` at 4,600 is a normal cannon (no `Tag_PD`, no `TruePD`), and four of them beside two plasma\n  put the `AttackRuns` aim point at (4x4,600 + 2x1,000)/6 x0.9 = **3,060** instead of **900**.\n* **The number is an aim point, not a position.** S5 measured ships fighting at ~0.73x their desired range.\n  Use the formula to compare batteries and stances, not to predict the parking distance.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "6-the-range-math-exactly-ship-cs-1141-1154",
+        "title": "6. The range math, exactly (`Ship.cs:1141-1154`)",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          9085,
+          10949
+        ],
+        "textSha256": "11cabf2a5f757981e28c4aee6d21c3045262f50ab6e30c2578d89cd8db76991a",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bb9_5d7c6b",
+      "kind": "resource-section",
+      "title": "Limits",
+      "text": "## Limits\n\n* The packer (`mkdesign.py`) places by class and size, not by facing: there is no \"rear mount\" or\n  \"port battery\" yet, so broadside and rear-vulcan layouts can be *priced* but not *built* honestly.\n  Every design in this doc faces its guns the way the packer chose.\n* Samples are recorded at 1 Hz, so \"parked distance\" is accurate to a second; hit events are exact.\n* A 60 s arena cap means a standoff ship that kites may never be caught, which flatters Artillery.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "limits",
+        "title": "Limits",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          10951,
+          11427
+        ],
+        "textSha256": "125edcfb075f0fe766e2372ee8e13e639a0c69fd6280a03645b50fb393b34937",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6bba_5512a6",
+      "kind": "resource-section",
+      "title": "Broadside heading (code + measured)",
+      "text": "## Broadside heading (code + measured)\n\n`BroadSides.ExecuteBroadside` takes the direction to the target and rotates to a heading **perpendicular**\nto it - `dir.RightVector()` for `BroadsideLeft`, `dir.LeftVector()` for `BroadsideRight` - then holds it\nwith `RotateTowardsPosition(..., 0.02f)` while reversing thrust. The chosen flank therefore stays pointed\nat the enemy for as long as the tactic is executing; it is not a transient manoeuvre.\n\nMeasured on `LLM Wall Arty` (48 of 108 cells armour, wall at x=0,1, `BroadsideLeft`): **90 %** of absorbed\ndamage landed on armour against a 44 % random baseline. So under `BroadsideLeft` the **low-x flank faces\nthe enemy**; use `BroadsideRight` to present the x=4,5 flank instead.\n\nResidual leaks (the other 10 %) are the approach and turn-in before the heading settles, plus module\nexplosions - not the steady-state posture.",
+      "meta": {
+        "path": "skill/references/evolution/STANCES.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "broadside-heading-code-measured",
+        "title": "Broadside heading (code + measured)",
+        "concept": "concept:file:skill__references__evolution__STANCES.md",
+        "span": [
+          11429,
+          12300
+        ],
+        "textSha256": "3b4bec511e6af6520bcfd3584c063a828f0e6bffb5768e9250bc2accaa6a9591",
+        "fileSha256": "18fadbc7b0ca194207fd9a6a32834922e47e8946d46da4a7360745e36e623f88",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__STANCES.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/STANCES.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6bbc_0feada"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__STANCES.md"
+        }
+      ]
+    }
+  ]
+}

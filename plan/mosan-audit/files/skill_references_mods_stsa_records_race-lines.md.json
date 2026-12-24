@@ -1,0 +1,533 @@
+{
+  "file_path": "skill/references/mods/stsa/records/race-lines.md",
+  "file_node": {
+    "id": "n_mxok6ien_4dd386",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/race-lines.md as graph nodes (8 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/race-lines.md",
+      "sha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 17555,
+      "nodes": [
+        {
+          "id": "n_mxok6ie2_19f353",
+          "key": "the-era-2-corvette-pass-every-race-three-evolution",
+          "title": "The era-2 corvette pass: every race, three evolutions",
+          "kind": "resource-section",
+          "textSha256": "95467e23d370c345a8a7663f23f246c59b08ca3681779311b9192000dcdf9e1f"
+        },
+        {
+          "id": "n_mxok6ieb_43487d",
+          "key": "scope-and-what-is-not-here",
+          "title": "Scope, and what is not here",
+          "kind": "resource-section",
+          "textSha256": "b4e595b89416713d677f5c9fca60b7a4fd4730049d85f11acb92bc0a460eeee2"
+        },
+        {
+          "id": "n_mxok6ied_29f6ad",
+          "key": "the-three-steps",
+          "title": "The three steps",
+          "kind": "resource-section",
+          "textSha256": "db89d1f3daa868d740dcd804a8095c63a36084f4ba652da56e7c52d2dd3ce15c"
+        },
+        {
+          "id": "n_mxok6ieg_9bc529",
+          "key": "how-it-was-built",
+          "title": "How it was built",
+          "kind": "resource-section",
+          "textSha256": "660999a6ac5bbf49cce352c97055085f1c9da75c5c1524b84b4bc40a586a6b8b"
+        },
+        {
+          "id": "n_mxok6ieh_b930c3",
+          "key": "record-scored-on-damage",
+          "title": "Record, scored on damage",
+          "kind": "resource-section",
+          "textSha256": "3aa22023fee8307916f36df9c092b9e60cba34ad4aec05da3ad4e255451d706a"
+        },
+        {
+          "id": "n_mxok6iei_4da3bc",
+          "key": "what-the-exchange-says",
+          "title": "What the exchange says",
+          "kind": "resource-section",
+          "textSha256": "3421eaf30f7483fdff1472814ff9b30958d5348f551695c031796fd75e7e1227"
+        },
+        {
+          "id": "n_mxok6iek_5ca2cd",
+          "key": "what-needs-work-by-line",
+          "title": "What needs work, by line",
+          "kind": "resource-section",
+          "textSha256": "2c00017872897a75b54435fa029329ed210164c5675384903322344d444aef03"
+        },
+        {
+          "id": "n_mxok6iel_bc1bd2",
+          "key": "next-pass",
+          "title": "Next pass",
+          "kind": "resource-section",
+          "textSha256": "518a10086e78ef231c5b986a61880d942986a0bb44b9d69a606c08105c2445ef"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ie2_19f353"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ieb_43487d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ied_29f6ad"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ieg_9bc529"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ieh_b930c3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iei_4da3bc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iek_5ca2cd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iel_bc1bd2"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ie2_19f353"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ieb_43487d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ied_29f6ad"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ieg_9bc529"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ieh_b930c3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iei_4da3bc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iek_5ca2cd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iel_bc1bd2"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+      }
+    ]
+  },
+  "section_count": 8,
+  "sections": [
+    {
+      "id": "n_mxok6ie2_19f353",
+      "kind": "resource-section",
+      "title": "The era-2 corvette pass: every race, three evolutions",
+      "text": "# The era-2 corvette pass: every race, three evolutions\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\n**2026-12-03.** Eighteen designable races, one hull each, three fits per hull, all\nflown on the static Remnant bench. This is a first pass: every race has a ship at\na comparable rung, so the next pass can argue about a particular line instead of\nstarting it.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/race-lines.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-era-2-corvette-pass-every-race-three-evolution",
+        "title": "The era-2 corvette pass: every race, three evolutions",
+        "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+        "span": [
+          0,
+          474
+        ],
+        "textSha256": "95467e23d370c345a8a7663f23f246c59b08ca3681779311b9192000dcdf9e1f",
+        "fileSha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ien_4dd386"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ieb_43487d",
+      "kind": "resource-section",
+      "title": "Scope, and what is not here",
+      "text": "## Scope, and what is not here\n\n| | |\n|:--|:--|\n| races built | 18 (C1 x8, Corsairs, Orion, Cardassia, Dominion, FreeBorg, Klingon, Romulan, StarFleet, vulcan) |\n| designs | 52 (17 x 3, plus the Taurik missile refit) |\n| hull | each race's **era-2 corvette**, rung 480-700: the hull it can field once its first weapon family is open |\n| flights | 256 on the Remnant bench, 6 per design (3 opponents, both directions), tags `<race>-` |\n| spec | `records/bench-races.txt` |\n\nNot built: **Draugar** has no hull at any rung (no designs, no cluster), and the\nthree Remnant hulls sit on `Secret` techs - the bench is not a line. `Unknown` and\n`Revoran` have no designs either. So 18 of the mod's 21 race files are buildable,\nand all 18 now have a ship.\n\nThe hulls, one per race: Cardassia `Car_Kimal` 100, Cordrazine `Sitving` 55,\nCorsairs `HeavyFrigate` 200, Dominion `Insidious` 82, Draylok `Astarte` 56,\nFreeBorg `Interceptor` 136, Human `Seeker` 58, Klingon `D11OneWing` 70,\nKulrathi `Pitsaw` 60, Opteris `Worker10` 72, Orion `HeavyFrigate` 200, Pollops\n`Coppice` 48, Ralyeh `Priest` 50, Romulan `V1 Starglider` 74, StarFleet\n`Defiant` 82, Vulfen `Type V` 106, vulcan `Sovar` 72.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/race-lines.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "scope-and-what-is-not-here",
+        "title": "Scope, and what is not here",
+        "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+        "span": [
+          476,
+          1653
+        ],
+        "textSha256": "b4e595b89416713d677f5c9fca60b7a4fd4730049d85f11acb92bc0a460eeee2",
+        "fileSha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ien_4dd386"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ied_29f6ad",
+      "kind": "resource-section",
+      "title": "The three steps",
+      "text": "## The three steps\n\nThree fits on one hull, not three hulls, so the flights are comparable:\n\n- **mk1** - lean: the race's heaviest affordable weapon on the bow, a command\n  block, the race's own `*_SteelArmorSmall`, the stock drive.\n- **mk2** - the drive the hull's E mount can light (`CombatEngine_2x1` where it\n  is open), and ~1.7x the guns.\n- **mk3** - a second weapon family (best broadside gun), a shield block, and the\n  best legal plate inside the rung.\n\nEvery design compiles from `~/Code/STSA-Ship/specs/layouts/*.layout` with 0 errors, 100% fill on\nmost hulls, and **rung == hull rung** - none of the 52 takes a research detour.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/race-lines.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-three-steps",
+        "title": "The three steps",
+        "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+        "span": [
+          1655,
+          2294
+        ],
+        "textSha256": "db89d1f3daa868d740dcd804a8095c63a36084f4ba652da56e7c52d2dd3ce15c",
+        "fileSha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ien_4dd386"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ieg_9bc529",
+      "kind": "resource-section",
+      "title": "How it was built",
+      "text": "## How it was built\n\n`scripts/stsa/race-fill.py` reads the same brief `race-brief.py` reads, picks the menu\n(highest dps/cell for the gun, best thrust/cell on a 2x1 mount, best shield\ninside the rung, the race's steel), places it bow-first and centre-first on the\nhull's real cell map, and compiles through `shiplayout.py`:\n\n    python3 scripts/stsa/race-fill.py --all --dry                  # the plan, no files\n    python3 scripts/stsa/race-fill.py --all                        # 51 layouts + designs\n\nThree traps it now handles, all of which bit hand-built ships first:\n\n- **A drawing module needs a plant within 3.25 cells of its own origin**, and the\n  compiler's plumbing lets a nearer module steal that plant - which is how a hull\n  ends up with an unpowered gun. The generator reserves a cell per drawing module\n  and writes the 1x1 plant as a block, so the power is explicit.\n- **The brief's plate menu is the best twelve per cell across the whole tree**,\n  not the cheap end: an unfiltered pick dragged a whole chain to a 1,760 or\n  19,330 rung on the armour node alone. The filler is the race's steel, which is\n  0 or 210.\n- **The race's steel UID is not the hull prefix**: `Klingon/Kling_*` mounts\n  `Kli_SteelArmorSmall`, `FreeBorg/Borg_*` mounts `Bor_*`. Getting it wrong is a\n  DEAD filler, which is a design the game cannot place.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/race-lines.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "how-it-was-built",
+        "title": "How it was built",
+        "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+        "span": [
+          2296,
+          3642
+        ],
+        "textSha256": "660999a6ac5bbf49cce352c97055085f1c9da75c5c1524b84b4bc40a586a6b8b",
+        "fileSha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ien_4dd386"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ieh_b930c3",
+      "kind": "resource-section",
+      "title": "Record, scored on damage",
+      "text": "## Record, scored on damage\n\nFinal health is a poor scoreboard here: two of the three bench opponents cannot\nbe beaten by a 50-200-cell hull at this rung, and a 90 s sample cannot tell a\nstalemate from a ship that never fired. So the pass is ranked on **the damage\nexchange** - modified damage dealt over damage taken across all six flights\n(`DamageByWeaponAndDefence`, one row per attacker weapon x victim defence).\n\n`bill` is the design's research closure, `build` the module sum before the race\ntrait. Score it yourself with `scripts/stsa/race-record.py`; `aar.py` prints the same\nper matchup.\n\n| race | ship | rung | bill | build | record | hp% | damage for / against | exchange | worst matchup |\n|:--|:--|--:|--:|--:|:--|--:|--:|--:|:--|\n| Cardassia | LLM-Sabre Kimal mk1 | 600 | 2260 | 612 | 1W 0D 3L | 74 | 197k / 101k | 1.95x | Ancient Frigate L 41/100 |\n| Cardassia | LLM-Sabre Kimal mk2 | 600 | 2260 | 848 | 1W 0D 3L | 77 | 301k / 91.1k | 3.30x | Ancient Frigate L 56/100 |\n| Cardassia | LLM-Sabre Kimal mk3 | 600 | 2810 | 812 | 1W 1D 2L | 84 | 409k / 106k | 3.85x | Ancient Frigate L 58/100 |\n| Cordrazine | LLM-Ward Sitving mk1 | 700 | 2580 | 578 | 0W 1D 3L | 59 | 460k / 168k | 2.73x | Captured Gunship L 23/100 |\n| Cordrazine | LLM-Ward Sitving mk2 | 700 | 2580 | 802 | 0W 1D 3L | 61 | 351k / 165k | 2.12x | Captured Gunship L 17/100 |\n| Cordrazine | LLM-Ward Sitving mk3 | 700 | 3400 | 822 | 1W 1D 2L | 79 | 421k / 115k | 3.67x | Captured Gunship L 56/100 |\n| Corsairs | LLM-Wake Corsair mk1 | 480 | 1060 | 769 | 0W 0D 4L | 82 | 23.3k / 217k | 0.11x | Ancient Frigate L 80/100 |\n| Corsairs | LLM-Wake Corsair mk2 | 480 | 1060 | 915 | 0W 0D 4L | 73 | 80.7k / 228k | 0.35x | Medium Ancient Bomber L 71/100 |\n| Corsairs | LLM-Wake Corsair mk3 | 480 | 1490 | 1027 | 0W 0D 4L | 67 | 137k / 383k | 0.36x | Ancient Frigate L 61/100 |\n| Dominion | LLM-Chain Insidious mk1 | 600 | 2260 | 683 | 1W 0D 5L | 85 | 194k / 105k | 1.85x | Ancient Frigate L 79/100 |\n| Dominion | LLM-Chain Insidious mk2 | 600 | 2260 | 1015 | 0W 0D 6L | 74 | 88.1k / 185k | 0.48x | Ancient Frigate L 50/100 |\n| Dominion | LLM-Chain Insidious mk3 | 600 | 2230 | 977 | 0W 2D 4L | 68 | 307k / 362k | 0.85x | Captured Gunship L 28/100 |\n| Draylok | LLM-Talon Astarte mk1 | 700 | 2580 | 597 | 2W 0D 2L | 65 | 452k / 161k | 2.81x | Captured Gunship L 29/100 |\n| Draylok | LLM-Talon Astarte mk2 | 700 | 2580 | 942 | 0W 2D 2L | 57 | 476k / 192k | 2.47x | Captured Gunship L 23/100 |\n| Draylok | LLM-Talon Astarte mk3 | 700 | 2160 | 1144 | 1W 0D 3L | 61 | 519k / 189k | 2.74x | Captured Gunship L 28/100 |\n| FreeBorg | LLM-Node Interceptor mk1 | 700 | 2580 | 974 | 0W 0D 4L | 73 | 774k / 271k | 2.86x | Medium Ancient Bomber L 58/95 |\n| FreeBorg | LLM-Node Interceptor mk2 | 700 | 2580 | 1511 | 1W 0D 3L | 84 | 1.2M / 201k | 5.73x | Ancient Frigate L 80/100 |\n| FreeBorg | LLM-Node Interceptor mk3 | 700 | 2820 | 1789 | 0W 0D 4L | 66 | 1.1M / 506k | 2.14x | Ancient Frigate L 54/100 |\n| Human | LLM-Charger Seeker mk1 | 600 | 2260 | 687 | 2W 0D 4L | 75 | 421k / 151k | 2.79x | Captured Gunship L 32/100 |\n| Human | LLM-Charger Seeker mk2 | 600 | 2260 | 1023 | 2W 0D 4L | 74 | 518k / 165k | 3.13x | Ancient Frigate L 36/100 |\n| Human | LLM-Charger Seeker mk3 | 600 | 2230 | 1325 | 1W 1D 4L | 73 | 662k / 282k | 2.35x | Ancient Frigate L 45/100 |\n| Klingon | LLM-Blade OneWing mk1 | 600 | 2260 | 631 | 1W 0D 5L | 65 | 316k / 226k | 1.40x | Captured Gunship L 24/100 |\n| Klingon | LLM-Blade OneWing mk2 | 600 | 2260 | 867 | 0W 0D 6L | 76 | 262k / 155k | 1.69x | Captured Gunship L 56/100 |\n| Klingon | LLM-Blade OneWing mk3 | 600 | 2230 | 867 | 1W 1D 4L | 52 | 435k / 425k | 1.02x | Ancient Frigate L 18/100 |\n| Kulrathi | LLM-Claw Pitsaw mk1 | 600 | 2260 | 599 | 1W 0D 5L | 45 | 473k / 370k | 1.28x | Ancient Frigate L 11/100 |\n| Kulrathi | LLM-Claw Pitsaw mk2 | 600 | 2260 | 1047 | 0W 1D 5L | 50 | 481k / 377k | 1.28x | Captured Gunship L 22/100 |\n| Kulrathi | LLM-Claw Pitsaw mk3 | 600 | 2420 | 1252 | 0W 0D 6L | 47 | 416k / 422k | 0.98x | Ancient Frigate L 16/100 |\n| Opteris | LLM-Chitin Worker mk1 | 600 | 2260 | 771 | 2W 0D 4L | 87 | 376k / 120k | 3.13x | Captured Gunship L 76/100 |\n| Opteris | LLM-Chitin Worker mk2 | 600 | 1840 | 1179 | 2W 0D 4L | 87 | 342k / 124k | 2.75x | Captured Gunship L 73/100 |\n| Opteris | LLM-Chitin Worker mk3 | 600 | 1840 | 1291 | 2W 0D 4L | 88 | 385k / 114k | 3.37x | Ancient Frigate L 70/100 |\n| Orion Syndicate | LLM-Ledger Corsair mk1 | 480 | 1060 | 769 | 0W 0D 4L | 79 | 37.9k / 241k | 0.16x | Ancient Frigate L 69/100 |\n| Orion Syndicate | LLM-Ledger Corsair mk2 | 480 | 1060 | 915 | 0W 0D 4L | 74 | 91.6k / 237k | 0.39x | Medium Ancient Bomber L 70/100 |\n| Orion Syndicate | LLM-Ledger Corsair mk3 | 480 | 1490 | 1027 | 0W 0D 4L | 61 | 248k / 458k | 0.54x | Ancient Frigate L 58/100 |\n| Pollops | LLM-Bloom Coppice mk1 | 700 | 1480 | 572 | 0W 0D 4L | 88 | 42.0k / 36.2k | 1.16x | Support Drone L 81/100 |\n| Pollops | LLM-Bloom Coppice mk2 | 700 | 1480 | 796 | 0W 0D 4L | 89 | 0 / 39.0k | 0.00x | Captured Gunship L 86/100 |\n| Pollops | LLM-Bloom Coppice mk3 | 700 | 1480 | 1020 | 0W 0D 4L | 90 | 0 / 40.6k | 0.00x | Captured Gunship L 88/100 |\n| Ralyeh | LLM-Psalm Priest mk1 | 700 | 2160 | 560 | 2W 0D 2L | 83 | 550k / 64.3k | 8.55x | Captured Gunship L 75/100 |\n| Ralyeh | LLM-Psalm Priest mk2 | 700 | 2160 | 793 | 1W 0D 3L | 84 | 349k / 68.0k | 5.14x | Captured Gunship L 78/100 |\n| Ralyeh | LLM-Psalm Priest mk3 | 700 | 2160 | 1017 | 1W 0D 3L | 89 | 314k / 57.3k | 5.48x | Captured Gunship L 85/100 |\n| Romulan | LLM-Talon V1 Starglider mk1 | 600 | 2260 | 543 | 2W 0D 4L | 52 | 421k / 248k | 1.70x | Ancient Frigate L 12/100 |\n| Romulan | LLM-Talon V1 Starglider mk2 | 600 | 2260 | 543 | 2W 0D 4L | 55 | 467k / 243k | 1.92x | Captured Gunship L 12/100 |\n| Romulan | LLM-Talon V1 Starglider mk3 | 600 | 2810 | 578 | 2W 0D 4L | 48 | 415k / 439k | 0.95x | Ancient Frigate L 11/100 |\n| StarFleet | LLM-Sabre Defiant mk1 | 700 | 2580 | 1098 | 2W 0D 4L | 66 | 373k / 301k | 1.24x | Captured Gunship L 38/100 |\n| StarFleet | LLM-Sabre Defiant mk2 | 700 | 2580 | 1611 | 2W 0D 4L | 66 | 384k / 319k | 1.20x | Captured Gunship L 28/100 |\n| StarFleet | LLM-Sabre Defiant mk3 | 700 | 2740 | 1862 | 2W 0D 4L | 76 | 340k / 226k | 1.50x | Captured Gunship L 51/100 |\n| Vulfen | LLM-Fang Type V mk1 | 600 | 2260 | 1179 | 2W 0D 2L | 79 | 372k / 172k | 2.16x | Ancient Frigate L 48/100 |\n| Vulfen | LLM-Fang Type V mk2 | 600 | 2260 | 1754 | 2W 0D 2L | 87 | 440k / 115k | 3.82x | Ancient Frigate L 65/100 |\n| Vulfen | LLM-Fang Type V mk3 | 600 | 2810 | 2283 | 2W 0D 2L | 74 | 652k / 346k | 1.88x | Ancient Frigate L 44/100 |\n| vulcan | LLM-Sehlat Sovar mk1 | 700 | 2580 | 991 | 2W 0D 4L | 73 | 473k / 239k | 1.98x | Captured Gunship L 49/100 |\n| vulcan | LLM-Sehlat Sovar mk2 | 700 | 2160 | 1532 | 2W 0D 4L | 69 | 445k / 333k | 1.33x | Ancient Frigate L 38/100 |\n| vulcan | LLM-Sehlat Sovar mk3 | 700 | 2160 | 1979 | 2W 0D 4L | 67 | 434k / 369k | 1.18x | Captured Gunship L 29/100 |\n| vulcan | LLM-Taurik Lance mk2 | 510 | 1620 | 804 | 0W 0D 4L | 75 | 63.4k / 304k | 0.21x | Ancient Frigate L 67/100 |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/race-lines.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "record-scored-on-damage",
+        "title": "Record, scored on damage",
+        "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+        "span": [
+          3644,
+          10744
+        ],
+        "textSha256": "3aa22023fee8307916f36df9c092b9e60cba34ad4aec05da3ad4e255451d706a",
+        "fileSha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ien_4dd386"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iei_4da3bc",
+      "kind": "resource-section",
+      "title": "What the exchange says",
+      "text": "## What the exchange says\n\n**The later steps do pay - in damage.** Ranked by exchange, the best step is mk1\nin five lines (Draylok, Dominion, Kulrathi, Pollops, Ralyeh), mk2 in six\n(FreeBorg, Human, Klingon, Romulan, Vulfen, vulcan) and mk3 in six (Cardassia,\nCordrazine, Corsairs, Opteris, Orion, StarFleet). So the second and third fits win\non damage in twelve of seventeen lines, and the old read - \"the third step is a\nswap, not an addition\" - was wrong about *damage* and right about *wins*: what the\nextra guns buy is damage dealt, and what they never buy is range, which is what\nthe wins need. The third step also costs 1.3-2.0x the first to build (Human 687 ->\n1,325, vulcan 991 -> 1,979, Vulfen 1,179 -> 2,283).\n\n**Damage without kills is the normal case.** Ralyeh `Priest` mk1 lands **550k for\n64k taken (8.55x)** and still loses two of six; FreeBorg `Interceptor` mk2 1.2M for\n201k (5.73x) and one win; Klingon `D11OneWing` mk2 262k for 155k (1.69x) and **zero\nwins in six**. The drone holds 153k hp, 81k shield and three `RepairDrone`s, so\nraw damage is recycled faster than it is applied: the exchange measures the wrong\nside of the repair budget, and the drone fight is decided by dps *inside* 5,000,\nnot by the total. Use the exchange to rank hulls and fits; use it next to hp% to\nsee whether the damage is being turned into a kill.\n\n**Under 1.0 is a hull that cannot close.** Corsairs `Wake` 0.36x (137k for 383k),\nOrion `Ledger` 0.54x, `Taurik Lance mk2` 0.21x (63k for 304k). Those three are the\nsame fault seen three ways: 200 cells of 5,000-range turrets, or 13,000-range\nmissiles at 52 dps, cannot put damage on a target that holds 10,000.\n\n**Pollops fires nothing at all on the later steps.** `Coppice` mk1 gets 42k out;\nmk2 and mk3 get **zero shots** (0 for 39k, 0 for 41k): the second and third fits\ntake cells and thrust from the drive (67,500 -> 52,500 -> 37,500), and a 48-cell\nhull that cannot close never reaches its 5,000 tube range. Closing is the resource,\nnot the gun count.\n\n**The ceiling test is the frigate.** All 17 lines lose both ways to\n`Ancient Frigate` (4,570 rung, 144 cells, the class band still pairs it with a\ncorvette) and to `Captured Gunship`. Best exchanges there: Opteris mk3 70% left,\nCorsairs mk1 80%, FreeBorg mk2 80% - all still losses, all with damage on the\nboard, which is the point of this scoring.\n\n**The wall is range, measured twice.** `LLM-Taurik Lance mk2` swaps the cannon\nTaurik for 25 x `MissileLauncher1x3` (13,000 range, 52.5 dps each = **1,312 dps**),\nrung 510, build 804, 703,400 thrust, 100% fill. It ends at **69.7% vs 100%**\nagainst the Ancient Frigate where the cannon mk1 ended **40.1%**, and at 79.3% vs\n100% against the bomber (mk1 81.9% vs 88.6%) - and its exchange is **0.21x**. Range\nbuys survival and not damage: 1,312 dps against 443,743 hp is 338 s of fire and the\ncap is 90. The guns that do damage in this pass pay for it with a 5,000 bow arc.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/race-lines.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-exchange-says",
+        "title": "What the exchange says",
+        "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+        "span": [
+          10746,
+          13675
+        ],
+        "textSha256": "3421eaf30f7483fdff1472814ff9b30958d5348f551695c031796fd75e7e1227",
+        "fileSha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ien_4dd386"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iek_5ca2cd",
+      "kind": "resource-section",
+      "title": "What needs work, by line",
+      "text": "## What needs work, by line\n\n| race | ship | the problem, in exchange terms |\n|:--|:--|:--|\n| Cardassia | `Sabre Kimal` | 1.95 -> 3.85x across the three steps: the third fit is the ship. 6-10 tubes at 4,500 still cannot reach the drone's 10k; `Car_DisruptorBeamMk2` (7,200) is the next test. |\n| Cordrazine | `Ward Sitving` | 2.73 -> 3.67x, but 0W 1D 3L at mk1/mk2: damage goes out, kills do not. The 88-cell `Metving` is the real fix. |\n| Corsairs | `Wake Corsair` | **0.36x** - 137k for 383k. 200 cells of 5,000-range turrets never close. The pirate hull has no racial module; try plasma (800 range, 1,120 dps) and treat it as a brawler. |\n| Dominion | `Chain Insidious` | 1.85 -> 0.85x: the fitted steps get *worse*, and the hull fills only 71-79% because the outer E columns are 2 cells past any plant. Needs a relay row before its numbers mean anything. |\n| Draylok | `Talon Astarte` | 2.81x at mk1, 2.47 at mk2, 2.74 at mk3: mk1 is the ship. Best first step in the pass (2W, drone at 60%). |\n| FreeBorg | `Node Interceptor` | 5.73x at mk2 (1.2M for 201k) - the best big-hull exchange in the pass - and 1W 0D 3L. The -30% build is worth spending on a second hull, not a third fit. |\n| Human | `Charger Seeker` | 3.13x at mk2, 2-0 on the drone at 100/70. The cheapest line that both deals damage and wins: the C1 tube is the right payload. |\n| Klingon | `Blade OneWing` | 1.69x at mk2 and **0-6**: 262k of damage that never kills. The 180-degree photon at 4,500 is the only gun; the line already has the B'rel and Komo Val, so this hull may not need to exist. |\n| Kulrathi | `Claw Pitsaw` | 1.28x at mk1: 473k dealt for 370k taken, i.e. a stand-up fight it loses on hp. Try `BattleCruiser`-style plate before more tubes. |\n| Opteris | `Chitin Worker` | 3.37x at mk3, 2-0 at 100% every step: the most complete line in the pass. `Blind` (-0.2 aim) is not showing; a `Bridge` would test it. |\n| Orion | `Ledger Corsair` | 0.54x - the Corsair fault with the same hull and the same answer. |\n| Pollops | `Bloom Coppice` | 1.16x at mk1, **0 shots** at mk2/mk3. Do not tune this hull; take `Fern` (92) or make the `Coppice` a support ship. |\n| Ralyeh | `Psalm Priest` | **8.55x** at mk1 (550k for 64k) and still only 2W: 50 cells of payload, no staying power. The best exchange in the pass and the clearest case for a bigger hull. |\n| Romulan | `Talon V1 Starglider` | 1.92x at mk2, 2-0 every step at 100%: a complete corvette. 48-55% mean health says the hull is fragile, not that the fit is wrong. |\n| StarFleet | `Sabre Defiant` | 1.50x at mk3, 2-0 at 100% every step, dearest build of the winners (1,098-2,740). Fed's next step is the Miranda, not this hull. |\n| Vulfen | `Fang Type V` | 3.82x at mk2 (440k for 115k), 2-0 every step: the best damage-per-build in the pass. 44-65% vs the frigate is the -20% hp trait, not the fit. |\n| vulcan | `Sehlat Sovar` | 1.98x at mk1, 2-0 every step at 100/63. The Taurik is where vulcan's plate pays; this hull is a clean first corvette. |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/race-lines.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-needs-work-by-line",
+        "title": "What needs work, by line",
+        "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+        "span": [
+          13677,
+          16657
+        ],
+        "textSha256": "2c00017872897a75b54435fa029329ed210164c5675384903322344d444aef03",
+        "fileSha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ien_4dd386"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iel_bc1bd2",
+      "kind": "resource-section",
+      "title": "Next pass",
+      "text": "## Next pass\n\n1. **Budget fire power, not just lighting.** A tube spends `PowerRequiredToFire`\n   (800 for `energy_torpedo_mk1`, 106/s sustained), and `PowerDraw` is 0 for every\n   weapon - so the generator's plant reserve keeps guns *lit* and says nothing\n   about whether they can fire. Cap the tubes at what the flow supports.\n2. **Fly the drone fight alone, three seeds.** Two flights per opponent is a coin\n   flip; the differences this pass reports (65 vs 70) are inside it.\n3. **Answer the gunship for the six lines that work.** Human, Opteris, Romulan,\n   StarFleet, Vulfen and vulcan all take the drone at 100%; the 10k hold needs\n   8,000+ range or a hull that closes in 30 s, not more tubes.\n4. **Dominion needs the relay row** before any of its numbers mean anything.\n5. **Draugar is unpriced.** Either a hull is intended and missing, or the race is\n   a placeholder; nothing in the mod answers it.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/race-lines.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "next-pass",
+        "title": "Next pass",
+        "concept": "concept:file:skill__references__mods__stsa__records__race-lines.md",
+        "span": [
+          16659,
+          17569
+        ],
+        "textSha256": "518a10086e78ef231c5b986a61880d942986a0bb44b9d69a606c08105c2445ef",
+        "fileSha256": "be45d0f8e991bef41a2ca1121e98a17ee1c72ab4a3f0400cc2badacfa6a44804",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/race-lines.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ien_4dd386"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__race-lines.md"
+        }
+      ]
+    }
+  ]
+}

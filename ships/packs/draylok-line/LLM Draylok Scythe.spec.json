@@ -3,8 +3,142 @@
  "hull": "Draylok/Scythe",
  "role": "frigate",
  "style": "Draylok",
- "combatState": "ShortRange",
+ "combatState": "Artillery",
  "strict": false,
+ "seed": 5,
+ "slack": 0.0,
+ "preplace": [
+  [
+   6,
+   3,
+   "NuclearReactorMed"
+  ],
+  [
+   5,
+   5,
+   "NuclearReactorMed"
+  ],
+  [
+   5,
+   8,
+   "WarpEngine_2x2"
+  ],
+  [
+   7,
+   8,
+   "FrigateEngine"
+  ],
+  [
+   4,
+   8,
+   "WarpEngine_1x1"
+  ],
+  [
+   9,
+   8,
+   "WarpEngine_1x1"
+  ],
+  [
+   0,
+   2,
+   "HVTurret_2x2"
+  ],
+  [
+   12,
+   2,
+   "HVTurret_2x2"
+  ],
+  [
+   1,
+   6,
+   "OrdnanceSupplyBay"
+  ],
+  [
+   11,
+   7,
+   "MicroTorpedo"
+  ],
+  [
+   8,
+   3,
+   "MicroTorpedo"
+  ],
+  [
+   0,
+   4,
+   "MicroTorpedo"
+  ],
+  [
+   13,
+   4,
+   "MicroTorpedo"
+  ],
+  [
+   3,
+   6,
+   "IonCannon1x2"
+  ],
+  [
+   4,
+   6,
+   "IonCannon1x2"
+  ],
+  [
+   7,
+   5,
+   "Cockpit"
+  ],
+  [
+   6,
+   7,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   7,
+   7,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   8,
+   7,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   10,
+   7,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   2,
+   8,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   1,
+   0,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   12,
+   0,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   0,
+   1,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   1,
+   1,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   6,
+   1,
+   "OrdnanceLockerSmall"
+  ]
+ ],
  "modules": [
   [
    "Cockpit",
@@ -16,11 +150,23 @@
   ],
   [
    "FrigateEngine",
+   1
+  ],
+  [
+   "WarpEngine_1x1",
    2
   ],
   [
-   "Engine",
+   "WarpEngine_2x2",
+   1
+  ],
+  [
+   "HVTurret_2x2",
    2
+  ],
+  [
+   "OrdnanceSupplyBay",
+   1
   ],
   [
    "MicroTorpedo",
@@ -31,24 +177,20 @@
    2
   ],
   [
-   "ArmoredTurret",
-   2
-  ],
-  [
    "OrdnanceLockerSmall",
    10
   ],
   [
-   "OrdnanceSupplyBay",
-   1
-  ],
-  [
    "CompositeAlloys Small",
-   80
+   20
   ],
   [
    "Internal Bulkhead",
    20
+  ],
+  [
+   "Structure",
+   6
   ]
  ]
 }

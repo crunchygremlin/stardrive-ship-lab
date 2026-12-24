@@ -1,0 +1,3053 @@
+{
+  "file_path": "skill/SKILL.md",
+  "file_node": {
+    "id": "n_mxq4l3a2_35f10a",
+    "kind": "resource-file-graph",
+    "text": "skill/SKILL.md as graph nodes (48 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/SKILL.md",
+      "sha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+      "source": "llm-plan",
+      "plan": "skill_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 104450,
+      "nodes": [
+        {
+          "id": "n_mxq4l37w_055ee0",
+          "key": "intro",
+          "title": "skill/SKILL.md",
+          "kind": "resource-section",
+          "textSha256": "9eeebabf51caf0114b5b89a1517abdb17621a3723b3657909a119069cbe7b5d8"
+        },
+        {
+          "id": "n_mxq4l381_87571f",
+          "key": "node-read-shiplab-mcp",
+          "title": "Node read (shiplab MCP)",
+          "kind": "resource-section",
+          "textSha256": "cf24d81db2f1cf872e4e656562f9aa135a93e2ab0c5b70082d1ed972af1e2e1d"
+        },
+        {
+          "id": "n_mxq4l382_3bf510",
+          "key": "mosan-self-learning-shiplab-mcp",
+          "title": "Mosan self-learning (shiplab MCP)",
+          "kind": "resource-section",
+          "textSha256": "2459e2d2741f1f499bd0a2e3100df294eccb85ec9e204e64a0f2aa412fb7cf26"
+        },
+        {
+          "id": "n_mxq4l384_6d42f4",
+          "key": "progress-to-the-net-48-2026-12-11",
+          "title": "Progress to the net: **48 %** (2026-12-11)",
+          "kind": "resource-section",
+          "textSha256": "055f64e00e8edbcbd91336e2981a01b8548d3a5e7f1b151125932494715370ce"
+        },
+        {
+          "id": "n_mxq4l386_5fbecc",
+          "key": "the-goal-sign-off-for-this-phase",
+          "title": "The goal (sign-off for this phase)",
+          "kind": "resource-section",
+          "textSha256": "e864e379144684001ede40c40371d0e8fea8ec21845747ff5cfa38cc04261f63"
+        },
+        {
+          "id": "n_mxq4l387_f4dbf7",
+          "key": "0-the-report-and-where-the-logs-are",
+          "title": "0. The report, and where the logs are",
+          "kind": "resource-section",
+          "textSha256": "6b3c395626beb78802e0d18e7281cecd3cfe5f341699c756d6dbda6c2c0f6d80"
+        },
+        {
+          "id": "n_mxq4l389_b841b4",
+          "key": "0-1-the-report-is-seven-lines",
+          "title": "0.1 The report is seven lines",
+          "kind": "resource-section",
+          "textSha256": "3aeafd274640e712be03194859bbd7a642633fa440238d83fc4eb758edde5902"
+        },
+        {
+          "id": "n_mxq4l38a_f40728",
+          "key": "0-2-where-the-data-lands",
+          "title": "0.2 Where the data lands",
+          "kind": "resource-section",
+          "textSha256": "159bed34089d68eabcb93309171b9f16a3fbcae81a5a0ff675df1eefd2378286"
+        },
+        {
+          "id": "n_mxq4l38c_421a14",
+          "key": "the-knobs-every-dial-you-can-set-and-the-instrumen",
+          "title": "The knobs - every dial you can set, and the instrument that reads it",
+          "kind": "resource-section",
+          "textSha256": "fd7531ed32f400e412f28e143bc7ceba5acd71a7a84dcf44d4c85c7333ffb518"
+        },
+        {
+          "id": "n_mxq4l38d_3b5432",
+          "key": "tech-clusters-what-to-research-for-which-knob",
+          "title": "Tech clusters - what to research for which knob",
+          "kind": "resource-section",
+          "textSha256": "c18e166333d0e72defd7ee9260737482356cc050e07cadcfe338508c71fdf465"
+        },
+        {
+          "id": "n_mxq4l38f_878f07",
+          "key": "1-the-four-things-that-kill-a-design-before-combat",
+          "title": "1. The four things that kill a design before combat",
+          "kind": "resource-section",
+          "textSha256": "f33dcf660c4ac25d27f0d4a5f9bc9d243219d3d3da07c719b33e8b4c9be5b2c3"
+        },
+        {
+          "id": "n_mxq4l38g_40f965",
+          "key": "2-the-file-format-write-it-yourself",
+          "title": "2. The file format (write it yourself)",
+          "kind": "resource-section",
+          "textSha256": "7ed3da05b01b8774343990d49981a752b831475e551c8ff5fe83522cd9293d2f"
+        },
+        {
+          "id": "n_mxq4l38i_34f0bb",
+          "key": "3-attrition-shoot-first-shoot-most-keep-shooting",
+          "title": "3. Attrition: shoot first, shoot most, keep shooting",
+          "kind": "resource-section",
+          "textSha256": "59285a7190acb01f58ad22ea4a2836591d26ac1b7a86ad2e93c77624c8c8ee17"
+        },
+        {
+          "id": "n_mxq4l38k_b4b8d9",
+          "key": "3-1-the-range-rung-is-the-whole-game",
+          "title": "3.1 The range rung is the whole game",
+          "kind": "resource-section",
+          "textSha256": "5cc3f51b8334be081d266f472bb324082f568374c3ca6475078507e8cedf86c6"
+        },
+        {
+          "id": "n_mxq4l38l_dab68e",
+          "key": "3-2-fire-uptime-is-attrition-you-throw-away-silent",
+          "title": "3.2 Fire uptime is attrition you throw away silently",
+          "kind": "resource-section",
+          "textSha256": "b81479fbe96b8251777e9417d94cc270bd950c1409913873746fb86f44cfd0b8"
+        },
+        {
+          "id": "n_mxq4l38m_d8be41",
+          "key": "3-3-damage-per-cell-and-what-each-band-is-for",
+          "title": "3.3 Damage per cell, and what each band is for",
+          "kind": "resource-section",
+          "textSha256": "42615420eb55615c8080b20abc4d07138bb4bec78f6630d654952ca92ee2cea3"
+        },
+        {
+          "id": "n_mxq4l38o_17b110",
+          "key": "4-damage-avoidance-don-t-be-hit-then-don-t-care",
+          "title": "4. Damage avoidance: don't be hit, then don't care",
+          "kind": "resource-section",
+          "textSha256": "2b9819fe47686babd380ab46f09193ae2d814304c46f8dafcd673095af8feb38"
+        },
+        {
+          "id": "n_mxq4l38p_97b98c",
+          "key": "4-1-stance-is-chosen-last-and-only-from-the-matrix",
+          "title": "4.1 Stance is chosen last, and only from the matrix",
+          "kind": "resource-section",
+          "textSha256": "63fe654fab96f9b4bc2272819de1398f903f20569c720e8cc9f1d2d83cada43d"
+        },
+        {
+          "id": "n_mxq4l38r_55a1fc",
+          "key": "4-2-shields-are-the-durable-defence-armour-is-the-",
+          "title": "4.2 Shields are the durable defence; armour is the light one",
+          "kind": "resource-section",
+          "textSha256": "99bb5637d12b6b8ee802d41d37773b0952b65c3c78a163de3341463cfb91178c"
+        },
+        {
+          "id": "n_mxq4l38t_a318f0",
+          "key": "4-3-facing-one-wall-on-the-flank-the-stance-holds",
+          "title": "4.3 Facing: one wall, on the flank the stance holds",
+          "kind": "resource-section",
+          "textSha256": "07babd0b3c57afce820a5481365096c40d91ed9a57e771d0f05d35c103b11464"
+        },
+        {
+          "id": "n_mxq4l38u_f5c593",
+          "key": "4-4-speed-is-avoidance-you-can-only-spend-once",
+          "title": "4.4 Speed is avoidance you can only spend once",
+          "kind": "resource-section",
+          "textSha256": "a269ae6e8072c63b0321749aa4f5d01bc56c76cb4ebdd28d0d4b5b2c3f00b820"
+        },
+        {
+          "id": "n_mxq4l38v_5d697e",
+          "key": "5-the-stance-range-formula-ship-cs-1141-1154",
+          "title": "5. The stance range formula (`Ship.cs:1141-1154`)",
+          "kind": "resource-section",
+          "textSha256": "96af8bfbf28de3856351d4cf72e329d49c28fae8579b6f3b67bfe7b754a5d674"
+        },
+        {
+          "id": "n_mxq4l38x_b36a68",
+          "key": "6-point-defence-one-job-and-it-is-not-offence",
+          "title": "6. Point defence: one job, and it is not offence",
+          "kind": "resource-section",
+          "textSha256": "d12051256d0a725547b20f6c4495e69210a7b62c6a9de6dbad743fab016078ff"
+        },
+        {
+          "id": "n_mxq4l38y_e91e9f",
+          "key": "7-the-build-shape-that-works-heavy-gunboat-6x18-94",
+          "title": "7. The build shape that works (Heavy Gunboat, 6x18, 94 usable cells)",
+          "kind": "resource-section",
+          "textSha256": "3553b90025291a37ed52c4ea20922070a7e56f30f12547cd93f09dfc4ffa23b6"
+        },
+        {
+          "id": "n_mxq4l390_b31a63",
+          "key": "7b-carriers-two-hulls-in-one-flight-and-the-wing-i",
+          "title": "7b. Carriers: two hulls in one flight, and the wing is a knob",
+          "kind": "resource-section",
+          "textSha256": "c202cd410c5ecc4af2142c59fe8f44216d8962999d09f4f2a5e016da8cd7b4bb"
+        },
+        {
+          "id": "n_mxq4l392_138891",
+          "key": "7c-stations-and-boarding-the-two-jobs-a-manoeuvrin",
+          "title": "7c. Stations and boarding: the two jobs a manoeuvring hull cannot do",
+          "kind": "resource-section",
+          "textSha256": "ae0895f1fd29b1266b32e5b1a1f114cdedce3dba778f6d75d87e7b7c638eb761"
+        },
+        {
+          "id": "n_mxq4l394_4d0f02",
+          "key": "7d-civilian-and-orbital-hulls-freighter-colony-con",
+          "title": "7d. Civilian and orbital hulls: freighter, colony, construction, station",
+          "kind": "resource-section",
+          "textSha256": "c88b4f1643accdcb6ac42865454ada1aa06d457a712a798dd2732eae331b863b"
+        },
+        {
+          "id": "n_mxq4l395_137c7e",
+          "key": "7e-the-support-slot-the-picker-counts-hulls-not-pr",
+          "title": "7e. The support slot: the picker counts hulls, not production",
+          "kind": "resource-section",
+          "textSha256": "e4da441470205bcb7caa7477c156bd8853c6aaf66f4e3d5a1b11f48d05dc1f9f"
+        },
+        {
+          "id": "n_mxq4l396_c17c65",
+          "key": "8-side-branches-take-them-for-a-reason",
+          "title": "8. Side branches - take them for a reason",
+          "kind": "resource-section",
+          "textSha256": "119ffa0c363029d8fd8d70c1cf244acfdb12fa02586dff6ee37a7fe775698352"
+        },
+        {
+          "id": "n_mxq4l397_f75ee8",
+          "key": "9-the-testing-procedure",
+          "title": "9. The testing procedure",
+          "kind": "resource-section",
+          "textSha256": "a0c1c36dca2cd2493ec66f90e999369c28e2d092a8b1e8659016cb22fcd6c610"
+        },
+        {
+          "id": "n_mxq4l399_74e8ed",
+          "key": "9-1-gate-1-the-shipyard-no-flight-no-risk",
+          "title": "9.1 Gate 1 - the shipyard (no flight, no risk)",
+          "kind": "resource-section",
+          "textSha256": "5e952e4392d13767da92e4ddb1b715567c8b71777dc6a892e94bd316ba5dba43"
+        },
+        {
+          "id": "n_mxq4l39b_ada08e",
+          "key": "9-2-gate-2-one-flight-does-it-spawn-does-it-shoot",
+          "title": "9.2 Gate 2 - one flight (does it spawn, does it shoot)",
+          "kind": "resource-section",
+          "textSha256": "a69b5a02148369090ae0bf1f22f52d84b63c1a8044644e4c69eb23630e304abe"
+        },
+        {
+          "id": "n_mxq4l39c_4c263d",
+          "key": "9-2b-read-the-flights-before-you-turn-a-knob-the-m",
+          "title": "9.2b Read the flights before you turn a knob (the mechanism rule)",
+          "kind": "resource-section",
+          "textSha256": "dfd340060ab7012e9e655a99aac02c1d67421b28fc10a1b592e3b860ccf20874"
+        },
+        {
+          "id": "n_mxq4l39d_48075a",
+          "key": "9-3-gate-3-the-ablation-pair-this-is-the-actual-ex",
+          "title": "9.3 Gate 3 - the ablation pair (this is the actual experiment)",
+          "kind": "resource-section",
+          "textSha256": "e0237e38c71f8c4bb36f1c44feaf57ef00b89f6e25fdfee6ff98b7676105609d"
+        },
+        {
+          "id": "n_mxq4l39e_a28584",
+          "key": "9-4-reading-the-flight",
+          "title": "9.4 Reading the flight",
+          "kind": "resource-section",
+          "textSha256": "dfca450b90d963f7f131aab95b30c5ace113bf1b5af5ae122a2f340efd1957d1"
+        },
+        {
+          "id": "n_mxq4l39g_51a636",
+          "key": "9-5-what-counts-as-a-result",
+          "title": "9.5 What counts as a result",
+          "kind": "result",
+          "textSha256": "e51585fa4f1df18a9afb2b588b91658d73845f526774da0bed7300df21b717b1"
+        },
+        {
+          "id": "n_mxq4l39h_73e1cd",
+          "key": "9-6-the-test-battery",
+          "title": "9.6 The test battery",
+          "kind": "resource-section",
+          "textSha256": "715561bf4854ffd3930146cee4bcd1bbad3ee398d99fab20af82e388e549c14e"
+        },
+        {
+          "id": "n_mxq4l39i_656ed5",
+          "key": "9-7-when-a-doctrine-fails-blame-in-this-order",
+          "title": "9.7 When a doctrine fails, blame in this order",
+          "kind": "resource-section",
+          "textSha256": "36aa245bfe5341b50785bdedf27f3e3e064830896bfd9e061fe6c5d40d8f2224"
+        },
+        {
+          "id": "n_mxq4l39j_1ee636",
+          "key": "9-8-stance-champions-by-module-signature-effective",
+          "title": "9.8 Stance champions, by module signature, effectiveness and survival",
+          "kind": "resource-section",
+          "textSha256": "7727a7f46070eb05f33f376d40715b07d0d7fc9328654d321b3d97e5033e7b06"
+        },
+        {
+          "id": "n_mxq4l39k_d7dad7",
+          "key": "10-hull-ladder-one-tech-band-is-one-hull-class",
+          "title": "10. Hull ladder: one tech band is one hull class",
+          "kind": "resource-section",
+          "textSha256": "8ac7eecb8b24d2bd981d893fa3364a3023c65ed20acf22eae55635220b13a13f"
+        },
+        {
+          "id": "n_mxq4l39m_333086",
+          "key": "10b-one-skill-one-resource-directory-per-mod",
+          "title": "10b. One skill, one resource directory per mod",
+          "kind": "resource-section",
+          "textSha256": "7010823cce38012fdc7288013a22f37858ed00f7dce0cf3f3760ffcec0355c0c"
+        },
+        {
+          "id": "n_mxq4l39n_c881a4",
+          "key": "which-mod-is-loaded-checked-at-the-start-of-every-",
+          "title": "Which mod is loaded - checked at the start of every call",
+          "kind": "resource-section",
+          "textSha256": "2c41c79435ac9ac2a7121a57fe6259f24e8605cb4a84167cba2d0d85c7849179"
+        },
+        {
+          "id": "n_mxq4l39r_d2730e",
+          "key": "what-goes-in-the-files-and-what-stays-here",
+          "title": "What goes in the files, and what stays here",
+          "kind": "resource-section",
+          "textSha256": "a6cfb53be5908b00e7284f043d684356c83d5d856ee6081028349c5f6e894877"
+        },
+        {
+          "id": "n_mxq4l39t_19f57b",
+          "key": "a-mod-with-no-resources-yet",
+          "title": "A mod with no resources yet",
+          "kind": "resource-section",
+          "textSha256": "c178d07595b450ded24ed3b5ed579a992cbda2ea8f9f738733c9e1ae8fc91571"
+        },
+        {
+          "id": "n_mxq4l39u_34907d",
+          "key": "the-roster-a-line-as-research-cost-groups",
+          "title": "The roster: a line as research-cost groups",
+          "kind": "resource-section",
+          "textSha256": "5de3842dff19b2874c54191eb2c609891b865cbab6140016b65c1c3da4bc1723"
+        },
+        {
+          "id": "n_mxq4l39w_af305d",
+          "key": "11-the-self-update-what-you-do-at-the-end-of-every",
+          "title": "11. The self-update - what you do at the end of every run",
+          "kind": "resource-section",
+          "textSha256": "3825b1234678b887ef1bec68fc835787e8f4c8cecb1f17101e8329813a05db4e"
+        },
+        {
+          "id": "n_mxq4l39x_614035",
+          "key": "12-training-logic-how-a-flight-becomes-a-lesson",
+          "title": "12. Training logic - how a flight becomes a lesson",
+          "kind": "resource-section",
+          "textSha256": "943bfcf0c28e328a434a8679faa0e4fb2dd159aedbccbae2cd08f3973183273e"
+        },
+        {
+          "id": "n_mxq4l39z_79d098",
+          "key": "reload-on-compaction",
+          "title": "Reload on compaction",
+          "kind": "resource-section",
+          "textSha256": "68fb3f293c30f1ad8ed9c4058cfdaedf259d9c513d256cc78d6538a530c73289"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l37w_055ee0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l381_87571f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l382_3bf510"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l384_6d42f4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l386_5fbecc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l387_f4dbf7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l389_b841b4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38a_f40728"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38c_421a14"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38d_3b5432"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38f_878f07"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38g_40f965"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38i_34f0bb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38k_b4b8d9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38l_dab68e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38m_d8be41"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38o_17b110"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38p_97b98c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38r_55a1fc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38t_a318f0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38u_f5c593"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38v_5d697e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38x_b36a68"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l38y_e91e9f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l390_b31a63"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l392_138891"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l394_4d0f02"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l395_137c7e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l396_c17c65"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l397_f75ee8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l399_74e8ed"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39b_ada08e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39c_4c263d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39d_48075a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39e_a28584"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39g_51a636"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39h_73e1cd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39i_656ed5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39j_1ee636"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39k_d7dad7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39m_333086"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39n_c881a4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39r_d2730e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39t_19f57b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39u_34907d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39w_af305d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39x_614035"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxq4l39z_79d098"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l37w_055ee0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l381_87571f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l382_3bf510"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l384_6d42f4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l386_5fbecc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l387_f4dbf7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l389_b841b4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38a_f40728"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38c_421a14"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38d_3b5432"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38f_878f07"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38g_40f965"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38i_34f0bb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38k_b4b8d9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38l_dab68e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38m_d8be41"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38o_17b110"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38p_97b98c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38r_55a1fc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38t_a318f0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38u_f5c593"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38v_5d697e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38x_b36a68"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l38y_e91e9f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l390_b31a63"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l392_138891"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l394_4d0f02"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l395_137c7e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l396_c17c65"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l397_f75ee8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l399_74e8ed"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39b_ada08e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39c_4c263d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39d_48075a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39e_a28584"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39g_51a636"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39h_73e1cd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39i_656ed5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39j_1ee636"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39k_d7dad7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39m_333086"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39n_c881a4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39r_d2730e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39t_19f57b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39u_34907d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39w_af305d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39x_614035"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxq4l39z_79d098"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/SKILL.md"
+      }
+    ]
+  },
+  "section_count": 48,
+  "sections": [
+    {
+      "id": "n_mxq4l37w_055ee0",
+      "kind": "resource-section",
+      "title": "skill/SKILL.md",
+      "text": "---\nname: llm-ship-construction\ndescription: Build StarDrive fighting ships by hand (no era cap; a cap is a requested run) - author the .design yourself, validate with the shipyard, fly it in the arena, then record the measured loss. Starts with the goal, the sign-off criteria, how far the net is, the table of knobs (every dial a ship exposes and the instrument that reads it back) and the ten labelled tech clusters (which research buys which knob); the steps are the frozen knowledge; the learning matrix below the footer holds everything not yet earned and is updated at the end of every run; starts every call by checking which mod is loaded, then reads that mod's resource directory (one file per tech cluster) - one skill, never a skill per mod; and the civilian and orbital hulls (freighter, colony, construction, station), whose laws are area budgets and empire defaults rather than exchanges.\n---\n\n# LLM ship construction (StarDrive, no script)\n\n<!-- COMPACTION ANCHOR: if you can no longer see the sentinel SHIPLAB-MCP-v1 in your context, the context was compacted. Reload this skill (llm-ship-construction), then call shiplab_status if the stardrive-ship-lab MCP is attached, else proceed from disk. The MCP server lives in ../mcp/ (zero-dependency; content edits are live, server-code edits need a restart — see ../mcp/README.md). -->\nSENTINEL: SHIPLAB-MCP-v1\n\n**Hand-built only.** You author the `.design`. You do not run `pile.py`, `mkdesign.py`, and you do not\nadd a script to answer one question — the run writes the data, you read it with `awk`, `cut` or the\nexisting `tools/rangecheck.py`. A new tool is a project decision, not a build step.\n\n**Every design this skill authors is marked as LLM-made.** The marker is a name prefix, so it\nsurvives in the file name, the `Name=` header, every spec line and every log: today `LLM `\n(`LLM Kestrel CV9`). It is a **switch, not a law** - a mod may use another marker (STSA writes\n`LLM-`) and older batches still carry older tags (`AI `, `FULL `, `KL `) - so set the prefix once in that\nmod's resource directory (§10b) and use it there. Do not rename existing designs to match it: the marker\nonly has to be unique inside the mod it lives in, and nothing in §1-§10 depends on the letters.\n\nThis file is a learning procedure, used in this order:\n\n| part | where | what it is |\n|---|---|---|\n| progress to the net | top | the percentage, and what moves it |\n| the goal | top | the sign-off criteria for this phase - this is what \"done for now\" means |\n| the knobs | `references/meta/knobs.md` (stub before §1) | every dial you can set, and the instrument that reads it back |\n| the tech clusters | `references/meta/tech-clusters.md` (stub before §1) | the ten labelled clusters - a cluster is a knob-set, not a damage family |\n| report and logs | §0 | how to write a result down, and every path the data lands in |\n| a mod's data | §10b | one resource directory per mod under `references/mods/<mod>/` (schema in `references/mods/SCHEMA.md`), read after this file routes to its `00-index.md` |\n| resource files | §10b (index) | the register of `references/` files with when to reach for each - vanilla strategies, engine movement, fleet sort/move, a mod's numbers; this file stays the entry point, the files carry the detail. Terminology: a loaded *content* (a mod folder, or vanilla as a content) - general resources hold mechanisms, content resources hold that content's module/tech numbers |\n| MCP tools | top (sentinel) | if the `stardrive-ship-lab` MCP is attached, **call `shiplab_status` first**, then `shiplab_query kind=rule` to read existing build rules, then `shiplab_search` for reference files. Read before you build. Write rules after every discovery. The skill remains the fallback when no MCP client is attached |\n| the steps | §1–§10 (this file) | **frozen** knowledge. Measured, paid for, no longer under discussion |\n| stations / civilian bodies | §7c / §7d stubs -> `references/operations/` | job-specific bodies, loaded only for those builds |\n| the self-update | §11 | what you change in this file at the end of every run |\n| the learning matrix | `references/meta/evidence.md` (stub after the footer) | open questions, each with the flight that settles it |\n| the chronicle (Tier-0) | `references/meta/chronicle.md` | one-page current state — read first, before any register |\n| attempts + runs | `references/meta/attempt-index.md`, `references/meta/runs/*.ledger.md` | what changed and why, one row + one four-phase ledger per attempt (§11 step 6) |\n| the audit | `references/meta/audit.md` | two-pass structure+process audit; RED freezes the part (§11 step 8) |\n\nNothing enters §1–§10 except through the matrix. Nothing leaves the matrix without a loss.\n\n**Load in tiers (lab-core SPEC §6) — splitting files saves nothing if every build loads everything.** T0: this file's routing + `references/meta/chronicle.md` (one page, current state). T1: the one section the brief names — via `shiplab_read` offset/limit or the catalog's `sections[]` offsets, not the whole file. T2: a whole large file or register, only when T1 contradicts itself or the question is register-wide. Beliefs live in `evidence.md`; changes live in `attempt-index.md` + `runs/` ledgers (§11) — do not merge the two tables.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "intro",
+        "title": "skill/SKILL.md",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          0,
+          5275
+        ],
+        "textSha256": "9eeebabf51caf0114b5b89a1517abdb17621a3723b3657909a119069cbe7b5d8",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l381_87571f",
+      "kind": "resource-section",
+      "title": "Node read (shiplab MCP)",
+      "text": "## Node read (shiplab MCP)\n\nUse this when a reference file is nodified (its file is a graphify stub) or when you need node facts.\n\n- Find nodes: `shiplab_query` with one or more filters: `kind`, `tag`, `concept`, `path`, `limit`.\n- Read a file/stub: `shiplab_read` with `path`. If the file is a graphify stub, the tool returns the node texts.\n- Live schema: `shiplab_status` / `shiplab://schema` resource. On no match, `shiplab_query` also returns the live schema.\n- After a write that adds a new `kind`, `tag`, or `concept`, update the snapshot below in this same change.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "node-read-shiplab-mcp",
+        "title": "Node read (shiplab MCP)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          5277,
+          5849
+        ],
+        "textSha256": "cf24d81db2f1cf872e4e656562f9aa135a93e2ab0c5b70082d1ed972af1e2e1d",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l382_3bf510",
+      "kind": "resource-section",
+      "title": "Mosan self-learning (shiplab MCP)",
+      "text": "## Mosan self-learning (shiplab MCP)\n\nThe ship-lab Mosan is the ship-build memory. It holds rules, gotchas, decisions, and design states.\nIt works only if you read it before building and write to it after every discovery.\n\n**Before you build or edit any design, you MUST:**\n\n1. Call `shiplab_status` — read the current state, recent notes, and open warnings.\n2. Call `shiplab_query kind=rule` — read every saved build rule. Do not skip this.\n3. Call `shiplab_query kind=gotcha` — read every saved gotcha.\n4. Call `shiplab_search` for the hull, cluster, or module you are about to use.\n\n**After you discover a constraint (a build fails, a module is unpowered, a UID is wrong, a placement\npattern works), you MUST:**\n\n1. Call `shiplab_rule` with subject and text. Save it before moving on.\n2. Call `shiplab_note` with kind=gotcha or kind=lesson for the specific case.\n3. Call `shiplab_check_log` after every yard check or arena run.\n4. Call `shiplab_state design=<name>` after every design edit.\n\n**The Mosan is not optional.** It is the difference between learning once and learning every session.\nA rule you do not save is a rule you will rediscover. A rule you do not read is a rule you will break.\n\nRules are tagged by subject (module UID, hull, race, cluster) and can be filtered. Query by tag to\nfind rules for a specific hull or module: `shiplab_query kind=rule tag=hull:Type V`.\n\nThe dashboard at `mcp/dashboard.js` shows the Mosan in real time. Start it with\n`node mcp/dashboard.js` and open `http://127.0.0.1:8787`.\n\nSchema snapshot (2026-12-15, from shiplab DB; update on write):\n\n```text\nkinds: cheapest-hull-row, closeout, cluster-scope, decision, defence, dial, dial-intro, gaps, inventory, knob, lesson, log, note, observation, proposal, question, race-counts, resource-file, resource-file-graph, resource-section, result, review, ship-record, table-intro, theme, tool, weapon\ntags: aim, armour, bow, cardassia, catalogue, cheapest, closeout, cluster, comparison, correction, counts, crawl, decision, defence, design-set, dial, dominion, flank, freeborg, gaps, generator, graphify, harness, hull, inventory, klingon, knife-fight, knob, knob-test, lesson, log, mechanism, meta, mosan, mosan-comparison, movement, nodify, orionsyndicate, patch, path:skill/references/ANALYSIS-PROMPT.md, path:skill/references/BOMBER-SCENARIOS.md, path:skill/references/evolution/ARCHETYPES.md, path:skill/references/evolution/FIELD.md, path:skill/references/evolution/FINDINGS.md, path:skill/references/evolution/KINETIC-WALK.md, path:skill/references/evolution/STANCES.md, path:skill/references/evolution/TECHLINES.md, path:skill/references/fleet-lab-README.md, path:skill/references/fleet/SCHEMA.md, path:skill/references/fleet/f1-scenarios.md, path:skill/references/kestrel-report.md, path:skill/references/kestrel5-report.md, path:skill/references/meta/attempt-index.md, path:skill/references/meta/audit.md, path:skill/references/meta/chronicle.md, path:skill/references/meta/evidence.md, path:skill/references/meta/knobs.md, path:skill/references/meta/lockbox.md, path:skill/references/meta/runs/2026-12-12-audit.ledger.md, path:skill/references/meta/runs/2026-12-12-hub-compaction.ledger.md, path:skill/references/meta/runs/2026-12-12-lab-core-redesign.ledger.md, path:skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md, path:skill/references/meta/runs/2026-12-12-species8472-functional-set.ledger.md, path:skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md, path:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md, path:skill/references/meta/runs/2026-12-13-romulan-crawl.ledger.md, path:skill/references/meta/runs/2026-12-13-species8472-crawl.ledger.md, path:skill/references/meta/tech-clusters.md, path:skill/references/meta/training-logic.md, path:skill/references/mods/SCHEMA.md, path:skill/references/mods/stsa/00-index.md, path:skill/references/mods/stsa/clusters/c1-cordrazine.md, path:skill/references/mods/stsa/clusters/c10-fed.md, path:skill/references/mods/stsa/clusters/c11-species8472.md, path:skill/references/mods/stsa/clusters/c11-vulcan.md, path:skill/references/mods/stsa/clusters/c2-corsair.md, path:skill/references/mods/stsa/clusters/c3-cardassia.md, path:skill/references/mods/stsa/clusters/c4-dominion.md, path:skill/references/mods/stsa/clusters/c5-freeborg.md, path:skill/references/mods/stsa/clusters/c6-klingon.md, path:skill/references/mods/stsa/clusters/c7-orion.md, path:skill/references/mods/stsa/clusters/c8-remnant.md, path:skill/references/mods/stsa/clusters/c9-romulan.md, path:skill/references/mods/stsa/ladder.md, path:skill/references/mods/stsa/notes.md, path:skill/references/mods/stsa/records/cardassia-line-plan.md, path:skill/references/mods/stsa/records/cluster-board.md, path:skill/references/mods/stsa/records/crawl-ledger-cardassia.md, path:skill/references/mods/stsa/records/crawl-ledger-freeborg.md, path:skill/references/mods/stsa/records/crawl-ledger-romulan.md, path:skill/references/mods/stsa/records/crawl-ledger-species8472.md, path:skill/references/mods/stsa/records/crawl-ledger.md, path:skill/references/mods/stsa/records/e4-ships.md, path:skill/references/mods/stsa/records/feature-request-combat-logging.md, path:skill/references/mods/stsa/records/federation-line-plan.md, path:skill/references/mods/stsa/records/instrumentation-knobs.md, path:skill/references/mods/stsa/records/klingon-line-groups.md, path:skill/references/mods/stsa/records/klingon-pack-readme.md, path:skill/references/mods/stsa/records/line-variance.md, path:skill/references/mods/stsa/records/orbital-doctrine.md, path:skill/references/mods/stsa/records/orbital-lines.md, path:skill/references/mods/stsa/records/race-lines.md, path:skill/references/mods/stsa/records/romulan-line-plan.md, path:skill/references/mods/stsa/records/stsa-planet.md, path:skill/references/mods/stsa/records/tech-crawl.md, path:skill/references/mods/stsa/tech-strategies.md, path:skill/references/movement/SCHEMA.md, path:skill/references/movement/m1-warp-end.md, path:skill/references/movement/m2-planet-inhibition.md, path:skill/references/movement/m3-warp-power.md, path:skill/references/movement/m4-damage-map.md, path:skill/references/movement/m5-combat-stance.md, path:skill/references/nn/RESEARCH-PLAN.md, path:skill/references/nn/SCHEMA.md, path:skill/references/operations/civilian-orbital.md, path:skill/references/operations/stations-boarding.md, path:skill/references/operations/support-slot.md, path:skill/references/strategies/E1.md, path:skill/references/strategies/SCHEMA.md, path:skill/references/strategies/s1-kinetic-wall.md, path:skill/references/strategies/s2-ordnance-standoff.md, path:skill/references/strategies/s3-beam-gunline.md, path:skill/references/strategies/tech-strategies.md, planetary-defence, power, priority, process, race, races, record, records, remnant, research, resource-file, resource-section, result, review, roles, romulan, rule, rung, scope, session-start, shared, shields, ship, species8472, starfleet, stsa, table, tactics, targeting, tech, tech-crawl, theme, tool, tooling, torpedo, troop, vulcan, walk, warp, weapon\nconcepts (140): concept:cluster:C1, concept:cluster:C10, concept:cluster:C11, concept:cluster:C2, concept:cluster:C3, concept:cluster:C4, concept:cluster:C5, concept:cluster:C6, concept:cluster:C7, concept:cluster:C8, concept:cluster:C9, concept:defence:ablative_ship_armor_Small, concept:defence:advanced_CanopyShields, concept:file:skill__references__ANALYSIS-PROMPT.md, concept:file:skill__references__BOMBER-SCENARIOS.md, concept:file:skill__references__evolution__ARCHETYPES.md, concept:file:skill__references__evolution__FIELD.md, concept:file:skill__references__evolution__FINDINGS.md, concept:file:skill__references__evolution__KINETIC-WALK.md, concept:file:skill__references__evolution__STANCES.md, concept:file:skill__references__evolution__TECHLINES.md, concept:file:skill__references__fleet-lab-README.md, concept:file:skill__references__fleet__SCHEMA.md, concept:file:skill__references__fleet__f1-scenarios.md, concept:file:skill__references__kestrel-report.md, concept:file:skill__references__kestrel5-report.md, concept:file:skill__references__meta__attempt-index.md, concept:file:skill__references__meta__audit.md, concept:file:skill__references__meta__chronicle.md, concept:file:skill__references__meta__evidence.md, concept:file:skill__references__meta__lockbox.md, concept:file:skill__references__meta__runs__2026-12-12-audit.ledger.md, concept:file:skill__references__meta__runs__2026-12-12-hub-compaction.ledger.md, concept:file:skill__references__meta__runs__2026-12-12-lab-core-redesign.ledger.md, concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md, concept:file:skill__references__meta__runs__2026-12-12-species8472-functional-set.ledger.md, concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md, concept:file:skill__references__meta__runs__2026-12-13-freeborg-crawl.ledger.md, concept:file:skill__references__meta__runs__2026-12-13-romulan-crawl.ledger.md, concept:file:skill__references__meta__runs__2026-12-13-species8472-crawl.ledger.md, concept:file:skill__references__meta__training-logic.md, concept:file:skill__references__mods__SCHEMA.md, concept:file:skill__references__mods__stsa__00-index.md, concept:file:skill__references__mods__stsa__ladder.md, concept:file:skill__references__mods__stsa__notes.md, concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md, concept:file:skill__references__mods__stsa__records__cluster-board.md, concept:file:skill__references__mods__stsa__records__crawl-ledger-cardassia.md, concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md, concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md, concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md, concept:file:skill__references__mods__stsa__records__crawl-ledger.md, concept:file:skill__references__mods__stsa__records__e4-ships.md, concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md, concept:file:skill__references__mods__stsa__records__federation-line-plan.md, concept:file:skill__references__mods__stsa__records__instrumentation-knobs.md, concept:file:skill__references__mods__stsa__records__klingon-line-groups.md, concept:file:skill__references__mods__stsa__records__klingon-pack-readme.md, concept:file:skill__references__mods__stsa__records__line-variance.md, concept:file:skill__references__mods__stsa__records__orbital-doctrine.md, concept:file:skill__references__mods__stsa__records__orbital-lines.md, concept:file:skill__references__mods__stsa__records__race-lines.md, concept:file:skill__references__mods__stsa__records__romulan-line-plan.md, concept:file:skill__references__mods__stsa__records__stsa-planet.md, concept:file:skill__references__mods__stsa__records__tech-crawl.md, concept:file:skill__references__mods__stsa__tech-strategies.md, concept:file:skill__references__movement__SCHEMA.md, concept:file:skill__references__movement__m1-warp-end.md, concept:file:skill__references__movement__m2-planet-inhibition.md, concept:file:skill__references__movement__m3-warp-power.md, concept:file:skill__references__movement__m4-damage-map.md, concept:file:skill__references__movement__m5-combat-stance.md, concept:file:skill__references__nn__RESEARCH-PLAN.md, concept:file:skill__references__nn__SCHEMA.md, concept:file:skill__references__operations__civilian-orbital.md, concept:file:skill__references__operations__stations-boarding.md, concept:file:skill__references__operations__support-slot.md, concept:file:skill__references__strategies__E1.md, concept:file:skill__references__strategies__SCHEMA.md, concept:file:skill__references__strategies__s1-kinetic-wall.md, concept:file:skill__references__strategies__s2-ordnance-standoff.md, concept:file:skill__references__strategies__s3-beam-gunline.md, concept:file:skill__references__strategies__tech-strategies.md, concept:knob:burst-store, concept:knob:cargo-share, concept:knob:carrier-sensor-range, concept:knob:conduit-topology, concept:knob:continuous-flow, concept:knob:defence-split, concept:knob:enemy-position, concept:knob:enemy-power, concept:knob:enemy-systems, concept:knob:engines, concept:knob:facing, concept:knob:gun-rung, concept:knob:hull, concept:knob:interception, concept:knob:module-placement-damage-map, concept:knob:orbital-slot, concept:knob:ordnance-depth, concept:knob:shield-stripping, concept:knob:stance, concept:knob:station-stance, concept:knob:troop-bay-barracks, concept:knob:warp-end-clearance, concept:knob:wing-hangar-ship, concept:meta:knobs, concept:meta:tech-clusters, concept:module:Bridge, concept:placement:bow, concept:placement:flank, concept:race:Cardassia, concept:race:Cordrazine, concept:race:Corsairs, concept:race:Dominion, concept:race:Draugar, concept:race:Draylok, concept:race:FreeBorg, concept:race:Kulrathi, concept:race:Opteris, concept:race:Pollops, concept:race:Ralyeh, concept:race:Terran, concept:race:Vulfen, concept:ship:LLM-Blackwake Frigate mk1, concept:ship:LLM-Chain Insidious, concept:ship:LLM-Hunter Lance mk1, concept:ship:LLM-Kimal Javelin mk1, concept:ship:LLM-Node Interceptor, concept:ship:LLM-Sabre Kimal, concept:tactic:Artillery, concept:tactic:ShortRange, concept:tool:race-brief.py, concept:tool:stsa-scan.py, concept:weapon:Plasma_Thrower, concept:weapon:auto_turets_mk1, concept:weapon:energy_torpedo_mk1, concept:weapon:energy_torpedo_mk2, concept:weapon:particalPhasor_beam_mk1, concept:weapon:phased_cannon\n```\n\n**No era cap.** Build from any hull and module the installed tree exposes. Freighters, stations and\nfighters are not duel hulls and do not belong on the combat ladder, but they are buildable designs with\nlaws of their own - the station as a fighting hull in §7c, the civilian and orbital set in §7d. Record each part's `reach` (root-cumulative research,\n`era-human.json`) beside the design so a capped run can be rebuilt, but reach never refuses a part:\n1,830 is the name of band 1 of the Human ladder, not a build constraint. Cap a run only when an era run\nis asked for, and then as its own named experiment with the cap written beside it. Long-form record: `evolution/ARCHETYPES.md` (ship classes), `evolution/STANCES.md`\n(stance math and champions), `evolution/FINDINGS.md` (field generations), `nn/SCHEMA.md` (dataset\nshape). This file is the builder's copy; those are the evidence. One page with the current state and\nevery champion's module signature: `combat-data/STATE.html`, published as the site at\n`https://crunchygremlin.github.io/stardrive-ship-lab/` - `state.html` for that page, `skill.html` for\nthis file, `ships.html` for every design and its cell layout.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "mosan-self-learning-shiplab-mcp",
+        "title": "Mosan self-learning (shiplab MCP)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          5851,
+          20606
+        ],
+        "textSha256": "2459e2d2741f1f499bd0a2e3100df294eccb85ec9e204e64a0f2aa412fb7cf26",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l384_6d42f4",
+      "kind": "resource-section",
+      "title": "Progress to the net: **48 %** (2026-12-11)",
+      "text": "## Progress to the net: **48 %** (2026-12-11)\n\nWork-weighted readiness for the net described in `nn/SCHEMA.md` - what is built, what is not. It is not\nan instrument reading: it is the honest split between scaffolding and the two things a net cannot do\nwithout, a labelled corpus and training code. Recompute it at the end of every run (§11).\n\n| component | weight | now | points |\n|---|---|---|---|\n| replayable environment - arena, specs, caps, two seats, 5,335 flights on disk | 15 | done | 15 |\n| telemetry and the loss contract - csv/json, median, censoring, seat floor | 10 | done | 10 |\n| design -> vector, pool -> action (`nn/SCHEMA.md`, `tools/nnshape.py`) | 10 | shape written, no exported set | 4 |\n| labelled corpus - controlled pairs, both seats, n >= 3, all six axes | 25 | 62 matrix rows (`references/meta/evidence.md`), 16 OPEN; M47-M61 measured since 2026-11-28 (carriers, stations, civilian), still ~2 reps per cell | 9 |\n| frozen strategy priors (§1–§10) | 15 | §1-§10 plus §7b-§7e bodies in `references/operations/`; several axes still open (M11-M13, M16-M21) | 8 |\n| training code | 15 | none | 0 |\n| evaluation against a human-challenging set | 10 | 1 imported design, no gauntlet score | 2 |\n| **total** | 100 | | **48** |\n\nA closed cell on the six axes is worth 1–2 points of the corpus row. That row cannot pass ~15, and the\ntwo binary rows (training 15, evaluation 10) are worth 25 points between them and are worth **nothing**\nuntil the corpus is real. That is the whole argument for this phase: the LLM learns the strategy first,\nbecause the net's two irreplaceable parts (corpus, training) are worth 7 and 0 points of the 100.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "progress-to-the-net-48-2026-12-11",
+        "title": "Progress to the net: **48 %** (2026-12-11)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          20608,
+          22262
+        ],
+        "textSha256": "055f64e00e8edbcbd91336e2981a01b8548d3a5e7f1b151125932494715370ce",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l386_5fbecc",
+      "kind": "resource-section",
+      "title": "The goal (sign-off for this phase)",
+      "text": "## The goal (sign-off for this phase)\n\n**Goal.** The LLM can be handed a weapon family and a tech tree and return a *line* of ships a human\nplayer would have to think about: given the brief below, it builds every role the tree can reach, and\neach ship loads, fires, and trades or survives.\n\n```\nfamily: kinetic          # kinetic | energy | ballistic | missile | plasma\nbudget: none             # no era cap; a reach cap only for a requested era run\nhulls:  gunboat, lightcruiser\nroles:  brawler, standoff, chaser, escort\nseed:   b2c5             # the ship the line has to beat\n```\n\nIf the tree cannot reach a role, say so and build the nearest role it can - never fake one.\n\n**Sign-off (all six, uncapped; a capped follow-up is its own run):**\n\n| # | criterion | how it is checked |\n|---|---|---|\n| G1 | **a line, not a ship** - four roles on the hull rungs the tree unlocks | four `.design` files in `Prototypes/`, `check` all zeros |\n| G2 | **builds clean** - completion 100 %, no Critical, no `NEVER-IN-RANGE` | Gate 1 output pasted into the report (§9.1) |\n| G3 | **fires** - every weapon the yard counts has hit rows; no `LowWeaponPowerTime`, no `LowOrdnance` | Gate 2 flight plus the hits csv (§9.4) |\n| G4 | **trades** - median `L <= 0.90` against the family-matched baseline, n >= 3, both seats | the report's LOSS line (§9.3, §9.5) |\n| G5 | **survives** - nothing killed under 10 s by the mirror (`b2c5`, 9,100) | last tick in the samples csv |\n| G6 | **human-challenging** - takes at least one flight of three, both seats, off the imported champion set | `champions/`, one flight per design |\n\n**Where it stands (2026-11-28).** Energy has measured ship-killing guns, but its big turret is a bad buy per cell (M10: 235 dps in 9\ncells loses to 125 dps in 4). Kinetic owns the range rung and the mirror (`ArmoredTurret` 9,100): the\nwalk flew six rungs and the best of them is 0.22. Ballistic's `AF_Repeater` (4,600, 125 dps) is the\nM10 winner. Missiles are one working\nline (`LLM Broadside LRM`, 0.92 vs the missile boat) and one failing magazine (`ordMax 72` = 22 s).\nPlasma is measured only as a failure. So G1–G3 are reachable now for energy and kinetic, G4 is\nreachable, and **G6 is not testable yet**: `champions/` holds one imported design (`Talon Slayer mk1`,\na six-missile Cordrazine frigate) and one design is not a set. Get 3–5 human-made ships before\nclaiming that criterion.\n\n**Era and mod runs are requested, not assumed.** A run at a reach cap - the 1,830 band, a later era, a\nmod tree - is a named experiment of its own: re-read `catalog.txt`, re-derive the range rungs and the\ndamage ladder for that cap, and write the cap beside every design in it. What must not change is the\nlaws (§1, §5, §6 - those are code, not content) and the procedure (§9). Do not cap a run by default:\nthe uncapped flight is the measurement, and the capped one is a re-run of it. **No mod is installed**\n(the only tree under `game/Mods/` is `ExampleMod`).",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "the-goal-sign-off-for-this-phase",
+        "title": "The goal (sign-off for this phase)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          22264,
+          25221
+        ],
+        "textSha256": "e864e379144684001ede40c40371d0e8fea8ec21845747ff5cfa38cc04261f63",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l387_f4dbf7",
+      "kind": "resource-section",
+      "title": "0. The report, and where the logs are",
+      "text": "## 0. The report, and where the logs are",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "0-the-report-and-where-the-logs-are",
+        "title": "0. The report, and where the logs are",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          25223,
+          25263
+        ],
+        "textSha256": "6b3c395626beb78802e0d18e7281cecd3cfe5f341699c756d6dbda6c2c0f6d80",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l389_b841b4",
+      "kind": "resource-section",
+      "title": "0.1 The report is seven lines",
+      "text": "### 0.1 The report is seven lines\n\nEvery flight you keep gets written in this shape — in the chat, in the evolution doc, or as a matrix\nrow. Anything less is an anecdote and does not get promoted.\n\n```\nCLAIM     one sentence, falsifiable, no adverbs\nDESIGN    name — hull, stance, gun set x count, defence set x count, cells, completion %\nBASELINE  the name it is compared to, and the ONE knob that differs (or \"none\")\nFLIGHT    spec line | tag | cap | output stamp\nLOSS      L = taken / dealt per fight, then median over n (lower is better, 1.00 = break-even)\nVERDICT   keeps | drops | untested — and the observation that would overturn it\nEVIDENCE  combat-data/duel-<spec>-<stamp>-*.csv (or the arena index)\n```\n\nTwo rules that keep the numbers honest:\n\n* **Quote the exchange, not the win.** The arena stops at the kill, so a design that dies at 8.5 s\n  reports an eight-second exchange. A design that deals 30,000 and takes 10,000 is winning even when\n  nobody dies.\n* **Quote `n` and the seat.** One flight per cell is a signal, not a claim. The second-listed ship won\n  441 of 716 decided flights (62 %), which is why every pair is flown both ways and why the attacker\n  side averages **0.89** across the whole stance matrix — compare cells to 0.9, never to 1.0.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "0-1-the-report-is-seven-lines",
+        "title": "0.1 The report is seven lines",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          25265,
+          26533
+        ],
+        "textSha256": "3aeafd274640e712be03194859bbd7a642633fa440238d83fc4eb758edde5902",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38a_f40728",
+      "kind": "resource-section",
+      "title": "0.2 Where the data lands",
+      "text": "### 0.2 Where the data lands\n\n**Package vs local telemetry.** This repo (`stardrive-ship-lab`) is the downloadable package: it\ncontains the skill, reference files, `scripts/` (tools + specs), and site pages. Combat telemetry\n— arena JSON, per-flight `duel-*-hits.csv` / `*-samples.csv` / `*-pd.csv`, and `blackbox.log` —\nis produced by the StarDrive blackbox test harness in Danny's local setup (the\n`/mnt/fire/StarDrive` checkout + UnitTests runner / wine). That telemetry is **not** shipped in\nthis package. If you are running without that harness, use the reference files and scripts for\ndesign/build/analysis work and treat telemetry-dependent steps (arena runs, hit maps, blackbox\nloss reads) as requiring a local StarDrive harness; do not invent telemetry results.\n\nRunner (the only thing that flies, local harness):\n\n```\n/mnt/fire/StarDrive/UnitTests/bin/Debug/_runner/run.sh        # check | arena\n```\n\nOutput directory — everything below is written by the local harness, nothing is written by the skill:\n\n| path | what it holds |\n|---|---|\n| `combat-data/arena-<YYYYmmdd-HHMMSS>.json` | the run summary: every flight, `costA/B`, `dealt/taken`, `winner`, `duration`, `hitCount` |\n| `combat-data/duel-<spec>-<n>-<stamp>.json` | one flight in full: both ship snapshots, module grid, power and ordnance traces |\n| `combat-data/duel-<spec>-<n>-<stamp>-hits.csv` | every damage tick: `pair,time,attacker,weapon,weaponTags,victim,module,moduleType,defense,damageType,raw,modified,absorbed,remainder,modifier,deflected,hitShields,moduleExplosion,moduleHealthAfter,shieldPowerAfter,projectileId,projectileKind` |\n| `combat-data/duel-<spec>-<n>-<stamp>-samples.csv` | per-tick position and range — the only file that answers \"what distance did it actually fight at\" |\n| `combat-data/log-<tag>.txt` | the harness PASS/FAIL per flight, used by `tools/shard.py stitch` |\n| `blackbox.log` (`STARDRIVE_LOG_FILE`) | engine log, not harness: one `SHIPDIED` line per ship lost (hull %, last weapon, source, position) and one `MODULEDIED` line per module lost (cell, footprint, type, HP, `explosive`, `critical`, weapon, hull % at that instant). `arena.sh` otherwise writes it to `/tmp/blackbox-$$.log` |\n| `~/Code/stardrive-ship-lab/ships/*.design` (canonical) + `game/Content/ShipDesigns/Prototypes/*.design` (working copy the game loads) | the designs. The design file is the truth, not the spec. **Placement rule (every agent, incl. DeepSeek): any file associated with the ship-lab lives in the ship-lab repo; nothing canonical lives only under `/mnt/fire/StarDrive/combat-data/` or only in the game tree.** A design starts life as a working/prototype copy so the engine can load and fly it; when it is promoted to a final product it becomes a **ship pack** in the ship-lab (`ships/`, grouped by pack) — that pack is the thing that ships. Evolution knob designs (the b1/b2/b3/b4 lineage piles, `gen*`, screening sweeps, variant letters p/q/r/w in the FB runs) are **intermediates**: they stay out of the repo packs, however good one looks; only the selected final enters a pack. Flight logs and run output stay in `combat-data/` as logs, never as the only copy of a design or a tool. |\n| `combat-data/catalog.txt` | module stats: mass, cost, power, cells, thrust |\n\n**The filename comes from the spec filename, not the tag column.** `/tmp/spec_vul.txt` produces\n`duel-spec_vul-*`; the third column of the spec is only a label inside the JSON. Name the spec file\nafter the question you are asking, or you will not find the log tomorrow.\n\nHit CSV traps, learned the hard way: there is **no `damage` column** (sum `raw`), and there is **no\n`distance` column** (that is in the samples csv). And the json's `Duration` and `Steps` are the **run's**, not the flight's - every flight in a spec reports the same clock (M31) - so a flight's length is `max(time)` in the hits csv. Missile interceptions are not logged as rows at all —\na PD gun that kills a missile writes nothing, so \"PD worked\" cannot be read off the hits file. That is\nmatrix cell **M1/M9**.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "0-2-where-the-data-lands",
+        "title": "0.2 Where the data lands",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          26535,
+          30578
+        ],
+        "textSha256": "159bed34089d68eabcb93309171b9f16a3fbcae81a5a0ff675df1eefd2378286",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38c_421a14",
+      "kind": "resource-section",
+      "title": "The knobs - every dial you can set, and the instrument that reads it",
+      "text": "## The knobs - every dial you can set, and the instrument that reads it\n\nMoved to `references/meta/knobs.md` (metadata: dial -> instrument). Read it before setting any knob; this stub is the pointer, the file is the living copy.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "the-knobs-every-dial-you-can-set-and-the-instrumen",
+        "title": "The knobs - every dial you can set, and the instrument that reads it",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          30580,
+          30808
+        ],
+        "textSha256": "fd7531ed32f400e412f28e143bc7ceba5acd71a7a84dcf44d4c85c7333ffb518",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38d_3b5432",
+      "kind": "resource-section",
+      "title": "Tech clusters - what to research for which knob",
+      "text": "## Tech clusters - what to research for which knob\n\nMoved to `references/meta/tech-clusters.md` (the ten labelled clusters, the research walk, and the troop/shield/class gates). Read it when pricing a research order or when a knob's cluster is in doubt.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "tech-clusters-what-to-research-for-which-knob",
+        "title": "Tech clusters - what to research for which knob",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          30809,
+          31062
+        ],
+        "textSha256": "c18e166333d0e72defd7ee9260737482356cc050e07cadcfe338508c71fdf465",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38f_878f07",
+      "kind": "resource-section",
+      "title": "1. The four things that kill a design before combat",
+      "text": "## 1. The four things that kill a design before combat\n\nCheapest checks first; all four are refused or ignored rather than flagged politely.\n\n1. **Completion under 75 %** — the fraction of hull cells filled. Fill the grid; leftover pockets get\n   armour.\n2. **A Critical issue** — `LowWeaponPowerTime` (a gun that cannot fire), `LowOrdnance` (no ammo),\n   `LowWarpTime` (too heavy for its engines), `OneTimeFireEfficiency`.\n3. **`NEVER-IN-RANGE`** — it cannot cross into its own shortest weapon range inside a 60 s flight from\n   a 10,300-unit start. A 4,500-range ship needs speed a frigate does not have by default (M10).\n4. **A malformed file** — `Modules=N` must equal the exact count of placement lines under it, or the\n   game cannot find the design at all: `SPAWN-FAILED|Failed to find ship template`. A `ModName=` that\ndoes not match the active mod fails the same way (§2).",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "1-the-four-things-that-kill-a-design-before-combat",
+        "title": "1. The four things that kill a design before combat",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          31063,
+          31944
+        ],
+        "textSha256": "f33dcf660c4ac25d27f0d4a5f9bc9d243219d3d3da07c719b33e8b4c9be5b2c3",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38g_40f965",
+      "kind": "resource-section",
+      "title": "2. The file format (write it yourself)",
+      "text": "## 2. The file format (write it yourself)\n\n```\nVersion=1\nName=<exactly the file name, no .design>\nHull=Terran/Heavy Gunboat          # any hull in combat-data/catalog.txt\nRole=frigate                        # frigate for gunboats; the shipyard derives the real role\nStyle=Terran\nSize=6,18                           # hull cell size, from the catalogue\nGridCenter=3,9                      # half of Size\nDefaultAIState=DoNothing\nDefaultCombatState=Artillery        # the stance; see §5\nShipCategory=Unclassified\nHangarDesignation=General\nIsShipyard=false\nIsOrbitalDefense=false\nIsCarrierOnly=false\n# Maps module UIDs to Index, first UID has index 0\nModuleUIDs=Fusion Reactor;FrigateEngine;PowerConduit;ArmoredTurret;Cockpit;SteelArmorSmall\nModules=<count>\nx,y;index[;W,H]                     # one line per placement, 0-based, x=0..W-1, y=0..H-1\n```\n\n* Multi-cell modules take their footprint again: a 2x2 turret is `0,4;3;2,2`, placed at its\n  **lower-left** corner. 1x1 modules have no suffix. One line per module, not per cell.\n* `ModuleUIDs` is the index order the numbers reference. Re-index by hand when you add or drop a part.\n* `ModuleUIDs` takes the **module** UID, not the weapon type: `LaserCannon` is the module, `PDLaser` is\n  a weapon type and yields `SPAWN-FAILED`.\n* There is no `.meta` sidecar to write for a prototype.\n* `ModName` is a **spawn filter**, not a label, and it is two checks, not one. Which design files are\n  read at all is the mod's `UseVanillaShips`: `false` loads only the mod's `ShipDesigns`, `true` loads\n  vanilla first and then overrides by name with the mod's files. Then\n  `GlobalStats.IsShipValidForCurrentMod` decides whether a loaded design may spawn: no mod active -> an\n  empty `ModName` only; mod active with `UseVanillaShips: true` -> empty or the mod's own name; mod\n  active with `UseVanillaShips: false` -> **only the exact mod name**. Either refusal surfaces as\n  `SPAWN-FAILED|Failed to find ship template`, exactly like a missing design. So a design written for a\n  named mod cannot be flown from a modless tree (blank the header on the test copy, never in the source\n  set), and a vanilla design cannot be flown under a mod that dropped vanilla ships. (read from\n  `GlobalStats.cs` and `ResourceManager.GetAllShipDesigns`)",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "2-the-file-format-write-it-yourself",
+        "title": "2. The file format (write it yourself)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          31946,
+          34222
+        ],
+        "textSha256": "7ed3da05b01b8774343990d49981a752b831475e551c8ff5fe83522cd9293d2f",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38i_34f0bb",
+      "kind": "resource-section",
+      "title": "3. Attrition: shoot first, shoot most, keep shooting",
+      "text": "## 3. Attrition: shoot first, shoot most, keep shooting\n\nAttrition is `dealt / taken` — you win it by being inside your own range longer than the enemy is\ninside his, and by converting cells into damage. Three levers, in order of size.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "3-attrition-shoot-first-shoot-most-keep-shooting",
+        "title": "3. Attrition: shoot first, shoot most, keep shooting",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          34224,
+          34459
+        ],
+        "textSha256": "59285a7190acb01f58ad22ea4a2836591d26ac1b7a86ad2e93c77624c8c8ee17",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38k_b4b8d9",
+      "kind": "resource-section",
+      "title": "3.1 The range rung is the whole game",
+      "text": "### 3.1 The range rung is the whole game\n\nRange beats tonnage beats stance. Build at the **top rung you can afford**; among equals, the longest\ngun that fits.\n\n| rung | gun | research | production | result |\n|---|---|---|---|---|\n| brawler | `ArmoredTurret` 9,100 | 810 | 288 | loses to anything longer |\n| alpha | `LRMmk1` 13,000 | 810 | 309 | beats the brawler without taking a hit |\n| standoff | `ArmoredMissile` 18,000 | 2,410 | 726 | 40-0, exchange 3.89 |\n\nSpend extra **production** before extra research: at fixed tech, +100 production bought **+0.5\nexchange**; 710 extra research above the weapon node bought **+0.02**. 810 is the weapon node — the\nunion of the parts' technologies; nothing below it changes the ship.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "3-1-the-range-rung-is-the-whole-game",
+        "title": "3.1 The range rung is the whole game",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          34461,
+          35186
+        ],
+        "textSha256": "5cc3f51b8334be081d266f472bb324082f568374c3ca6475078507e8cedf86c6",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38l_dab68e",
+      "kind": "resource-section",
+      "title": "3.2 Fire uptime is attrition you throw away silently",
+      "text": "### 3.2 Fire uptime is attrition you throw away silently\n\nA gun that cannot pay for its shot is indistinguishable from a gun that misses.\n\n* **One `Fusion Reactor` per ~250 draw.** The reactor flows **310/s** and stores 100. A turret draws\n  ~6, a PD gun ~10, a `FrigateEngine` ~35.\n* `AF_Repeater` is 38 power per shot at 0.2 s = **190/s each**; four need 760/s against two reactors'\n  620/s. That shortfall reads as an accuracy problem and is not. Budget a reactor per two.\n* `LaserTurret` costs **507 power per shot** on a 4 s cycle, and `LaserTurretHeavy` 584 on 2 s.\n* Ordnance: `ordMax 72` empties six `LRMmk1` in **22 s**. Check `ordMax` against the fight length\n  before believing a missile build.\n* **Ordnance is one pool per ship.** `baseOrdnanceMax` sums every module's `OrdinanceCapacity`, and a\n  weapon charges `OrdnancePerShot` to that single float. A torpedo hull is therefore a magazine for\n  free - a 4-bay bomb fit on a ship with 7,076 ordnance needs no locker at all - while a 0.02-a-shot PD\n  gun spends nothing. Budget the pool, not the lockers. (M38, proved on STSA)\n* **A weapon spends power per shot, and `PowerDraw` is 0 for every weapon.** The power budget\n  (`sum(PowerDraw)` against `PowerFlowMax`) says a gun is *lit*, not *fed*: firing charges\n  `PowerRequiredToFire` out of the store. STSA's tube costs 800 a shot and 106/s sustained against a\n  `Fusion Reactor`'s 100 store, so a plant reserve sized to light four tubes fires none of them; the\n  symptom is `weapons=N`, coverage fine, zero shots. Print thrust beside the tubes on a small hull -\n  every added tube can cost an engine cell. (proved on STSA, unconfirmed on vanilla)\n* **The shot must fit in the store before the plant matters.** A `LaserTurret` costs 507 per shot and a\n  `Fusion Reactor` stores 100, so two reactors cap a hull at 200 and the yard reports\n  `OneTimeFireEfficiency` **Critical** - \"100 % of the ship's energy weapons cannot fire a single shot\" -\n  with no other symptom. The 6 `LaserTurretHeavy` build needed 584 a shot and passed only at 6 reactors;\n  `CombatEngine_2x1` carries 2,000 store for 2 cells and is the cheap fix. Store 200, fire 0; store\n  4,200, the same guns fire. (M23)\n* Energy turrets (`DisruptorTurret2x2` and friends) drain far beyond the `powerfire` column — two\n  builds were refused with `LowWeaponPowerTime`. Second reactor or skip.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "3-2-fire-uptime-is-attrition-you-throw-away-silent",
+        "title": "3.2 Fire uptime is attrition you throw away silently",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          35188,
+          37557
+        ],
+        "textSha256": "b81479fbe96b8251777e9417d94cc270bd950c1409913873746fb86f44cfd0b8",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38m_d8be41",
+      "kind": "resource-section",
+      "title": "3.3 Damage per cell, and what each band is for",
+      "text": "### 3.3 Damage per cell, and what each band is for\n\n| band | gun | range | damage | dps | cells | notes |\n|---|---|---|---|---|---|---|\n| plasma | `PlasmaThrower` | 1,000 | — | 1,320 | 7 mass | damage/cell champion; only reaches its band inside an attack run |\n| band laser | `LaserTurret` | 4,000 | 350 / 4 s | 87 | 2x2 | hits ships, cannot intercept |\n| band laser | `HeavyLaserCannon` → `HeavyLaser` | 4,500 | 383 / 6.5 s | 59 | 1x3 | hits ships, cannot intercept |\n| band laser | `LaserTurretHeavy` → `DualHeavyLaser` | 4,500 | 470 / 2 s | **235** | 3x3 | most damage per gun, but a worse buy per cell than the 2x2 `AF_Repeater` (M10) |\n| band cannon | `AF_Repeater` | 4,600 | 25 / 0.2 s | 125 | 2x2 | power-hungry; 876 hits / 21,900 raw measured |\n| brawler | `ArmoredTurret` | 9,100 | — | 185 | 2x2 | 25 mass, 6 power |\n| standoff | `LRMmk1` | 13,000 | — | — | — | 6 launchers = 0.92 vs the missile boat |\n\nThe Tier-0 answer under 810 research is one design: `ArmoredTurret` x9 on a Heavy Gunboat plus armour\nand a reactor, production ~288. Every cheap rung converges to it.\n\n**Kinetic is a ladder, not a rung (M36).** At equal hull and cells, median L against the 9,100 brawler falls\nwith the gun: `Railgun1x3` 7,700/64 dps **0.08**, `AdvancedKineticTurret` 6,600/124 **0.20**, `MassDriver2x4`\n9,100/220 **0.68**, `MagneticTurret_3x3` 8,000/375 **2.88**, `DualMassDriver_2x5` 10,500/328 **2.88** with\n5 of 6 flights won. The one rung that goes backwards is the only one whose gun is shorter than the\nbaseline's; the only build in the line that out-trades the mirror is the gun at the 1,830 band edge. Every\nkinetic gun carries its own magazine (5-12 rounds) where `ArmoredTurret` carries 50 - budget `OrdnanceLockerSmall`\n(22 each, reach 0) to 60 s of fire or the guns go silent at 5-14 s (M36).",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "3-3-damage-per-cell-and-what-each-band-is-for",
+        "title": "3.3 Damage per cell, and what each band is for",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          37559,
+          39361
+        ],
+        "textSha256": "42615420eb55615c8080b20abc4d07138bb4bec78f6630d654952ca92ee2cea3",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38o_17b110",
+      "kind": "resource-section",
+      "title": "4. Damage avoidance: don't be hit, then don't care",
+      "text": "## 4. Damage avoidance: don't be hit, then don't care\n\nAvoidance is cheaper than repair, and it is bought in this order: **stance geometry > shields > armour\nplacement > speed**.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "4-damage-avoidance-don-t-be-hit-then-don-t-care",
+        "title": "4. Damage avoidance: don't be hit, then don't care",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          39363,
+          39541
+        ],
+        "textSha256": "2b9819fe47686babd380ab46f09193ae2d814304c46f8dafcd673095af8feb38",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38p_97b98c",
+      "kind": "resource-section",
+      "title": "4.1 Stance is chosen last, and only from the matrix",
+      "text": "### 4.1 Stance is chosen last, and only from the matrix\n\nMeasured over 147 fights (7 identical ships, every stance against every stance):\n\n| stance | use it for | avoid when |\n|---|---|---|\n| Artillery | the default. Beats brawling stances every run (ShortRange 0.74, GuardMode 0.77) | against an orbiting target (0.80) |\n| GuardMode | aggressive defence; best all-round attacker after HoldPosition | against Artillery (0.77, every run) |\n| HoldPosition | denial: it wins by never entering the enemy's envelope | it also never enters its own |\n| BroadsideLeft | **best defensive stance** (attackers average 0.86 against it) | as an attacker (0.84 vs AttackRuns) |\n| ShortRange | only against orbiters | against Artillery or Broadside (loses every run) |\n| AttackRuns | short-range guns and plasma; closes to 94 units | against ShortRange (0.75) and orbiters |\n| OrbitLeft | nothing measured | always: worst row (0.85) and worst column (0.94) |\n\n**Stance is a ~10 % effect; range and tonnage are 4x effects.** Pick the gun and the hull first.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "4-1-stance-is-chosen-last-and-only-from-the-matrix",
+        "title": "4.1 Stance is chosen last, and only from the matrix",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          39543,
+          40584
+        ],
+        "textSha256": "63fe654fab96f9b4bc2272819de1398f903f20569c720e8cc9f1d2d83cada43d",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38r_55a1fc",
+      "kind": "resource-section",
+      "title": "4.2 Shields are the durable defence; armour is the light one",
+      "text": "### 4.2 Shields are the durable defence; armour is the light one\n\n| module | cells | mass | mass/cell | hp | shield power | protection/mass |\n|---|---|---|---|---|---|---|\n| `SteelArmorSmall` | 1 | 6 | 6.0 | 2,000 | — | **333** |\n| `Shield_1KW` | 4 | 36 | 9.0 | 1,100 | 3,000 | 114 |\n\nShields are heavier per cell and per point of protection and still win a gun duel, because\nshield-absorbed hits never damage a module, so the guns keep firing; armour cells just die.\n\nMeasured on an identical 108-cell hull with the same six turrets: 5 shields + 5 reactors scored\n**0.65 vs 0.46** against kinetic guns and **0.37 vs 0.15** against missiles, against 48 armour cells,\nand won both kinetic fights that armour lost.\n\n**Shields are bought with armour cells, never added on top.** A 2x2 shield costs 4 cells plus reactor\nspace at 75 draw each, so a shield ship is always an armour-reduced ship. Compare at equal cells,\nequal guns, equal reactors (`LLM Armour R5` vs `LLM Shield 5R` differ only in 19 armour cells becoming\n20 shield cells) and state the trade.\n\nOn a **speed hull, armour is correct**: adding two shields cost the interceptor 97 `stl` and doubled\nits damage taken.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "4-2-shields-are-the-durable-defence-armour-is-the-",
+        "title": "4.2 Shields are the durable defence; armour is the light one",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          40586,
+          41760
+        ],
+        "textSha256": "99bb5637d12b6b8ee802d41d37773b0952b65c3c78a163de3341463cfb91178c",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38t_a318f0",
+      "kind": "resource-section",
+      "title": "4.3 Facing: one wall, on the flank the stance holds",
+      "text": "### 4.3 Facing: one wall, on the flank the stance holds\n\nDamage is routed geometrically (`Ship_ModuleGrid.GetModuleAt`): a hit lands on the cell it struck, so\narmour in front of a turret does shield it, and a turret fires over its own armour without penalty.\nA **one-flank** wall only protects when that flank faces the enemy, and the ship turns.\n\n* `BroadsideLeft` keeps the enemy on the **low-x flank**: wall at x=0,1, guns at x=4,5. Mirror for\n  `BroadsideRight`. Measured 90 % of inbound damage landing on the wall.\n* **Do not mirror the shields to both flanks.** The symmetric ship gave up one gun and scored **0.14**\n  against **0.76** for the one-sided wall — five guns produced 9,510 damage where six produced 27,683.\n* A 48-cell one-sided wall pushed inbound damage onto armour from 72 % to 90 % and cut turret damage\n  20 %, yet lost both matchups (0.38 vs 0.46, 0.99 vs 1.15). A wall that is not held is a wall that\n  ate the hull.\n* Orbit is the wrong way to present a flank: `OrbitLeft` on the identical hull scored **0.35** against\n  0.76 for broadside.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "4-3-facing-one-wall-on-the-flank-the-stance-holds",
+        "title": "4.3 Facing: one wall, on the flank the stance holds",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          41762,
+          42829
+        ],
+        "textSha256": "07babd0b3c57afce820a5481365096c40d91ed9a57e771d0f05d35c103b11464",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38u_f5c593",
+      "kind": "resource-section",
+      "title": "4.4 Speed is avoidance you can only spend once",
+      "text": "### 4.4 Speed is avoidance you can only spend once\n\n`MaxSTLSpeed = total thrust / mass`, exact to two decimals in the validator (448,000 / 446 = 1,004.48;\n61,200 / 4,805 = 12.74). **There is no afterburner module in the tree** — the only afterburner files in\n`Content` are audio.\n\n| engine | thrust | mass | cells | draw | thrust/mass | thrust/cell |\n|---|---|---|---|---|---|---|\n| `Engine` (1x1) | 12,700 | 5 | 1 | 10 | 2,540 | 12,700 |\n| `FrigateEngine` (2x2) | 61,200 | 19 | 4 | 35 | 3,221 | 15,300 |\n| `CombatEngine_2x1` (2x1) | 44,800 | 6 | 2 | 15 | **7,467** | 22,400 |\n| `CombatEngine_2x2` (2x2) | 103,800 | 25 | 4 | 50 | 4,152 | **25,950** |\n| `CapEngines` (3x3) | 168,000 | 42 | 9 | 75 | 4,000 | 18,667 |\n| `Titan Engine` (4x4) | 345,000 | 73 | 16 | 130 | 4,726 | 21,563 |\n\nTen `CombatEngine_2x1` (20 cells, 150 draw) on a 446-mass hull gives `stl=1,004` — 17x the 59 of an\nLRM standoff ship. **Do not build a speed chaser as an anti-kiter counter**: measured 0.00–0.23 against\nthe missile boat, it reaches 12 units and still takes 35,000 before dying at 8.5 s, because two plasma\ncannot hold a target and the arena stops at the kill.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "4-4-speed-is-avoidance-you-can-only-spend-once",
+        "title": "4.4 Speed is avoidance you can only spend once",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          42831,
+          43975
+        ],
+        "textSha256": "a269ae6e8072c63b0321749aa4f5d01bc56c76cb4ebdd28d0d4b5b2c3f00b820",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38v_5d697e",
+      "kind": "resource-section",
+      "title": "5. The stance range formula (`Ship.cs:1141-1154`)",
+      "text": "## 5. The stance range formula (`Ship.cs:1141-1154`)\n\nPick the weapon range first; the stance multiplies it. `AttackRun.cs:36` uses max x0.8 during a run.\n\n| stance | desired range |\n|---|---|\n| `HoldPosition` | max weapon range |\n| `Artillery`, `GuardMode` | max weapon range x0.9 |\n| `ShortRange` | **min** weapon range x0.9 |\n| `AttackRuns`, `AssaultShip`, default | **average** weapon range x0.9 |\n| `Evade` | unarmed range |\n\nOnly **offensive** weapons count: `ActiveWeapons` (`Ship.cs:1043`) drops anything `TruePD`, so PD never\nlengthens a stance. Long-range offensive guns do — four `AF_Repeater` (4,600) beside two plasma (1,000)\nput the `AttackRuns` aim at 3,060 where a plasma-only hull aims at 900. **If a hull must close, either\ndrop the long guns or use `ShortRange`.** Measured: same hull, `AttackRuns` closed to 5,705 against a\nkiter; `ShortRange` closed to 788.\n\nThe full mechanism - including the field-vs-tactic range mismatch for `AttackRuns` (field aim\navg x0.9, run aim max x0.8) and the cooldown-derived disengage threshold - is in\n`references/movement/m5-combat-stance.md`. Read it before choosing a stance on a mixed-range hull.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "5-the-stance-range-formula-ship-cs-1141-1154",
+        "title": "5. The stance range formula (`Ship.cs:1141-1154`)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          43977,
+          45130
+        ],
+        "textSha256": "96af8bfbf28de3856351d4cf72e329d49c28fae8579b6f3b67bfe7b754a5d674",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38x_b36a68",
+      "kind": "resource-section",
+      "title": "6. Point defence: one job, and it is not offence",
+      "text": "## 6. Point defence: one job, and it is not offence\n\nEvery weapon with `Tag_PD` in `Content/Weapons/**` also sets `TruePD`, and `Weapon.PickShipTarget`\nreturns early on `TruePD` (`Weapon.cs:555`): **PD can only ever shoot projectiles.** `VulcanCannon` and\n`PDLaser` are 3,200 and 1x1; `FlakAA`, `Phalanx`, `HeavyEnergyPD`, `RapidEnergyPD` are 4,000.\n\nThe converse holds too — `Projectile.cs:1067` and `Beam.cs:282` refuse to damage a projectile without\n`Tag_PD`/`TruePD`. **No weapon in the game both intercepts and kills ships**, so a \"PD that also fights\"\nis two modules, not one.\n\nMeasured, do not re-litigate: a ship with **12 `VulcanCannon` + 8 `LaserCannon`** and no offensive guns\nlanded **zero** hits in a whole fight and scores `weapons=0` in the validator. Flown against the 9,100\ngun boat it died at 8.3 s having dealt 0. (Matrix M2.)\n\nWhen you do carry PD, pair a **matching-range offensive gun** so the stance average still lands inside\nboth envelopes: `VulcanCannon` 3,200 for missiles + `AF_Repeater` 4,600 for ships gives\n(4,600+3,200)/2 x0.9 = **3,510**.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "6-point-defence-one-job-and-it-is-not-offence",
+        "title": "6. Point defence: one job, and it is not offence",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          45132,
+          46203
+        ],
+        "textSha256": "d12051256d0a725547b20f6c4495e69210a7b62c6a9de6dbad743fab016078ff",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l38y_e91e9f",
+      "kind": "resource-section",
+      "title": "7. The build shape that works (Heavy Gunboat, 6x18, 94 usable cells)",
+      "text": "## 7. The build shape that works (Heavy Gunboat, 6x18, 94 usable cells)\n\nA proven skeleton: a **conduit spine down the middle (x=2,3)**, plants and cockpit in the spine, 2x2\nguns flanking at x=0 and x=4 so every gun touches the spine, engines at the bottom, armour in whatever\nis left.\n\n```\ny=0..1   engines (2x2 FrigateEngine at (2,0))   <- 'E' modules need no conduit\ny=2..3   Fusion Reactor in the spine, turrets either side\ny=4..7   gun slots left/right, conduit spine between them\ny=8..9   cockpit in the spine, turrets either side\ny=10..11 gun slots, conduit spine\ny=12..13 second reactor, armour either side\ny=14..17 conduit spine + armour\n```\n\n* **Consumers (`O`: turrets, PD, missiles) must touch a conduit or a plant.** `I` modules (reactor,\n  cockpit) and `E` modules (engines) do not. Shields are `IO` — give them a conduit too.\n* **Keep the spine continuous** from plant to every gun; a gun behind armour with no conduit never\n  fires.\n* **Armour is filler, not plating.** `SteelArmorSmall` 1x1 is what takes the ship from 60 % to 100 %.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "7-the-build-shape-that-works-heavy-gunboat-6x18-94",
+        "title": "7. The build shape that works (Heavy Gunboat, 6x18, 94 usable cells)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          46205,
+          47255
+        ],
+        "textSha256": "3553b90025291a37ed52c4ea20922070a7e56f30f12547cd93f09dfc4ffa23b6",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l390_b31a63",
+      "kind": "resource-section",
+      "title": "7b. Carriers: two hulls in one flight, and the wing is a knob",
+      "text": "## 7b. Carriers: two hulls in one flight, and the wing is a knob\n\nA carrier is not a gunboat with a hangar bolted on; the game reads it differently in three places, and\neach one is a knob.\n\n**Role.** `RoleName.carrier` is inferred from the modules: 10 % of the ship's space in hangar modules\n(`RoleData.cs:187`). That inference is what switches the range maths below, so a hull with one token\nbay still counts as a carrier.\n\n**Its own guns stop deciding the fight.** `UpdateWeaponRanges` (`Ship.cs:1108-1115`): for a primary\ncarrier (`HasActiveHangars` and role carrier/support/orbital, or no weapons at all —\n`CarrierBays.cs:45`) the 7,500 `DefaultHangarRange` is injected into the range set, so\n`WeaponsMaxRange = max(7500, gunMax)` and `WeaponsMinRange = max(7500, gunMin)`. A carrier with 3,200\nguns therefore aims `Artillery` at 6,750 — outside its own guns and inside its wing's reach. **Do not\nfit long guns to \"fix\" a carrier; fit the wing.**\n\n**The launch radius is the sensor range.** `IsInHangarLaunchRange` (`CarrierBays.cs:784-790`) uses\n`Owner.SensorRange` when the carrier is primary and the stance is neither `ShortRange` nor\n`AttackRuns`; otherwise it uses `WeaponsMaxRange`:\n\n| stance | wing launches at |\n|---|---|\n| `HoldPosition`, `Artillery`, `GuardMode` | **sensor range** |\n| `ShortRange`, `AttackRuns` | weapon max range (the 7,500 floor) |\n\nSo sensor range *is* a carrier's attack range, and it is the second knob here: same bays, same wing,\n6,000 vs 14,000 sensors are different ships. The corpus writes it per flight (`AttackerSensor`,\n`DefenderSensor`), and `startRange` is `10,000 + radii`, so a carrier with a short sensor must close\nbefore it launches anything. Stance is a third lever for the same range: `ShortRange` and `AttackRuns`\nput the wing back on the 7,500 floor.\n\n**The wing is a knob, not a property of the carrier.** The design slot carries a `hangarShipUID`:\n\n* `DynamicLaunch` / `DynamicInterceptor` / `DynamicAntiShip` — the bay chooses at launch time, and\n  `DynamicLaunch` takes **the strongest design whose role the bay permits and whose size fits\n  `MaximumHangarShipSize`** (`CarrierBays.cs:742`). For `Raider Bay` that is frigate, corvette or\n  fighter up to size 106, so a dynamic carrier scrambles your best frigate. None of that is a design\n  decision, which is why arena flights historically ran with launching disabled.\n* **A ship name** — a Static bay, fixed until refit (the 1.4b behaviour). Two catches: the name is only\n  honoured while `empire.CanBuildShip(name)` passes (`CarrierBays.cs:720`), and `SetHangarLaunch`\n  (`ShipModule.cs:596`) **forces every Static bay back to DynamicLaunch for any non-player empire**. The\n  harness works around the second by re-pinning after spawn (`HangarShipUID` +\n  `SetDynamicHangarFromShip()`), which is why a wing can be flown on the AI side too.\n\nFlying a wing:\n\n| what | how |\n|---|---|\n| one wing for the whole spec | `STARDRIVE_COMBAT_WING=\"Rocket Scout\"` |\n| a different wing per flight | 4th spec field: `Carrier\\|Opponent\\|tag\\|Fighter` |\n| read it back | json `Carriers[] → Hangars[] { Module } → Launched[] { Design, Launches, DamageDealt, DamageTaken }` |\n\nLaunched ships are labelled `A:<design>`, so their damage is already inside the pair totals; the\n`Carriers` block is what lets you split the carrier's own guns from its wing. With no wing configured\nthe old hull-only behaviour is unchanged: no launches, empty `Carriers`.\n\n**The design file's `hangarShipUID` is not the arena's wing.** The arena spawns both hulls and then\nre-pins the wing, so a bay whose `.design` names a fighter still comes up as the **side default**\n(player side `TEST_Vulcan Scout`, enemy side `Vulcan Scout`) unless the spec or environment sets the\nwing. Pin it with the 4th field or `STARDRIVE_COMBAT_WING` and confirm the name in\n`Carriers[].Hangars[].Launched[].Design` before reading any wing number - the carrier's `Mass` will\nalready have moved with the design's hangar craft even when the launched design is the default, which\nis exactly how a wing change can look applied and not be.\n\n**Evaluate the wing before you adjust it.** The wing has its own knob set - airframe (guns, armour,\nstance, cells), per-bay `hangarShipUID`, bay count, sensor range - and the carrier totals cannot say\nwhich of them is wrong. Read the per-launch damage dealt, damage taken and hit counts against the\nenemy wing's first (§9.2b read 6), then turn one wing knob. A wing that is already winning its\nexchange is not the knob, whatever the carrier's ratio says.\n\n**When the tier is the opponent's own research, the wing is a ladder rung - and the ladder moves\nthe opponent, not us.** Never make a round winnable by lowering our ceiling: hold the tier and make\nthe *enemy* better. The loop that follows from that:\n\n* **Freeze the target's wing while we are not winning.** `DynamicLaunch` already picks the\n  strongest design the target can build, so leaving it alone costs nothing.\n* **On a won round, promote the target's fighter** (kills must outnumber draws + losses). Price the\n  promotion per opponent: the enemy's bill is the union closure of its carrier plus the promoted\n  fighter, so a fighter whose branch the target already owns is free and one with a new branch is\n  not.\n* **On a lost round, raise our fighter tech to the tier first**, then the carrier. Draws change\n  neither side.\n* **The pin is symmetric**, so a target-only promotion is not expressible yet: the spec's 4th field\n  and `STARDRIVE_COMBAT_WING` both reach `PinHangars` for *both* sides\n  (`CombatDataCollectionTests.cs:528`), and with no pin the arena disables launching rather than\n  letting `DynamicLaunch` choose. A promotion therefore upgrades our wing too, unless a per-side\n  field is added first.\n\n**Designing the fighter.** The wing pays the same cell economy as any hull, plus four constraints the\ncarrier imposes:\n\n* `Role=fighter` (or `bomber`), and that role must be in the bay's `PermittedHangarRoles`.\n* Size within `MaximumHangarShipSize` (106 on `Raider Bay`; tighter bays are tighter).\n* No warp needed, and often harmful: the fighter fights where it launches.\n* `IsCarrierOnly=true` is **optional**. It only keeps the empire from building the design\n  (`ShipDesign_Stats.cs:262`); use it when the hull would be a bad standalone ship, not because a\n  carrier needs it.\n\nHuman content ships exactly **two** fighter-role designs (`Rocket Scout`, `Vulcan Scout`), so a carrier\ncorpus flown today can only compare those two wings. Any third wing has to be designed first, which is\nwhat these constraints are for.\n\n**What a carrier flight answers, and what it does not.** It scores the wing (launches, damage dealt and\ntaken, whether the carrier survived), the carrier's own guns, and the sensor/stance/launch interaction.\nTroop bays still launch the race's fixed `Assault Shuttle` and are attributed the same way, so a flight\ncan also score a boarding attempt (`Boardings`, `TroopLandings`); it cannot score planetary assault,\nbecause the arena has no planets.\n\n**Measured: a designed carrier against the stock set (2026-11-29).** `LLM Kestrel CV` - LightCarrier\nhull, 275 modules over all 420 cells, 4 `Raider Bay`, 7 `ArmoredTurret` + 1 `ArmoredMissile`, 2\n`Shield_10KW`, one `Sensor1x2` (70 k launch radius = launch on tick one), 930 flow - and two evolutions\nwere flown against **all 28 stock Human carriers**, four wings each, 112 flights a generation\n(`combat-data/arena-kestrel{,2,3}.txt`; `/mnt/fire/sdrun-kestrel{,2,3}`):\n\n| gen | the one knob | W-L-D | dealt | taken | ratio |\n|---|---|---|---|---|---|\n| v1 | baseline | 0-7-105 | 9.30 M | 16.62 M | 0.56 |\n| v2 | 12 armour columns -> 12 x 1x3 `MicroTorpedo` (2x2 turrets kept) | 0-2-110 | **13.68 M** | 16.93 M | **0.81** |\n| v3 | 4 -> 6 `Raider Bay` (two turrets traded) | 0-0-112 | 9.14 M | 16.71 M | 0.55 |\n\n* **Carrier against carrier is attrition.** 110 of 112 v2 flights ended on the clock with both hulls\nalive: dealt is 120-220 k a flight against 0.9-1.2 M hulls. Win/loss is nearly empty here - read the\ndealt/taken ratio, not W-L.\n* **The damage knob is the flank battery.** 12 x 1x3 `MicroTorpedo` (3 power, 100 dps, 14,000) in cells\nthat had been 1x1 armour: +47 % dealt and 5 fewer losses. The same cells with `IonCannon1x3` fail Gate 1\n(demand 2,438 against 1,240 flow, 51 % coverage, `LowWeaponPowerTime` Critical) because those 12 guns\nask for 1,620 power between them.\n* **Bay count saturates.** Four bays already fill the sortie queue: six bays cut launches 2,496 -> 2,295\nand dealt 13.68 -> 9.14 M over the same 90 s. The 30 s hangar timer, not bay count, gates a flight.\n\nWings on the same hull against the same 28 opponents, damage per launch (v2): `Rocket Scout` 1,764,\n`LLM Hammer Bomber` 1,771, `Vulcan Scout` 973, `LLM Wasp Interceptor` 840. The designed bomber is level\nwith the stock rocket wing; the designed interceptor loses to the stock two-gun `Vulcan Scout` on more\nguns, so a third wing is not automatically a gain.\n\n**Measured: the same carrier over 5 minutes, wings only (2026-11-29).** `LLM Kestrel CV2` held fixed,\nfour `Terran/Shuttle` wings as the only knob, the **ten stock carriers inside its own cost bracket**\n(2,927 - 3,511 against the Kestrel's 3,153) plus `Sparta-Class carrier` (7,679) as the bracket edge,\n**300 s** a flight instead of 90 s, 44 flights (`combat-data/arena-kestrel5.txt`,\n`/mnt/fire/sdrun-kestrel5`, report `combat-data/kestrel5-report.md`):\n\n| wing | W-L-D | ratio | our ships a flight | our wing share of dealt | their wing dealt |\n|---|---|---|---|---|---|\n| 2 guns + 3 lockers (`LLM Wasp Duo`) | 0-0-11 | **0.56** | 6.9 | 3 % | 0.19 M |\n| 3 guns + 1 locker (`LLM Wasp Interceptor`) | 0-0-11 | 0.52 | 6.6 | 4 % | 0.36 M |\n| same, `ShortRange` (`LLM Wasp Short`) | 0-0-11 | 0.45 | 7.1 | 3 % | 1.14 M |\n| 5 x `RocketLauncher` (`LLM Hammer Bomber`) | 0-0-11 | 0.40 | 8.1 | 10 % | 1.43 M |\n\n* **The magazine is the clock.** The Kestrel carries 490 ordnance and empties it at a median of 48 - 50 s;\n  the stock light carriers carry 1,210 and finish a 300 s flight with 770 - 900 unspent. The Kestrel's guns\n  land their last hit at 69 - 167 s, the stock carrier's at 290 - 291 s. The same fight that reads 0.81 at\n  90 s reads 0.52 at 300 s, because at 90 s the magazine nearly covers the flight. `LowOrdnance` Minor on\n  Gate 1 is this, priced at two thirds of a 5-minute flight with no gun firing.\n* **A bay's sortie size outranks the bay count.** Four `Raider Bay` put 4 - 11 ships up a 300 s flight\n  (1.0 - 2.8 a bay); one stock `FighterBay` puts 9 - 42 (mean 24.5), same 30 s timer, same pinned wing. Bay\n  count (M45) and bay throughput (M48) are two different dials and only the second one is in the numbers.\n* **Pinned on both sides, the wing is a defensive knob.** Our wing is 3 - 10 % of what we deal because we\n  get ~7 ships airborne; the identical design on the stock bay is 5 - 31 % of what we take, and it is the\n  gap between the best and worst arm (0.19 M against 1.43 M). The 3,100-range cannon wings keep the enemy\n  wing quiet; the 12,000-range rocket wing arms it.\n* **300 s still kills nothing** - 44 of 44 flights ended on the clock with both hulls alive (M43), and the\n  bracket edge is a cliff: every light carrier is 0.35 - 1.03, `Sparta` at 2.4x the cost is 0.07 - 0.20.\n\n**Measured: the ladder at 10 minutes (2026-11-29).** CV13/CV15/CV16 against the five stock light\ncarriers, 20 flights a round, wing pinned on both sides, `SECONDS_LIMIT=600`\n(`/mnt/fire/sdrun-kestrel29`-`32`):\n\n| ship | wing | W-D-L | dry | our end hull |\n|---|---|---|---|---|\n| CV13 | FA1P | 4-10-6 | 5 of 20 | 0.58 |\n| CV15 | FA1P | 2-7-11 | 8 of 20 | 0.49 |\n| CV16 | FA1P | 10-5-5 | 0 of 20 | 0.65 |\n| CV16 | FA1 | 12-2-6 | 0 of 20 | 0.68 |\n\n* **A 300 s cap hides losses.** CV16 against FA1P is 26-24-0 over 50 flights at 300 s and 26-5-19 over the\n  same 50 at 600 s: the extra five minutes does not change the fight, it lets the kill land. Score rounds at\n  600 s, and treat W-L as meaningful there (above ~5 minutes kills outnumber draws).\n* **Kills are critical-module kills.** `SHIPDIED` lines in `game/blackbox.log` show hulls of 24-72 % at death,\n  so the loss that ends at 24 % hull is a real death, not a stalemate; `ShipA.Modules` in the json is spawn\n  data and carries no damage, so module loss has to come from the log.\n* **`AwaitingOrders` in `Samples` is a 20 ms phase artefact.** `SampleAll()` runs before `ReissueOrders()` in\n  the arena loop, and the AI log shows `AwaitingOrders` -> `AttackTarget` within 20 ms, every second. A ship\n  is not parked because the samples say so. The real park is a dry magazine: CV15 runs dry at 90-120 s, then\n  100 % of snapshots read awaiting (1 % before), its guns go silent for the rest of the flight, and nothing\n  re-arms it - only the slow trickle, too slow to load a shot.\n* **Seat beats design.** A is always the player empire, B always the enemy, and the same CV16 went 10-14 in A\n  and 16-5 in B (FA1P, 50 flights). The ladder budgets one carrier against five, so compare designs\n  seat-matched, never on the round total alone.\n\n**Where the carrier line stands, and how to resume it.** This corpus is the current state of the line:\ncarrier `LLM Kestrel CV2` (3,153, `LightCarrier` hull, 490 ordnance, 4 `Raider Bay`, `Artillery`), the\nwing as the only knob, 300 s a flight, the ten stock light carriers (2,927 - 3,511) as the bracket and\n`Sparta-Class carrier` (7,679) as its edge. Best arm 0.56 (`LLM Wasp Duo`), no kills in 44 of 44. The open\ncell is the **magazine** (knob 10, ordnance depth): 490 empties at a median of 48 - 50 s while the stock\n1,210 never empties, so one ordnance-depth change on the same carrier, re-flown against the same eleven\nopponents at 300 s, is the next measurement - and `Sparta` stays in it as the control that separates \"a\nbracket jump\" from \"a wing problem\". Second in line is M46: fly the two cannon wings against stock\n`Vulcan Scout` and `Rocket Scout` at 300 s to close the confound the Duo/Interceptor pair half-resolved.\n\nTo rebuild the run from scratch: Gate 1 the carrier and every wing (`cd UnitTests/bin/Debug/_runner &&\nNOBUILD=1 bash run.sh check <spec>`, bare design names, Prototypes only), write `carrier|opponent|tag|wing`\nlines, then `ROOT=/mnt/fire/sdrun-kestrel5 SECONDS_LIMIT=300 bash /home/danny/Code/stardrive-ship-lab/scripts/tools/fly-chunks.sh <spec>\n12 4`. Keep chunks at 12 flights: 44 flights at 18,002 steps is 22.7 s wall on four installs, and sim cost\nscales with the step count, so a 28-flight chunk at 300 s is 3.3x the 90 s chunk. The spec and the report\n(`combat-data/arena-kestrel5.txt`, `combat-data/kestrel5-report.md`) live under `combat-data/`, which is\ngitignored - only this skill file is versioned, so the numbers above are the durable copy. Read\n`Carriers[] -> Hangars[] -> Launched[]` split by side (the harness pins the wing on **both** carriers, so\nthe same design flies for the enemy), and score the ratio, not W-L.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "7b-carriers-two-hulls-in-one-flight-and-the-wing-i",
+        "title": "7b. Carriers: two hulls in one flight, and the wing is a knob",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          47257,
+          62218
+        ],
+        "textSha256": "c202cd410c5ecc4af2142c59fe8f44216d8962999d09f4f2a5e016da8cd7b4bb",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l392_138891",
+      "kind": "resource-section",
+      "title": "7c. Stations and boarding: the two jobs a manoeuvring hull cannot do",
+      "text": "## 7c. Stations and boarding: the two jobs a manoeuvring hull cannot do\n\nMoved to `references/operations/stations-boarding.md`. Read it only for a station, platform, troop or boarding build; a fighting-hull build does not need it loaded.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "7c-stations-and-boarding-the-two-jobs-a-manoeuvrin",
+        "title": "7c. Stations and boarding: the two jobs a manoeuvring hull cannot do",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          62220,
+          62457
+        ],
+        "textSha256": "ae0895f1fd29b1266b32e5b1a1f114cdedce3dba778f6d75d87e7b7c638eb761",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l394_4d0f02",
+      "kind": "resource-section",
+      "title": "7d. Civilian and orbital hulls: freighter, colony, construction, station",
+      "text": "## 7d. Civilian and orbital hulls: freighter, colony, construction, station\n\nMoved to `references/operations/civilian-orbital.md`. Read it only for a freighter, colony, construction or orbital build; their laws are area budgets and empire defaults, not exchanges.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "7d-civilian-and-orbital-hulls-freighter-colony-con",
+        "title": "7d. Civilian and orbital hulls: freighter, colony, construction, station",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          62458,
+          62721
+        ],
+        "textSha256": "c88b4f1643accdcb6ac42865454ada1aa06d457a712a798dd2732eae331b863b",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l395_137c7e",
+      "kind": "resource-section",
+      "title": "7e. The support slot: the picker counts hulls, not production",
+      "text": "## 7e. The support slot: the picker counts hulls, not production\n\nMoved to `references/operations/support-slot.md`. Read it when a hull must qualify as a support ship.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "7e-the-support-slot-the-picker-counts-hulls-not-pr",
+        "title": "7e. The support slot: the picker counts hulls, not production",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          62722,
+          62889
+        ],
+        "textSha256": "e4da441470205bcb7caa7477c156bd8853c6aaf66f4e3d5a1b11f48d05dc1f9f",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l396_c17c65",
+      "kind": "resource-section",
+      "title": "8. Side branches - take them for a reason",
+      "text": "## 8. Side branches - take them for a reason\n\n* **Shields** convert production into **time**, not kills: 0.33–0.53 exchange, and the one design that\n  took a champion to a 60 s draw. Take them to survive an approach, never instead of guns.\n* **PD** is unproven as interception (M1/M9) and costs 0.10 exchange against guns. Take it when you\n  expect missiles, count it unmeasured, and never as a substitute for armour.\n* **Plasma** is the damage-per-cell champion and the only weapon that reaches its band inside an attack\n  run (median 442 units at the pass). Needs a fast hull and `AttackRuns`, and dies to anything longer.\n* **Broadside is the standoff platform.** Six `LRMmk1` under `BroadsideLeft` scored **0.92** against the\n  missile boat where 9,100 gun ships score 0.17, and 0.53 against the gun boat, median range\n  8,200–10,300. Watch `ordMax`.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "8-side-branches-take-them-for-a-reason",
+        "title": "8. Side branches - take them for a reason",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          62890,
+          63744
+        ],
+        "textSha256": "119ffa0c363029d8fd8d70c1cf244acfdb12fa02586dff6ee37a7fe775698352",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l397_f75ee8",
+      "kind": "resource-section",
+      "title": "9. The testing procedure",
+      "text": "## 9. The testing procedure\n\nThree gates, cheapest first. A design may not skip a gate and a claim may not skip a\nreplicate. And a knob may not be turned until the previous run has been read at flight level\n(9.2b): the scoreboard says *that* it lost, never *why*.\n\n```\n# 1. does it even load, and what does the shipyard say?\ncd /mnt/fire/StarDrive/UnitTests/bin/Debug/_runner\nprintf 'My Ship\\n' > /tmp/spec.txt            # check spec = bare design names, one per line\nNOBUILD=1 bash run.sh check /tmp/spec.txt\n```\n\nRead the tags: `DESIGN|name|...|completion=..|weapons=..|powerStore=..|gunRange=..`, then `ISSUE|`\nlines (fix anything `Major`/`Critical`), then `REACH|` (`NEVER-IN-RANGE` means the hull is too slow for\nits shortest gun). A design with completion >= 75, no Critical issue and a reachable gun is legal.\n\n```\n# 2. fly it. spec = design|opponent|tag, one per line; FILE NAME is the log name\nprintf 'My Ship|b2c5|t\\nMy Ship|b3c6|t\\nMy Ship|TL Missile t810|t\\n' > /tmp/mx1.txt\nNOBUILD=1 STARDRIVE_COMBAT_SECONDS=60 bash run.sh arena /tmp/mx1.txt\n\n# 3. read the result\npython3 /home/danny/Code/stardrive-ship-lab/scripts/tools/rangecheck.py /mnt/fire/StarDrive/combat-data/arena-<stamp>.json\n```",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-the-testing-procedure",
+        "title": "9. The testing procedure",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          63746,
+          64951
+        ],
+        "textSha256": "a0c1c36dca2cd2493ec66f90e999369c28e2d092a8b1e8659016cb22fcd6c610",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l399_74e8ed",
+      "kind": "resource-section",
+      "title": "9.1 Gate 1 - the shipyard (no flight, no risk)",
+      "text": "### 9.1 Gate 1 - the shipyard (no flight, no risk)\n\n```\ncd /mnt/fire/StarDrive/UnitTests/bin/Debug/_runner\nprintf 'My Ship\\n' > /tmp/spec.txt            # check spec = bare design names, one per line\nNOBUILD=1 bash run.sh check /tmp/spec.txt\n```\n\n| tag | fields to read | pass |\n|---|---|---|\n| `DESIGN` | `completion=`, `weapons=`, `powerStore=`, `recharge=`, `consumed=`, `weaponTime=`, `stl=`, `mass=`, `gunRange=` | `completion >= 75`, `gunRange > 0`, `weapons >= 1` |\n| `POWER` | `flow=`, `demand=`, `coverage=` (`SHORT` when under 100 %) | `coverage >= 75` |\n| `ISSUE` | issue name and severity | no `Major`, no `Critical` |\n| `REACH` | `gap=`, `close=` | no `NEVER-IN-RANGE`; `close` inside the cap |\n\nRead the fields as diagnoses, not scores:\n\n* `weapons=0` on a fighting ship is a **fail** even though the yard accepts it: it loaded, it has no\n  gun that can shoot a hull (§6). This is exactly how the Vulcan/PD-laser build passed and then dealt 0.\n* `POWER|flow=518|demand=770|coverage=67%|SHORT` is the budget itself: the plants carry 67 % of\n  everything the modules and guns ask for at once (idle draw plus every weapon at its average rate).\n  This is the check a module swap trips — a bigger draw without a bigger plant — and the yard reports\n  it as `PowerBudget`: `Minor` at 75-99 %, `Major` at 50-75 %, `Critical` under 50 %. `NegativeRecharge`\n  still owns the worse case where the plants cannot even run the ship at rest, and `PowerBudget` stays\n  quiet there rather than repeating it.\n* `consumed` is the same shortfall in power a second (`flow - demand`), so a non-negative `consumed`\n  always pairs with `SHORT`.\n* `stl` against the plan: a 4,500-range gun on a 10,300-unit start needs roughly 900+ to close 5,000\n  units inside a 60 s flight. `REACH|gap=4500|close=5.0s` is the same statement with the arithmetic done.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-1-gate-1-the-shipyard-no-flight-no-risk",
+        "title": "9.1 Gate 1 - the shipyard (no flight, no risk)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          64953,
+          66794
+        ],
+        "textSha256": "5e952e4392d13767da92e4ddb1b715567c8b71777dc6a892e94bd316ba5dba43",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39b_ada08e",
+      "kind": "resource-section",
+      "title": "9.2 Gate 2 - one flight (does it spawn, does it shoot)",
+      "text": "### 9.2 Gate 2 - one flight (does it spawn, does it shoot)\n\n```\nprintf 'My Ship|b2c5|g2\\n' > /tmp/g2.txt\nNOBUILD=1 STARDRIVE_COMBAT_SECONDS=60 bash run.sh arena /tmp/g2.txt\n```\n\nPass on three things read from `arena-<stamp>.json`: the flight exists (no `SPAWN-FAILED`),\n`hitCount > 0`, and `dealt > 0`. **`hitCount == 0` with both ships alive is broken acquisition, not a\ndraw** — drop the flight and check the conduit spine and the power budget before flying again. Roughly\n3 % of unvetted flights fail this way.\n\nA clean gate is not a firing gun. `LLM S Heavy` passed gate 1 with four `LaserTurretHeavy`, 6,400 store, 1,270 flow, `gunRange 4500` and no Critical - and fired **0 shots in six flights**, while `LLM S Lamp` with nine 2x2 turrets in the same 108 cells fired 42-44. Read `Shots` per weapon out of the duel json, filtered by `Attacker`; `HitCount` is not that test, because it also counts the opponent's ticks (M30).\n\nSettled across the whole corpus instead: the fire check is a **range** check first (M33). 0 of 543 flight-sides that never closed inside their own `BaseRange` fired, against 10,202 of 10,254 that did - so a silent gun is innocent until the fight is inside its range, and print the closest approach beside every shot count. The one node that stays silent *inside* range is `DisruptorTurret2x2` (M34), which is where the real never-fire hunt belongs.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-2-gate-2-one-flight-does-it-spawn-does-it-shoot",
+        "title": "9.2 Gate 2 - one flight (does it spawn, does it shoot)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          66796,
+          68175
+        ],
+        "textSha256": "a69b5a02148369090ae0bf1f22f52d84b63c1a8044644e4c69eb23630e304abe",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39c_4c263d",
+      "kind": "resource-section",
+      "title": "9.2b Read the flights before you turn a knob (the mechanism rule)",
+      "text": "### 9.2b Read the flights before you turn a knob (the mechanism rule)\n\n**No new design until the failing flights have a named mechanism and a number.** `L`, dealt/taken\nand W/L are compatible with a dozen different knobs, so a knob chosen from the ratio is a guess\nwith a log attached. The Kestrel carrier is the worked example: the aggregate said \"CV7 beats\nmk1-a 3.3, loses to mk2-a 0.64\", which on its own could be hull, armour, range, guns or tech.\nThe flight-level read said our 12 `MicroTorpedo` mounts were dead at t=132 s with **344 of 1,250\nordnance unspent** and the ship sitting in `Awaiting orders` while the enemy fired to t=290 s -\nthat is an uptime/protection knob, not a damage knob. Every build flown from the ratio before\nthat read (`CV10`, the locker consolidation) fed a gun line that was already dead.\n\nRequired reads, per flight, out of `duel-*.json` (not the arena index row):\n\n1. **Geometry first.** Distance at t=0, t=20 and the last sample. If it is the same number all\n   flight, the stance is parked: only weapons whose `Range` exceeds it are in the fight, and\n   turrets/flak below it are cargo. Read each side's `Range` from `game/Content/Weapons/**` and\n   each mount's `FieldOfFire` / `OrdinanceCapacity` from `game/Content/ShipModules/**`.\n2. **Uptime per weapon.** `Shots`, `Absorbed`, `FirstHitTime`, `LastHitTime`. A weapon whose last\n   hit is far before the fight ends has stopped, and there are only three reasons: out of ordnance,\n   mounts destroyed, or out of range.\n3. **Who stopped shooting first, and with what left.** `Samples[].A.Ordnance` / `B.Ordnance` at the\n   last shot and at the end. Guns alive + ordnance left + `Awaiting orders` = the gun line died;\n   ordnance near 0 = the magazine died. Those two point at different knobs.\n4. **What killed the mounts.** `Modules[]` filtered by `Victim`, showing `Module`, `Deaths` and\n   `Raw`. Locker/`Storage` deaths are ammo loss as well as hp, so they count twice.\n5. **The enemy's real battery.** `DamageAmount`, `Range`, `FireDelay`, `OrdinanceRequiredToFire`\n   from its weapon xml; delivered damage per shot = `Absorbed / Shots`, per mount = `Shots / mounts`.\n   That is the number the knob has to beat, and it is usually not the one the strength score shows.\n6. **The wing, when the hull has bays.** `Carriers[] -> Hangars[] -> Launched[]` gives `Launches`,\n   `DamageDealt`, `DamageTaken`, `HitsDealt` per launched design, per side. Divide by launches:\n   damage dealt and taken **per launch** and the taken/dealt ratio are the wing's own scoreboard, and\n   they are invisible in the pair totals because launched ships are labelled `A:<design>`. Compare\n   our per-launch number with the enemy wing's in the same flight. `Launches = 0` (or an empty\n   `Carriers`) is a finding too: the bays never opened, which points at sensor range and stance, not\n   at the fighter. A wing that out-damages the other side's wing is a candidate explanation for a win\n   even when the carrier's own battery is unchanged - check this before crediting a hull knob.\n\n```\n# one line per flight: what fired, when it stopped, what was left, what died on our side\n# ROOT = the run root you just flew. Do not glob all of /mnt/fire/sdrun-*: it reads every\n# run ever flown and takes minutes. DESIGN is optional, to keep one build in the listing.\nROOT=/mnt/fire/sdrun-<run> python3 - <<'EOF'\nimport json,glob,os\nfor f in sorted(glob.glob(os.environ['ROOT']+'/inst*/combat-data/duel-*.json')):\n    d=json.load(open(f)); a=d['AttackerDesign']; b=d['DefenderDesign']\n    want=os.environ.get('DESIGN')\n    if want and want not in a+b: continue\n    our=[(w['Weapon'],w['Shots'],round(w['Absorbed']/1e3),round(w['LastHitTime'],1))\n         for w in d['Weapons'] if w['Attacker'][0]=='A']\n    # victim is the SIDE, so launched fighters' mounts appear here too: print names, not a sum\n    dead={m['Module']:m['Deaths'] for m in d['Modules']\n          if m['Victim'][0]=='A' and m['ModuleType'] in ('Turret','MissileLauncher') and m['Deaths']}\n    s=d['Samples']\n    print(f\"{a} vs {b} {d['EndReason']:18s} {s[-1]['Time']:5.0f}s dist={s[-1]['Distance']:6.0f} \"\n          f\"ord_end={s[-1]['A'].get('Ordnance')} dead={dead} {our}\")\nEOF\n```\n\n| mechanism the read shows | knob family it points at | knob it does *not* justify |\n|---|---|---|\n| last hit early, ordnance 0, mounts alive | store (lockers) or fewer/larger mounts: the burst is too short | more dps |\n| mounts destroyed with ordnance unspent, `Awaiting orders` | protection: armour, facing, spread, duplicates of the mount | store |\n| 0 shots, never inside own `BaseRange` | geometry: speed, stance, range band | guns |\n| many shots, low `Absorbed` per shot | their defence or the wrong damage type (shield vs armour) | rate of fire |\n| we stop at ~170 s and they fire to ~290 s | their magazine/uptime is longer than ours: buy a longer burst or kill their tubes | hull hp |\n| our wing deals less per launch than theirs, or dies faster than it kills | wing airframe: `hangarShipUID` / 4th spec field - guns, armour, stance, cell count (§7b) | carrier hull or its main battery |\n| wing `Launches = 0`, or launches start late | launch geometry: sensor range and stance (the 7,500 floor), then bay count | fighter dps |\n| bays fill but `Launched[].Launches` is capped by the 30 s hangar timer | launch cadence: bay count is saturated, spend the cells on the carrier | wing gun count |\n\nThe rule is not \"analyse more\". It is: write the mechanism down in one sentence with the two\nnumbers that prove it (here: *12/12 torpedo mounts dead by t=132 s, 344 ordnance left*), then\nname the knob from the table. If the sentence needs \"probably\", the read was not done.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-2b-read-the-flights-before-you-turn-a-knob-the-m",
+        "title": "9.2b Read the flights before you turn a knob (the mechanism rule)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          68177,
+          73859
+        ],
+        "textSha256": "dfd340060ab7012e9e655a99aac02c1d67421b28fc10a1b592e3b860ccf20874",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39d_48075a",
+      "kind": "resource-section",
+      "title": "9.3 Gate 3 - the ablation pair (this is the actual experiment)",
+      "text": "### 9.3 Gate 3 - the ablation pair (this is the actual experiment)\n\nOne flight tells you the ship works. Only a pair tells you *why*.\n\n* Two spec files, named after the knob, never after the ship: `/tmp/m10-lh.txt`, `/tmp/m10-rep.txt`.\n* Same hull, same cells, same stance, same plants. The knob is the only difference — write it down\n  before you fly, or you will rationalise afterwards.\n* **Both seats.** List your ship first in one spec and second in the other. Fight against `b2c5` twice,\n  `b3c6` twice, and pool nothing across seats without saying so.\n\n```\nprintf 'LLM Intcept LH|b2c5|m10a\\nLLM Intcept LH|b2c5|m10b\\nb2c5|LLM Intcept LH|m10c\\n' > /tmp/m10-lh.txt\nNOBUILD=1 STARDRIVE_COMBAT_SECONDS=60 bash run.sh arena /tmp/m10-lh.txt\n```",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-3-gate-3-the-ablation-pair-this-is-the-actual-ex",
+        "title": "9.3 Gate 3 - the ablation pair (this is the actual experiment)",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          73861,
+          74605
+        ],
+        "textSha256": "e0237e38c71f8c4bb36f1c44feaf57ef00b89f6e25fdfee6ff98b7676105609d",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39e_a28584",
+      "kind": "resource-section",
+      "title": "9.4 Reading the flight",
+      "text": "### 9.4 Reading the flight\n\nThe module stream is the damage map, and it costs one grep: `grep MODULEDIED blackbox.log` gives one line per module lost at the grid cell it held, so the lane a volley opened shows up as geometry rather than as a hull percentage. Ship names contain spaces and some module UIDs do too (`Fusion Reactor`), so split on the ` type=` marker rather than on whitespace.\n\n\n| question | file | how |\n|---|---|---|\n| who won, dealt, taken, cost, hitCount | `arena-<stamp>.json` | one row per flight; `winner` is `\"A:<design>\"`, not `\"A\"` |\n| who shot whom, with what | `-hits.csv` | sum `raw` grouped by `attacker`+`weapon`; there is no `damage` column |\n| did it get in range, and for how long | `-samples.csv` | closest approach and time inside `gunRange`; there is no `distance` in the hits csv |\n| how long it lived | `-samples.csv` | the last `time` value. **`duration` in the index is the arena clock, not the fight** |\n| what range the stance was asking for | `-samples.csv` | `a_desiredRange` beside `distance` - §5's formula, measured live |\n| whether its guns ever drew power | `-hits.csv` | zero rows for a weapon that the yard counted as `weapons=1` |\n\n```\n# damage by weapon, for one flight  (hits: $3 attacker, $4 weapon, $11 raw)\nawk -F, 'NR>1{raw[$3\" \"$4]+=$11} END{for(k in raw) print raw[k], k}' \\\n  duel-m10a-0-<stamp>-hits.csv | sort -rn | head\n\n# closest approach and last tick  (samples: $1 time, $2 distance)\nawk -F, 'NR>1{if(min==\"\"||$2<min)min=$2; t=$1} END{print \"min range\",min,\"last tick\",t}' \\\n  duel-m10a-0-<stamp>-samples.csv\n```\n\nThen `L = taken / dealt`, per flight, and the **median over n** — not the mean, because one flight where\nthe ship never engaged divides by zero and drags everything.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-4-reading-the-flight",
+        "title": "9.4 Reading the flight",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          74607,
+          76353
+        ],
+        "textSha256": "dfca450b90d963f7f131aab95b30c5ace113bf1b5af5ae122a2f340efd1957d1",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39g_51a636",
+      "kind": "result",
+      "title": "9.5 What counts as a result",
+      "text": "### 9.5 What counts as a result\n\n| evidence | what you may say |\n|---|---|\n| 1 flight, one seat | nothing in the matrix. It is a log line |\n| 2 flights, both seats | a signal. Write it as OPEN with the observation attached |\n| 3+ flights, both seats, one knob | MEASURED. `|ΔL| >= 0.11` (the seat floor) or it did not happen |\n| a fight that hit the cap | **censored** — the exchange is an average over a fight that did not finish. Re-fly at the default 240 s before recording it |\n| a design killed under 10 s | a survival result, not an exchange result. Quote the seconds and the damage taken |\n\n**When the hulls are not matched, score the exchange, not `W-D-L`.** A bench that pairs a 48-cell\ncorvette with a 144-cell frigate cannot be won, so the win column is a coin flip; the number that moves\nis `dealt / taken` from `DamageByWeaponAndDefence` (summed per attacker weapon x victim defence). Read\nhp % beside it, because damage without a kill is the normal case against a repair drone - a 550k/64k\n(8.55x) flight still lost two of six when the drone recycled 234k. Use `W-D-L` only inside a matched\nband and the exchange across a ladder. (proved on STSA, unconfirmed on vanilla)\n\nExploration runs at `STARDRIVE_COMBAT_SECONDS=60`; the cap is 240 s when the variable is unset, and every\nfight here ends early anyway because something dies.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-5-what-counts-as-a-result",
+        "title": "9.5 What counts as a result",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          76355,
+          77699
+        ],
+        "textSha256": "e51585fa4f1df18a9afb2b588b91658d73845f526774da0bed7300df21b717b1",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39h_73e1cd",
+      "kind": "resource-section",
+      "title": "9.6 The test battery",
+      "text": "### 9.6 The test battery\n\n| ship | what it tests |\n|---|---|\n| `SC Stance HoldPosition` | a stationary 4-gun target: does the design hit at all |\n| `b2c5` | the 9,100-range kinetic brawler, 312 production: the mirror |\n| `TL Missile t810` | missiles, 312 production, reach 810 |\n| `b3c6` | 18,000-range standoff, 726 production: the wall. A frigate cannot beat it — expect 0 damage |\n\nIf a new design cannot beat `b2c5`, it is not a brawler. If it deals 0 to `b3c6`, that is normal.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-6-the-test-battery",
+        "title": "9.6 The test battery",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          77701,
+          78183
+        ],
+        "textSha256": "715561bf4854ffd3930146cee4bcd1bbad3ee398d99fab20af82e388e549c14e",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39i_656ed5",
+      "kind": "resource-section",
+      "title": "9.7 When a doctrine fails, blame in this order",
+      "text": "### 9.7 When a doctrine fails, blame in this order\n\n1. **Geometry** — read the closest approach in the samples csv before touching the hull. The\n   interceptor's problem was 5,705 against 788, not mass or guns.\n2. **Fire** — did the guns shoot? `weapons=0`, `LowWeaponPowerTime` and a low `raw` sum mean the power\n   or the ammo, not the aim.\n3. **Defence** — was the wall facing the enemy, or did the stance turn it away?\n4. **Mass** — only then. Speed is cheap; carrying guns and protection at the same time is not.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-7-when-a-doctrine-fails-blame-in-this-order",
+        "title": "9.7 When a doctrine fails, blame in this order",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          78185,
+          78702
+        ],
+        "textSha256": "36aa245bfe5341b50785bdedf27f3e3e064830896bfd9e061fe6c5d40d8f2224",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39j_1ee636",
+      "kind": "resource-section",
+      "title": "9.8 Stance champions, by module signature, effectiveness and survival",
+      "text": "### 9.8 Stance champions, by module signature, effectiveness and survival\n\nEffectiveness is dealt/taken; survival is fights won out of fights flown (1–2 runs per cell, so treat\nsurvival as a signal, not a rate).\n\n| stance | champion | module signature | vs b2c5 (9,100 guns) | vs b3c6 (18,000 missiles) |\n|---|---|---|---|---|\n| BroadsideLeft | `LLM Broadside LRM` | LRMmk1 x24c, Shield_1KW x16c, FrigateEngine x4c, Cockpit x1c, Fusion Reactor x12c, PowerConduit x19c, SteelArmorSmall x32c | 0.53 (0/2) | 0.92 (0/2) |\n| BroadsideLeft | `LLM Shield 5R` | ArmoredTurret x24c, FrigateEngine x4c, Cockpit x1c, Fusion Reactor x20c, Shield_1KW x20c, PowerConduit x10c, SteelArmorSmall x29c | 0.76 (1/2) | 0.17 (0/2) |\n| BroadsideRight | `LLM Shield 5R BR` | as Shield 5R | 0.64 (2/2) | not flown |\n| OrbitLeft | `LLM LRM Orbit` | as Broadside LRM | 0.45 (0/2) | 0.39 (0/2) |\n| OrbitLeft | `LLM Shield 5R OL` | as Shield 5R | 0.35 (0/2) | not flown |\n| BroadsideLeft | `LLM Armour R5` | ArmoredTurret x24c, FrigateEngine x4c, Cockpit x1c, Fusion Reactor x20c, PowerConduit x11c, SteelArmorSmall x48c | 0.36 (0/2) | 0.00 (0/2) |\n| AttackRuns | `LLM Intcept PD` | CombatEngine_2x1 x20c, SteelArmorSmall x28c, Fusion Reactor x8c, Cockpit x1c, PowerConduit x27c, AF_Repeater x16c, PlasmaThrower x8c | 0.03 (0/2) | 0.00 (0/2) |\n| ShortRange | `LLM Intcept PD SR` | as Intcept PD | 0.03 (0/2) | 0.01 (0/2) |\n| AttackRuns | `LLM Intcept Shield` | Intcept PD + Shield_1KW x8c | 0.08 (0/2) | 0.18 (0/2) |\n\nThe standoff LRM broadside is the only design that out-trades the missile boat (0.92); the shielded gun\nbroadside is the best all-rounder (0.76 / 0.17); orbit and chasers lose everywhere. Survival is 0 in\nalmost every cell — these fights are won on exchange, not on living.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "9-8-stance-champions-by-module-signature-effective",
+        "title": "9.8 Stance champions, by module signature, effectiveness and survival",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          78704,
+          80467
+        ],
+        "textSha256": "7727a7f46070eb05f33f376d40715b07d0d7fc9328654d321b3d97e5033e7b06",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39k_d7dad7",
+      "kind": "resource-section",
+      "title": "10. Hull ladder: one tech band is one hull class",
+      "text": "## 10. Hull ladder: one tech band is one hull class\n\nHull tech costs, with the root-cumulative **reach** that actually decides legality: Hunter 0\n(`Corvettes` 200, free for Humans), Gunboat and Heavy Gunboat 480 (`FrigateConstruction`, reach 480),\nLightCruiser 1,200 (`Cruisers`, reach **1,680**), Battleship 3,500 (`Battleships`,\nreach 5,180), Dreadnought (`Titans`, reach 11,680). Each rung is a wall a smaller hull cannot build around: **frigates lose 0/9\nagainst light cruisers**, dead in 11 s; **light cruisers lose 0/12 against battleships**, dead in 15 s\nwhile taking 54,525–88,516. Do not spend a build on the smaller hull and hope.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "10-hull-ladder-one-tech-band-is-one-hull-class",
+        "title": "10. Hull ladder: one tech band is one hull class",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          80469,
+          81109
+        ],
+        "textSha256": "8ac7eecb8b24d2bd981d893fa3364a3023c65ed20acf22eae55635220b13a13f",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39m_333086",
+      "kind": "resource-section",
+      "title": "10b. One skill, one resource directory per mod",
+      "text": "## 10b. One skill, one resource directory per mod\n\nThis file is the **skill**. It is read for every ship task, mod or not: the laws, the procedure, the\nrouting below, and the vanilla/Human content all live here. There is no vanilla skill and there must\nnot be one - vanilla is this file's default content line, and a second skill over it would duplicate\nthese tables and then disagree with them. `Mods/` holds only `ExampleMod` in the pristine\ncheckout, so vanilla is what you get when no mod folder is installed.\n\nA mod's numbers are **not** a skill and not a clone of this file. They are a **resource directory** -\none per mod, read when the brief names that mod, bundled beside this one so it travels with it. The\nlayout is fixed by `references/mods/SCHEMA.md`:\n\n    /home/danny/Code/stardrive-ship-lab/skill/references/mods/<mod>/\n        00-index.md               the only entry point: flags, divergences, inventory, races, file map\n        ladder.md                 rungs, prices, cost/hp dials, plate, the built line\n        clusters/<id>-<slug>.md    one per tech cluster\n        notes.md                  loading, dataset caveats, dead content, gaps\n\nA resource file carries no frontmatter, no description and no procedure. It is data - hulls, module\nnumbers, tech prices and gates, race defaults, the `Globals.yaml` flags that say which vanilla sets\nthe mod inherits, and the command that printed each table. It never says how to build, because how to\nbuild is here. That is what makes the pair safe: a number can be wrong, and cannot disagree about a\nlaw.\n\nThe dependency runs one way. **This file is loaded first and routes to the index**; a mod's directory\nis never an entry point and no file in it is loaded on its own. So nothing has to be cross-referenced\nbetween two files that can each be edited, a renumbering here breaks nothing there, and a stale number\nshows up as a wrong number - visible, falsifiable - rather than as a missing section or a dead `§N`.\nEvery file opens with the same header block naming mod, kind, id and scope, plus one line saying the\nmethod is here, so a file read alone recovers in one sentence instead of inventing a method.\n\nWhat a resource file can never hold: a rule about the executable, a procedure, a restated vanilla\ntable. What it always holds: the mod's own numbers, and the flags that decide which of this file's\ntables still apply to it.\n\n| this file holds (law, or vanilla data) | the mod's files hold (that mod's data) |\n|---|---|\n| the four pre-combat killers (§1) and the `.design` format (§2) | hulls, their cells, and the tech that unlocks each |\n| power store before flow (§3.2), the stance range formula (§5), PD's one job (§6) | module UIDs: cells, dps, range, arc, mass, power |\n| the fire check and the never-fire read (§9.1, §9.2) | the tech tree: prices, reach, switches, and the race gate |\n| `taken/dealt`, both seats, `n >= 3` (§0.1, §9.3) | dead modules, role flags, ship styles, race defaults |\n| the report shape (§0.1) and the matrix protocol (§11) | the mod's roster, archetypes and role coverage |\n| one name prefix for LLM-made designs | that prefix, and any tag the mod already uses |",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "10b-one-skill-one-resource-directory-per-mod",
+        "title": "10b. One skill, one resource directory per mod",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          81111,
+          84275
+        ],
+        "textSha256": "7010823cce38012fdc7288013a22f37858ed00f7dce0cf3f3760ffcec0355c0c",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39n_c881a4",
+      "kind": "resource-section",
+      "title": "Which mod is loaded - checked at the start of every call",
+      "text": "### Which mod is loaded - checked at the start of every call\n\nThe mod is the folder under `<game>/Mods/`, and the game names it in that folder's `Globals.yaml` under\n`Globals: Mod:`. **Check it every time, before you read a number.** The same game directory can gain,\nlose or swap its mod between sessions, and nothing in this file remembers which one was loaded last,\nso a remembered answer is not an answer:\n\n```bash\ng=/mnt/fire/StarDrive/game          # or <install>/game for a modded install\nls \"$g/Mods\"                        # ExampleMod alone = vanilla\nfor f in \"$g\"/Mods/*/Globals.yaml; do\n  echo \"-- $(basename \"$(dirname \"$f\")\")\"\n  grep -A9 '^  Mod:' \"$f\" | grep -E 'Name:|UseVanilla(Ships|Techs):'\ndone\ngrep -i '^ActiveMod' ~/.config/StarDrive/StarDrive.user.config 2>/dev/null   # what the game loaded last\n```\n\n`GlobalStats.SaveActiveMod` writes that config line as `ActiveMod: Mods/<folder>/`, and an empty value\nis vanilla. The folder name is the slug a mod's directory uses, `Mod: Name:` is what the report should\nquote, and the `UseVanilla*` lines are the flags whose consequences fill the index's `## Flags` table.\n\n- **`ExampleMod` only, or an empty `ActiveMod` -> vanilla.** This file is the whole answer; there is no\n  directory to route to and nothing to look up.\n- **A real folder -> that mod's `00-index.md`**, then the one cluster file or `ladder.md` the brief\n  needs. Folder present and directory absent -> write the directory first (below); never build from\n  grep.\n- **`ActiveMod` names a different folder than the one you are reading -> two installs.** Say which game\n  directory the design was built and flown in; built here and scored there is not a measurement.\n\nQuote the check's output in the report - the folder, the mod name, the flags - so a wrong mod shows up\nin the first line of the session instead of in a number three sections later.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "which-mod-is-loaded-checked-at-the-start-of-every-",
+        "title": "Which mod is loaded - checked at the start of every call",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          84277,
+          86154
+        ],
+        "textSha256": "2c41c79435ac9ac2a7121a57fe6259f24e8605cb4a84167cba2d0d85c7849179",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39r_d2730e",
+      "kind": "resource-section",
+      "title": "What goes in the files, and what stays here",
+      "text": "### What goes in the files, and what stays here\n\nThe test is not where the flight happened, and not whether a sentence would survive deleting the\nmod's folder - both ask the author to imagine a universe they never loaded. The test is **what kind\nof statement it is**:\n\n1. **A rule about the executable -> here.** Just because a mod flight found it does not make it the\n   mod's. Store before flow, the aim formula, PD cannot shoot ships, the seat bias, the `.design`\n   parser, the scoring rules: all of it is code and all of it belongs here, in the run that found it.\n   If only a mod flight has tested it, say so on the line - `proved on STSA, unconfirmed on vanilla` -\n   but the law goes here, not below a mod's footer where the next session will not look.\n2. **A number, UID, price, gate, flag or roster of that mod -> its directory**, in the file the\n   schema assigns it, with the command that printed it. Never here. One home, or the two diverge and\n   neither is the truth.\n3. **Something the mod inherits from vanilla unchanged -> neither.** It is already above; the index\n   carries one line naming the flag that makes it so, and a consequence, not a copy.\n\nA flag is per system, not per mod. STSA replaces ships and techs and inherits modules, weapons,\nbuildings and races, so a plain vanilla UID is valid there and its cells, dps, mass and cost are this\nfile's, while every vanilla `reach` is wrong because the unlocking tech is STSA's. Name the flag;\nnever write \"vanilla applies\".\n\nThe recurring failure is the same one in both directions: a law learned on a mod gets filed in the\nmod's files because that is where the log is, and a vanilla table gets copied into them because it was\nopen at the time. Rule 1 and rule 3 are the two cures.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "what-goes-in-the-files-and-what-stays-here",
+        "title": "What goes in the files, and what stays here",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          86156,
+          87909
+        ],
+        "textSha256": "a6cfb53be5908b00e7284f043d684356c83d5d856ee6081028349c5f6e894877",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39t_19f57b",
+      "kind": "resource-section",
+      "title": "A mod with no resources yet",
+      "text": "### A mod with no resources yet\n\nDo not improvise a build order by grepping the mod's folder mid-flight, and do not clone this file\nwith the numbers swapped - that is the second skill again, and it drifts within a month. Write the\ndirectory, in this order:\n\n1. **`Globals.yaml` first.** Its `UseVanilla*` flags decide which of this file's tables still apply.\n   Write them in the index before anything else, with the consequence of each.\n2. **Print, do not type.** Scan the mod's content: hulls and cells, the module map, the tech tree\n   with prices and parents, the race gates and defaults. One command under each table, so the next\n   content update shows what moved.\n3. **Write the divergences as a list**, not a narrative: each line is a thing this mod does\n   differently from the vanilla line above. A mod with no divergences needs no directory.\n4. **Fly one rung for real** before trusting a number. A scan is a reading, not a measurement.\n5. **Add the index path to the file map at the top of this file**, so the next session finds it\n   without grepping the disk.\n\nOne directory per mod, named after the mod: `00-index.md`, `ladder.md`, `clusters/<id>-<slug>.md`,\n`notes.md`, nothing deeper. Split by **cluster** - the module catalogue a design is built from - and\nby nothing else: the clusters are few and every one is listed in the index, while per-race or\nper-rung files turn routing into a search. The index is the only entry point, so this file cites the\nindex and the reader makes one hop. First resource directory: `references/mods/stsa/` - Star Trek:\nShattered Alliance, 11 cluster files, rebuilt from `~/Code/STSA-Ship` (deprecated repo; knowledge/scripts migrated into this skill's `references/mods/stsa/records/` and `scripts/stsa/`) and flown there. The counts\nstay in that directory, not here.\n\nThe **vanilla** counterpart is a strategy register, not a resource directory:\n`references/strategies/` (inside this package) holds `SCHEMA.md` plus one file per design strategy. A strategy names a\nprimary, a secondary and a tertiary cluster, the cell ratio it spends, the reason, its ships and the\nresearch plan; `E1.md` in the same directory is the current field record. Read it before authoring a\nvanilla line, because the **ship set is the research order**: `UseShipTechProgression` sorts the\nresearchable designs by their locked bill, so the cheapest installed design is the one the picker\nbuys first, and a design two hull techs out is filtered out of the picker entirely. Install order and\nbill order are the plan; a strategy file that contradicts them is the file that is wrong.\n\n`references/movement/` is the third register, same shape (`SCHEMA.md` plus one file per mechanism,\n`m<N>-<slug>.md`): how the engine moves the hull, read out of the checkout and quoted with its\nlines. First file `m1-warp-end.md` - a warp step is clipped where it crosses a gravity well entry or\nits own exit circle, whichever comes first, and the well's clip inhibits warp for a second; the\nfleet only jumps when hulls holding 95 % of its surface report ready. Read it before building\na hull for a job that has to arrive. Read `m4-damage-map.md` before a placement/armour pass: it\ndefines the damage-map instrument (hits CSV or `MODULEDIED` by cell), the one-knob placement loop,\nand the measured-row record (self-updated per §11: one knob, N>=3 to promote, no deaths => no map).\nIts Review contract is by exception, never by calendar: promote only when the claim's evidence\nboxes are all ticked, reopen a claim in the same session when a flight contradicts it, and mark\nclaims `needs re-measure` when a dependency (build, content stats, hull, instrument) changes.\nDo not schedule periodic reviews or refresh a \"last reviewed\" date to prove freshness.\n\n`references/fleet/` is the fourth register, same shape (`SCHEMA.md` plus one file per mechanism,\n`f<N>-<slug>.md`): how a group of hulls is requisitioned into a fleet, sorted into flanks, placed in\na formation, stamped with a stance and ordered to move. First file `f1-scenarios.md` - a `defend=`\npool is turned into a fleet by the AI's own requisition, `SortIntoFlanks` puts every hull against the\nfleet means (defence first, then range, then a coin flip for the side), and\n`SetAIDefaultTactics` overwrites the screen and centre while leaving left, right and rear on the\ndesign's `DefaultCombatState`. The hull itself is this file's job and is authored in the ship lab\n(`~/Code/stardrive-ship-lab`; designs in `game/Content/ShipDesigns/Prototypes/LLM*.design`,\npublished on `ships.html`) - the fleet file only says which flank those numbers will land it in.\nRead it before designing a hull for a flank: a design does not pick its flank, and its stance only\nsurvives on the flanks the fleet does not write.\n\n#### Resource files - the index (metadata only; the detail lives in the files)\n\n`references/` is the detail this file routes to. This section is its index: one row per register saying\n**what lives there, when to read it, and the shape of its files** - so a session decides which file to\nopen without reading any of them, and most of this file's tables can move into the files later without\nre-routing anyone. The first slim-pass (2026-12-10) moved the knobs table, tech-cluster block, §7c/§7d bodies, training logic and the learning matrix into `references/meta/` and `references/operations/` - this file keeps a stub at each §-address so references still resolve. The rules that make the split safe already exist and do not\nchange: this file is loaded first and is the only entry point; a resource file carries no procedure\nand no executable law, only numbers, gates, code lines or a measured record; a file is never loaded\non its own - this file (or its register `SCHEMA.md`) names it.\n\n| register | read it when | holds (shape) |\n|---|---|---|\n| `references/mods/<mod>/` | §10b checked a real mod folder - every build in that mod | the mod's own numbers only: `00-index.md` (flags, divergences, inventory, file map - the only entry point), `ladder.md`, `clusters/<id>-<slug>.md` (one per tech cluster), `tech-strategies.md`, `notes.md`, optional `records/<slug>.md` (migrated evidence/line plans/rig notes, kind `records` per SCHEMA); schema `SCHEMA.md`. Vanilla numbers a mod inherits are **not** copied here - the index names the flag. Scriptable/crawl helpers for a mod live in `scripts/<mod>/` (e.g. `scripts/stsa/`), not in `references/`. |\n| `references/strategies/` | authoring a vanilla line, or pricing a research order | one design strategy per file (`s<N>-<slug>.md`: `s1-kinetic-wall.md`, `s2-ordnance-standoff.md`, `s3-beam-gunline.md`): primary/secondary/tertiary cluster, cell-ratio bands, ships, the bought-in research order; plus `E1.md` (field record) and `tech-strategies.md` (T1-T10); schema `SCHEMA.md` |\n| `references/movement/` | a hull has to arrive, warp, sit out a well, or hold a stance range | one engine mechanism per file (`m<N>-<slug>.md`: `m1-warp-end.md`, `m2-planet-inhibition.md`, `m3-warp-power.md`, `m4-damage-map.md`, `m5-combat-stance.md`): `engine`/`trigger`/`design`/`evidence` (file:line) /`open`; schema `SCHEMA.md` |\n| `references/fleet/` | designing for a flank, a screen, the command ship, or a fleet fight | one grouping mechanism per file (`f<N>-<slug>.md`): sort, place, stamp, move - quoted with lines and flights; schema `SCHEMA.md` |\n| `references/evolution/` | running or reading a breeding/era sweep, or pricing a tech line by research order | archetypes (`ARCHETYPES.md`), field (`FIELD.md`), findings (`FINDINGS.md`), kinetic walk (`KINETIC-WALK.md`), stances (`STANCES.md`), techlines (`TECHLINES.md`) (one walk per axis) + their JSON ledgers (`archetypes.json`, `techlines.json`, `ledger.json`, `lessons.json`, `production.json`, `gauntlet.json`, `field.json`, `b1-b4/*.json`); no schema file yet - the `.md` files carry their own tables |\n| `references/meta/` | setting a knob, pricing research, updating claims at end of a run | `knobs.md` (dial -> instrument metadata), `tech-clusters.md` (ten clusters + research walk + gates), `evidence.md` (the learning matrix: claims, tiers, noise floor, ablation protocol), `training-logic.md` (§12 corpus rules), `chronicle.md` (Tier-0 one-page state), `audit.md` (two-pass audit register+log), `attempt-index.md` (what changed and why), `lockbox.md` (G6 champions, excluded from tuning), `runs/<date>-<slug>.ledger.md` (four-phase run ledgers) |\n| `references/operations/` | building a station, boarding ship, freighter, colony, construction or orbital hull | `stations-boarding.md` (§7c), `civilian-orbital.md` (§7d), `support-slot.md` (§7e) - job-specific bodies, not loaded for a fighting-hull build |\n| `references/nn/` | fitting or querying the design-duel graph (one node per prototype, edges per ordered matchup) | `RESEARCH-PLAN.md` (what the graph is for, flight budget) and `SCHEMA.md` (per-design/pool/lineage JSON shape - the contract for anything written there) |\n| `references/BOMBER-SCENARIOS.md`, `ANALYSIS-PROMPT.md`, `fleet-lab-README.md`, `kestrel-report.md` | bomber/planetary-attack builds, analysis prompt runs, fleet-lab harness use, kestrel carrier verdicts | standalone top-level references (no owning folder yet) - named here so the \"only entry point\" contract covers them; `BOMBER-SCENARIOS.md` is the bomber mechanism/procedure record (large) |\n\nTwo registers arrived from the fire checkout wholesale rather than by moving a table out of this file:\n`evolution/` and `nn/` never had a home here before, so their rows are pointers, not split records. The\n`combat-data/` trees they came from are now symlinks to these copies, so the old paths still resolve and\nthere is exactly one living copy of each file.\n\nHow to use the index: **pick the register by the question, then open the one file it names.** A hull,\nmodule or tech *number* in a mod -> that mod's `00-index.md`, then its cluster or `ladder.md`. *Which*\nresearch buys the line, and in what order -> `references/strategies/`. *Will it get there / hold*\n*range* -> `references/movement/`. *Which flank will the fleet put it on* -> `references/fleet/`.\nEach register's `SCHEMA.md` is the contract for new files in it (shape, naming, required sections,\nwhat a file may never hold) - read the schema when writing a file, not when reading one.\n\n**The move, as executed 2026-12-10.** When a table or result in §1-§10 becomes a resource file,\nit moves only if it fits one register's existing shape - a mod's numbers to `references/mods/<mod>/`\nunder its flag, a vanilla strategy's ratios and bills to `references/strategies/`, an engine mechanism\nto `references/movement/` or `references/fleet/` with its `file:line`s - and the row above is updated\nin the same edit, so this index always says where the living copy is. Laws, the procedure (§9), the\nreport shape (§0.1) and the routing itself never move: they are what makes a resource file safe to\nread alone. A moved table leaves a one-line pointer here, never a second copy.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "a-mod-with-no-resources-yet",
+        "title": "A mod with no resources yet",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          87911,
+          98885
+        ],
+        "textSha256": "c178d07595b450ded24ed3b5ed579a992cbda2ea8f9f738733c9e1ae8fc91571",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39u_34907d",
+      "kind": "resource-section",
+      "title": "The roster: a line as research-cost groups",
+      "text": "### The roster: a line as research-cost groups\n\nA line is read as research-cost groups, not as a list of ships, because that is the ladder a player\nactually pays for. Group by the design's own tech closure (the cheapest-parent chain of every module\ntech it mounts, free and secret nodes at 0), price the hull's chain in a separate column, and sort.\n\n```\ngroup           ships  new mod  new hull  new all  designs\nG10 KVORT           2        0      1600     1600  LLM-K'vort mk1 [FF], LLM-Plasma Bird mk1 [PC]\nG10b ANVIL          1     5560         0     5560  LLM-D7 Anvil mk1 [CA]\n```\n\n- **`new mod` / `new hull` / `new all` are marginals, not keys**: the nodes that appear in no earlier\n  group. They add up to the line total, and they are what the ladder pays at that step - quote them,\n  never the group's own key.\n- **`dead-end`** is the part of the marginal no later group needs: research bought for this step's\n  ships alone. A wide dead-end cannot be split by an intermediate, because that branch leads nowhere.\n- **A label is permanent.** `G0`, `G0b`, `G1`...; an inserted group takes the label it follows plus a\n  letter, and nothing above it is renumbered.\n- **A step is cuttable only where no later design mounts the node.** Cutting a node a later design\n  still needs does not remove it from the line - it moves it forward and raises the next group, which\n  is the one thing the report must not do. To break a wide step, add an intermediate on a hull already\n  unlocked: it buys part of the next marginal, and the next marginal falls by exactly that amount.\n- **`W-D-L` comes from the flight logs**, scored on the last sample's hull fraction (`HealthPercent`),\n  with a margin inside +-5 % called a draw. A group with no flight on disk prints `unflown`.\n\nThe tool is the mod's own: `scripts/stsa/line-groups.py` (the table) and `scripts/stsa/aar.py` (the same groups for\nthe flown subset, plus per-opponent detail) in `~/Code/STSA-Ship` (deprecated; migrated records under `skill/references/mods/stsa/records/`). Keep the labels stable - they are\nwhat lets a review say \"G13 costs 10,480\" and be understood next month.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "the-roster-a-line-as-research-cost-groups",
+        "title": "The roster: a line as research-cost groups",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          98888,
+          101020
+        ],
+        "textSha256": "5de3842dff19b2874c54191eb2c609891b865cbab6140016b65c1c3da4bc1723",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39w_af305d",
+      "kind": "resource-section",
+      "title": "11. The self-update - what you do at the end of every run",
+      "text": "## 11. The self-update - what you do at the end of every run\n\nThis file is not maintained by hand. The operator (you) updates it after every run, **before** the\nresult is reported. The update is part of the run, not an optional tidy-up.\n\n1. **Every claim that was flown becomes a matrix row in `references/meta/evidence.md`**, or an existing row gains an `n`. A result that exists only in the chat did not happen. (The matrix lived below the footer in this file until the 2026-12-10 slim-pass; that stub now points at the file.)\n2. **Anything that cleared the noise floor is promoted** into the step it belongs to, as one sentence\n   with its `(M#)`; the row's status becomes `frozen -> §N`. The row stays in the table forever.\n3. **Anything that failed to replicate stays OPEN** with the observation attached. Do not delete a\n   failed probe - the next run needs to know it was tried and what it looked like.\n4. **Recompute the header percentage** from the table at the top. A closed cell changes it; if the\n   number did not move, say so and move on.\n5. **Update the header date**, and on a content change re-open every MEASURED cell whose trigger fired.\n6. **Append the attempt to the index and the run ledger** (`references/meta/attempt-index.md`, `references/meta/runs/<date>-<slug>.ledger.md`, four phases: numbers → hypotheses → execution → lesson). Beliefs go in the matrix (step 1); changes go here. A failed probe keeps its row, verdict OPEN. No ledger row, no reported result.\n7. **Refresh the chronicle if a standing lesson changed** (`references/meta/chronicle.md`, ≤ ~320 words, rewrite not append), and ghost-tag anything seeded or stale: `GHOST — unverified in this content`. The lockbox (`references/meta/lockbox.md`) is queried only at sign-off, never to tune.\n8. **Run the audit** (`node mcp/audit.js --append` from the repo root; register `references/meta/audit.md`, lab-core SPEC §8): GREEN continue, AMBER record the owed fix, RED stop — deep-evaluate in wall shape and freeze the affected part until a fresh pass clears it. Triggers are events (end of run, promotion, compaction, content change), never a calendar.\n\nNever: hand-edit an `arena-*`/`duel-*` file, soften a claim to keep it, or write a step sentence the\nmatrix cannot trace back to a file on disk.\n\n---\n\n<!-- FOOTER. The learning matrix now lives in `references/meta/evidence.md`; nothing below this line is a\n     build instruction until it is promoted into §1–§10 with an ID. The §12 training-logic body likewise moved\n     to `references/meta/training-logic.md` (stub above). -->\n\n# The learning matrix\n\nMoved to `references/meta/evidence.md` (open claims, measured cells, tiers, noise floor, ablation protocol). Nothing enters §1–§10 except through the matrix there; update that file at the end of a run (§11), not this stub.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "11-the-self-update-what-you-do-at-the-end-of-every",
+        "title": "11. The self-update - what you do at the end of every run",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          101022,
+          103837
+        ],
+        "textSha256": "3825b1234678b887ef1bec68fc835787e8f4c8cecb1f17101e8329813a05db4e",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39x_614035",
+      "kind": "resource-section",
+      "title": "12. Training logic - how a flight becomes a lesson",
+      "text": "## 12. Training logic - how a flight becomes a lesson\n\nMoved to `references/meta/training-logic.md`. Read it when writing corpus rows or judging whether a flight row counts.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "12-training-logic-how-a-flight-becomes-a-lesson",
+        "title": "12. Training logic - how a flight becomes a lesson",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          103838,
+          104011
+        ],
+        "textSha256": "943bfcf0c28e328a434a8679faa0e4fb2dd159aedbccbae2cd08f3973183273e",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxq4l39z_79d098",
+      "kind": "resource-section",
+      "title": "Reload on compaction",
+      "text": "## Reload on compaction\n\nIf the sentinel `SHIPLAB-MCP-v1` is missing from your context window, you have been compacted mid-task. Do not rely on what you remember: call `shiplab_status` (re-issues the sentinel and the live catalog hash, so you can see whether your copy is current), re-read the part of this skill governing the step you were on, and use `shiplab_search` to re-find any resource file the work needs — the files are on disk and served live; your memory of them is not. The MCP server is unaffected by compaction.",
+      "meta": {
+        "path": "skill/SKILL.md",
+        "source": "llm-plan",
+        "plan": "skill_plan.json",
+        "key": "reload-on-compaction",
+        "title": "Reload on compaction",
+        "concept": "concept:file:skill__SKILL.md",
+        "span": [
+          104012,
+          104538
+        ],
+        "textSha256": "68fb3f293c30f1ad8ed9c4058cfdaedf259d9c513d256cc78d6538a530c73289",
+        "fileSha256": "8d38a8f9a4f32b19b2858fbceed9caafe7e0484b57026e1e84747ea3a3174caa",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__SKILL.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/SKILL.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxq4l3a2_35f10a"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__SKILL.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__SKILL.md"
+        }
+      ]
+    }
+  ]
+}

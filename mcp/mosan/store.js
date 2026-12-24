@@ -124,6 +124,12 @@ function withTxn(fn) {
 }
 
 // ---- path normalisation for file edges (same file -> same node) ----
+function lookupProjectRoot(projectSlug) {
+  try {
+    const reg = DatabaseSync ? getProject(projectSlug) : legacyStore().getProject(projectSlug);
+    return reg && reg.root ? path.resolve(reg.root) : null;
+  } catch { return null; }
+}
 function normFileRef(projectSlug, raw) {
   let s = String(raw || "").trim();
   if (!s) return null;
@@ -131,8 +137,7 @@ function normFileRef(projectSlug, raw) {
   if (s === "~") expanded = os.homedir();
   else if (s.startsWith("~/")) expanded = path.join(os.homedir(), s.slice(2));
   if (path.isAbsolute(expanded)) {
-    const reg = getProject(projectSlug);
-    const root = reg && reg.root ? path.resolve(reg.root) : null;
+    const root = lookupProjectRoot(projectSlug);
     if (root && (expanded === root || expanded.startsWith(root + path.sep))) {
       return path.relative(root, expanded).split(path.sep).join("/");
     }
@@ -267,7 +272,8 @@ function patchState(name, patch) {
   return withTxn((d) => {
     const r = d.prepare("SELECT body FROM states WHERE slug=?").get(slug);
     const cur = r ? JSON.parse(r.body) : { project: slug, active_files: [], invariants: [], open_questions: [] };
-    const allowed = ["step", "next", "last_result", "active_files", "invariants", "open_questions", "goal", "blocked"];
+    // Plan mode state fields (mosan: p_mxzyjnso_7deb15); role calls (mosan: p_my005jtj_8358f0).
+    const allowed = ["step", "next", "last_result", "active_files", "invariants", "open_questions", "goal", "blocked", "plan", "milestones", "playtest", "director"];
     for (const k of allowed) {
       if (Object.prototype.hasOwnProperty.call(patch, k)) cur[k] = patch[k];
     }
@@ -343,14 +349,115 @@ function addEdge(name, src, rel, dst) {
     return { project: slug, src, rel, dst, created: after > before };
   });
 }
-function getLinks(name, id) {
+// Normalise an anchor: node id (n_/p_), concept:..., file:..., or a raw file
+// path (normalised via fileEdgeDst when it looks like a path or exists in edges).
+function normalizeAnchor(projectSlug, raw) {
+  const s = String(raw == null ? "" : raw).trim();
+  if (!s) return null;
+  if (/^(?:n_|p_|file:|concept:)/.test(s)) return s;
+  const looksLikePath = /[\\/]/.test(s) || s === "~" || /\.[A-Za-z0-9_-]{1,10}$/.test(s);
+  const norm = fileEdgeDst(projectSlug, s);
+  if (!norm) return s;
+  if (looksLikePath) return norm;
+  if (DatabaseSync) {
+    try {
+      const d = openDb();
+      const hit = d.prepare("SELECT 1 AS ok FROM edges WHERE project=? AND (src=? OR dst=?) LIMIT 1")
+        .get(slugOf(projectSlug), norm, norm);
+      if (hit) return norm;
+    } catch { /* keep raw value */ }
+  }
+  return s;
+}
+
+function relList(rel) {
+  if (typeof rel === "string") return rel ? [rel] : [];
+  if (Array.isArray(rel)) return [...new Set(rel.filter((r) => typeof r === "string" && r))];
+  return [];
+}
+
+// Undirected, cycle-safe walk over edges up to depth hops (1..3, default 1).
+// Returns { project, depth, starts, nodes: [{ id, hop }], edges: [{ src, rel, dst, hop, direction }] }.
+// uses correlated rowid lookups so SQLite uses idx_edges_src and idx_edges_dst.
+function traverseNeighbors(name, startIds, opts = {}) {
   const slug = slugOf(name);
   const d = openDb();
-  const node = d.prepare("SELECT id,type,kind,status,model,created FROM nodes WHERE project=? AND id=?").get(slug, id);
-  const out = d.prepare("SELECT rel,dst FROM edges WHERE project=? AND src=? ORDER BY rel,dst").all(slug, id);
-  const inc = d.prepare("SELECT rel,src FROM edges WHERE project=? AND dst=? ORDER BY rel,src").all(slug, id);
-  return {
-    id,
+  const rawDepth = parseInt(opts.depth == null ? 1 : opts.depth, 10);
+  const depth = Math.min(Math.max(Number.isFinite(rawDepth) ? rawDepth : 1, 1), 3);
+  const rels = relList(opts.rel);
+  const rawStarts = Array.isArray(startIds) ? startIds : (startIds == null ? [] : [startIds]);
+  const starts = [];
+  for (const raw of rawStarts) {
+    const id = normalizeAnchor(slug, raw);
+    if (id && !starts.includes(id)) starts.push(id);
+  }
+  const cappedStarts = starts.slice(0, 100);
+  if (!cappedStarts.length) return { project: slug, depth, starts: [], nodes: [], edges: [] };
+  const startSql = cappedStarts.map(() => "SELECT ? AS id").join(" UNION ALL ");
+  const relSql = rels.length ? ` AND rel IN (${rels.map(() => "?").join(",")})` : "";
+  const nextId = "CASE WHEN e.src = walk.node_id THEN e.dst ELSE e.src END";
+  const sql = `WITH RECURSIVE
+    starts(id) AS (${startSql}),
+    walk(node_id, hop, visited, src, rel, dst, direction) AS (
+      SELECT id, 0, '|' || id || '|', NULL, NULL, NULL, NULL FROM starts
+      UNION ALL
+      SELECT
+        ${nextId},
+        walk.hop + 1,
+        walk.visited || ${nextId} || '|',
+        e.src, e.rel, e.dst,
+        CASE WHEN e.src = walk.node_id THEN 'outgoing' ELSE 'incoming' END
+      FROM walk, edges e
+      WHERE walk.hop < ?
+        AND instr(walk.visited, '|' || ${nextId} || '|') = 0
+        AND e.rowid IN (
+          SELECT rowid FROM edges WHERE project=? AND src = walk.node_id${relSql}
+          UNION ALL
+          SELECT rowid FROM edges WHERE project=? AND dst = walk.node_id${relSql}
+        )
+    )
+    SELECT node_id, hop, src, rel, dst, direction FROM walk WHERE hop > 0`;
+  const params = [...cappedStarts, depth, slug, ...rels, slug, ...rels];
+  const rows = d.prepare(sql).all(...params);
+  const nodeHops = new Map();
+  const edgeMap = new Map();
+  for (const r of rows) {
+    const hop = Number(r.hop);
+    const prevHop = nodeHops.get(r.node_id);
+    if (prevHop == null || hop < prevHop) nodeHops.set(r.node_id, hop);
+    if (r.src != null) {
+      const key = [r.src, r.rel, r.dst, r.direction].join("\u0000");
+      const ex = edgeMap.get(key);
+      if (!ex || hop < ex.hop) {
+        edgeMap.set(key, { src: r.src, rel: r.rel, dst: r.dst, hop, direction: r.direction });
+      }
+    }
+  }
+  const nodes = [...nodeHops.entries()]
+    .map(([id, hop]) => ({ id, hop }))
+    .sort((a, b) => a.hop - b.hop || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const edges = [...edgeMap.values()]
+    .sort((a, b) => a.hop - b.hop
+      || String(a.src).localeCompare(String(b.src))
+      || String(a.rel).localeCompare(String(b.rel))
+      || String(a.dst).localeCompare(String(b.dst))
+      || String(a.direction).localeCompare(String(b.direction)));
+  return { project: slug, depth, starts: cappedStarts, nodes, edges };
+}
+
+function getLinks(name, id, opts = {}) {
+  const slug = slugOf(name);
+  const d = openDb();
+  const normId = normalizeAnchor(slug, id) || id;
+  const rawDepth = parseInt(opts.depth == null ? 1 : opts.depth, 10);
+  const depth = Math.min(Math.max(Number.isFinite(rawDepth) ? rawDepth : 1, 1), 3);
+  const rels = relList(opts.rel);
+  const relWhere = rels.length ? ` AND rel IN (${rels.map(() => "?").join(",")})` : "";
+  const node = d.prepare("SELECT id,type,kind,status,model,created FROM nodes WHERE project=? AND id=?").get(slug, normId);
+  const out = d.prepare(`SELECT rel,dst FROM edges WHERE project=? AND src=?${relWhere} ORDER BY rel,dst`).all(slug, normId, ...rels);
+  const inc = d.prepare(`SELECT rel,src FROM edges WHERE project=? AND dst=?${relWhere} ORDER BY rel,src`).all(slug, normId, ...rels);
+  const res = {
+    id: normId,
     found: !!node,
     type: node ? node.type : null,
     kind: node ? node.kind : null,
@@ -359,19 +466,54 @@ function getLinks(name, id) {
     outgoing: out.map((e) => ({ rel: e.rel, dst: e.dst })),
     incoming: inc.map((e) => ({ rel: e.rel, src: e.src })),
   };
+  if (depth > 1) {
+    const trav = traverseNeighbors(slug, [normId], { depth, rel: rels.length ? rels : null });
+    const hopMap = {};
+    for (const n of trav.nodes) hopMap[n.id] = n.hop;
+    let neighbors = [];
+    if (Object.keys(hopMap).length) {
+      const rows = d.prepare(
+        `SELECT nodes.id AS id, nodes.type AS type, nodes.kind AS kind, nodes.status AS status, nodes.text AS text, nh.value AS hop
+         FROM json_each(?) AS nh
+         JOIN nodes ON nodes.id = nh.key
+         WHERE nodes.project = ?
+         ORDER BY CAST(nh.value AS INTEGER) ASC, nodes.seq DESC`
+      ).all(JSON.stringify(hopMap), slug);
+      neighbors = rows.map((r) => ({
+        id: r.id,
+        type: r.type,
+        kind: r.kind != null ? r.kind : null,
+        status: r.status != null ? r.status : null,
+        text: r.text != null ? r.text : "",
+        hop: Number(r.hop),
+      }));
+    }
+    res.neighbors = neighbors;
+    res.edges = trav.edges;
+  }
+  return res;
 }
 
 function readNotes(name, opts = {}) {
   const slug = slugOf(name);
   ensureProject(name);
   const d = openDb();
-  const where = ["project=?", "type='note'"];
+  const limit = Math.min(Math.max(parseInt(opts.limit || 20, 10) || 20, 1), 200);
+  const offset = Math.max(parseInt(opts.offset || 0, 10) || 0, 0);
+  const where = ["project=?"];
   const params = [slug];
-  if (opts.id) { where.push("id=?"); params.push(opts.id); }
+  const validTypes = ["note", "node", "proposal", "all"];
+  let typeMode = typeof opts.type === "string" && validTypes.includes(opts.type) ? opts.type : null;
+  if (!typeMode) typeMode = opts.near_id ? "all" : "note";
+  if (typeMode === "note") where.push("nodes.type='note'");
+  else if (typeMode === "node") where.push("nodes.type='node'");
+  else if (typeMode === "proposal") where.push("nodes.type='proposal'");
+  else where.push("nodes.type IN ('note','node')");
+  if (opts.id) { where.push("nodes.id=?"); params.push(opts.id); }
   if (opts.kind) {
     if (opts.kind === "review" || opts.kind === "survey") {
-      where.push("kind IN ('review','survey')");
-    } else { where.push("kind=?"); params.push(opts.kind); }
+      where.push("nodes.kind IN ('review','survey')");
+    } else { where.push("nodes.kind=?"); params.push(opts.kind); }
   }
   if (opts.tag) {
     if (opts.tag === "review" || opts.tag === "survey") {
@@ -383,18 +525,43 @@ function readNotes(name, opts = {}) {
   }
   if (opts.contains) {
     const pat = likePattern(opts.contains);
-    where.push("(lower(text) LIKE ? ESCAPE '\\' OR EXISTS (SELECT 1 FROM edges e WHERE e.project=nodes.project AND e.src=nodes.id AND e.rel='file' AND lower(e.dst) LIKE ? ESCAPE '\\'))");
+    where.push("(lower(nodes.text) LIKE ? ESCAPE '\\' OR EXISTS (SELECT 1 FROM edges e WHERE e.project=nodes.project AND e.src=nodes.id AND e.rel='file' AND lower(e.dst) LIKE ? ESCAPE '\\'))");
     params.push(pat, pat);
   }
-  if (opts.since) { where.push("created>=?"); params.push(String(opts.since)); }
-  if (opts.model) { where.push("model=?"); params.push(String(opts.model)); }
+  if (opts.since) { where.push("nodes.created>=?"); params.push(String(opts.since)); }
+  if (opts.model) { where.push("nodes.model=?"); params.push(String(opts.model)); }
+  let nearJoin = "";
+  const joinParams = [];
+  let orderBy = "nodes.seq DESC";
+  let hasNear = false;
+  const nearId = opts.near_id ? normalizeAnchor(slug, opts.near_id) : null;
+  if (opts.near_id) {
+    const rawDepth = parseInt(opts.depth == null ? 1 : opts.depth, 10);
+    const nearDepth = Math.min(Math.max(Number.isFinite(rawDepth) ? rawDepth : 1, 1), 2);
+    const trav = traverseNeighbors(slug, [nearId || opts.near_id], { depth: nearDepth });
+    const hopMap = {};
+    for (const n of trav.nodes) {
+      if (n.id === nearId) continue;
+      hopMap[n.id] = n.hop;
+    }
+    if (!Object.keys(hopMap).length) return { total: 0, offset, limit, notes: [] };
+    hasNear = true;
+    nearJoin = " JOIN json_each(?) AS nh ON nh.key = nodes.id";
+    joinParams.push(JSON.stringify(hopMap));
+    orderBy = "CAST(nh.value AS INTEGER) ASC, nodes.seq DESC";
+  }
   const sqlWhere = where.join(" AND ");
-  const total = d.prepare(`SELECT COUNT(*) AS c FROM nodes WHERE ${sqlWhere}`).get(...params).c;
-  const limit = Math.min(Math.max(parseInt(opts.limit || 20, 10) || 20, 1), 200);
-  const offset = Math.max(parseInt(opts.offset || 0, 10) || 0, 0);
-  const rows = d.prepare(`SELECT * FROM nodes WHERE ${sqlWhere} ORDER BY seq DESC LIMIT ? OFFSET ?`)
-    .all(...params, limit, offset);
-  return { total, offset, limit, notes: rows.map(bodyOf) };
+  const allParams = [...joinParams, ...params];
+  const total = d.prepare(`SELECT COUNT(*) AS c FROM nodes${nearJoin} WHERE ${sqlWhere}`).get(...allParams).c;
+  const cols = hasNear ? "nodes.*, nh.value AS _hop" : "nodes.*";
+  const rows = d.prepare(`SELECT ${cols} FROM nodes${nearJoin} WHERE ${sqlWhere} ORDER BY ${orderBy} LIMIT ? OFFSET ?`)
+    .all(...allParams, limit, offset);
+  const notes = rows.map((row) => {
+    const rec = bodyOf(row);
+    if (hasNear) rec.hop = Number(row._hop);
+    return rec;
+  });
+  return { total, offset, limit, notes };
 }
 
 function listProposals(name, opts = {}) {
@@ -441,7 +608,7 @@ function upsertProposal(name, proposal) {
       const r = d.prepare("SELECT * FROM nodes WHERE project=? AND id=? AND type='proposal'").get(slug, proposal.id);
       if (r) {
         const cur = bodyOf(r);
-        const allowed = ["status", "target", "reason", "evidence", "change", "check", "result", "files", "data_ref", "tags", "from_review", "defer_reason", "defer_until"];
+        const allowed = ["status", "target", "reason", "evidence", "change", "check", "result", "files", "data_ref", "tags", "from_review", "defer_reason", "defer_until", "integrator"];
         for (const k of allowed) if (Object.prototype.hasOwnProperty.call(proposal, k)) cur[k] = proposal[k];
         // keep the model that made the proposal; fill it only if it was unknown
         if (!cur.model) { const m = modelOf(proposal); if (m) cur.model = m; }
@@ -472,6 +639,7 @@ function upsertProposal(name, proposal) {
       defer_until: proposal.defer_until ? String(proposal.defer_until) : null,
       data_ref: proposal.data_ref && typeof proposal.data_ref === "object" ? proposal.data_ref : (proposal.data_ref ? { ref: String(proposal.data_ref) } : null),
       tags: Array.isArray(proposal.tags) ? proposal.tags.slice(0, 30).map(String) : [],
+      integrator: proposal.integrator && typeof proposal.integrator === "object" && !Array.isArray(proposal.integrator) ? { decision: String(proposal.integrator.decision || ""), reason: String(proposal.integrator.reason || "") } : null,
       model: modelOf(proposal),
     };
     d.prepare("INSERT INTO nodes(id,project,type,kind,status,model,text,body,created,updated) VALUES (?,?,?,?,?,?,?,?,?,?)")
@@ -557,24 +725,49 @@ function legacyStore() {
   if (!legacy) legacy = require("./store_json");
   return legacy;
 }
-function fbGetLinks(name, id) {
+function fbGetLinks(name, id, opts = {}) {
   const slug = slugOf(name);
+  const rawId = String(id == null ? "" : id);
+  const normId = /^(?:n_|p_|file:|concept:)/.test(rawId) ? rawId : (fileEdgeDst(slug, rawId) || rawId);
   const out = [];
   const inc = [];
   const L = legacyStore();
   const props = L.listProposals(slug, { limit: 200 }).proposals || [];
   for (const p of props) {
-    for (const ev of p.evidence || []) if (ev === id) inc.push({ rel: "evidence", src: p.id });
-    if (p.from_review === id) inc.push({ rel: "from_review", src: p.id });
-    if (p.id === id) {
+    for (const ev of p.evidence || []) if (ev === normId) inc.push({ rel: "evidence", src: p.id });
+    if (p.from_review === normId) inc.push({ rel: "from_review", src: p.id });
+    if (p.id === normId) {
       for (const ev of p.evidence || []) out.push({ rel: "evidence", dst: ev });
       if (p.from_review) out.push({ rel: "from_review", dst: p.from_review });
     }
   }
-  const note = L.readNotes(slug, { id, limit: 1 }).notes[0] || null;
+  const note = L.readNotes(slug, { id: normId, limit: 1 }).notes[0] || null;
   if (note) for (const f of note.files || []) out.push({ rel: "file", dst: f });
-  const prop = props.find((p) => p.id === id) || null;
-  return { id, found: !!(note || prop), type: note ? "note" : (prop ? "proposal" : null), kind: note ? note.kind : null, status: prop ? prop.status : null, outgoing: out, incoming: inc };
+  const prop = props.find((p) => p.id === normId) || null;
+  const res = { id: normId, found: !!(note || prop), type: note ? "note" : (prop ? "proposal" : null), kind: note ? note.kind : null, status: prop ? prop.status : null, model: null, outgoing: out, incoming: inc };
+  const depth = Math.min(Math.max(parseInt(opts.depth == null ? 1 : opts.depth, 10) || 1, 1), 3);
+  if (depth > 1) { res.neighbors = []; res.edges = []; }
+  return res;
+}
+function fbReadNotes(name, opts = {}) {
+  const limit = Math.min(Math.max(parseInt(opts.limit || 20, 10) || 20, 1), 200);
+  const offset = Math.max(parseInt(opts.offset || 0, 10) || 0, 0);
+  if (opts.type === "node" || opts.type === "proposal" || opts.near_id) {
+    return { total: 0, offset, limit, notes: [] };
+  }
+  return legacyStore().readNotes(name, opts);
+}
+function fbTraverseNeighbors(name, startIds, opts = {}) {
+  const slug = slugOf(name);
+  const rawStarts = Array.isArray(startIds) ? startIds : (startIds == null ? [] : [startIds]);
+  const starts = [];
+  for (const raw of rawStarts) {
+    const id = normalizeAnchor(slug, raw);
+    if (id && !starts.includes(id)) starts.push(id);
+  }
+  const rawDepth = parseInt(opts.depth == null ? 1 : opts.depth, 10);
+  const depth = Math.min(Math.max(Number.isFinite(rawDepth) ? rawDepth : 1, 1), 3);
+  return { project: slug, depth, starts, nodes: [], edges: [] };
 }
 
 // ================= public API =================
@@ -582,7 +775,7 @@ const api = DatabaseSync ? {
   dataRoot, slugOf, now, uid, engine: ENGINE,
   ensureProject, listProjects, getProject, getState, patchState,
   appendNote, appendGenericNode, getNodeRecord, addEdge, getLinks,
-  readNotes, listProposals, upsertProposal,
+  readNotes, listProposals, upsertProposal, fileEdgeDst, traverseNeighbors,
   storageInfo, dbPath, closeDb,
   importLegacyProject, importAllLegacy,
 } : {
@@ -597,7 +790,9 @@ const api = DatabaseSync ? {
   getNodeRecord: (name, id) => legacyStore().readNotes(name, { id, limit: 1 }).notes[0] || legacyStore().listProposals(name, { id, limit: 1 }).proposals[0] || null,
   addEdge: () => { throw new Error("mosan_link needs the SQLite store (node:sqlite unavailable)"); },
   getLinks: fbGetLinks,
-  readNotes: (...a) => legacyStore().readNotes(...a),
+  fileEdgeDst,
+  traverseNeighbors: fbTraverseNeighbors,
+  readNotes: fbReadNotes,
   listProposals: (...a) => legacyStore().listProposals(...a),
   upsertProposal: (...a) => legacyStore().upsertProposal(...a),
   storageInfo: () => ({ engine: ENGINE, path: dataRoot() }),

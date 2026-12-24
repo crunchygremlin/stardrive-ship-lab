@@ -1,0 +1,785 @@
+{
+  "file_path": "skill/references/evolution/FIELD.md",
+  "file_node": {
+    "id": "n_mxok6axk_35362b",
+    "kind": "resource-file-graph",
+    "text": "skill/references/evolution/FIELD.md as graph nodes (12 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/evolution/FIELD.md",
+      "sha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 19321,
+      "nodes": [
+        {
+          "id": "n_mxok6awv_fc5db6",
+          "key": "the-field-as-a-boxing-record",
+          "title": "The field, as a boxing record",
+          "kind": "resource-section",
+          "textSha256": "bd4de7498f222077e44a538d2f959362358339e6ee2cf45ff552f664812e938c"
+        },
+        {
+          "id": "n_mxok6ax4_03a93a",
+          "key": "what-has-been-flown",
+          "title": "What has been flown",
+          "kind": "resource-section",
+          "textSha256": "9f736540e18235489747463741f7b72f4b1228dcd602cf44407f263d0f2f15db"
+        },
+        {
+          "id": "n_mxok6ax6_2f8fc4",
+          "key": "the-chart",
+          "title": "The chart",
+          "kind": "resource-section",
+          "textSha256": "5b013267da8893937a1dd700c0478d0a371c408748bdb3c99f1f17631cc4fe0d"
+        },
+        {
+          "id": "n_mxok6ax8_7f4128",
+          "key": "same-ship-many-names",
+          "title": "Same ship, many names",
+          "kind": "resource-section",
+          "textSha256": "378a0c9bbf9ebeb06c151856770611b21037c53e896f592a2438c405d520116b"
+        },
+        {
+          "id": "n_mxok6ax9_d6bf28",
+          "key": "family-against-family",
+          "title": "Family against family",
+          "kind": "resource-section",
+          "textSha256": "3036a617d4c5b94d688b17a83959a57d35c143e28b0f585f8586df8d45c4aad2"
+        },
+        {
+          "id": "n_mxok6axa_e8b425",
+          "key": "strength-with-the-opponent-taken-out",
+          "title": "Strength with the opponent taken out",
+          "kind": "resource-section",
+          "textSha256": "54914ec04e7bc8a0a27e36c356f73e26190f15147bfd2ec2edb0616db1cf91e5"
+        },
+        {
+          "id": "n_mxok6axc_e6cc29",
+          "key": "the-standardized-test",
+          "title": "The standardized test",
+          "kind": "resource-section",
+          "textSha256": "319f69544bd1d7bc80260896879f134ae9384c889ca313f1e05be31beedfbe19"
+        },
+        {
+          "id": "n_mxok6axd_016494",
+          "key": "reading-it",
+          "title": "Reading it",
+          "kind": "resource-section",
+          "textSha256": "68facc4ee1b60f24f411bb5675b73262191d4d8dc412eee3d3d1bb99a2a9890f"
+        },
+        {
+          "id": "n_mxok6axe_3c96d3",
+          "key": "verification",
+          "title": "Verification",
+          "kind": "resource-section",
+          "textSha256": "9b46c4e4b4fa5ea0a1c2be0c1d827a79ef39cef5771aa0fef28f04ff8bb2e8a3"
+        },
+        {
+          "id": "n_mxok6axg_baad5f",
+          "key": "flown-and-dropped",
+          "title": "Flown and dropped",
+          "kind": "resource-section",
+          "textSha256": "84d372cc4e41ad1518a415c57527c65ba3c9e4eb3cd0e225d47b558b10d1dd54"
+        },
+        {
+          "id": "n_mxok6axh_27ef03",
+          "key": "two-ideas-saved",
+          "title": "Two ideas saved",
+          "kind": "resource-section",
+          "textSha256": "703fd79f6e55f43238cd441fd04ca07b7190d1adf3a07cda1bacd1dcb45a5a2b"
+        },
+        {
+          "id": "n_mxok6axi_5578b9",
+          "key": "what-this-chart-cannot-say",
+          "title": "What this chart cannot say",
+          "kind": "resource-section",
+          "textSha256": "844ba00d26aac0fc5cc105671862502e39210bb385f7fd53002e3c409328c6d8"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6awv_fc5db6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ax4_03a93a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ax6_2f8fc4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ax8_7f4128"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ax9_d6bf28"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6axa_e8b425"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6axc_e6cc29"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6axd_016494"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6axe_3c96d3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6axg_baad5f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6axh_27ef03"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6axi_5578b9"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6awv_fc5db6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ax4_03a93a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ax6_2f8fc4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ax8_7f4128"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ax9_d6bf28"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6axa_e8b425"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6axc_e6cc29"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6axd_016494"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6axe_3c96d3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6axg_baad5f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6axh_27ef03"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6axi_5578b9"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/evolution/FIELD.md"
+      }
+    ]
+  },
+  "section_count": 12,
+  "sections": [
+    {
+      "id": "n_mxok6awv_fc5db6",
+      "kind": "resource-section",
+      "title": "The field, as a boxing record",
+      "text": "# The field, as a boxing record\n\nEvery decided flight in this harness is a kill: `winner` is only ever the survivor,\nthe string `draw` when both hulls died, or `none` when the bell rang. So there are no\nofficial points decisions — a ship that out-damages but does not kill scores nothing.\nThe bell flights still carry `dealt`/`taken`, so they are shown here as **P**, an\nunofficial decision on damage, and kept out of **W**.\n\n**The seat decides most duels.** The second-listed ship won 441 of 716 decided flights here (62%), and the first-listed ship only 275. Every pair is flown both ways, so each design gets the same number of flights in each seat and the totals across designs stay fair — but one flight per pair says more about the seat than about the ship. The verification\nround below is worse, not better. The **rating** column is the first number in this\nfile that is not paying for the seat: the fit carries the seat as a term and reports\nwhat is left of each design.",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-field-as-a-boxing-record",
+        "title": "The field, as a boxing record",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          0,
+          978
+        ],
+        "textSha256": "bd4de7498f222077e44a538d2f959362358339e6ee2cf45ff552f664812e938c",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ax4_03a93a",
+      "kind": "resource-section",
+      "title": "What has been flown",
+      "text": "## What has been flown\n\n- This chart: `arena-20261128-005837.json` (tag `b4`) — 870 flights, 30 designs, every ordered pair once, 58 flights per design, 60 s cap, spawns 200,000 apart.\n- Earlier rounds still on disk: 13 arena runs, 3,838 flights (includes re-runs and the superseded first authored set).\n- Evolution: 30 names descend from 6 authored roots through 26 proposed children, 24 of them kept; the chart shows each name's distance from its root as **evo**, and `python3 tools/path.py N` prints the steps behind chart row N.\n- Verification: `arena-20261128-005918.json` (tag `b5-final`) — 70 flights, b3c6 against 7 designs, five flights per side (b2c0, b3c0, b3c1, b3c2, b3c3, b3c4, b4c1); the second-listed ship won 37 of 45 decided flights.\n- Dropped by the shipyard, before flying: 2 children — `b1c4` (completion under 75% - the shipyard will not judge it); `b4c0` (completion under 75% - the shipyard will not judge it).\n- Dropped on their record: 4 authored designs flew one round and were not carried forward (table below, with the reason each one stopped).\n- Who they were facing: 15 missile 18k, 8 kinetic HvyGB, 4 gunboat kinetic, 3 gunboat shielded.\n- 30 names, 20 distinct hull-and-loadout combinations: the rest are the same ship built twice by different operators. Every one of the 30 is the **same game role**, so role cannot separate them — the signature (hull + stance + pile) is what does.",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-has-been-flown",
+        "title": "What has been flown",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          980,
+          2396
+        ],
+        "textSha256": "9f736540e18235489747463741f7b72f4b1228dcd602cf44407f263d0f2f15db",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ax6_2f8fc4",
+      "kind": "resource-section",
+      "title": "The chart",
+      "text": "## The chart\n\n870 flights: 716 KO wins, 13 decided on damage at the bell, 282 double KOs, 0 bells with nothing between them, 998 hulls destroyed. Ordered by rating, not by wins — order by wins and the design that drew the easiest schedule goes top.\n\n| # | design | evo | hull | stance | sig | flights | W-P-D-L-PL | W att/def | kills | deaths | KO% | prod | research | rating | bred |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | b3c6 | 3 | HvyGB | SR | 28d971 | 58 | 42-0-10-6-0 | 18/24 | 52 | 16 | 72% | 726 | 2,410 | +496 ±67 | 1 |\n| 2 | b2c0 | 2 | HvyGB | SR | 3382e4 | 58 | 40-3-7-8-0 | 17/26 | 47 | 15 | 69% | 729 | 2,410 | +463 ±68 | 3 |\n| 3 | b4c1 | 4 | HvyGB | SR | b8f342 | 58 | 41-0-9-8-0 | 16/25 | 50 | 17 | 71% | 722 | 2,410 | +458 ±65 | 0 |\n| 4 | b3c1 | 2 | HvyGB | Art | 28d971 | 58 | 39-0-12-7-0 | 17/22 | 51 | 19 | 67% | 726 | 2,410 | +446 ±65 | 0 |\n| 5 | b3c4 | 2 | HvyGB | SR | 3382e4 | 58 | 36-3-11-7-1 | 17/22 | 47 | 18 | 62% | 729 | 2,410 | +433 ±67 | 0 |\n| 6 | b3c0 | 2 | HvyGB | Art | 06cf5e | 58 | 36-0-11-9-2 | 15/21 | 47 | 20 | 62% | 656 | 2,410 | +401 ±65 | 0 |\n| 7 | b1c1 | 1 | HvyGB | SR | 0200b6 | 58 | 34-1-14-7-2 | 16/19 | 48 | 21 | 59% | 656 | 2,410 | +372 ±64 | 1 |\n| 8 | b3c2 | 2 | HvyGB | SR | 3382e4 | 58 | 34-1-13-9-1 | 12/23 | 47 | 22 | 59% | 729 | 2,410 | +360 ±64 | 0 |\n| 9 | b3c7 | 3 | HvyGB | SR | 3382e4 | 58 | 35-0-11-12-0 | 16/19 | 46 | 23 | 60% | 729 | 2,410 | +345 ±62 | 0 |\n| 10 | b3c3 | 2 | HvyGB | SR | 442ff1 | 58 | 32-0-15-10-1 | 13/19 | 47 | 25 | 55% | 659 | 2,410 | +337 ±62 | 0 |\n| 11 | b3c5 | 3 | HvyGB | SR | 3382e4 | 58 | 31-1-16-9-1 | 14/18 | 47 | 25 | 53% | 729 | 2,410 | +331 ±63 | 0 |\n| 12 | b2c1 | 1 | HvyGB | SR | 0200b6 | 58 | 35-1-9-13-0 | 17/19 | 44 | 22 | 60% | 656 | 2,410 | +328 ±62 | 3 |\n| 13 | b2c4 | 1 | HvyGB | Art | 442ff1 | 58 | 30-0-16-10-2 | 10/20 | 46 | 26 | 52% | 659 | 2,410 | +310 ±62 | 0 |\n| 14 | b2c6 | 1 | HvyGB | Art | 442ff1 | 58 | 30-2-14-11-1 | 12/20 | 44 | 25 | 52% | 659 | 2,410 | +301 ±63 | 2 |\n| 15 | b2c3 | 1 | HvyGB | SR | 0200b6 | 58 | 28-1-19-9-1 | 14/15 | 47 | 28 | 48% | 656 | 2,410 | +294 ±62 | 0 |\n| 16 | b2c5 | 1 | HvyGB | Art | dd2150 | 58 | 22-0-9-27-0 | 10/12 | 31 | 36 | 38% | 312 | 810 | +52 ±61 | 0 |\n| 17 | b1c5 | 1 | HvyGB | Art | dd2150 | 58 | 18-0-15-25-0 | 5/13 | 33 | 40 | 31% | 312 | 810 | +30 ±62 | 0 |\n| 18 | H1 HvyGB brawl | 0 | HvyGB | SR | 276f55 | 58 | 19-0-10-29-0 | 7/12 | 29 | 39 | 33% | 294 | 810 | -3 ±63 | 5 |\n| 19 | b1c6 | 1 | HvyGB | Art | dd2150 | 58 | 17-0-13-27-1 | 5/12 | 30 | 40 | 29% | 312 | 810 | -11 ±63 | 0 |\n| 20 | H1 HvyGB kinetic artillery | 0 | HvyGB | Art | 80b9c6 | 58 | 17-0-5-36-0 | 6/11 | 22 | 41 | 29% | 294 | 810 | -110 ±66 | 6 |\n| 21 | b2c7 | 1 | HvyGB | Art | 059f74 | 58 | 16-0-7-35-0 | 5/11 | 23 | 42 | 28% | 288 | 810 | -110 ±66 | 0 |\n| 22 | b1c0 | 1 | HvyGB | SR | 33df3e | 58 | 14-0-10-34-0 | 3/11 | 24 | 44 | 24% | 315 | 810 | -122 ±66 | 0 |\n| 23 | b2c2 | 1 | HvyGB | SR | 33df3e | 58 | 15-0-5-38-0 | 5/10 | 20 | 43 | 26% | 315 | 810 | -161 ±68 | 0 |\n| 24 | H1 Gunboat shield brawl | 0 | Gunboat | SR | d6aba6 | 58 | 13-0-6-39-0 | 4/9 | 19 | 45 | 22% | 275 | 2,490 | -202 ±70 | 2 |\n| 25 | b1c2 | 1 | Gunboat | SR | 8f2888 | 58 | 11-0-6-41-0 | 2/9 | 17 | 47 | 19% | 276 | 2,490 | -260 ±73 | 0 |\n| 26 | b1c3 | 1 | Gunboat | SR | 897a90 | 58 | 12-0-4-42-0 | 3/9 | 16 | 46 | 21% | 280 | 2,490 | -260 ±73 | 0 |\n| 27 | H1 Gunboat brawl | 0 | Gunboat | SR | 90db94 | 58 | 11-0-2-45-0 | 3/8 | 13 | 47 | 19% | 211 | 1,490 | -325 ±78 | 1 |\n| 28 | b1c7 | 1 | Gunboat | SR | 95a681 | 58 | 6-0-3-49-0 | 2/4 | 9 | 52 | 10% | 231 | 1,490 | -516 ±98 | 0 |\n| 29 | H1 Gunboat fast artillery | 0 | Gunboat | Art | 29802f | 58 | 1-0-0-57-0 | 0/1 | 1 | 57 | 2% | 163 | 1,490 | -1839 ±186 | 0 |\n| 30 | H1 Gunboat kinetic artillery | 0 | Gunboat | Art | a27a86 | 58 | 1-0-0-57-0 | 0/1 | 1 | 57 | 2% | 165 | 1,490 | -1839 ±186 | 0 |",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-chart",
+        "title": "The chart",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          2398,
+          6292
+        ],
+        "textSha256": "5b013267da8893937a1dd700c0478d0a371c408748bdb3c99f1f17631cc4fe0d",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ax8_7f4128",
+      "kind": "resource-section",
+      "title": "Same ship, many names",
+      "text": "## Same ship, many names\n\nOne row per signature, pooling every name that is the same hull, stance and pile. This\nis the level at which a field can actually be compared: role is identical across the\nwhole chart, so the dimensions that separate these ships are **hull**, **stance** and\n**signature**, and the role column is here to show it.\n\n| signature | role | hull | stance | names | evo | flights | W-P-D-L-PL | prod | research | best rating | above/below | most faced |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| **HvyGB SR 3382e4** | frigate | HvyGB | SR | b2c0, b3c2, b3c4, b3c5, b3c7 | 2-3 | 290 | 176-8-58-45-3 | 729 | 2,410 | +463 | 20/0 | HvyGB missile 50-45 |\n| **HvyGB SR 0200b6** | frigate | HvyGB | SR | b1c1, b2c1, b2c3 | 1 | 174 | 97-3-42-29-3 | 656 | 2,410 | +372 | 15/0 | HvyGB missile 19-29 |\n| **HvyGB Art 442ff1** | frigate | HvyGB | Art | b2c4, b2c6 | 1 | 116 | 60-2-30-21-3 | 659 | 2,410 | +310 | 15/4 | HvyGB missile 14-21 |\n| **HvyGB Art dd2150** | frigate | HvyGB | Art | b1c5, b1c6, b2c5 | 1 | 174 | 57-0-37-79-1 | 312 | 810 | +52 | 11/15 | HvyGB missile 0-64 |\n| **HvyGB SR 28d971** | frigate | HvyGB | SR | b3c6 | 3 | 58 | 42-0-10-6-0 | 726 | 2,410 | +496 | 23/0 | HvyGB missile 12-6 |\n| **HvyGB SR b8f342** | frigate | HvyGB | SR | b4c1 | 4 | 58 | 41-0-9-8-0 | 722 | 2,410 | +458 | 19/0 | HvyGB missile 11-8 |\n| **HvyGB Art 28d971** | frigate | HvyGB | Art | b3c1 | 2 | 58 | 39-0-12-7-0 | 726 | 2,410 | +446 | 18/0 | HvyGB missile 10-7 |\n| **HvyGB Art 06cf5e** | frigate | HvyGB | Art | b3c0 | 2 | 58 | 36-0-11-9-2 | 656 | 2,410 | +401 | 15/0 | HvyGB missile 9-9 |\n| **HvyGB SR 442ff1** | frigate | HvyGB | SR | b3c3 | 2 | 58 | 32-0-15-10-1 | 659 | 2,410 | +337 | 15/1 | HvyGB missile 10-10 |\n| **HvyGB SR 33df3e** | frigate | HvyGB | SR | b1c0, b2c2 | 1 | 116 | 29-0-15-72-0 | 315 | 810 | -122 | 4/17 | HvyGB missile 0-49 |\n| **HvyGB SR 276f55** | frigate | HvyGB | SR | H1 HvyGB brawl | 0 | 58 | 19-0-10-29-0 | 294 | 810 | -3 | 8/15 | HvyGB missile 0-23 |\n| **HvyGB Art 80b9c6** | frigate | HvyGB | Art | H1 HvyGB kinetic artillery | 0 | 58 | 17-0-5-36-0 | 294 | 810 | -110 | 6/17 | HvyGB missile 0-28 |\n| **HvyGB Art 059f74** | frigate | HvyGB | Art | b2c7 | 1 | 58 | 16-0-7-35-0 | 288 | 810 | -110 | 6/17 | HvyGB missile 0-26 |\n| **Gunboat SR d6aba6** | frigate | Gunboat | SR | H1 Gunboat shield brawl | 0 | 58 | 13-0-6-39-0 | 275 | 2,490 | -202 | 3/19 | HvyGB missile 0-27 |\n| **Gunboat SR 897a90** | frigate | Gunboat | SR | b1c3 | 1 | 58 | 12-0-4-42-0 | 280 | 2,490 | -260 | 3/21 | HvyGB missile 0-27 |\n| **Gunboat SR 90db94** | frigate | Gunboat | SR | H1 Gunboat brawl | 0 | 58 | 11-0-2-45-0 | 211 | 1,490 | -325 | 3/23 | HvyGB missile 0-30 |\n| **Gunboat SR 8f2888** | frigate | Gunboat | SR | b1c2 | 1 | 58 | 11-0-6-41-0 | 276 | 2,490 | -260 | 3/21 | HvyGB missile 0-24 |\n| **Gunboat SR 95a681** | frigate | Gunboat | SR | b1c7 | 1 | 58 | 6-0-3-49-0 | 231 | 1,490 | -516 | 2/27 | HvyGB missile 0-30 |\n| **Gunboat Art 29802f** | frigate | Gunboat | Art | H1 Gunboat fast artillery | 0 | 58 | 1-0-0-57-0 | 163 | 1,490 | -1839 | 0/28 | HvyGB missile 0-30 |\n| **Gunboat Art a27a86** | frigate | Gunboat | Art | H1 Gunboat kinetic artillery | 0 | 58 | 1-0-0-57-0 | 165 | 1,490 | -1839 | 0/28 | HvyGB missile 0-30 |\n\n`prod`, `research` and `best rating` come from the highest-rated name in the row;\n`flights`, the record and `most faced` are the whole row. `above/below` is how many of\nthe other 29 names that best design is measurably above and below.\n\nBy hull, both seats pooled: Gunboat vs HvyGB: 14-289, both seats pooled.\n\n**What the gunboats were fighting.** The four Gunboat signatures never chose their\nopponents — the round file paired them with everything twice. Their `most faced` column\nis the answer: they spent their flights on the class that was most plentiful, and every\none of those classes out-ranged or out-gunned them. That is the confound in one table:\na Gunboat win means \"beat a missile ship\" only if the column says missile.",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "same-ship-many-names",
+        "title": "Same ship, many names",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          6294,
+          10289
+        ],
+        "textSha256": "378a0c9bbf9ebeb06c151856770611b21037c53e896f592a2438c405d520116b",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ax9_d6bf28",
+      "kind": "resource-section",
+      "title": "Family against family",
+      "text": "## Family against family\n\nBoth seats pooled, so each cell is the wins of the row family against the column family.\nThe diagonal is the mirror: how many of those fights end with both hulls destroyed.\n\n| family v family | missile 18k | kinetic HvyGB | gunboat shielded | gunboat kinetic |\n|---|---|---|---|---|\n| **missile 18k** | mirror: 63 double KOs, 135 decided | 190-0 | 78-0 | 120-0 |\n| **kinetic HvyGB** | | mirror: 9 double KOs, 47 decided | 33-11 | 58-3 |\n| **gunboat shielded** | | | mirror: 0 double KOs, 6 decided | 19-5 |\n| **gunboat kinetic** | | | | mirror: 1 double KOs, 11 decided |",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "family-against-family",
+        "title": "Family against family",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          10291,
+          10888
+        ],
+        "textSha256": "3036a617d4c5b94d688b17a83959a57d35c143e28b0f585f8586df8d45c4aad2",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6axa_e8b425",
+      "kind": "resource-section",
+      "title": "Strength with the opponent taken out",
+      "text": "## Strength with the opponent taken out\n\nInside a full round-robin the schedules are identical, so a raw record is fair — about\nthis field. Every design flew the same 29 opponents, but 15 of the 30 names are\nnear-copies of one missile ship, so roughly half of every record is a mirror match:\nranking by wins is really ranking by \"how did you do against the missile block\". And it\ndoes not travel — add or drop one class and every record moves. The **rating** column is\nthe number that travels, because it is fitted rather than counted. It fits\n\n```\nP(A beats B) = sigmoid(rating_A - rating_B + seat)\n```\n\nover all decided flights at once, with the seat as a fitted term, double KOs as half a\nwin each, and bells left out. Ratings are Elo points around the field mean, so a\n+100 ship beats a 0 ship about 64% of the time.\n\n- **b3c6 +496 ±67** leads, measurably above 23 of the other 29 names and below 0. It cannot be separated from the 6 names inside its error bar, so the top of this chart is a band, not a ranking — the fight for first is not settled by these flights.\n- **The strongest era-1-legal ship is b2c5 +52 ±61**, 444 points under the champion and clearly above 11 names. That gap is the whole argument for spending the 1,020 unspent points: the legal ceiling is not the ceiling.\n- **The floor is H1 Gunboat kinetic artillery -1839 ±186**: 2335 points below the champion: it wins past the point where a percentage means anything. That is not a weaker design, it is a different competition.\n\nOne measure is deliberately absent: wins above expectation. With a free strength per\ndesign the fit is pinned so each design's actual score equals its expected score, so\nthat residual is identically zero and cannot rank anything. Separability — the ± and\nthe above/below counts in the table above — is the honest version of the same question.",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "strength-with-the-opponent-taken-out",
+        "title": "Strength with the opponent taken out",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          10890,
+          12734
+        ],
+        "textSha256": "54914ec04e7bc8a0a27e36c356f73e26190f15147bfd2ec2edb0616db1cf91e5",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6axc_e6cc29",
+      "kind": "resource-section",
+      "title": "The standardized test",
+      "text": "## The standardized test\n\nThe fix for \"everything fought something different\" is not more flights, it is a fixed\nopponent list. Three rules, and the file carries what they need:\n\n1. **Anchors.** `evolution/gauntlet.json` holds 5 frozen designs spanning the whole range — \n   b3c6 (726 prod / 2410 res), H1 Gunboat shield brawl (275 prod / 2490 res), b2c5 (312 prod / 810 res), H1 Gunboat brawl (211 prod / 1490 res), H1 Gunboat fast artillery (163 prod / 1490 res).\n2. **Same test every time.** A new design flies **3 flights per side** against each\n   anchor — both seats, same 60 s cap, same 200,000 spacing — and its rating is solved with the anchor\n   strengths pinned to the numbers in `gauntlet.json`. No new design flies another new\n   design inside the standard test: that is exploration, and it breaks the scale.\n3. **Two tiers.** An anchor with `era1: true` is inside the 1,830-point band; the rest\n   are over it. Never average across tiers — the missile class is 580 points over era 1\n   and beats everything legal, so a mixed score is a legality score, not a design score.\n\nThe round-robin still has a job: it is how anchors get their ratings in the first place,\nand how a new class of ship gets discovered. But its win counts are not results — they\nare the raw material for a rating, and only the rating is comparable.",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-standardized-test",
+        "title": "The standardized test",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          12737,
+          14069
+        ],
+        "textSha256": "319f69544bd1d7bc80260896879f134ae9384c889ca313f1e05be31beedfbe19",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6axd_016494",
+      "kind": "resource-section",
+      "title": "Reading it",
+      "text": "## Reading it\n\n- `b3c1` — the generation-3 round proposed eight children (`c0`..`c7`); this is the second\n  of them. `b3` is not a ship type: it is the third time the breeder looked at the field\n  and asked each parent \"why did you lose?\" `c` is the child index in that round, not a\n  version of a ship. Its parent is in `ledger.json`; `b3c1` came from `b2c6` by trading\n  four armour plates for one more `ArmoredMissile`.\n- **evo** is the number of bred steps between this design and the hand-authored design it\n  descends from. `0` means authored, `4` means four operators were applied to it. It is\n  not a quality score: a long path can be four bad guesses in a row.\n- **sig** is the signature id — the hull and the exact module pile, hashed. Two names with\n  the same `sig` are the same ship; `Same ship, many names` pools them.\n- **bred** is how many surviving children this design produced. `0` is a leaf: nothing\n  was ever bred from it, so its line ends here even though it still flies.\n- **rating** is strength with the seat removed, ± its standard error. Anything inside\n  one standard error of another design is not measurably different, which is why the\n  summary table counts how many names each one is clearly above and clearly below.\n- **W** KO win, **P** won on damage at the bell (unofficial), **D** double KO,\n  **L** KO loss, **PL** lost on damage at the bell. The five sum to the flight count.\n- **W att/def** splits those wins by the seat the design flew in: a seat-neutral design\n  splits its wins evenly, and a wide split means the record is reporting the spawn.\n- **kills** enemy hulls destroyed; a double KO counts as one kill and one death each.\n- **KO%** is KO wins over flights: how often this design ends a fight with a kill rather\n  than surviving to the bell. The closest thing here to a boxing finish rate.\n- The list is not \"the best that could be achieved per signature\". It is the field after\n  four generations, and it is full of duplicates: the missile line is 15 of the 30 names,\n  and inside it the fights are a coin flip or a mutual kill.",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "reading-it",
+        "title": "Reading it",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          14071,
+          16149
+        ],
+        "textSha256": "68facc4ee1b60f24f411bb5675b73262191d4d8dc412eee3d3d1bb99a2a9890f",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6axe_3c96d3",
+      "kind": "resource-section",
+      "title": "Verification",
+      "text": "## Verification\n\n`b3c6` against the designs that beat or drew with it, five flights each side.\n\n| design | W-P-D-L-PL | W att-seat/def-seat | flights | kills | deaths |\n|---|---|---|---|---|---|\n| b2c0 | 4-0-1-5-0 | 1/3 | 10 | 5 | 6 |\n| b3c0 | 5-0-3-2-0 | 1/4 | 10 | 8 | 5 |\n| b3c1 | 3-0-3-4-0 | 1/2 | 10 | 6 | 7 |\n| b3c2 | 1-1-3-5-0 | 1/1 | 10 | 4 | 8 |\n| b3c3 | 2-0-7-1-0 | 0/2 | 10 | 9 | 8 |\n| b3c4 | 3-1-2-4-0 | 1/3 | 10 | 5 | 6 |\n| b3c6 | 22-0-23-23-2 | 4/18 | 70 | 45 | 46 |\n| b4c1 | 5-0-4-1-0 | 1/4 | 10 | 9 | 5 |",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "verification",
+        "title": "Verification",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          16151,
+          16671
+        ],
+        "textSha256": "9b46c4e4b4fa5ea0a1c2be0c1d827a79ef39cef5771aa0fef28f04ff8bb2e8a3",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6axg_baad5f",
+      "kind": "resource-section",
+      "title": "Flown and dropped",
+      "text": "## Flown and dropped\n\nEvery design that flew and is not in this field, with the reason its flying stopped.\n\n| design | round | W-P-D-L-PL | flights | kills | deaths | why it stopped |\n|---|---|---|---|---|---|---|\n| H1 Gunboat artillery | arena-20261128-004127.json | 0-3-0-6-6 | 18 | 0 | 6 | one round only: never picked as a parent |\n| H1 Gunboat attack runs | arena-20261128-004127.json | 0-1-0-14-2 | 18 | 0 | 14 | one round only: never picked as a parent |\n| H1 HvyGB artillery | arena-20261128-004127.json | 2-1-0-12-3 | 18 | 2 | 12 | one round only: never picked as a parent |\n| H1 HvyGB attack runs | arena-20261128-004127.json | 1-2-0-13-1 | 18 | 1 | 13 | one round only: never picked as a parent |",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flown-and-dropped",
+        "title": "Flown and dropped",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          16673,
+          17380
+        ],
+        "textSha256": "84d372cc4e41ad1518a415c57527c65ba3c9e4eb3cd0e225d47b558b10d1dd54",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6axh_27ef03",
+      "kind": "resource-section",
+      "title": "Two ideas saved",
+      "text": "## Two ideas saved\n\n**1. Spend the unspent era-1 points on the cheap kinetic hull.** `H1 HvyGB brawl` and\n`H1 HvyGB kinetic artillery` cost 810 research of the era-1 band's 1,830 and 294\nproduction. They take 19 and 17 of 58 flights, beat the other legal families, and are\n190-0 down against the missile family — so what they buy is the best of the legal\nships, not a counter to the winner. That leaves 1,020 research points and 94 hull cells\nnever used on the only line that is both legal and cheap: shields, a second engine, more\nturrets, a second weapon type. Test: two or three children inside 1,830, flown against\nthe gauntlet at three flights per side.\n\n**2. Price the missile concept with fleets, not duels.** 726 production buys 2.5 kinetic\nships. The duel arena cannot see that by construction, so \"the most expensive ship that\nwins 1v1\" is all it can select for — and with the seat worth more than the design, even\nthat is measured through a distorting lens. Test: one round with two or three hulls per\nside — two kinetic against one missile, three against two — recording production per\nside and the seat of every hull.",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "two-ideas-saved",
+        "title": "Two ideas saved",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          17382,
+          18512
+        ],
+        "textSha256": "703fd79f6e55f43238cd441fd04ca07b7190d1adf3a07cda1bacd1dcb45a5a2b",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6axi_5578b9",
+      "kind": "resource-section",
+      "title": "What this chart cannot say",
+      "text": "## What this chart cannot say\n\n- **Era legality.** The harness no longer gates on research (`BANDS` is the full tree), so\n  nothing stopped the field walking to 2,410 points. Against the documented era-1 band of\n  1,830 that is 580 over, and the whole winning family is illegal there.\n- **Fleet cost.** One hull per side. Production efficiency is invisible to it.\n- **Design strength from one flight.** With the seat deciding 62% of decided duels, a single flight per pair cannot\n  separate two ships. Only the pooled two-seat record, or the rating, means anything.\n- **An opponent-free number.** The rating removes schedule *difficulty*, not schedule\n  *composition*: a design that has only ever met one class has a rating for one class.\n\n_Generated by `tools/field.py arena-20261128-005837.json` — regenerate, do not hand-edit._",
+      "meta": {
+        "path": "skill/references/evolution/FIELD.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-this-chart-cannot-say",
+        "title": "What this chart cannot say",
+        "concept": "concept:file:skill__references__evolution__FIELD.md",
+        "span": [
+          18514,
+          19344
+        ],
+        "textSha256": "844ba00d26aac0fc5cc105671862502e39210bb385f7fd53002e3c409328c6d8",
+        "fileSha256": "a5c5111ad373806cc7aa0f4e52e1c00814fa0f504bfd62992ce78dc7b357e11e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__evolution__FIELD.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/evolution/FIELD.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6axk_35362b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__evolution__FIELD.md"
+        }
+      ]
+    }
+  ]
+}

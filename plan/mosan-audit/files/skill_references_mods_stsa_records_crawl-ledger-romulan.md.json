@@ -1,0 +1,407 @@
+{
+  "file_path": "skill/references/mods/stsa/records/crawl-ledger-romulan.md",
+  "file_node": {
+    "id": "n_mxok6gfz_5cea03",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/crawl-ledger-romulan.md as graph nodes (6 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/crawl-ledger-romulan.md",
+      "sha256": "2a96656b565a70fef0b9ab5ddba0e39917f120e6eea9c05e03988d178cea62f1",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 5839,
+      "nodes": [
+        {
+          "id": "n_mxok6gfm_1db176",
+          "key": "stsa-tech-crawl-romulan-2026-12-13-v1-60-0018",
+          "title": "STSA tech crawl - Romulan (2026-12-13, v1.60.0018)",
+          "kind": "result",
+          "textSha256": "a71f06466d9e008cddb3d2f3c88f756cd0a52c21699e996719e3071b4609f6d1"
+        },
+        {
+          "id": "n_mxok6gfs_e4e636",
+          "key": "ledger",
+          "title": "Ledger",
+          "kind": "resource-section",
+          "textSha256": "773082d3258bde3b1a228cf41fc9a2fe87f999b5bfe1ede1dac8904cd085a28a"
+        },
+        {
+          "id": "n_mxok6gfu_db5ed9",
+          "key": "fits-hull-cells-battery",
+          "title": "Fits (hull cells / battery)",
+          "kind": "resource-section",
+          "textSha256": "49c28a86774df5d187bb62675a455ebe1cf5ed5c998fc3ff2a77f607a37b7130"
+        },
+        {
+          "id": "n_mxok6gfv_30afd3",
+          "key": "flight-read-36-flights-both-seats",
+          "title": "Flight read (36 flights, both seats)",
+          "kind": "resource-section",
+          "textSha256": "a60604dd4feced1afca2ce2f82f2b57e579a3d052bd82a02699b75f87a4c128c"
+        },
+        {
+          "id": "n_mxok6gfx_9cc45e",
+          "key": "the-r11280-r23781-zero-excludescorvettes-measured",
+          "title": "The r11280 / r23781 zero: `ExcludesCorvettes` (measured)",
+          "kind": "resource-section",
+          "textSha256": "0dc7ebe5c72165faa5ae105cea00e5f6a29527a6c8f107199ac9d8d0af8d82ba"
+        },
+        {
+          "id": "n_mxok6gfy_36c183",
+          "key": "reading",
+          "title": "Reading",
+          "kind": "resource-section",
+          "textSha256": "8c0a439008d733157c82be95a183467427ff50dd399672cb83aec17c6a82b805"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gfm_1db176"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gfs_e4e636"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gfu_db5ed9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gfv_30afd3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gfx_9cc45e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gfy_36c183"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gfm_1db176"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gfs_e4e636"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gfu_db5ed9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gfv_30afd3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gfx_9cc45e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gfy_36c183"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/crawl-ledger-romulan.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok6gfm_1db176",
+      "kind": "result",
+      "title": "STSA tech crawl - Romulan (2026-12-13, v1.60.0018)",
+      "text": "# STSA tech crawl - Romulan (2026-12-13, v1.60.0018)\n\nmod: Star Trek: Shattered Alliance\nkind: record\nid: crawl-romulan\nscope: Romulan line, 6 rungs, Remnant bench\n\nFixed 60 s window, three Remnant opponents, both seats (6 flights per design).\n`taken/hp` is the share of the hull lost in the window; a step passes when `dealt`\ndoes not fall and `taken/hp` does not rise against the previous rung of the race.\n\nTool: `crawl/tech-crawl.py --plan/--build/--spec/--score --races Romulan`.\nSpec: `crawl/specs/crawl/crawl-romulan.txt` (36 flights, tag `crawl-romulan-<reach>`).\nFlight: `arena-parallel.sh ... 12 60 4` - 36 flights in 6.3 s = 5.72 flights/s, 0 FAIL.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-romulan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stsa-tech-crawl-romulan-2026-12-13-v1-60-0018",
+        "title": "STSA tech crawl - Romulan (2026-12-13, v1.60.0018)",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md",
+        "span": [
+          0,
+          659
+        ],
+        "textSha256": "a71f06466d9e008cddb3d2f3c88f756cd0a52c21699e996719e3071b4609f6d1",
+        "fileSha256": "2a96656b565a70fef0b9ab5ddba0e39917f120e6eea9c05e03988d178cea62f1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gfz_5cea03"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gfs_e4e636",
+      "kind": "resource-section",
+      "title": "Ledger",
+      "text": "## Ledger\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Talon GallantWing r0 | 6 | 15718 | 182562 | 0.85 | 0.09 | 57 | base |\n| 380 | LLM-Talon Veles r380 | 6 | 251446 | 571319 | 0.51 | 0.44 | 81 | ok |\n| 1280 | LLM-Talon Griffin r1280 | 6 | 317569 | 745478 | 0.23 | 0.43 | 92 | ok |\n| 4780 | LLM-Talon Noraxan r4780 | 6 | 1820514 | 473046 | 0.08 | 3.85 | 98 | ok |\n| 11280 | LLM-Talon Venator r11280 | 6 | 4610629 | 58652 | 0.00 | 78.61 | 100 | ok |\n| 23781 | LLM-Talon DDeridex r23781 | 6 | 4742711 | 73848 | 0.00 | 64.22 | 100 | ok |\n\nAll 5 transitions pass: `dealt` rises every rung and `taken/hp` falls 0.85 -> 0.51 ->\n0.23 -> 0.08 -> 0.00 -> 0.00. No `dealt down` row on this line. The plan's r28350 rung\nfitted the same as r23781 and was dropped, so the crawl is 6 designs.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-romulan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "ledger",
+        "title": "Ledger",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md",
+        "span": [
+          661,
+          1534
+        ],
+        "textSha256": "773082d3258bde3b1a228cf41fc9a2fe87f999b5bfe1ede1dac8904cd085a28a",
+        "fileSha256": "2a96656b565a70fef0b9ab5ddba0e39917f120e6eea9c05e03988d178cea62f1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gfz_5cea03"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gfu_db5ed9",
+      "kind": "resource-section",
+      "title": "Fits (hull cells / battery)",
+      "text": "## Fits (hull cells / battery)\n\n| rung | hull | cells | battery | battery count | armour / plant |\n|---:|---|---:|---|---:|---|\n| 0 | Rom_V6GallantWing | 44 | `FlakTurret` 4,500 | 4 | 9 steel, 6 reactor |\n| 380 | Rom_Veles | 184 | `auto_turets_mk1` | 5 | 64 steel, 3 shield, 24 reactor |\n| 1280 | Rom_Griffin | 496 | `IG_PulseLaser` + `LaserCannon` | 43 + 5 | 116 steel, 9 shield, 81 reactor |\n| 4780 | Rom_Noraxan | 666 | `micro_torpedo` | 58 | 148 alloys, 10 shield, 80 reactor |\n| 11280 | Rom_Venator | 1328 | `plasma_torpedo` 14,000 | 58 | 349 crystal, 26 shield, 174 reactor |\n| 23781 | Rom_DDeridex | 1924 | `plasma_torpedo` 14,000 | 84 | 429 ablative, 38 shield, 253 reactor |\n\n`plasma_torpedo`: 14,000 range, 40,000 damage, Salvo 4 / 7 s, `PowerRequiredToFire` 1,400,\n`OrdinanceRequiredToFire` 150 - the shot cost from SKILL §3.2, not a flow budget.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-romulan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fits-hull-cells-battery",
+        "title": "Fits (hull cells / battery)",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md",
+        "span": [
+          1536,
+          2393
+        ],
+        "textSha256": "49c28a86774df5d187bb62675a455ebe1cf5ed5c998fc3ff2a77f607a37b7130",
+        "fileSha256": "2a96656b565a70fef0b9ab5ddba0e39917f120e6eea9c05e03988d178cea62f1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gfz_5cea03"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gfv_30afd3",
+      "kind": "resource-section",
+      "title": "Flight read (36 flights, both seats)",
+      "text": "## Flight read (36 flights, both seats)\n\n| rung | window (s, per flight) | Frigate dealt | Bomber dealt | Drone dealt |\n|---:|---|---:|---:|---:|\n| 0 | 5.3 - 56.1 | 2,101 / 0 | 3,875 / 0 | 4,775 / 4,966 |\n| 380 | 25.8 - 59.1 | 13,962 / 13,962 | 47,080 / 64,744 | 48,867 / 62,829 |\n| 1280 | 55.8 - 60.0 | 10,700 / 1,764 | 79,024 / 83,746 | 68,602 / 73,731 |\n| 4780 | 9.9 - 60.0 | 95,999 / 37,199 | 598,087 / 753,073 | 168,430 / 167,722 |\n| 11280 | 0 / 4.5 - 31.0 | 1,358,364 / 1,261,270 | 1,095,396 / 895,596 | **0 / 0** |\n| 23781 | 0 / 10.7 - 18.4 | 1,482,289 / 1,287,722 | 1,000,367 / 972,331 | **0 / 0** |\n\n1. **r0 is a corvette with four Flak guns.** 28 modules on 70 cells. Two of six flights lose\n   the ship (dealt 0); it kills nothing only because the bench is bigger. `FlakTurret` is a\n   ship gun (`WeaponType: Flak`), not PD - the same check as the Cardassia crawl.\n2. **r380 does not kill and does not die.** Windows 26 - 59 s, all six flights on the clock,\n   0.51 of the hull lost. `auto_turets_mk1` deals 251 k over six flights against 571 k taken.\n3. **r1280's battery is loud and does not convert.** 48 guns fire 6,800 hits a flight against\n   Bomber and Drone for 79 k / 69 k dealt, and only 1,764 - 10,700 against the Ancient Frigate\n   while taking 348 k. The fight is shield-absorbed work (SKILL §4.2), not a power shortfall:\n   Gate 1 was zero-issue and every gun has hits.\n4. **r4780 kills the Drone and nothing else.** 58 `micro_torpedo` kill the Support Drone in\n   both seats (168 k, both ends) and put 598 - 753 k into the Bomber, but the Ancient Frigate\n   holds: 37 - 96 k dealt for 176 - 184 k taken.\n5. **r11280 and r23781 kill two of three and fight the third at zero.** Both top rungs kill\n   the Frigate and the Bomber in 4.5 - 31 s, and both deal **nothing at all** to the Support\n   Drone in both seats, at a range locked to 5,415 units, 60 s on the clock, 0 hits both ways.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-romulan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flight-read-36-flights-both-seats",
+        "title": "Flight read (36 flights, both seats)",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md",
+        "span": [
+          2395,
+          4304
+        ],
+        "textSha256": "a60604dd4feced1afca2ce2f82f2b57e579a3d052bd82a02699b75f87a4c128c",
+        "fileSha256": "2a96656b565a70fef0b9ab5ddba0e39917f120e6eea9c05e03988d178cea62f1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gfz_5cea03"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gfx_9cc45e",
+      "kind": "resource-section",
+      "title": "The r11280 / r23781 zero: `ExcludesCorvettes` (measured)",
+      "text": "## The r11280 / r23781 zero: `ExcludesCorvettes` (measured)\n\n`Weapon.ShipTargetValid` (`Ship_Game/Gameplay/Weapon.cs:768-786`) rejects a target by its\n**hull role**, and `plasma_torpedo.xml` carries `<ExcludesFighters>true</ExcludesFighters>` and\n`<ExcludesCorvettes>true</ExcludesCorvettes>`. The Support Drone is `Role=support` on hull\n`Remnant/XenoGunship`, whose `HullRole` is **corvette** (flight json). So:\n\n    case RoleName.corvette when ExcludesCorvettes:   return false;\n\nThe top-rung torpedo cannot select the Drone, so it fires no shot and the Drone lands none.\n`micro_torpedo` (r4780) and Cardassia's `Car_PhotonTorpedoMk3` carry no such flag and hit it.\nTwo consequences:\n\n* The 0 is a **weapon flag, not a ship fault**. Do not read it as `dealt down`.\n* On this bench the top rungs lose the Drone's ~168 k from `dealt`; their exchange is a lower\n  bound. Open: why the Drone deals 0 back (its `Rem_LightningFork_2x2` may exclude capitals -\n  not read).",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-romulan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-r11280-r23781-zero-excludescorvettes-measured",
+        "title": "The r11280 / r23781 zero: `ExcludesCorvettes` (measured)",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md",
+        "span": [
+          4306,
+          5273
+        ],
+        "textSha256": "0dc7ebe5c72165faa5ae105cea00e5f6a29527a6c8f107199ac9d8d0af8d82ba",
+        "fileSha256": "2a96656b565a70fef0b9ab5ddba0e39917f120e6eea9c05e03988d178cea62f1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gfz_5cea03"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gfy_36c183",
+      "kind": "resource-section",
+      "title": "Reading",
+      "text": "## Reading\n\nThe line holds end to end on 0018: 5 of 5 transitions improve and the exchange runs\n0.09 -> 0.44 -> 0.43 -> 3.85 -> 78.61 -> 64.22. The last step is flat because the Frigate and\nBomber are already killed in 4.5 - 31 s and the Drone contributes nothing either way; the top\nrung's fall from 78.61 to 64.22 is dealt +2.9 % against taken +26 % on two opponents.\n\nThe band that matters is **4,780**: 58 `micro_torpedo` on a 666-cell capital kill the Drone,\nthreaten the Bomber and cost 3.85. r11280 buys 2.4x the dealt for 2.8x the cells and does not\nadd an opponent.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-romulan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "reading",
+        "title": "Reading",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md",
+        "span": [
+          5275,
+          5849
+        ],
+        "textSha256": "8c0a439008d733157c82be95a183467427ff50dd399672cb83aec17c6a82b805",
+        "fileSha256": "2a96656b565a70fef0b9ab5ddba0e39917f120e6eea9c05e03988d178cea62f1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gfz_5cea03"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-romulan.md"
+        }
+      ]
+    }
+  ]
+}

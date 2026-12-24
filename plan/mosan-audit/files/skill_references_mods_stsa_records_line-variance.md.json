@@ -1,0 +1,974 @@
+{
+  "file_path": "skill/references/mods/stsa/records/line-variance.md",
+  "file_node": {
+    "id": "n_mxok724l_360036",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/line-variance.md as graph nodes (15 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/line-variance.md",
+      "sha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 31796,
+      "nodes": [
+        {
+          "id": "n_mxok723o_a25050",
+          "key": "the-line-s-two-dials",
+          "title": "The line's two dials",
+          "kind": "resource-section",
+          "textSha256": "bd7cad1fa8efa995e10115ebb4a6e95b519b0bb468cd0d396452133f05252b2c"
+        },
+        {
+          "id": "n_mxok723w_19716b",
+          "key": "1-the-two-ledgers",
+          "title": "1. The two ledgers",
+          "kind": "resource-section",
+          "textSha256": "06882cb316aaa9c435012cd0f025a3e9bc6170804430d6b3eb4195ebcd66dc0d"
+        },
+        {
+          "id": "n_mxok7240_b08a8b",
+          "key": "2-dial-a-variance-how-far-a-rung-may-go-off-script",
+          "title": "2. Dial A - variance: how far a rung may go off script",
+          "kind": "resource-section",
+          "textSha256": "1a7a40f273377d9fac56c1b65fa1dfe287c256b4f457e7b2c980a052c0db6d34"
+        },
+        {
+          "id": "n_mxok7242_8dc6b7",
+          "key": "3-dial-b-build-cost-how-rich-a-ship-the-empire-can",
+          "title": "3. Dial B - build cost: how rich a ship the empire can afford to lose",
+          "kind": "resource-section",
+          "textSha256": "a12331fafd9621de562c626b8ec6492bc2a9ba0ee8e3d31dddb50e84573d4877"
+        },
+        {
+          "id": "n_mxok7244_e3073e",
+          "key": "4-the-detune-ladder",
+          "title": "4. The detune ladder",
+          "kind": "resource-section",
+          "textSha256": "1ada28c1125d0b16adefe9d8d37a4fcd24a6e6c3bfe7bf573a79478d0bfb14ce"
+        },
+        {
+          "id": "n_mxok7246_0e9a5d",
+          "key": "5-what-the-dials-are-not",
+          "title": "5. What the dials are not",
+          "kind": "resource-section",
+          "textSha256": "d3c421fbe7a17cbfbff1922cff243ada311dd46335625cebe5676d3909e86403"
+        },
+        {
+          "id": "n_mxok7247_db5c2a",
+          "key": "6-the-klingon-line-against-the-dials",
+          "title": "6. The Klingon line against the dials",
+          "kind": "resource-section",
+          "textSha256": "a043c7ef1acfa35152f892aa07ca7ec1fd35175060338adfc883f80b5244854b"
+        },
+        {
+          "id": "n_mxok7248_4ee17e",
+          "key": "7-the-line-labelled-2026-12-01",
+          "title": "7. The line, labelled (2026-12-01)",
+          "kind": "resource-section",
+          "textSha256": "6fd8230f9ee29bf091fc4e1b90ebfa7cfe22908937d19010e5c98fcd723a52e9"
+        },
+        {
+          "id": "n_mxok724b_432b6a",
+          "key": "what-the-labels-say",
+          "title": "What the labels say",
+          "kind": "resource-section",
+          "textSha256": "0c658d4c251a736f17a410b607f8217f88430d2bfaa457b387353041678c089b"
+        },
+        {
+          "id": "n_mxok724c_658a67",
+          "key": "7-1-what-the-retune-changed-and-what-it-refused",
+          "title": "7.1 What the retune changed, and what it refused",
+          "kind": "resource-section",
+          "textSha256": "78307b2f9c606426600e11166e999bb2146f7e5f0ddf95ee9aa092982e796e48"
+        },
+        {
+          "id": "n_mxok724e_cd31a9",
+          "key": "flown-2026-12-01",
+          "title": "Flown, 2026-12-01",
+          "kind": "resource-section",
+          "textSha256": "3544f73b7823da1596d515e5ad220b5b57469df5a7607f346ce03ab9d0c85e65"
+        },
+        {
+          "id": "n_mxok724f_d4dcaa",
+          "key": "evolved-2026-12-01-the-two-losers-rebuilt",
+          "title": "Evolved, 2026-12-01 (the two losers rebuilt)",
+          "kind": "resource-section",
+          "textSha256": "baead24b321007f25926e9efc99e45e5c56f9c90aa81fc7f14b831adb80c190e"
+        },
+        {
+          "id": "n_mxok724h_c12ffd",
+          "key": "the-rampage-s-power-core-2026-12-01",
+          "title": "The Rampage's power core, 2026-12-01",
+          "kind": "resource-section",
+          "textSha256": "e44bd0857473cb22d4720aa82d4492d4bfb432724825a46fda5d302562df37ce"
+        },
+        {
+          "id": "n_mxok724i_19746f",
+          "key": "7-2-the-starfleet-excelsior-block-2026-12-01",
+          "title": "7.2 The StarFleet Excelsior block, 2026-12-01",
+          "kind": "resource-section",
+          "textSha256": "2b196aa38cf4fc46ab2bcce3e86d55bea180c124f43784a82286a5606a50b85c"
+        },
+        {
+          "id": "n_mxok724k_17aeda",
+          "key": "7-3-the-akira-spear-and-the-two-power-rules-2026-1",
+          "title": "7.3 The Akira Spear, and the two power rules, 2026-12-02",
+          "kind": "resource-section",
+          "textSha256": "4aaf56d0f6bd19791f5f0ce84c481e098ba7a5ca8599e94d0b816569de17b4ae"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok723o_a25050"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok723w_19716b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok7240_b08a8b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok7242_8dc6b7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok7244_e3073e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok7246_0e9a5d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok7247_db5c2a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok7248_4ee17e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok724b_432b6a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok724c_658a67"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok724e_cd31a9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok724f_d4dcaa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok724h_c12ffd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok724i_19746f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok724k_17aeda"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok723o_a25050"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok723w_19716b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok7240_b08a8b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok7242_8dc6b7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok7244_e3073e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok7246_0e9a5d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok7247_db5c2a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok7248_4ee17e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok724b_432b6a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok724c_658a67"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok724e_cd31a9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok724f_d4dcaa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok724h_c12ffd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok724i_19746f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok724k_17aeda"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+      }
+    ]
+  },
+  "section_count": 15,
+  "sections": [
+    {
+      "id": "n_mxok723o_a25050",
+      "kind": "resource-section",
+      "title": "The line's two dials",
+      "text": "# The line's two dials\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nPlanning doc for the Klingon line, and the shape every later line copies. A rung costs\nthe player twice: once in the lab (what it takes to *unlock* the ship) and once in the\nyard (what it takes to *field* it). The first decides how fast the empire gets a new\nclass; the second decides whether it can afford to lose one. They are not the same\nnumber and they do not move together, so the knob is one dial with two readings, not\none percentage.\n\nEverything here is design-side. The play switches (`EnableShipTechLineFocusing`,\n`DisableShipPicker`) and the race's `ShipCostMod` trait are not ours; what we set is\nwhich modules a rung mounts, how much filler it carries, and how many designs sit at\nthat bill.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-line-s-two-dials",
+        "title": "The line's two dials",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          0,
+          888
+        ],
+        "textSha256": "bd7cad1fa8efa995e10115ebb4a6e95b519b0bb468cd0d396452133f05252b2c",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok723w_19716b",
+      "kind": "resource-section",
+      "title": "1. The two ledgers",
+      "text": "## 1. The two ledgers\n\n**Research bill** - `scripts/stsa/design-bill.py` (one design) or `scripts/stsa/line-groups.py` (a\ngroup's marginal). The sticker cost of every tech the design's hull and modules need,\neach node once.\n\n**Build bill** - `ShipDesign.GetCost` = `BaseCost` x `ProductionPace` x\n(1 + `Traits.ShipCostMod`), where `BaseCost` is the sum of the mounted modules' `Cost`\n(`ShipStats.GetBaseCost`, one term per placement). No hull surcharge exists: `.hull`\nfiles carry no `Cost` tag and `ShipHull` has no cost field. Trait: Naval Tradition\n**-20%** (Klingon, Dominion, Vulfen, Kulrathi, Draylok), Starfleet Standards **+25%**,\nForced Labour **-25%** (Cardassia), Drone Shipyards **-30%** (FreeBorg).\n\nMeasured on the 34 Klingon line designs (module sum, before the -20%), banded by\nresearch bill:\n\n| band | rungs | research bill | build bill | build / research |\n|:--|:--|--:|--:|--:|\n| bottom | G0-G2 | 5,450 | 3,336 | 0.61 |\n| guns open | G3-G8b | 18,390 | 4,993 | 0.27 |\n| refits + support | G9-G11b | 44,340 | 15,157 | 0.34 |\n| capitals | G12-G16 | 62,511 | 55,012 | 0.88 |\n| whole line | 34 designs | 130,691 | **78,498** | 0.60 |\n\nThe shape matters more than the total: **build cost overtakes research cost at the\ntop of the line**, exactly where the player is fielding capitals and can least afford\na fleet he cannot replace. Individual rungs swing either way by an order of magnitude:\n\n- `LLM-Plasma Bird mk2` - research 2,880, build **130**. A refit of a hull already\n  owned, mounting modules already paid for. Cheap to research, free to build.\n- `LLM-SuQ'Jagh Rook mk1` - research 820, build **1,071**. A poor rung with a rich\n  ship: the build bill exceeds the research bill. (Cut on 2026-12-01, section 7.1 -\n  the example stands, the design does not.)\n- `LLM-Qeh'Ral Iron Talon mk1` - research 5,100, build **8,703** (1.71x).\n- `LLM-Negh'Var Warbringer mk1` - research 19,570, build **12,656** (0.65x, and\n  **10,125** after Naval Tradition). 54% of it is armour filler.\n\nSo \"high tech\" and \"expensive to build\" are independent. A rung can be research-cheap\nand build-rich (mount a plate the previous rung already unlocked), or research-dear\nand build-poor (a new hull with the same guns). That is why one knob cannot set both.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "1-the-two-ledgers",
+        "title": "1. The two ledgers",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          890,
+          3143
+        ],
+        "textSha256": "06882cb316aaa9c435012cd0f025a3e9bc6170804430d6b3eb4195ebcd66dc0d",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok7240_b08a8b",
+      "kind": "resource-section",
+      "title": "2. Dial A - variance: how far a rung may go off script",
+      "text": "## 2. Dial A - variance: how far a rung may go off script\n\nTwo kinds of off-path spend, and only one of them is a knob:\n\n- **Detour** - nodes no later design mounts. Pure delay: the empire pays research and\n  gets no ship. Budgeted, capped, and never allowed to be the reason a role is late.\n- **Bridge** - nodes the current or the *next* design mounts, bought early on a hull\n  already owned. Delay converted into strength: the empire flies something usable\n  while the next rung's tech lands.\n\nOne number would let a `crusier_dock`-style dead end hide behind a legitimate forward\nbuy, so the schedule is per band and the two are counted separately.\n\n| rung bill | detour cap | bridge | note |\n|:--|:--|:--|:--|\n| under 2,000 | 50% of the rung's own bill, **one node** | the theme's first weapon family | G1 Sabre: 570 off a 1,310 bill (43%) |\n| 2,000-10,000 | 35% | one bridge design on the hull already owned | the guns-open band, where the family is chosen |\n| 10,000-30,000 | 25%, scheduled roles only | **mandatory** if the hull chain alone is over 2x | G13b 13,601 is the test case |\n| the top two rungs | 0 | - | no new branch at the end of the line |\n\n**Anti-jump rule.** No rung's bill may exceed 2x the previous rung's. When the hull\nchain alone breaks that, the rung that pays the hull must be a *complete* ship on that\nhull: guns and plate already bought, so the jump buys a usable class instead of a\nhull waiting for its armament. G2 1,010 -> G3 4,800 is the line's violation (the D7\nhull is 4,400 of it, and its guns are bought at G4/G5/G8b/G10a-c *after* the hull).\n\n**Bridge design.** If the next hull is more than 2x the current rung, the current rung\nships a refit on the hull already owned, carrying the next rung's modules. It is the\n\"next rung's tech on the hull we already have\" rule, and it is what keeps the empire\nfrom fielding sub-standard ships during a long research push.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "2-dial-a-variance-how-far-a-rung-may-go-off-script",
+        "title": "2. Dial A - variance: how far a rung may go off script",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          3145,
+          5046
+        ],
+        "textSha256": "1a7a40f273377d9fac56c1b65fa1dfe287c256b4f457e7b2c980a052c0db6d34",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok7242_8dc6b7",
+      "kind": "resource-section",
+      "title": "3. Dial B - build cost: how rich a ship the empire can afford to lose",
+      "text": "## 3. Dial B - build cost: how rich a ship the empire can afford to lose\n\nThe racial concept is a cost concept, not a stat concept. Klingon is Naval Tradition\n-20% and a corvette at reach 0: many, cheap, replaceable. A line that ends every rung\nin crystal plate and 4x4 nacelles is a Starfleet line wearing a Klingon skin, and the\nplayer feels it as \"my ships cost too much to lose\", not as \"my designs are wrong\".\n\nThree postures, written in the words the theme uses. A rung sits at one of them, and\nthe posture is a property of the rung, not of the line:\n\n| posture | plate | guns | engines | build / research |\n|:--|:--|:--|:--|:--|\n| **Lean** | cheapest legal filler; plate only on the bow | one family, hardpoints partly empty | just enough to move and turn | under 0.5 |\n| **House** (default) | the era's plate the rung already paid for | the theme's two families | sized for the stance | 0.5-1.0 |\n| **Gilded** | the best legal plate in the content | every hardpoint, full PD | top grade the hull fits | over 1.0 |\n\nRules:\n\n- **Gilded is a showcase, never a default.** One rung per line, at the top, where the\n  empire has already won the research race. If two neighbouring rungs are Gilded the\n  line has drifted.\n- **Detune by posture, not by damage.** A weaker ship is a *cheaper* ship - fewer\n  modules, thinner plate, shorter engine - not a broken one. Unpowered mounts, wrong\n  arcs and a role the modules do not support are bugs at any dial position.\n- **Keep one Lean variant at every rung.** With `DisableShipPicker` the AI builds the\n  cheapest researchable design, so the Lean design is the one it actually fields in\n  numbers; the Gilded design is the player's choice. This is also what makes detuning\n  safe - there is always a cheaper ship underneath.\n- **Never both.** A rung may not be research-detoured *and* build-gilded: that is a\n  2x research bill and a 2x fleet bill at the same time, which is how a line becomes\n  unplayable rather than merely hard.\n- **The yard bill is armour and engines.** Measured on our capitals: Warbringer 54%\n  plate / 19% power+engines / 25% weapons; Ironclad 38% / 29% / 29%; Hive 40% plate\n  and 33% hangar. On the C9 Rampage it is the other way - 73% weapons. Plate is the\n  luxury dial; guns are the concept.\n- **A shared node paid early distorts the ratio.** The posture is build / the rung's\n  marginal, and a support rung that pre-pays a node a combat rung also needs makes that\n  combat rung look richer than it is: G2 Torch reads 1.35 once the G1b bomber pays\n  `Ace Training` for it, and 0.80 against its own 1,010. Read a combat rung against its\n  own closure when a neighbouring support rung bought one of its nodes; the design did\n  not change, only who paid first.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "3-dial-b-build-cost-how-rich-a-ship-the-empire-can",
+        "title": "3. Dial B - build cost: how rich a ship the empire can afford to lose",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          5048,
+          7782
+        ],
+        "textSha256": "a12331fafd9621de562c626b8ec6492bc2a9ba0ee8e3d31dddb50e84573d4877",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok7244_e3073e",
+      "kind": "resource-section",
+      "title": "4. The detune ladder",
+      "text": "## 4. The detune ladder\n\nThis is the point of the switches. The designs are efficient on purpose, and an\nefficient line can end up *too* efficient: the player stops having to choose, stops\nlosing ships, and stops caring. The knob is the answer, and it moves in both\ndirections on the same words.\n\n| setting | Dial A | Dial B | when |\n|:--|:--|:--|:--|\n| **Lean** | detour 0, no branch, no bridge | every rung Lean | \"too easy / boring\", or a race whose concept is numbers |\n| **Script** | the schedule in section 2 | House, one Gilded at the top | the default the line is built to |\n| **Rich** | one branch per band, bridges everywhere | House with two Gilded rungs | \"we want more variety, we can afford it\" |\n| **Gilded** | detour at the cap | every rung Gilded | a showcase line, not a playable one |\n\nHow to answer a complaint, in one step:\n\n- **\"It's too hard.\"** Drop the *rungs the player is stuck at* one posture (House ->\n  Lean) and give that band a bridge design on the hull already owned. Do not touch the\n  rest of the line: the player is not stuck at rung 3 and rung 14 at the same time.\n- **\"It's too easy / I'm bored.\"** Move the band up one posture and add the second\n  gun family there. Never raise research cost to create difficulty - that only makes\n  the wait longer, which is the failure mode this whole spec exists to avoid.\n- **\"It's tedious.\"** That is not a dial. It is too many designs at one bill, or a\n  role nobody fields; cut designs, do not re-tune them.\n\nBoth complaints are answered in the same two numbers per rung - research bill and\nbuild bill - so the fix is always a table edit, never a redesign.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "4-the-detune-ladder",
+        "title": "4. The detune ladder",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          7784,
+          9419
+        ],
+        "textSha256": "1ada28c1125d0b16adefe9d8d37a4fcd24a6e6c3bfe7bf573a79478d0bfb14ce",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok7246_0e9a5d",
+      "kind": "resource-section",
+      "title": "5. What the dials are not",
+      "text": "## 5. What the dials are not\n\n- **Not the tech prices.** `ChangeResearchCostBasedOnSize` (threshold 3,000, x2 over)\n  and the `TotalPopBillion` hull gate are the mod's. We choose *which* nodes, not what\n  they cost.\n- **Not the race traits.** `ShipCostMod`, `ProductionPace` and the free root techs are\n  race data. A race that cannot afford the House posture needs a Lean line, not a\n  cheaper module.\n- **Not the picker.** Line focusing and `DisableShipPicker` decide *which* design is\n  chased; they never decide what it carries. A bad order is a design-set bug.\n- **Not flavour text.** The posture words are a design instruction: \"Lean\" means a\n  specific filler, a specific engine grade, and a specific number of hardpoints.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "5-what-the-dials-are-not",
+        "title": "5. What the dials are not",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          9421,
+          10150
+        ],
+        "textSha256": "d3c421fbe7a17cbfbff1922cff243ada311dd46335625cebe5676d3909e86403",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok7247_db5c2a",
+      "kind": "resource-section",
+      "title": "6. The Klingon line against the dials",
+      "text": "## 6. The Klingon line against the dials\n\nFindings, not fixes - each is a table edit in `klingon-line-groups.md`'s source:\n\n1. **G2 -> G3 is the one real jump** (1,010 -> 4,800, D7 hull 4,400 first). The fix is\n   the bridge rule: the D7 rung must ship a complete D7 (guns already paid at G0d/G2),\n   not a hull refit waiting for the G4/G5 armament.\n2. **G4b Rook is a rich ship at a poor rung** (build 1,071 against a 820 bill). Lean or\n   move it: a 1,071-credit ship at rung 4b is the wrong side of the concept. (Cut on\n   2026-12-01 - 7.1.)\n3. **G13c/G14 are Gilded in a House line** (build 7,887 and 8,703 against 5,860 and\n   5,100). Fine as the showcase pair, but then G13b and G15 must be Lean.\n4. **G11a Hive is 5,129 of build for one design** and 11,300 of its research is a dead\n   carrier branch. Off the line until a Klingon wing exists, per the carrier finding.\n5. **The dead-end list is Dial A's real bill:** G1 360 (`WarpTheory` + `FigateEngines`),\n   G1a 600 (`ShipboardAssault`), G2 600 (`Corvettes_2`), G4 530, G4b 820, G6 1,740,\n   G8 2,000, G11a 11,300, G11b 2,150, G13b 2,501. `FigateEngines` is also the bomb-bay\n   gate, so the G1 dead end becomes a **bomber rung** at zero new research - the\n   cheapest Dial A fix on the board.\n6. **Bomber placement is G1-G3, not late.** The bay is free once `FigateEngines` is\n   bought, lockers come with `SpaceWeapons`, and a bomber must sit *just above* the\n   combat ship of its rung in bill so the cheapest-bill picker does not make it the\n   default pick. Cell budget on the hulls already on the line: B'rel 48 cells, 4 bays\n   + 4 small lockers = 20 cells; D7 262 cells, 8 bays + 8 lockers = 40 cells.\n\nRead the two bills together before adding anything: a rung is affordable when its\nresearch bill is a step and its build bill is a ship the empire can lose.\n\n**Built 2026-12-01: the bomber rungs, and what they cost.** Two designs, both\n`Restrictions O` bays over as many cells as their hull can power:\n\n- **G1b BOMBER - `LLM-B'rel Bomber mk1`** (corvette, 48 cells). Three 2x2 bays, three\n  small lockers, one solar + one reactor, fighter shield, plastic plate. Build **167**,\n  research **410** (0.41, Lean). The 410 is not the bay: `NuclearBombBay2x2` is 360\n  (`FigateEngines`), already paid at G1. It is `Ace Training` (410), the gate on\n  `CombatEngine_2x1`, the only engine that draws no power and so the only one that can\n  fill this hull's aft row. It is a bridge, not a detour - G2 and G3 need the same node.\n- **G3b BOMBER - `LLM-D7 Bomber mk1`** (frigate, 262 cells). Eight 2x2 bays, eight\n  small lockers, four interceptors, one 1KW shield, free steel plate. Build **561**,\n  research **0** - every node is already on the line by G1b. A genuinely free rung.\n\nLine total did not move: **130,691 over 34 groups / 36 designs** (was 32/34). G2's\nmarginal fell 1,010 -> 600 because the bomber rung now pays `Ace Training`; G1's dead\nend fell 360 -> 140 because the bay uses `FigateEngines`. After the retune in 7.1 the\ncounts are 33 groups and 35 designs, for the same 130,691.\n\nTwo lessons from the hulls, both power:\n\n- A bay pair stacked without a plant between them goes dark - a reactor lights one\n  strip, not a column. The D7 rake is four pairs with a `PowerSolar` between each.\n- A plant cannot go on an engine mount, so the B'rel's bottom row (y8, all E) can only\n  be lit by a module that fairly straddles it. Every 1x1 engine there is dropped as an\n  unlit stub; `CombatEngine_2x1` is the only engine that covers the row, and that is\n  where the 410 comes from - a hull constraint showing up as a research cost.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "6-the-klingon-line-against-the-dials",
+        "title": "6. The Klingon line against the dials",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          10152,
+          13751
+        ],
+        "textSha256": "a043c7ef1acfa35152f892aa07ca7ec1fd35175060338adfc883f80b5244854b",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok7248_4ee17e",
+      "kind": "resource-section",
+      "title": "7. The line, labelled (2026-12-01)",
+      "text": "## 7. The line, labelled (2026-12-01)\n\n`scripts/stsa/build-bill.py --md` prints this table: build bill per design (module sum, before\nNaval Tradition), the rung's research marginal, and the posture the two numbers imply.\n**35 designs, build 79,155**; the research column sums to 134,031 only because the two\ntwo-ship rungs (G6 1,740, G10 1,600) count their bill twice - the line is still\n**130,691 over 33 groups**. Reworked 2026-12-01: Rook cut, the two hull-payers made\ncomplete, Sentinel and Rampage brought back to House (section 7.1).\n\n| rung | ship | research | build | b/r | posture | note |\n|:--|:--|--:|--:|--:|:--|:--|\n| G0 BARE | B'rel Ember mk1 | 0 | 144 | - | **Lean** | the free starter |\n| G0a SHIELD | D12 Buckler mk1 | 350 | 187 | 0.53 | **House** | |\n| G0b ARMOUR | D12 Rampart mk1 | 450 | 241 | 0.54 | **House** | |\n| G0c FLAK | D12 Flak mk1 | 520 | 199 | 0.38 | **Lean** | |\n| G0d STING | D12 Sting mk1 | 710 | 235 | 0.33 | **Lean** | |\n| G1 SABRE | Riskadh Sabre mk1 | 1,310 | 945 | 0.72 | **House** | |\n| G1a TROOP | D10Riskadh Legion mk1 | 1,100 | 573 | 0.52 | **House** | |\n| **G1b BOMBER** | **B'rel Bomber mk1** | **410** | **167** | **0.41** | **Lean** | bridge node |\n| G2 TORCH | Komo Val Torch mk1 | 600\\* | 812 | 1.35\\* | **House**\\* | \\*own 1,010 = 0.80 |\n| **G3 K'TINGA** | **D7 K'tinga mk1** | **4,800** | **2,752** | **0.57** | **House** | rebuilt 2026-12-01 |\n| **G3b BOMBER** | **D7 Bomber mk1** | **0** | **561** | **-** | **Lean** | free rung |\n| G4 BIRD | Plasma Bird mk4 | 890 | 137 | 0.15 | **Lean** | |\n| G5 BLAZE | SuQ'Jagh Blaze mk1 | 1,220 | 849 | 0.70 | **House** | |\n| G6 PURPLE | B'rel mk1 / Plasma Bird mk3 | 1,740 | 157 / 147 | 0.09 | **Lean** | |\n| G7 MISSILE | D4 Missile Bird mk1 | 2,820 | 143 | 0.05 | **Lean** | now pays `MissileTurret` |\n| G8 PREDATOR | D4 Predator mk1 | 2,000 | 357 | 0.18 | **Lean** | |\n| G8b HARRIER | D7 Harrier mk1 | 4,920 | 1,318 | 0.27 | **Lean** | tech-payer, no guns |\n| G9 BLUE | Plasma Bird mk2 | 2,880 | 130 | 0.05 | **Lean** | |\n| G10 KVORT | K'vort mk1 / Plasma Bird mk1 | 1,600 | 595 / 161 | 0.37 | **Lean** | |\n| **G10a SENTINEL** | **D7 Sentinel mk1** | **1,500** | **1,003** | **0.67** | **House** | leaned 2026-12-01 |\n| G10b ANVIL | D7 Anvil mk1 | 2,650 | 1,564 | 0.59 | **House** | |\n| G10c AEGIS | D7 Aegis mk1 | 8,600 | 779 | 0.09 | **Lean** | same job, done lean |\n| G11 HAMMER | D7 Hammer mk1 | 2,860 | 1,796 | 0.63 | **House** | |\n| G11a HIVE | C9 Hive mk1 | 17,800 | 5,129 | 0.29 | **Lean** | off-line |\n| G11b WARDEN | Kron Warden mk1 | 6,450 | 3,378 | 0.52 | **House** | |\n| G12 KRON | Kron Warhammer mk1 | 0 | 4,540 | - | - | free refit, all build |\n| G13 BLOODWING | Fek'Lhr Bloodwing mk1 | 4,000 | 2,697 | 0.67 | **House** | |\n| G13a BLOODWING2 | Fek'Lhr Bloodwing mk2 | 6,860 | 2,904 | 0.42 | **Lean** | |\n| G13b IRONCLAD | Qeh'Ral Ironclad mk1 | 13,601 | 7,899 | 0.58 | **House** | complete hull-payer |\n| G13c VANGUARD | Qeh'Ral Vanguard mk1 | 5,860 | 7,887 | **1.35** | **Gilded** | shared-node reading, 7.1 |\n| G14 TALON | Qeh'Ral Iron Talon mk1 | 5,100 | 8,703 | **1.71** | **Gilded** | the showcase |\n| **G15 RAMPAGE** | **C9 Warblood Rampage mk1** | **7,520** | **7,410** | **0.99** | **House** | trimmed 2026-12-01 |\n| G16 WARBRINGER | Negh'Var Warbringer mk1 | 19,570 | 12,656 | 0.65 | **House** | |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "7-the-line-labelled-2026-12-01",
+        "title": "7. The line, labelled (2026-12-01)",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          13753,
+          17068
+        ],
+        "textSha256": "6fd8230f9ee29bf091fc4e1b90ebfa7cfe22908937d19010e5c98fcd723a52e9",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok724b_432b6a",
+      "kind": "resource-section",
+      "title": "What the labels say",
+      "text": "### What the labels say\n\n1. **One Gilded rung is left, and it is the one the rule allows.** Talon 1.71 is the\n   line's best record (10W 2D 0L) and the ship the empire fields after winning the\n   research race. Torch and Vanguard still read over 1.0, but both are the shared-node\n   artifact in section 3 rather than luxury: Torch is 0.80 against its own 1,010, and\n   Vanguard 0.25 against its own 31,730.\n2. **The Lean middle is correct, not a gap.** Fifteen of the 35 read under 0.5, and\n   three more have no ratio at all, because the G4-G10 band is refits of hulls already\n   paid for - 137, 130, 143 build on bills of 890-2,880. That is the Klingon concept\n   working: cheap ships, many of them.\n3. **Both hull-payers are complete ships now.** K'tinga is 2,752 on a 4,800 bill (0.57)\n   with eighteen Mk1 photon tubes and four cannons at 100% fill; Ironclad 7,899 on\n   13,601 (0.58) already carried six heavy photons, four tri-tubes and three PD. The\n   earlier audit called the Ironclad unarmed and it never was - see 7.1.\n4. **A zero-research rung has no ratio.** G12 Warhammer is 4,540 build for no new\n   research - the line's reward for reuse. G3b Bomber is 561 for the same reason.\n   Neither is Lean or Gilded; they are the line paying out.\n5. **The line is still cheap in the lab and dear in the yard at the top.** 79,155 build\n   against 130,691 research (0.59) for the whole line, but the top rung is 12,656 build\n   on 19,570 - which is what section 1's band table said it would be.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-labels-say",
+        "title": "What the labels say",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          17070,
+          18570
+        ],
+        "textSha256": "0c658d4c251a736f17a410b607f8217f88430d2bfaa457b387353041678c089b",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok724c_658a67",
+      "kind": "resource-section",
+      "title": "7.1 What the retune changed, and what it refused",
+      "text": "## 7.1 What the retune changed, and what it refused\n\nThe section 7 list, applied on 2026-12-01. Two builds changed, one design cut, one\nrequest refused with the reason.\n\n| rung | ship | was | now | change |\n|:--|:--|--:|--:|:--|\n| G3 K'TINGA | `LLM-D7 K'tinga mk1` | 814 (0.17 Lean) | **2,752 (0.57 House)** | rebuilt: 18 Mk1 photon tubes + 4 cannons, 100% fill |\n| G4b ROOK | `LLM-SuQ'Jagh Rook mk1` | 1,071 (1.31 Gilded) | **cut** | dead-end node *and* Gilded ship |\n| G10a SENTINEL | `LLM-D7 Sentinel mk1` | 1,625 (1.08 Gilded) | **1,003 (0.67 House)** | one 10KW cell, one tri-tube |\n| G15 RAMPAGE | `LLM-C9 Warblood Rampage mk1` | 7,726 (1.03 Gilded) | **7,410 (0.99 House)** | two dead `AdvAmplifier` removed |\n| G13c VANGUARD | `LLM-Qeh'Ral Vanguard mk1` | 7,887 (1.35) | **unchanged** | refused - see below |\n\n**Rook, cut.** The 820 did not leave the line: `MissileTurret` is in the Missile\nBird's own chain, so G7's marginal rose 2,000 -> 2,820 and the total stayed 130,691.\nWhat left is a 1,071-credit cruiser at rung 4b and the group itself - the line is 33\ngroups and 35 designs, not 34/36. `MissileTheory` (380, G1) still opens missiles; the\nturret is now bought at the rung that mounts it, which is where it belongs.\n\n**Sentinel, leaned.** It carried four tri-tube bays and two 10KW cells, `def 583K`, for\n1,625 on a 1,500 bill - a Gilded ship at a defensive rung, while the Aegis does the same\njob at 779. One cell and one bay is 1,003 (0.67): still a ship with a gun, no longer the\nrichest thing below the Anvil.\n\n**Rampage, trimmed.** The 384 was two `AdvAmplifier` at 192 each, and `design-bill.py`\nflags the module `DEAD` - no tech in the content unlocks it. Removing them bought\nnothing and cost nothing; the eight cells became crystal plate, 7,726 -> 7,410 (0.99).\nThat is a better fix than treating 1.0-1.05 as House, because the module was dead.\n\n**Vanguard, refused.** The list asked for ~5,500 (0.94). It cannot be done without\nmaking the line worse. G13b Ironclad is the same hull, the same canopy, the same\nbioplate and the same 2x armored cells, and it builds **7,899**; a 5,500 Vanguard would\nbe the weaker ship at the deeper rung, bought for 5,860 of new research. The Vanguard's\nonly difference from the Ironclad is the Mk2 tube (243 against 230 - thirteen credits a\ntube), and its job is to pull `HeavyPhotonTorpedo_Mk2` forward so the Talon's step is\n5,100 instead of 11,960. Its 1.35 is the section 3 artifact in its purest form: the\nIronclad pre-paid the hull and almost every node, so the marginal it is divided by is\none node. Read against its own closure it is **0.25**. Leave it, and read the pair -\nIronclad 0.58 against its 13,601, Vanguard 7,887 - as House.\n\n**The hull-payers.** The K'tinga was the real defect: 814 build on a rung that pays\n4,400 for the D7 hull, with two photon tubes and four cannons on a 262-cell hull. It is\nnow a complete D7 - eighteen tubes down the neck and out along the wings, four cannons\nat the wing roots and stern tips, 100% fill, 0 errors - at 2,752, House. Two details:\nthe plate stays **steel**, not laminate, because laminate's +10% hp/cell (1,791 against\n1,628) is not worth pulling `Advanced Materials` into the closure and moving the group\nkey 1,520 -> 1,970, which would sort the D7 rung after the Bird; and the neck's six\n`BosonTransmiter` relays are what gives the bow its power (radius 4), which is also why\nthe group still buys `WirelessPower` (400) as the Bird's bridge.\n\nThe Ironclad needed nothing. It carries six `Kling_HeavyPhotonTorpedoMk1`, four\ntri-tube bays and three PD mounts - thirteen weapons in the flight log, 5,199,996 hull\npoints, 895 placements into 1,180 of 1,188 cells. The audit's \"no gun\" and its\n`0W 2D 0L` were two different mistakes: the first was wrong about the file, and the\nsecond is two 60-second standoffs against the Vanguard and the Talon, not an unarmed\nship. Its 0.58 was already House.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "7-1-what-the-retune-changed-and-what-it-refused",
+        "title": "7.1 What the retune changed, and what it refused",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          18572,
+          22479
+        ],
+        "textSha256": "78307b2f9c606426600e11166e999bb2146f7e5f0ddf95ee9aa092982e796e48",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok724e_cd31a9",
+      "kind": "resource-section",
+      "title": "Flown, 2026-12-01",
+      "text": "### Flown, 2026-12-01\n\n`records/retune.txt`, tags `rt-`: 16 flights, two installs, 90 s cap, both directions,\nagainst the group before and after each ship on the line and the mod's own designs at the\nsame bill. Records are this batch only - the older figures were built from different\nopponents, so they are not a before/after of the same test.\n\n| ship | this batch | was (old build) | opponents |\n|:--|:--|:--|:--|\n| K'tinga | **6W 0D 0L** | 1W 5L | Kulrathi-Pitsaw MK1, Opteris-Soldier mk1, Plasma Bird mk4 |\n| Sentinel | **0W 0D 4L** | 1W 1L | K'vort mk1, Anvil mk1 |\n| Rampage | **2W 0D 4L** | - | C9Warblood mk1, Romulan-Rom-Hveik mk2, Iron Talon |\n\n**The K'tinga's rebuild is the batch.** It ends at 98-100% health in all six flights, and\nits opponents end at 8-34%: a 4,400-credit hull finally carries a ship worth it.\n\n**The Sentinel's lean made it worse, and that is the finding.** It lost all four flights,\nboth directions against both neighbours, where the 1,625 build went 1-1. On 262 cells the\n622 credits of hull points were doing the fighting, not the gun - the Aegis argument (same\njob at 779 with a canopy) does not survive the D7's small hull, because the canopy is what\nthe 1,625 bought. Reverting the lean is the open question on this rung; leaving it means\nthe line has one Lean rung that loses to both of its neighbours, which is acceptable only\nif it is deliberately the cheap step.\n\n**The Rampage lost nothing by losing the dead module.** 2W 4L against three opponents: the\nRomulan cruiser at 100% both ways, the mod's own C9 both ways, and the Talon a rung above\nby five points each way. Deleting two `AdvAmplifier` removed 384 of build and no weapon,\nso the change cannot show in a flight record - and does not.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flown-2026-12-01",
+        "title": "Flown, 2026-12-01",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          22481,
+          24218
+        ],
+        "textSha256": "3544f73b7823da1596d515e5ad220b5b57469df5a7607f346ce03ab9d0c85e65",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok724f_d4dcaa",
+      "kind": "resource-section",
+      "title": "Evolved, 2026-12-01 (the two losers rebuilt)",
+      "text": "### Evolved, 2026-12-01 (the two losers rebuilt)\n\n`records/evolve.txt` (tags `evo-`), plus a second pass on the Rampage's stance (`evo2-`).\nTwelve flights, both directions, 90 s cap, same installs as the retune. The ships were\nrebuilt, so this is a different design, not a re-roll.\n\n| ship | retune | evolved | what changed |\n|:--|:--|:--|:--|\n| Sentinel | 0W 0D 4L | **2W 0D 2L** | one tri-tube -> four, one 10KW cell -> two, one cockpit -> three |\n| Rampage | 2W 0D 3L | **2W 2D 0L** | Bridge + second cockpit, `ShortRange` |\n\nThe Sentinel now beats the K'vort (6,320) in both directions at 100% health and loses only\nto the Anvil (8,350), the rung above it. The flight log for the old lean build explains the\nwhole result: against the Anvil it fired **two tri-tube shots and dealt zero damage**, so it\nwas a 262-cell shield cell with a gun bolted on. The rebuild keeps the group key at 8,190\n(the Bridge would have cost `FrigateConstruction` 380 and pushed the key past the Anvil's\n8,350, which is why it has three cockpits instead), and costs 1,604 build, House.\n\n**The Rampage's failure was command and local power, not gunnery.** In both C9 flights\nevery weapon went silent at t~20 s while the ship still had 97% health. The module report\nis the evidence: the single 500-hp `Cockpit` died (a command module is a critical hit and\n`HasCommand` off means the engines go), and 90 of the 106 1x1 `NuclearReactorSmall` plants\ndied in the same volleys - power in this game is radius-local, so the surviving guns lost\ntheir plants even though the reactor count was \"redundant\". A `Bridge` (2,700 hp, +6\naccuracy, 380 research that every later capital reuses) plus a second cockpit fixed the\nsilence: the same six disruptors went from 24 shots to 90-115 and from 0.5M damage to\n1.2-2.0M.\n\nClosing to `ShortRange` is the second half. The four `auto_turets_mk4` are 7,000-range\nguns and an `Artillery` ship stands off at 12,600, so they had **never fired**; at\nShortRange they fired 144-320 shots for 271-611K. The result is 2W 0D 0L against the Talon\n(14,781, 3,500 research above the Rampage) and two draws against the mod's own C9 (rung\n12,150, bill 147,540 against our 114,480) - both 90 s timeouts with the two ships inside\nfive points of each other, where before it lost both.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "evolved-2026-12-01-the-two-losers-rebuilt",
+        "title": "Evolved, 2026-12-01 (the two losers rebuilt)",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          24220,
+          26497
+        ],
+        "textSha256": "baead24b321007f25926e9efc99e45e5c56f9c90aa81fc7f14b831adb80c190e",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok724h_c12ffd",
+      "kind": "resource-section",
+      "title": "The Rampage's power core, 2026-12-01",
+      "text": "### The Rampage's power core, 2026-12-01\n\n`records/c9-power.txt` (tags `evo5-`), four flights, the same two opponents the evolution\npass flew. Revision 4 fixed the command module and the stance; it still lost 90 of 106\nreactors, because the cell that lights a muzzle band was `NuclearReactorSmall` - 57 flow,\n200 hp. `AntiMatter` (3,950 through its closure) unlocks `small_antimatter_reactor`: the\nsame 1x1 inner cell at 110 flow, 300 store, 1,200 hp and radius 5 instead of 3, so the whole\nfix is one filler swap. Measured on the compiled design: **flow 6,875 -> 12,440, reactor\nhit pool 105,880 -> 210,880**, build 7,520 -> 7,932, bill 50,490 -> 54,440.\n\nNothing goes dark now - every flight ends with the Rampage holding 95k-163k power, and it\ntook the Talon 2-0 again. Against the mod's own C9 (rung 12,150, bill 147,540 against our\n114,480) it is ahead on score in one direction (77% / 61% at the 90 s cap) and loses its\ncommand module in the other, so that matchup is still a draw at best. The power core bought\nthe ship's own systems, not a win over a hull that costs 137,000 more to put in space.\n\nOne side effect worth recording: 54,440 is **180 over the Warbringer's 54,260**, so the\ngroup table's bill order now prints G15 after G16. Labels are permanent; the order is the\nbill's.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-rampage-s-power-core-2026-12-01",
+        "title": "The Rampage's power core, 2026-12-01",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          26499,
+          27790
+        ],
+        "textSha256": "e44bd0857473cb22d4720aa82d4492d4bfb432724825a46fda5d302562df37ce",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok724i_19746f",
+      "kind": "resource-section",
+      "title": "7.2 The StarFleet Excelsior block, 2026-12-01",
+      "text": "## 7.2 The StarFleet Excelsior block, 2026-12-01\n\nThe first place the two dials were read on a race other than the Klingons, and the result\nis the opposite of the Klingon pattern. The Fed hull is expensive in the lab and cheap in\nthe yard, so **the same 450-cell cruiser is House at every step**, and the last one is Lean\nbecause its rung runs away from its build:\n\n| design | rung | build | build / rung | posture | what the step buys |\n|---|---:|---:|---:|:--|:--|\n| Halberd | 1,380 | 2,917 | 2.11 | Gilded | the hull, the rake, two lances |\n| Rampart | 4,260 | 3,532 | 0.83 | House | bioplates, 3.86M hull points |\n| Aegis | 4,260 | 3,368 | 0.79 | House | six 360-degree arrays |\n| Sentinel | 4,260 | 3,471 | 0.81 | House | six interceptors |\n| Shield | 5,200 | 3,678 | 0.71 | House | four armoured 4x4s |\n| Phalanx | 10,700 | 3,850 | 0.36 | Lean | two canopy shields |\n\nThe dial says what the flights said: the Halberd is the only Gilded ship in the block and\nit is the one that arrived with a 6-0 record, because the hull and the rake were all\npurchased at once. Every later step is a swap on the same cells - plate for plastic,\narrays for arrays, interceptors for empty rim - so the build bill barely moves (2,917 to\n3,850, +32%) while the research bill goes 1,380 to 10,700 (+675%). That is a **research\ndial at work, not a build dial**: the Federation's difficulty is the wait, not the yard\nbill, and a detune of this line should buy fewer cells on the same hull, never a dearer\nmodule.\n\nThe Phalanx being Lean is the honest reading of a 10,700 rung on a 3,850 build: it is a\ngate to the Akira, and it flew like one (0W 2D 1L). Do not gild it to compensate - the\nKlingon lesson and the Fed flights agree that the last 5,500 of research does not buy a\ngun on 450 cells.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "7-2-the-starfleet-excelsior-block-2026-12-01",
+        "title": "7.2 The StarFleet Excelsior block, 2026-12-01",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          27792,
+          29568
+        ],
+        "textSha256": "2b196aa38cf4fc46ab2bcce3e86d55bea180c124f43784a82286a5606a50b85c",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok724k_17aeda",
+      "kind": "resource-section",
+      "title": "7.3 The Akira Spear, and the two power rules, 2026-12-02",
+      "text": "## 7.3 The Akira Spear, and the two power rules, 2026-12-02\n\n| design | rung | build | build / rung | posture | what the step buys |\n|---|---:|---:|---:|:--|:--|\n| Akira Spear | 10,700 | 5,061 | 0.64 | House | 642 cells, eight Mk2 tubes, six arrays, powered nacelles |\n\nTwo rules came out of the first Fed battleship, and both are about power, not guns.\n\n**1. A detached nacelle needs a relay, and `BosonTransmiter` already is one.** The\nmodule is 1x1, radius **4**, `Restrictions IOE`, 10 draw, 8 build - a wireless power\nplant, so it may stand on an engine cell and radiate into a column that no reactor can\ntouch. Relays light each other, so a chain carries power the length of a nacelle: an\narena probe with a solar-fed relay on one side and a four-relay chain on the other came\nback with **every module `Powered=True`** and the thrust the model predicted. The packer\nnow solves the lit set as a fixed point (`power_lit()`) and places relays where no plant\nreaches; before that it dropped the mounts instead. **Any hull with detached E columns is\na relay job, not a hull to skip.**\n\n**2. Power draw is a design constraint the dial does not show.** The finished Spear's\nfirst flight did zero damage with `Power` at 0: flow 2,601 against a 5,189 draw, and\n**3,600 of that draw was four canopy blocks at 900 each**. Two changes fixed it - the rear\ncanopy pair became 1KW cells (12,665 hp for 45 power, against 100,556 hp for 900) and the\nplant became `small_antimatter_reactor` (110 flow and 300 store for one cell, the same\nswap the C9 Rampage needed) - and the ship went to flow 7,476 / store 20,100 / draw 3,834,\nending every flight with the plant full. The Klingon 4x4 shield draws 300 for 34,485 hp;\nthe Fed canopy draws 900 for 6x that, and a hull that mounts four of them is choosing\nbetween a shield wall and a battery. **Budget the draw before the flight, not after a\nzero-damage duel.**\n\nOn the dial, the Spear is House at 0.64: 10,700 of research on a 5,061 build, the first\nFed ship where the research bill and the yard bill move together. It is also the first\nFed step that beats the Klingon line at its own bill (2-0 over the Kron Warhammer and the\nC9 Hive at 100% health), which is what a 0.64 is supposed to look like on a 642-cell hull.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/line-variance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "7-3-the-akira-spear-and-the-two-power-rules-2026-1",
+        "title": "7.3 The Akira Spear, and the two power rules, 2026-12-02",
+        "concept": "concept:file:skill__references__mods__stsa__records__line-variance.md",
+        "span": [
+          29570,
+          31824
+        ],
+        "textSha256": "4aaf56d0f6bd19791f5f0ce84c481e098ba7a5ca8599e94d0b816569de17b4ae",
+        "fileSha256": "afa1db0a28884272844da802d718dc9ac959e4b9fb0feaa6875d96ae818b869f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/line-variance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok724l_360036"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__line-variance.md"
+        }
+      ]
+    }
+  ]
+}

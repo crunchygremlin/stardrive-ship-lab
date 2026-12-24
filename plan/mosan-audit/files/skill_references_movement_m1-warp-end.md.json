@@ -1,0 +1,84 @@
+{
+  "file_path": "skill/references/movement/m1-warp-end.md",
+  "file_node": {
+    "id": "n_mxok6jbr_61462e",
+    "kind": "resource-file-graph",
+    "text": "skill/references/movement/m1-warp-end.md as graph nodes (1 nodes, coverage 100%).",
+    "meta": {
+      "path": "skill/references/movement/m1-warp-end.md",
+      "sha256": "1b99bc0b0a7bdf1ede63f31b30e4c3f559b2f3aa7a0b196b58062d8a3ea6c33e",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 100,
+      "coveredChars": 9753,
+      "nodes": [
+        {
+          "id": "n_mxok6jbi_1c9163",
+          "key": "content",
+          "title": "skill/references/movement/m1-warp-end.md",
+          "kind": "resource-section",
+          "textSha256": "acf7b6f09b0bb0ff37036b86e1ae773d0c9e414fd867273012b8830758c84430"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6jbi_1c9163"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6jbi_1c9163"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/movement/m1-warp-end.md"
+      }
+    ]
+  },
+  "section_count": 1,
+  "sections": [
+    {
+      "id": "n_mxok6jbi_1c9163",
+      "kind": "resource-section",
+      "title": "skill/references/movement/m1-warp-end.md",
+      "text": "# M1 - where a warp step stops\n\nmechanism: M1\nstatus: measured\ntopic: warp-end\n\n**Engine:** a warp step does not run to the ordered position and then brake. The step is clipped\nwhere it crosses a boundary, and the ship is put down at the crossing point\n(`Ship_Game/Ships/Ship_Warp.cs:93-115`, `LeaveWarpWhereTheStepCrosses`).\n\n```csharp\nfloat well       = System != null && !Loyalty.WeAreRemnants\n                   ? System.GravityWellEntry(this, stepStart, stepEnd) : 2f;\nfloat exitCircle = AI.WarpExitRadius > 0f\n                   ? stepStart.SegmentCircleEntry(stepEnd, AI.WarpExitPos, AI.WarpExitRadius) : 2f;\nfloat t = well < exitCircle ? well : exitCircle;\nif (t > 1f) return;                       // the step crossed nothing: stay in warp\nPosition = stepStart + (stepEnd - stepStart) * t;\nHyperspaceReturn();\nif (well <= exitCircle)                   // put down by the well, not by its own exit circle\n    SetWarpInhibited(InhibitionType.GravityWell, secondsToInhibit: 1f);\nif (Velocity.Length() > MaxSTLSpeed)\n    Velocity = Velocity.Normalized() * MaxSTLSpeed.Clamped(0, MaxSubLightSpeed);\n```\n\n**Trigger.** Two boundaries, the first one wins:\n\n- **the gravity well** - `SolarSystem.GravityWellEntry` (`Ship_Game/Universe/SolarSystem.cs:383-397`)\n  takes the nearest entry over every planet in the system, `a.SegmentCircleEntry(b, planet.Position,\n  HoldingWellRadius(planet, ship))`. Radius is `Universe.P.GravityWellRange * (1 + ln(Scale)/1.5)`\n  (`Ship_Game/Universe/SolarBodies/SolarSystemBody.cs:361`), so a big planet holds a big well.\n- **its own exit circle** - `ShipAI.WarpExitPos` / `WarpExitRadius`\n  (`Ship_Game/AI/ShipAI/ShipAI.Movement.cs:464-497`), set with the warp order: the ship leaves warp\n  a little short of the target instead of at it.\n\nWhichever boundary is nearer wins, and **being put down by the well inhibits warp for 1 s** - a ship\nthat lands on a hostile well edge cannot immediately re-jump, which is what makes a well a wall.\n\n**After the step.** `HyperspaceReturn` (`Ship_Warp.cs:70-89`) clears `IsSpooling`, sets\n`engineState = MoveState.Sublight` and calls `UpdateVelocityMax()` - the ship is a sublight hull\nfrom that instant, with its own `MaxSTLSpeed`, not the warp speed. The stop margin is\n`WarpOutDistance => 3200f + MaxSTLSpeed * 3f` (`Ship_Warp.cs:39`): a hull that cannot slow in that\ndistance overshoots its slot.\n\n**A well that does not hold.** `HoldingWellRadius` (`SolarSystem.cs:405-411`) returns **0** - no\nwell at all - when the ship is inside a **friendly projector range** and the planet is not at war\nwith it and not inhibiting. That is how a fleet flies through its own system without being dragged\nout of warp, and it is why \"the enemy's well\" and \"a well\" are not the same thing.\n\n**Inhibition, checked every frame while warping** (`Ship_Warp.cs:145-180`):\n\n| source | duration | test |\n|---|---:|---|\n| global event | 5 s | `Universe.Events.ActiveEvent.InhibitWarp` |\n| unfriendly gravity well | 1 s | `IsInhibitedByUnfriendlyGravityWell` |\n| enemy ship | 5 s | `IsInhibitedFromEnemyShips` - an active, non-dying inhibitor within `InhibitionRadius` |\n\n**Readiness - the gate before a jump exists at all.** `WarpStatus` has exactly three values\n(`Ship_Game/Ships/ShipEngines.cs:8-20`, with a warning not to add more):\n\n- `GetWarpReadyStatus` (`:71-87`): engines disabled, ship inactive, **inhibited**, or\n  `MaxFTLSpeed < 1` -> `UnableToWarp`; already warping -> `ReadyToWarp`; recalling fighters ->\n  `WaitingOrRecalling`; `!IsWarpRangeGood(10000)` -> `UnableToWarp`.\n- `GetFormationWarpReadyStatus` (`:100-158`): launching -> wait; in warp or cannot take fleet orders\n  -> ready; **already within `AtFinalFleetPos` = 1 000 m of its own slot -> ready** (so the rest of\n  the fleet is released); `RotateToFaceMovePosition` -> \"Turning\"; `MakeFinalApproach` -> \"Final\n  Approach\"; `MoveToWithin1000` -> ready only when facing the thrust target within\n  `RadMath.Deg10AsRads`, else \"Precision Turning\". The comment in that block says it plainly: too\n  tight an angle and formation warp never fires.\n\n**The fleet gate.** `Fleet.Update` (`Ship_Game/Fleets/Fleet.cs:3304`) sets\n`ReadyForWarp = totalWarpSurface > 0 && readyWarpSurface >= totalWarpSurface * 0.95`\n(`WarpReadySurfaceRatio`, `Ship_Game/ShipGroup.cs:581`). It is **surface-weighted**, and ships\n`CatchingUpToFleet` are left out of both totals - a small straggler does not hold the body, and a\nbig one does.\n\n**Design levers.** A hull changes this with: a warp drive (`BaseCanWarp`, `MaxFTLSpeed`), the\nwarp-range test (`IsWarpRangeGood(needed)` = power duration at `MoveState.Warp` against\n`MaxFTLSpeed`, `Ship_Warp.cs:240-245`), engine count (`EnginesKnockedOut` -> `EngineStatus.Disabled`\n-> `UnableToWarp`), and cells that survive long enough to keep the engines alive. Speed itself is\n`MaxSTLSpeed` for the sublight leg; `LightSpeedConstant = 3000` is only the floor *while* warping\n(`Ship_Warp.cs:11-21`).\n\n**The gate refuses a class, not a ship.** The three refusal terms that matter for a fleet are\nmeasurable per hull, and one of them silently disables a whole design:\n\n- `owner.EnginesKnockedOut` is set whenever `Stats.Thrust <= 0f` or `Mass <= 0f`\n  (`Ship_Game/Ships/Ship_Movement.cs:255-262`); a hull with no engine modules is `EngineStatus.Disabled`\n  and can never contribute to `ReadyForWarp`, whatever else it carries.\n- **`!owner.HasCommand` disables the engines too** (`ShipEngines.cs:65`), and `HasCommand` needs an\n  `Active` **and Powered** command module (`ShipStats.cs:87`). Power is reachability, not a budget\n  (`Ship_PowerCalc.Recalculate`): a plant lights its footprint plus `PowerRadius` cells and only a\n  plant seeds a conduit, so a cockpit a few cells off the network is dark and the hull is\n  `EngineStatus.Disabled` with its thrust fully intact. This is the failure the billets actually\n  had - see the table below.\n- `!owner.IsWarpRangeGood(10000f)` refuses a hull whose **one jump** is under 10 km (M3).\n- `owner.MaxFTLSpeed < 1` refuses a hull with no warp drive at all.\n\n`ReadyForWarp` is surface-weighted, so one large hull that always refuses holds the whole body under\n0.95 while a fleet of small eligible hulls would have jumped.\n\n**Evidence.** Read from the checkout on 2026-12-05. The earlier approach flights were flown before the\nscenario had any gravity wells at all (see M2) and with hulls that could not pass the gate, so they\nmeasured neither the well nor the formation warp: on `fb_approach35` the fleet split into 5 hulls that\nmoved 28 km in 15 s and 5 that stayed, and on `fb_approach60` every hull crawled at\n`MaxSTLSpeed` (25.7 m/s) for 900 s with `state = AwaitingOrders`.\n\nMeasured with the gate logged (`fb_warpgate`, 2026-12-05, `spawnat=60000`):\n\n| hull | `MaxFTLSpeed` | warp power | one jump | thrust | `cmd` | `ReadyForFormationWarp` |\n|---|---:|---:|---:|---:|---|---|\n| FB B1 Flagship | 1 500 | 6 s | 9.0 km | 190 500 | **false** | `UnableToWarp` |\n| FB B2 Battery | 3 000 | 3 s | 9.0 km | 114 300 | true | `UnableToWarp` (range) |\n| FB B3 Screen | 1 500 | unlimited | unlimited | 863 600 | **false** | `UnableToWarp` |\n| FB B4 Flanker | 37 253 | unlimited | unlimited | 38 100 | true | `ReadyToWarp` |\n\nSix of the ten billet hulls are ineligible, so `ReadyForWarp` was false for all 900 s of `fb_form60`\nand the fleet never warped; only the four 310-cell Flankers (15 % of the surface) could. **The two\nDreadnoughts were not engine-damaged - they had 190 kN and 864 kN of thrust and `engines=Disabled`\nanyway**, because their cockpit was dark: the `FULL` prototypes in `Content/ShipDesigns/Prototypes`\nput the 1x1 `Cockpit` at (14,49) with the nearest powered conduit four cells away. The fault is in\nthe prototype, not in the harness - the unmodified `FULL Dreadnought kinetic shield Artillery` flies\nwith `cmd=false engines=Disabled` exactly like the billets built from it (3 flights, 2026-12-05).\n\n**The fix is one module, not a redesign.** A command module orthogonally next to a plant is powered\nby construction (plant `PowerRadius` 1), so `build_human_billet.py`'s `move_command_to_plant()`\nmoves the cockpit beside a reactor: B1 (15,4) and B3 (15,3), cost 0 and 1 armour cell. The jump\nbudget was the second half: the gate's 10 km is `PowerDuration(Warp) * MaxFTLSpeed`, and\n`MaxFTLSpeed` is multiplied by `WarpPercent` in flight (`Ship_Movement.SetMaxFTLSpeed`) - B1's paper\n12 km read **5.9 km** in the air, so it was still refused. One more reactor per centre hull turns\n`store / (draw - flow)` negative, which `PowerDuration` reports as `float.MaxValue`: the jump is then\ngated by the 10 km test, not the budget. B2's 2x2 warp engine (468 kN warp thrust) plus that reactor\nis the same fix from the other side.\n\n**After the fix the same fleet flies.** `fb_billetform60` (seed 3333, 60 km spawn, 900 s), all ten\nhulls `ReadyToWarp`: spool at t=2, **all ten in warp at t=4**, the body's width growing 6.9 km -> 37\nkm -> 45 km as the 18.6 km/s Flankers run away from the 1.5 km/s Dreadnoughts; the first hull is put\ndown on the well edge at 7.9 km by t=10 while the slow half is still 52 km out. The fleet's own\ngravity is one warp, not one arrival - the gate releases the body and each hull's speed decides\nwhere it lands (M3). Result: **7 of 10 hulls kept, all 36 defenders destroyed**, the fight starting\nwhen the last hulls arrive at 40 s.\n\n**Open.** (1) A leg length that keeps a mixed stock fleet together: see M3 - the gate releases the\nbody, then each hull's own budget and speed decide where it ends up. (2) Whether `ShipAI`'s\n`CatchingUpToFleet` exclusion is what should absorb the stragglers of a hop, rather than the whole\nfleet waiting; `Fleet.Update` excludes them from both totals, but nothing re-gathers them once the\nbody has moved on.",
+      "meta": {
+        "path": "skill/references/movement/m1-warp-end.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "content",
+        "title": "skill/references/movement/m1-warp-end.md",
+        "concept": "concept:file:skill__references__movement__m1-warp-end.md",
+        "span": [
+          0,
+          9753
+        ],
+        "textSha256": "acf7b6f09b0bb0ff37036b86e1ae773d0c9e414fd867273012b8830758c84430",
+        "fileSha256": "1b99bc0b0a7bdf1ede63f31b30e4c3f559b2f3aa7a0b196b58062d8a3ea6c33e",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m1-warp-end.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m1-warp-end.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jbr_61462e"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m1-warp-end.md"
+        }
+      ]
+    }
+  ]
+}

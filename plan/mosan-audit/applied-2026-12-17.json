@@ -1,0 +1,28 @@
+{
+  "dry_run": false,
+  "db": "/home/danny/Code/stardrive-ship-lab/.mosan/mosan.db",
+  "applied": [
+    {
+      "fix": "F1",
+      "action": "delete mentions edges",
+      "count": 80
+    },
+    {
+      "fix": "F3",
+      "action": "delete old nodify nodes (corrected)",
+      "nodes": 7,
+      "edges": 19,
+      "tags": 21,
+      "note": "first pass wrongly deleted 26 extra cordrazine-named sections; restored from backup then deleted only the 7 intended nodify IDs"
+    }
+  ],
+  "skipped": [
+    "F2 (path retarget)",
+    "F4 (add edges to no-edge nodes)",
+    "F5 (re-run graphify)",
+    "F7 (unlinked rules)",
+    "F8 (unlinked note-like)",
+    "F9 (proposals/questions)"
+  ],
+  "nodes_after": 1063
+}

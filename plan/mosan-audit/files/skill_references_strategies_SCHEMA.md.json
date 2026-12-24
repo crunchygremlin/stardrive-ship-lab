@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/strategies/SCHEMA.md",
+  "file_node": {
+    "id": "n_mxok6krx_024907",
+    "kind": "resource-file-graph",
+    "text": "skill/references/strategies/SCHEMA.md as graph nodes (5 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/strategies/SCHEMA.md",
+      "sha256": "a149fb85b72f92e0c98384298c880555b7395e687369cd419d4f7f8b8d3e4d3d",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 4188,
+      "nodes": [
+        {
+          "id": "n_mxok6kri_753814",
+          "key": "design-strategies-register-and-schema",
+          "title": "Design strategies - register and schema",
+          "kind": "resource-section",
+          "textSha256": "5fd9cae52652601721e3ea9fc26f20ff93b676c6b14bff2e4365d4f555f26347"
+        },
+        {
+          "id": "n_mxok6krr_7e3544",
+          "key": "file-shape",
+          "title": "File shape",
+          "kind": "resource-section",
+          "textSha256": "da0746c6d74de9ea30e531e5fa630fc5c02c20cb2fe6adcf5d5b6d95cc468bb3"
+        },
+        {
+          "id": "n_mxok6krt_f7ae3d",
+          "key": "ratios-are-bands-not-recipes",
+          "title": "Ratios are bands, not recipes",
+          "kind": "resource-section",
+          "textSha256": "9cbd79fd93ec56747e6bf788584fe0643df8fd47ee63384feb6d48950eb52516"
+        },
+        {
+          "id": "n_mxok6kru_b74490",
+          "key": "the-research-plan-is-the-ship-set",
+          "title": "The research plan is the ship set",
+          "kind": "resource-section",
+          "textSha256": "2c221c83c2accd2a6662fddb8a48f3fbad12d658c77a06030fd9d84e9d58eb26"
+        },
+        {
+          "id": "n_mxok6krw_33e46a",
+          "key": "current-register",
+          "title": "Current register",
+          "kind": "resource-section",
+          "textSha256": "84864ac3f31487e30c728b838ad7e9d29e18810fdd758bc35e2aefa15573b68a"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6kri_753814"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6krr_7e3544"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6krt_f7ae3d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6kru_b74490"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6krw_33e46a"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6kri_753814"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6krr_7e3544"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6krt_f7ae3d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6kru_b74490"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6krw_33e46a"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/strategies/SCHEMA.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6kri_753814",
+      "kind": "resource-section",
+      "title": "Design strategies - register and schema",
+      "text": "# Design strategies - register and schema\n\nkind: schema\nscope: vanilla (every mod inherits the method, not these numbers)\n\nA **strategy** is one way of spending a hull's cells and one way of spending the research that\nunlocks them. It is a resource file, not a law: the method is\n`/home/danny/Code/stardrive-ship-lab/skill/SKILL.md`, and a strategy only says which clusters a line\nbuys, in what proportion, and why.\n\nThis directory is the living register. Add a file when a new strategy is found; update the existing\nfile when a flight moves its numbers. Do not delete a failed strategy - mark it `status: dropped`\nand keep the loss that dropped it.",
+      "meta": {
+        "path": "skill/references/strategies/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "design-strategies-register-and-schema",
+        "title": "Design strategies - register and schema",
+        "concept": "concept:file:skill__references__strategies__SCHEMA.md",
+        "span": [
+          0,
+          649
+        ],
+        "textSha256": "5fd9cae52652601721e3ea9fc26f20ff93b676c6b14bff2e4365d4f555f26347",
+        "fileSha256": "a149fb85b72f92e0c98384298c880555b7395e687369cd419d4f7f8b8d3e4d3d",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6krx_024907"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6krr_7e3544",
+      "kind": "resource-section",
+      "title": "File shape",
+      "text": "## File shape\n\nOne file per strategy, `s<N>-<slug>.md`:\n\n```\nstrategy: S1                    # stable label, never renumbered\nstatus: measured | open | dropped\nconcept: one sentence, the idea the line is built on\n\nprimary:   <cluster>            # the purchase that defines the line\nsecondary: <cluster>            # the purchase that makes the primary survive\ntertiary:  <cluster>            # the purchase that keeps the other two fed\n\nratios:                         # share of the hull's cells, as a band not a point\n  guns      20-30 %\n  defence   40-45 %\n  power     20-25 %\n  mobility   0-10 %\n\nwhy:        the mechanism, with the matrix id or the flight that proves it\nships:      one row per design: role, hull, reach, bill, file, status, measured L\nresearch:   the order the nodes are bought in, and the ship each node lands\nevolution:  what the next build changes, and the observation that asks for it\n```\n\nThe five clusters a strategy names come from the core skill's ten (shell, power, beam, kinetic,\ndrain, defence, pd, ordnance, engines, relic). A strategy names three at most: a ship that buys four\nis two experiments wearing one hull.",
+      "meta": {
+        "path": "skill/references/strategies/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "file-shape",
+        "title": "File shape",
+        "concept": "concept:file:skill__references__strategies__SCHEMA.md",
+        "span": [
+          651,
+          1802
+        ],
+        "textSha256": "da0746c6d74de9ea30e531e5fa630fc5c02c20cb2fe6adcf5d5b6d95cc468bb3",
+        "fileSha256": "a149fb85b72f92e0c98384298c880555b7395e687369cd419d4f7f8b8d3e4d3d",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6krx_024907"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6krt_f7ae3d",
+      "kind": "resource-section",
+      "title": "Ratios are bands, not recipes",
+      "text": "## Ratios are bands, not recipes\n\nA ratio is what the finished design spent, read off the `.design` file by module footprint:\n\n```\ncells = sum over placements of (W x H)          # hull cells are Size W,H\nshare = cluster cells / hull cells\n```\n\nQuote the band and the one design that sits at its edge. A ratio that needs two decimals is not a\nstrategy, it is a build.",
+      "meta": {
+        "path": "skill/references/strategies/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "ratios-are-bands-not-recipes",
+        "title": "Ratios are bands, not recipes",
+        "concept": "concept:file:skill__references__strategies__SCHEMA.md",
+        "span": [
+          1804,
+          2171
+        ],
+        "textSha256": "9cbd79fd93ec56747e6bf788584fe0643df8fd47ee63384feb6d48950eb52516",
+        "fileSha256": "a149fb85b72f92e0c98384298c880555b7395e687369cd419d4f7f8b8d3e4d3d",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6krx_024907"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6kru_b74490",
+      "kind": "resource-section",
+      "title": "The research plan is the ship set",
+      "text": "## The research plan is the ship set\n\nThe picker does the research, so the ships are the plan. `ShipTechLineFocusing.UseShipTechProgression`\n(`Ship_Game/AI/Research/ShipTechProgresion.cs`) takes every researchable design,\nsorts it by `ExtractTechCost` - the sum of its **locked** techs - and researches the cheapest ship's\ntechs first; when a design is one hull tech away it buys that hull and moves on. So:\n\n* **install the ships, and the ascending bill is the research order.** A design whose bill is\n  undercut by a later rung gets researched first, whatever the file says.\n* **one hull step per design.** A design two hull techs out is filtered out of the picker entirely\n  (`TryExtractNeedTechs` returns false), so it neither researches nor gets built.\n* **a rung is a row in the plan**: design, hull, locked bill, and the node that lands it. Keep the\n  rows in the order the picker will take them.\n\nThe plan is therefore testable without a flight: install the set, start a game, and watch which\ndesign the picker builds first. `python3 tools/techline.py` prints the tree the bills are made of.",
+      "meta": {
+        "path": "skill/references/strategies/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-research-plan-is-the-ship-set",
+        "title": "The research plan is the ship set",
+        "concept": "concept:file:skill__references__strategies__SCHEMA.md",
+        "span": [
+          2173,
+          3272
+        ],
+        "textSha256": "2c221c83c2accd2a6662fddb8a48f3fbad12d658c77a06030fd9d84e9d58eb26",
+        "fileSha256": "a149fb85b72f92e0c98384298c880555b7395e687369cd419d4f7f8b8d3e4d3d",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6krx_024907"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6krw_33e46a",
+      "kind": "resource-section",
+      "title": "Current register",
+      "text": "## Current register\n\n| id | strategy | primary | status |\n|---|---|---|---|\n| S1 | kinetic wall | kinetic | measured, E1 flown |\n| S2 | ordnance standoff | ordnance | measured, E1 flown, **best** |\n| S3 | beam gunline | beam | measured, E1 flown, **loses** |\n| - | PD screen | pd | open, no legal E1 build (see S3 note) |\n\nField record: `E1.md` - 54 flights, tag `e1` / `e1bench`, arena `arena-20261204-071817.json`.\n\n**Tech strategies** are the research half and live in `tech-strategies.md` (T1-T10: buy the node;\nthe cliff; production before research; steal range; crossover; reach; more guns; tech reuse;\nhull-vs-gun; the installed set is the plan). Each ship strategy cites the ones it relies on.\n\nA mod's tech strategies go in that mod's directory instead, same idea, its own numbers - first one is\n`../mods/stsa/tech-strategies.md` (ST1-ST11), because STSA's hulls are cheap and its module tiers are\nthe whole tree.",
+      "meta": {
+        "path": "skill/references/strategies/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "current-register",
+        "title": "Current register",
+        "concept": "concept:file:skill__references__strategies__SCHEMA.md",
+        "span": [
+          3274,
+          4196
+        ],
+        "textSha256": "84864ac3f31487e30c728b838ad7e9d29e18810fdd758bc35e2aefa15573b68a",
+        "fileSha256": "a149fb85b72f92e0c98384298c880555b7395e687369cd419d4f7f8b8d3e4d3d",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6krx_024907"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__strategies__SCHEMA.md"
+        }
+      ]
+    }
+  ]
+}

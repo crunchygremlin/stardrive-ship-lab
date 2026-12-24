@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md",
+  "file_node": {
+    "id": "n_mxok6e2p_e5b57f",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md as graph nodes (5 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md",
+      "sha256": "43f72cefd3adccb7cd624ff2ce7a4ff32d85ccc03f142578cdf5a196e99f23c9",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 5913,
+      "nodes": [
+        {
+          "id": "n_mxok6e2g_df764f",
+          "key": "run-ledger-2026-12-13-cardassia-crawl",
+          "title": "Run ledger — 2026-12-13 cardassia-crawl",
+          "kind": "result",
+          "textSha256": "644401458f648838b43c2e36fa342a4bf0fd8564278a8ec83d9708ca51b42844"
+        },
+        {
+          "id": "n_mxok6e2k_e620cc",
+          "key": "phase-1-analyst-numbers-only",
+          "title": "Phase 1 — Analyst (numbers only)",
+          "kind": "inventory",
+          "textSha256": "af845ba2816211fbfb63d77383cf4a3bf5faeaf1d71efcae22d116ec0bb8a68d"
+        },
+        {
+          "id": "n_mxok6e2l_13178b",
+          "key": "phase-2-theorist-hypotheses",
+          "title": "Phase 2 — Theorist (hypotheses)",
+          "kind": "resource-section",
+          "textSha256": "cdd01ab6cc9550db42e59c0c431205f1074baa25d5bc613ae648330dc9057c78"
+        },
+        {
+          "id": "n_mxok6e2m_beccfd",
+          "key": "phase-3-decider-execution-log",
+          "title": "Phase 3 — Decider (execution log)",
+          "kind": "resource-section",
+          "textSha256": "cf109b27dace2daf3360ba894b67d6d5f55dbab66a14e1cdd987c6c9329a3dba"
+        },
+        {
+          "id": "n_mxok6e2o_bc7254",
+          "key": "phase-4-consolidator-strategic-lesson",
+          "title": "Phase 4 — Consolidator (strategic lesson)",
+          "kind": "resource-section",
+          "textSha256": "203d24863e3d9b9ca070cd3a059ec44cd7c5ea3660b17b36c7f632c4280f3591"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e2g_df764f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e2k_e620cc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e2l_13178b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e2m_beccfd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6e2o_bc7254"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e2g_df764f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e2k_e620cc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e2l_13178b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e2m_beccfd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6e2o_bc7254"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6e2g_df764f",
+      "kind": "result",
+      "title": "Run ledger — 2026-12-13 cardassia-crawl",
+      "text": "# Run ledger — 2026-12-13 cardassia-crawl\n\nproject: stardrive-ship-lab\nartefact: Cardassia tech crawl, 8 rungs on the Remnant bench (`LLM-Sabre ...`)\nbaseline: the 0014 crawl of the same race (2026-12-03, 8 rungs, failed at 1,280 and 6,600)\nbudget: 8 steps; last step reserved for Phase 4",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "run-ledger-2026-12-13-cardassia-crawl",
+        "title": "Run ledger — 2026-12-13 cardassia-crawl",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md",
+        "span": [
+          0,
+          288
+        ],
+        "textSha256": "644401458f648838b43c2e36fa342a4bf0fd8564278a8ec83d9708ca51b42844",
+        "fileSha256": "43f72cefd3adccb7cd624ff2ce7a4ff32d85ccc03f142578cdf5a196e99f23c9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e2p_e5b57f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e2k_e620cc",
+      "kind": "inventory",
+      "title": "Phase 1 — Analyst (numbers only)",
+      "text": "## Phase 1 — Analyst (numbers only)\n\n- Mod under test: STSA **v1.60.0018**, install `~/Code/STSA-Ship/stardrives/stardrive1..4`;\n  `Globals.yaml` `Name: \"Star Trek\"`, `UseVanillaShips: false`, `UseVanillaTechs: false`,\n  `UseVanillaModules/Weapons/Buildings: true`, `UseVanillaRaces: false`.\n- Race: Cardassia (`ShipType Cardassia`, 144 modules, 164 designs in 0017). Chosen because its\n  0014 crawl had the widest failing line (3 of 8 transitions, two `hp share up`), so it is the\n  best test of whether 0017/0018 changed the fit failure.\n- Rungs as the tree prices them (`crawl/tech-crawl.py --plan --races Cardassia`): 9 planned,\n  r28350 dropped as an identical fit to r23781 -> **8 designs**, 48 flights.\n- Fits (`--build`, `crawl/specs/build-cardassia.log`), all `errors: 0`:\n\n  | rung | hull | cells | fill | battery | dps |\n  |---:|---|---:|---:|---|---:|\n  | 0 | Car_Janissary | 44 | 38/44 86 % | 4 x `FlakTurret` | 382 |\n  | 380 | Car_Vasad | 216 | 207/216 96 % | 8 x `auto_turets_mk1` | 2,539 |\n  | 1280 | Car_Makur | 390 | 378/390 97 % | 34 x `Car_PhotonTorpedoMk1` | 102,003 |\n  | 4780 | Car_Loknar | 449 | 437/448 98 % | 26 x `Car_PhotonTorpedoMk2` | 115,263 |\n  | 6600 | Car_Kulinor | 460 | 452/460 98 % | 14 x `Car_PhotonTorpedoMk3` | 160,150 |\n  | 11280 | Car_Hutet | 978 | 918/978 94 % | 34 x `Car_PhotonTorpedoMk3` | 388,871 |\n  | 14781 | Car_Brinok | 1000 | 1000/1000 100 % | 34 x `Car_PhotonTorpedoMk3` | 388,901 |\n  | 23781 | Car_Tonga | 1126 | 1057/1126 94 % | 39 x `Car_PhotonTorpedoMk3` | 446,074 |\n\n- Flights: 48 (8 designs x 3 Remnant opponents x both seats), 60 s window, full duel JSON.\n  `arena-parallel.sh` 4 installs, 1 batch of 4 chunks of 12: **48 flights in 5.6 s = 8.62 flights/s**,\n  0 FAIL. (The script's own target is 10 flights/s; this run sat under it at 8.6/s and the previous\n  race at 6.1/s, so the rig and not the spec is the limit.)\n- Result table (`--score --races Cardassia --out crawl/specs/crawl-ledger-cardassia.md`):\n  exchange 0.08 -> 1.53 -> 6.08 -> 37.59 -> 65.29 -> 92.27 -> 104.21 -> 110.87; `taken/hp`\n  0.74 -> 0.46 -> 0.22 -> 0.04 -> 0.03 -> 0.01 -> 0.01 -> 0.00. 5 of 7 transitions `ok`,\n  2 rows `dealt down` (r11280, r14781).\n- Unmeasured: no peer-race flight (bench only); `taken` at r14781 and r23781 is the identical\n  36,540, so those two rows cannot separate on defence.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-1-analyst-numbers-only",
+        "title": "Phase 1 — Analyst (numbers only)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md",
+        "span": [
+          290,
+          2628
+        ],
+        "textSha256": "af845ba2816211fbfb63d77383cf4a3bf5faeaf1d71efcae22d116ec0bb8a68d",
+        "fileSha256": "43f72cefd3adccb7cd624ff2ce7a4ff32d85ccc03f142578cdf5a196e99f23c9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e2p_e5b57f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e2l_13178b",
+      "kind": "resource-section",
+      "title": "Phase 2 — Theorist (hypotheses)",
+      "text": "## Phase 2 — Theorist (hypotheses)\n\n1. H1: the crawl replays the 0014 line and the two `hp share up` cells still fail, because neither the\n   hulls nor `fit()` changed. Predicts `hp share up` at 1,280 and 6,600; overturned by `taken/hp`\n   falling at either.\n2. H2: any `dealt down` row is the top-rung saturation already documented (the bench dies inside the\n   window), not a weaker ship. Predicts every flight at the failing rung ends by a kill and the\n   per-opponent `dealt` is flat against the rung below; overturned by a failing row with a 60 s\n   window or a per-opponent `dealt` that falls.\n3. H3: kill time, not `dealt`, ranks the rungs above 4,780. Predicts the median window shrinks\n   monotonically; overturned if it stays at the cap.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-2-theorist-hypotheses",
+        "title": "Phase 2 — Theorist (hypotheses)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md",
+        "span": [
+          2630,
+          3377
+        ],
+        "textSha256": "cdd01ab6cc9550db42e59c0c431205f1074baa25d5bc613ae648330dc9057c78",
+        "fileSha256": "43f72cefd3adccb7cd624ff2ce7a4ff32d85ccc03f142578cdf5a196e99f23c9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e2p_e5b57f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e2m_beccfd",
+      "kind": "resource-section",
+      "title": "Phase 3 — Decider (execution log)",
+      "text": "## Phase 3 — Decider (execution log)\n\n- H1 **overturned**: `taken/hp` falls at every one of the 7 transitions (0.74 -> 0.46 -> 0.22 ->\n  0.04 -> 0.03 -> 0.01 -> 0.01 -> 0.00). The 0014 failures at 1,280 and 6,600 do not reproduce on\n  0018 - 0.46 -> 0.22 and 0.04 -> 0.03.\n- H2 **confirmed**. All 12 flights at r4780, r6600, r11280, r14781 and r23781 end by a kill, and the\n  per-opponent `dealt` is flat across four rungs: Ancient Frigate 319-346 k, Medium Ancient Bomber\n  969 k-1.12 M, Support Drone 145-178 k. The bench caps the number; the two `dealt down` rows are\n  overkill variance, not output.\n- H3 **confirmed**: median window 60.0 s (r0-r4780) -> 40.7 s (r6600, r11280) -> 9.5 s (r14781,\n  r23781). The top of the line is a 6x faster kill at r14781 than at r4780.\n- New observation, not predicted: **r11280 is a level step.** Same 40.7 s window as r6600, with\n  per-opponent `dealt` 3-9 % lower on all three, on a hull twice the cells and a battery 2.4x the dps\n  (388,871 against 160,150). Mechanism candidate: torpedo flight time at 12,000 range leaves more\n  rounds in the air when the target dies. Not measured, so the cell stays OPEN.\n- FlakTurret checked, not a PD trap: `WeaponType: Flak` -> `Flak.xml` 191 damage, 6 s, 4,500 range,\n  no `TruePD` (the PD gun is the separate `FlakAA Cannon`, `TruePD: true`). r0's 8,859 dealt in 60 s\n  is a 44-cell hull with 25 dps a mount, i.e. a hull limit.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-3-decider-execution-log",
+        "title": "Phase 3 — Decider (execution log)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md",
+        "span": [
+          3379,
+          4791
+        ],
+        "textSha256": "cf109b27dace2daf3360ba894b67d6d5f55dbab66a14e1cdd987c6c9329a3dba",
+        "fileSha256": "43f72cefd3adccb7cd624ff2ce7a4ff32d85ccc03f142578cdf5a196e99f23c9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e2p_e5b57f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6e2o_bc7254",
+      "kind": "resource-section",
+      "title": "Phase 4 — Consolidator (strategic lesson)",
+      "text": "## Phase 4 — Consolidator (strategic lesson)\n\n- Lesson: Cardassia's line holds end to end on 0018, and the war-winner is the **6,600 band**:\n  14 x `Car_PhotonTorpedoMk3` at 12,000 on a 460-cell hull (160,150 dps, exchange 65) buys the same\n  kill window as 34 tubes on a 978-cell hull. Spend the cells below 1,000; above 4,780 the bench dies\n  inside the window and cannot rank anything by `dealt` - score those rungs on kill time.\n- Stays OPEN: why a 2.4x battery at r11280 does not shorten the kill (torpedo flight time, unmeasured);\n  whether the bench can price r14781 against r23781 at all (identical `taken`, both 9.5 s); no peer-race\n  flight on this line.\n- Next probe: one knob on the r11280 fit - hold the hull and cells, cut the tubes from 34 to 20, and\n  re-fly the same 6 flights. If the window holds at 40.7 s, the battery is not the limit and the\n  candidate is flight time; if it lengthens, the battery was doing work and the cell turns into a\n  dps-per-cell question instead.\n- attempt-index row: added\n- chronicle updated: yes - one standing lesson (saturation reads as `dealt down`; kill time ranks the top).",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-4-consolidator-strategic-lesson",
+        "title": "Phase 4 — Consolidator (strategic lesson)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md",
+        "span": [
+          4793,
+          5921
+        ],
+        "textSha256": "203d24863e3d9b9ca070cd3a059ec44cd7c5ea3660b17b36c7f632c4280f3591",
+        "fileSha256": "43f72cefd3adccb7cd624ff2ce7a4ff32d85ccc03f142578cdf5a196e99f23c9",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6e2p_e5b57f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-13-cardassia-crawl.ledger.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c6-klingon.md",
+  "file_node": {
+    "id": "n_mxok27c8_7d06d7",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c6-klingon.md as graph nodes (6 nodes, coverage 99.5%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c6-klingon.md",
+      "sha256": "4ef1f72d4f1e8164f22ad97e65daf7a906dade65bf884cbc83410098691f18e2",
+      "source": "llm-plan",
+      "plan": "plan.json",
+      "coveragePct": 99.5,
+      "coveredChars": 2418,
+      "nodes": [
+        {
+          "id": "n_mxok27bw_706381",
+          "key": "identity",
+          "title": "C6 cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "428da242bad0db65ca7e723acf1349866788258d63a831ea133da5d3bfd62ef3"
+        },
+        {
+          "id": "n_mxok27c0_2db9a7",
+          "key": "numbers",
+          "title": "C6 Numbers",
+          "kind": "inventory",
+          "textSha256": "29bb807ca51ac76a17d0e806affc0bd3cb38f137c2fadb2d99c41b4797c5c983"
+        },
+        {
+          "id": "n_mxok27c2_bd0050",
+          "key": "catalogue",
+          "title": "C6 Catalogue",
+          "kind": "observation",
+          "textSha256": "3ebda77d84fea3aba233da158d3881c8458438f101cdf37b850c1d38cea2c28a"
+        },
+        {
+          "id": "n_mxok27c4_2cbfc8",
+          "key": "theme",
+          "title": "C6 Theme",
+          "kind": "theme",
+          "textSha256": "f68d8758da73e1cdbcdeef1e5ddda34919233a4c5f4963d7e4234cff9b8c0e21"
+        },
+        {
+          "id": "n_mxok27c5_0510f0",
+          "key": "gaps",
+          "title": "C6 Gaps",
+          "kind": "gaps",
+          "textSha256": "53a12fd63866e7428080da20dfb1c8acf2a9e06c965afdcf2a602b183e536659"
+        },
+        {
+          "id": "n_mxok27c7_06a6bf",
+          "key": "printed-by",
+          "title": "C6 Printed by",
+          "kind": "tool",
+          "textSha256": "26537790b1351988365f9b75a9655cc492cc5dba52a7f634db36c4547c9e7894"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok27bw_706381"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27c0_2db9a7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27c2_bd0050"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27c4_2cbfc8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27c5_0510f0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27c7_06a6bf"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok27bw_706381"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27c0_2db9a7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27c2_bd0050"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27c4_2cbfc8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27c5_0510f0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27c7_06a6bf"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c6-klingon.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok27bw_706381",
+      "kind": "cluster-scope",
+      "title": "C6 cluster identity and scope",
+      "text": "# STSA / C6 Klingon - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C6\nscope: Klingon\n\nData only; the method is `../../../../SKILL.md`. Rungs and rung buys: `../ladder.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c6-klingon.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "identity",
+        "title": "C6 cluster identity and scope",
+        "concept": "concept:cluster:C6",
+        "span": [
+          0,
+          188
+        ],
+        "textSha256": "428da242bad0db65ca7e723acf1349866788258d63a831ea133da5d3bfd62ef3",
+        "fileSha256": "4ef1f72d4f1e8164f22ad97e65daf7a906dade65bf884cbc83410098691f18e2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C6"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c6-klingon.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27c8_7d06d7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C6"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27c0_2db9a7",
+      "kind": "inventory",
+      "title": "C6 Numbers",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 188 |\n| broken | 1 |\n| on another race's hull | 5 |\n| by era (E1..E6) | 137 · 12 · 13 · 8 · 9 · 9 |\n| roles present | 13 of 19 |\n| race | Klingon (`ShipType Klingon`), 158 modules |\n\nAbsent roles: colony, construction, platform, prototype, ssp, supply.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c6-klingon.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "numbers",
+        "title": "C6 Numbers",
+        "concept": "concept:cluster:C6",
+        "span": [
+          190,
+          483
+        ],
+        "textSha256": "29bb807ca51ac76a17d0e806affc0bd3cb38f137c2fadb2d99c41b4797c5c983",
+        "fileSha256": "4ef1f72d4f1e8164f22ad97e65daf7a906dade65bf884cbc83410098691f18e2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C6"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C6"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c6-klingon.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27c8_7d06d7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C6"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C6"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27c2_bd0050",
+      "kind": "observation",
+      "title": "C6 Catalogue",
+      "text": "## Catalogue\n\nDisruptors first: `Kling_DisruptorCannonMk1` (2x2, 224 dps, 4,000, reach 150) on corvettes and\nfrigates, `Kling_DisruptorBeamMk1/Mk2` (3x8, 7,200) on cruisers, `Klingon_kenetic_disrupter` (4x6,\n3,180 dps, 10,800, reach 4,540) from the battleship rung. Then photons\n(`Kling_PhotonTorpedoMk1` 1x4, 1,594 dps, 4,500, reach 560; Mk2) and the 4,480-reach\n`torpedo_bomb_mk1` battery on battleships and capitals; plasma throwers from Plasma Vectoring II;\nmissiles for standoff.\n\nHull ladder: D12Brel 48 (0), D10Riskadh 170 (380), D11OneWing 70 (600), Vorcha 358 (1,280), Kvort 258\n(1,600), VoDleh 280 (2,600), Kron 758 / BirdOfDeath 725 / D7Ktinga 262 (4,780), FekLhr 438 (6,600),\nC9Warblood 1,124 (11,280), QehRal 1,188 (14,781), NeghVar 1,665 (23,781).",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c6-klingon.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "catalogue",
+        "title": "C6 Catalogue",
+        "concept": "concept:cluster:C6",
+        "span": [
+          485,
+          1246
+        ],
+        "textSha256": "3ebda77d84fea3aba233da158d3881c8458438f101cdf37b850c1d38cea2c28a",
+        "fileSha256": "4ef1f72d4f1e8164f22ad97e65daf7a906dade65bf884cbc83410098691f18e2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C6"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C6"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C6"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c6-klingon.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27c8_7d06d7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C6"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C6"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27c4_2cbfc8",
+      "kind": "theme",
+      "title": "C6 Theme",
+      "text": "## Theme\n\nFast and cramped: fill the E block with `CombatEngine_2x1`, keep mass down, cockpit and sensor only,\nno barracks or hangar unless the role demands it. `ShortRange` for cannon and plasma; `Artillery` only\nwhen the damage is torpedoes and long beams.\n\nArcs are wide and merging: main tubes and heavy beams on the centreline (`x = GuiDWidth/2`) so their\narcs overlap into one forward cone, turrets on the flanks. Front-line ships are attack-run ships -\nweapons-forward bow, `ShortRange` or `AttackRuns` on a fast hull; the capital's damage comes from the\nheavy beam on the centreline with torpedoes as the signature and arc-widener. Point defence is not\noptional once the enemy mounts it.\n\nThe line is the largest built one: 39 `.design` files in the root of `designs/`, plus the `e4/`\nvariants, priced by `scripts/stsa/line-groups.py`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c6-klingon.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "theme",
+        "title": "C6 Theme",
+        "concept": "concept:cluster:C6",
+        "span": [
+          1248,
+          2091
+        ],
+        "textSha256": "f68d8758da73e1cdbcdeef1e5ddda34919233a4c5f4963d7e4234cff9b8c0e21",
+        "fileSha256": "4ef1f72d4f1e8164f22ad97e65daf7a906dade65bf884cbc83410098691f18e2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C6"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C6"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c6-klingon.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27c8_7d06d7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C6"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C6"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27c5_0510f0",
+      "kind": "gaps",
+      "title": "C6 Gaps",
+      "text": "## Gaps\n\nNo colony, construction, platform, supply or prototype design. `Klingon_cloaked_torpedo` (2x6, 1,000\nordnance) is mounted by zero designs; the BirdOfDeath line jumps E3 to E5 with nothing between.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c6-klingon.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "gaps",
+        "title": "C6 Gaps",
+        "concept": "concept:cluster:C6",
+        "span": [
+          2093,
+          2298
+        ],
+        "textSha256": "53a12fd63866e7428080da20dfb1c8acf2a9e06c965afdcf2a602b183e536659",
+        "fileSha256": "4ef1f72d4f1e8164f22ad97e65daf7a906dade65bf884cbc83410098691f18e2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C6"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C6"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c6-klingon.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27c8_7d06d7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C6"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C6"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27c7_06a6bf",
+      "kind": "tool",
+      "title": "C6 Printed by",
+      "text": "## Printed by\n\n`python3 scripts/stsa/tech-line.py --race Klingon` for rungs; `python3 scripts/stsa/line-groups.py` for the line.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c6-klingon.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "printed-by",
+        "title": "C6 Printed by",
+        "concept": "concept:cluster:C6",
+        "span": [
+          2300,
+          2428
+        ],
+        "textSha256": "26537790b1351988365f9b75a9655cc492cc5dba52a7f634db36c4547c9e7894",
+        "fileSha256": "4ef1f72d4f1e8164f22ad97e65daf7a906dade65bf884cbc83410098691f18e2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C6"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C6"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c6-klingon.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27c8_7d06d7"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C6"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C6"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

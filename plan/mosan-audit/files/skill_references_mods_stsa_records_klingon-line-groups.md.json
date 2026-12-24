@@ -1,0 +1,2234 @@
+{
+  "file_path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+  "file_node": {
+    "id": "n_mxok6hmj_78ec54",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/klingon-line-groups.md as graph nodes (35 nodes, coverage 98.9%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+      "sha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 98.9,
+      "coveredChars": 6569,
+      "nodes": [
+        {
+          "id": "n_mxok6hkv_8e2eba",
+          "key": "klingon-line-33-research-groups",
+          "title": "Klingon line - 33 research groups",
+          "kind": "resource-section",
+          "textSha256": "f4d18a0a236256c1e4e06baf3adff8d5831aefacb65710b5377a7008accebded"
+        },
+        {
+          "id": "n_mxok6hl3_089937",
+          "key": "what-each-group-buys",
+          "title": "What each group buys",
+          "kind": "resource-section",
+          "textSha256": "25096568222aec60351baafc9ac48101951edd2f74d7d83d4d49a44f4b3eb2b8"
+        },
+        {
+          "id": "n_mxok6hl6_5495da",
+          "key": "g0-bare",
+          "title": "G0 BARE",
+          "kind": "resource-section",
+          "textSha256": "2a581cbb131a78a70411bce3cf6d1ad9b94b367727e393f897ad3505a3daeacc"
+        },
+        {
+          "id": "n_mxok6hl7_1ab14f",
+          "key": "g0a-shield",
+          "title": "G0a SHIELD",
+          "kind": "resource-section",
+          "textSha256": "4d4a6ab533a4031c92ca61373eabfb04047d1a7e1a39047c546685d7fd2c6a3b"
+        },
+        {
+          "id": "n_mxok6hl9_7de36e",
+          "key": "g0b-armour",
+          "title": "G0b ARMOUR",
+          "kind": "resource-section",
+          "textSha256": "670cad1f572a635bafc158596cf993b08307ab1983f51e0f8aa26866312f5b18"
+        },
+        {
+          "id": "n_mxok6hlb_9dea8a",
+          "key": "g0c-flak",
+          "title": "G0c FLAK",
+          "kind": "resource-section",
+          "textSha256": "9d11cb5d63cdd9e01065afb61fdf8f49902e4ada4da448e7f3690b1b9df87af7"
+        },
+        {
+          "id": "n_mxok6hlc_3fb4e9",
+          "key": "g0d-sting",
+          "title": "G0d STING",
+          "kind": "resource-section",
+          "textSha256": "c1ec8422c3abc471bbca8997dcbb99214eba9bcf471c17cdd0e84e63725caa77"
+        },
+        {
+          "id": "n_mxok6hle_e1f4ff",
+          "key": "g1-sabre",
+          "title": "G1 SABRE",
+          "kind": "resource-section",
+          "textSha256": "3d418fe9c6f1b3ebf1855b56f04e757253ad4bdcb0b8286bf9ae477e9e38cb5e"
+        },
+        {
+          "id": "n_mxok6hlf_e8e2d4",
+          "key": "g1a-troop",
+          "title": "G1a TROOP",
+          "kind": "resource-section",
+          "textSha256": "4858866f8ea758738e70de8f6c763a701023debbe0d78c87605d35b1534a167d"
+        },
+        {
+          "id": "n_mxok6hlg_862f46",
+          "key": "g1b-bomber",
+          "title": "G1b BOMBER",
+          "kind": "resource-section",
+          "textSha256": "4fb3eedcaa7b121dee1be052900a640afebec204ad3650d00878cfe563d98fce"
+        },
+        {
+          "id": "n_mxok6hli_79a9fc",
+          "key": "g2-torch",
+          "title": "G2 TORCH",
+          "kind": "resource-section",
+          "textSha256": "72dc40b14f6c7618a8cbc16331140734209486c64e226858aaa84fa2ddff0b63"
+        },
+        {
+          "id": "n_mxok6hll_0fbfc3",
+          "key": "g3-k-tinga",
+          "title": "G3 K'TINGA",
+          "kind": "resource-section",
+          "textSha256": "9569f1c0fa95d20832470803aa1cf73d714fcdc44964c52182e5fa91b4ce7dcf"
+        },
+        {
+          "id": "n_mxok6hln_8bf58e",
+          "key": "g3b-bomber",
+          "title": "G3b BOMBER",
+          "kind": "resource-section",
+          "textSha256": "5d311282c80dde1f70b13ab666c6de8dae65109d0b56b50e584931e3de7d0bff"
+        },
+        {
+          "id": "n_mxok6hlp_4d6b51",
+          "key": "g4-bird",
+          "title": "G4 BIRD",
+          "kind": "resource-section",
+          "textSha256": "dcc522c66e2208f9ffc5bceead558199ed1717d3c3025a05e20ba57f074b7145"
+        },
+        {
+          "id": "n_mxok6hlq_1115c5",
+          "key": "g5-blaze",
+          "title": "G5 BLAZE",
+          "kind": "resource-section",
+          "textSha256": "d076790316f2323d09f3c215ab6bd88a27732ad70fea1876bf4b78b6c9ef7481"
+        },
+        {
+          "id": "n_mxok6hls_dbb12a",
+          "key": "g6-purple",
+          "title": "G6 PURPLE",
+          "kind": "resource-section",
+          "textSha256": "6f265a3ed53bff1717af3603dba58a41cdce611493f61eb0153789c4b3c8fce3"
+        },
+        {
+          "id": "n_mxok6hlt_911f06",
+          "key": "g7-missile",
+          "title": "G7 MISSILE",
+          "kind": "resource-section",
+          "textSha256": "e149ab195275503f6bd428a730be32c5521119e5ab4a5402a4b2b6c3b6248e49"
+        },
+        {
+          "id": "n_mxok6hlv_783585",
+          "key": "g8-predator",
+          "title": "G8 PREDATOR",
+          "kind": "resource-section",
+          "textSha256": "9bc10f2c77864653dac99809bcd55413e2344f5bd73088bb0e2bf79b07dee913"
+        },
+        {
+          "id": "n_mxok6hlw_006439",
+          "key": "g8b-harrier",
+          "title": "G8b HARRIER",
+          "kind": "resource-section",
+          "textSha256": "41b334f1c4cf61e58ce54a79295f0e861b7b9f12eb46015454e1a84b725bcc34"
+        },
+        {
+          "id": "n_mxok6hly_83fd22",
+          "key": "g9-blue",
+          "title": "G9 BLUE",
+          "kind": "resource-section",
+          "textSha256": "6d99a8c6c1983613b275367abccba3cb9851c9f9a3d7d9dc6198db204bb773cb"
+        },
+        {
+          "id": "n_mxok6hlz_851b0d",
+          "key": "g10-kvort",
+          "title": "G10 KVORT",
+          "kind": "resource-section",
+          "textSha256": "ab2a178d1c4a882fe3aebbfcac107d64cd6f17cfe120b31b24cd102acec1a4c2"
+        },
+        {
+          "id": "n_mxok6hm0_63094b",
+          "key": "g10a-sentinel",
+          "title": "G10a SENTINEL",
+          "kind": "resource-section",
+          "textSha256": "3a6f2258296c1badf8d6c3ca412d003c558fd362a054597a79e01574e0f92407"
+        },
+        {
+          "id": "n_mxok6hm2_11ca87",
+          "key": "g10b-anvil",
+          "title": "G10b ANVIL",
+          "kind": "resource-section",
+          "textSha256": "4c5375e160e1b689d50dfbe551f1ae11d9a7798aee6b589e0415d01942895306"
+        },
+        {
+          "id": "n_mxok6hm3_157813",
+          "key": "g10c-aegis",
+          "title": "G10c AEGIS",
+          "kind": "resource-section",
+          "textSha256": "37b722e0058704147c5f155c38e5ffffb10f197ad0e954c39a2b9c7437609b46"
+        },
+        {
+          "id": "n_mxok6hm4_64abc0",
+          "key": "g11-hammer",
+          "title": "G11 HAMMER",
+          "kind": "resource-section",
+          "textSha256": "9713c1b6dfc34b574210bf900f85738cd2f5e1fc36071732ebf4f72aa7c2472f"
+        },
+        {
+          "id": "n_mxok6hm5_02a133",
+          "key": "g11a-hive",
+          "title": "G11a HIVE",
+          "kind": "resource-section",
+          "textSha256": "cc7fb9792a01b48e5228f8a95523b5396a800555feedf9fcb1d9d228e1b9e81f"
+        },
+        {
+          "id": "n_mxok6hm7_68ae6e",
+          "key": "g11b-warden",
+          "title": "G11b WARDEN",
+          "kind": "resource-section",
+          "textSha256": "c0432c4679476e1bc8a5337af3debf1efb1990a41690f742697296477e383c60"
+        },
+        {
+          "id": "n_mxok6hm8_518a4e",
+          "key": "g12-kron",
+          "title": "G12 KRON",
+          "kind": "resource-section",
+          "textSha256": "48b839978ae9601f424a22fd4c4b1cf9cc9c82b05198cee468682664dd3f16f0"
+        },
+        {
+          "id": "n_mxok6hma_063df5",
+          "key": "g13-bloodwing",
+          "title": "G13 BLOODWING",
+          "kind": "resource-section",
+          "textSha256": "9b8ae1a36dbee604069ddcfb8ced04c4adee7ae8029b32852d6d73fb2c746b97"
+        },
+        {
+          "id": "n_mxok6hmb_34fc8a",
+          "key": "g13a-bloodwing2",
+          "title": "G13a BLOODWING2",
+          "kind": "resource-section",
+          "textSha256": "4d10c2f0f4e352cc03044ba230e146a7f1a0cc1d009a6074b6e7e60c966df058"
+        },
+        {
+          "id": "n_mxok6hmc_cea24d",
+          "key": "g13b-ironclad",
+          "title": "G13b IRONCLAD",
+          "kind": "resource-section",
+          "textSha256": "79b245ab51f7f2f631107831915816bf85ab623283b522c56957fa477e149b68"
+        },
+        {
+          "id": "n_mxok6hmd_e78525",
+          "key": "g13c-vanguard",
+          "title": "G13c VANGUARD",
+          "kind": "resource-section",
+          "textSha256": "9a0a795501d69ee6ae713ad5dde5594ce1262b72072180720f9df0bf8c6e31f0"
+        },
+        {
+          "id": "n_mxok6hmf_92440f",
+          "key": "g14-talon",
+          "title": "G14 TALON",
+          "kind": "resource-section",
+          "textSha256": "5ddacc7595e31e0d07a626465b41d919e9653896aca5b8638da283c33ea02140"
+        },
+        {
+          "id": "n_mxok6hmg_4277c0",
+          "key": "g16-warbringer",
+          "title": "G16 WARBRINGER",
+          "kind": "resource-section",
+          "textSha256": "6028e947a05110bd68c5bea080e8f061828b6fab2b7961a538bbd7fbeed68161"
+        },
+        {
+          "id": "n_mxok6hmh_c40ab9",
+          "key": "g15-rampage",
+          "title": "G15 RAMPAGE",
+          "kind": "resource-section",
+          "textSha256": "12946e6b2c5f16b6c812372799382cbe2ed52d22c734b7f4f0f180080c293d96"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hkv_8e2eba"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hl3_089937"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hl6_5495da"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hl7_1ab14f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hl9_7de36e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlb_9dea8a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlc_3fb4e9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hle_e1f4ff"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlf_e8e2d4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlg_862f46"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hli_79a9fc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hll_0fbfc3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hln_8bf58e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlp_4d6b51"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlq_1115c5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hls_dbb12a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlt_911f06"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlv_783585"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlw_006439"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hly_83fd22"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hlz_851b0d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hm0_63094b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hm2_11ca87"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hm3_157813"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hm4_64abc0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hm5_02a133"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hm7_68ae6e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hm8_518a4e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hma_063df5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hmb_34fc8a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hmc_cea24d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hmd_e78525"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hmf_92440f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hmg_4277c0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6hmh_c40ab9"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hkv_8e2eba"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hl3_089937"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hl6_5495da"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hl7_1ab14f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hl9_7de36e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlb_9dea8a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlc_3fb4e9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hle_e1f4ff"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlf_e8e2d4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlg_862f46"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hli_79a9fc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hll_0fbfc3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hln_8bf58e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlp_4d6b51"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlq_1115c5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hls_dbb12a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlt_911f06"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlv_783585"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlw_006439"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hly_83fd22"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hlz_851b0d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hm0_63094b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hm2_11ca87"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hm3_157813"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hm4_64abc0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hm5_02a133"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hm7_68ae6e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hm8_518a4e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hma_063df5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hmb_34fc8a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hmc_cea24d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hmd_e78525"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hmf_92440f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hmg_4277c0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6hmh_c40ab9"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+      }
+    ]
+  },
+  "section_count": 35,
+  "sections": [
+    {
+      "id": "n_mxok6hkv_8e2eba",
+      "kind": "resource-section",
+      "title": "Klingon line - 33 research groups",
+      "text": "# Klingon line - 33 research groups\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nSnapshot of `scripts/stsa/line-groups.py --md`, 2026-12-01. 35 designs, total 135,021 (module 96,540 + hull 38,481).\n\n`off` / `def` / `sup` split a group's module marginal by what each node unlocks; `hull` is its own column; `dead` is research no later design mounts. A node printed `>G8b` is mounted again by G8b; a node with no arrow is that group's dead end.\n\n| group | off | def | sup | hull | all | dead | designs (win-draw-loss) |\n|:--|--:|--:|--:|--:|--:|--:|:--|\n| G0 BARE | 0 | 0 | 0 | 0 | 0 | 0 | LLM-B'rel Ember mk1 [PC] 3W 0D 6L |\n| G0a SHIELD | 0 | 350 | 0 | 0 | 350 | 0 | LLM-D12 Buckler mk1 [PC] 3W 0D 0L |\n| G0b ARMOUR | 0 | 450 | 0 | 0 | 450 | 0 | LLM-D12 Rampart mk1 [PC] 1W 0D 1L |\n| G0c FLAK | 0 | 520 | 0 | 0 | 520 | 0 | LLM-D12 Flak mk1 [PC] 0W 1D 2L |\n| G0d STING | 710 | 0 | 0 | 0 | 710 | 0 | LLM-D12 Sting mk1 [PC] 1W 0D 3L |\n| G1 SABRE | 570 | 0 | 360 | 380 | 1,310 | 140 | LLM-Riskadh Sabre mk1 [PF] 14W 0D 2L |\n| G1a TROOP | 0 | 0 | 1,100 | 0 | 1,100 | 600 | LLM-D10Riskadh Legion mk1 [PF] 0W 0D 1L |\n| G1b BOMBER | 0 | 0 | 410 | 0 | 410 | 0 | LLM-B'rel Bomber mk1 [PC] unflown |\n| G2 TORCH | 0 | 0 | 0 | 600 | 600 | 600 | LLM-Komo Val Torch mk1 [TB] 6W 0D 0L |\n| G3 K'TINGA | 0 | 0 | 400 | 4,400 | 4,800 | 0 | LLM-D7 K'tinga mk1 [CA] 6W 0D 6L |\n| G3b BOMBER | 0 | 0 | 0 | 0 | 0 | 0 | LLM-D7 Bomber mk1 [CA] unflown |\n| G4 BIRD | 890 | 0 | 0 | 0 | 890 | 530 | LLM-Plasma Bird mk4 [PC] 0W 0D 3L |\n| G5 BLAZE | 1,220 | 0 | 0 | 0 | 1,220 | 0 | LLM-SuQ'Jagh Blaze mk1 [CL] 9W 0D 5L |\n| G6 PURPLE | 1,740 | 0 | 0 | 0 | 1,740 | 1,740 | LLM-B'rel mk1 [PC] 4W 0D 2L, LLM-Plasma Bird mk3 [PC] 1W 0D 0L |\n| G7 MISSILE | 2,820 | 0 | 0 | 0 | 2,820 | 820 | LLM-D4 Missile Bird mk1 [PC] 2W 0D 3L |\n| G8 PREDATOR | 0 | 0 | 0 | 2,000 | 2,000 | 2,000 | LLM-D4 Predator mk1 [DD] 0W 1D 6L |\n| G8b HARRIER | 4,920 | 0 | 0 | 0 | 4,920 | 0 | LLM-D7 Harrier mk1 [CA] 0W 2D 0L |\n| G9 BLUE | 2,880 | 0 | 0 | 0 | 2,880 | 0 | LLM-Plasma Bird mk2 [PC] 0W 3D 0L |\n| G10 KVORT | 0 | 0 | 0 | 1,600 | 1,600 | 1,600 | LLM-K'vort mk1 [FF] 5W 0D 4L, LLM-Plasma Bird mk1 [PC] 8W 1D 1L |\n| G10a SENTINEL | 0 | 1,500 | 0 | 0 | 1,500 | 0 | LLM-D7 Sentinel mk1 [CA] 2W 0D 4L |\n| G10b ANVIL | 0 | 2,650 | 0 | 0 | 2,650 | 0 | LLM-D7 Anvil mk1 [CA] 4W 0D 0L |\n| G10c AEGIS | 0 | 8,600 | 0 | 0 | 8,600 | 0 | LLM-D7 Aegis mk1 [CA] 0W 0D 2L |\n| G11 HAMMER | 2,860 | 0 | 0 | 0 | 2,860 | 0 | LLM-D7 Hammer mk1 [CA] 7W 2D 6L |\n| G11a HIVE | 0 | 0 | 11,300 | 6,500 | 17,800 | 11,300 | LLM-C9 Hive mk1 [CB] 0W 1D 0L |\n| G11b WARDEN | 5,250 | 1,200 | 0 | 0 | 6,450 | 2,150 | LLM-Kron Warden mk1 [BC] 1W 1D 0L |\n| G12 KRON | 0 | 0 | 0 | 0 | 0 | 0 | LLM-Kron Warhammer mk1 [BC] 6W 0D 1L |\n| G13 BLOODWING | 0 | 0 | 0 | 4,000 | 4,000 | 0 | LLM-Fek'Lhr Bloodwing mk1 [CC] 6W 2D 6L |\n| G13a BLOODWING2 | 6,860 | 0 | 0 | 0 | 6,860 | 0 | LLM-Fek'Lhr Bloodwing mk2 [CC] 1W 1D 0L |\n| G13b IRONCLAD | 0 | 3,600 | 0 | 10,001 | 13,601 | 2,501 | LLM-Qeh'Ral Ironclad mk1 [BB] 0W 2D 0L |\n| G13c VANGUARD | 5,860 | 0 | 0 | 0 | 5,860 | 0 | LLM-Qeh'Ral Vanguard mk1 [BB] 0W 2D 0L |\n| G14 TALON | 0 | 5,100 | 0 | 0 | 5,100 | 0 | LLM-Qeh'Ral Iron Talon mk1 [BB] 12W 3D 1L |\n| G16 WARBRINGER | 0 | 10,570 | 0 | 9,000 | 19,570 | 19,570 | LLM-Negh'Var Warbringer mk1 [DN] 3W 8D 1L |\n| G15 RAMPAGE | 7,520 | 0 | 4,330 | 0 | 11,850 | 11,850 | LLM-C9 Warblood Rampage mk1 [CB] 16W 5D 8L |\n| **total** | 44,100 | 34,540 | 17,900 | 38,481 | 135,021 | | 35 designs |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "klingon-line-33-research-groups",
+        "title": "Klingon line - 33 research groups",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          0,
+          3610
+        ],
+        "textSha256": "f4d18a0a236256c1e4e06baf3adff8d5831aefacb65710b5377a7008accebded",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hl3_089937",
+      "kind": "resource-section",
+      "title": "What each group buys",
+      "text": "## What each group buys",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-each-group-buys",
+        "title": "What each group buys",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          3612,
+          3635
+        ],
+        "textSha256": "25096568222aec60351baafc9ac48101951edd2f74d7d83d4d49a44f4b3eb2b8",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hl6_5495da",
+      "kind": "resource-section",
+      "title": "G0 BARE",
+      "text": "### G0 BARE\n\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g0-bare",
+        "title": "G0 BARE",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          3637,
+          3662
+        ],
+        "textSha256": "2a581cbb131a78a70411bce3cf6d1ad9b94b367727e393f897ad3505a3daeacc",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hl7_1ab14f",
+      "kind": "resource-section",
+      "title": "G0a SHIELD",
+      "text": "### G0a SHIELD\n\n- **def** Energy_Shielding:350>G3b\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g0a-shield",
+        "title": "G0a SHIELD",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          3664,
+          3727
+        ],
+        "textSha256": "4d4a6ab533a4031c92ca61373eabfb04047d1a7e1a39047c546685d7fd2c6a3b",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hl9_7de36e",
+      "kind": "resource-section",
+      "title": "G0b ARMOUR",
+      "text": "### G0b ARMOUR\n\n- **def** Advanced Materials:450>G1b\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g0b-armour",
+        "title": "G0b ARMOUR",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          3729,
+          3794
+        ],
+        "textSha256": "670cad1f572a635bafc158596cf993b08307ab1983f51e0f8aa26866312f5b18",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlb_9dea8a",
+      "kind": "resource-section",
+      "title": "G0c FLAK",
+      "text": "### G0c FLAK\n\n- **def** Point Defense:520>G3b\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g0c-flak",
+        "title": "G0c FLAK",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          3796,
+          3854
+        ],
+        "textSha256": "9d11cb5d63cdd9e01065afb61fdf8f49902e4ada4da448e7f3690b1b9df87af7",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlc_3fb4e9",
+      "kind": "resource-section",
+      "title": "G0d STING",
+      "text": "### G0d STING\n\n- **off** Cannons:150>G1, PhotonTorpedo_Mk1:560>G2\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g0d-sting",
+        "title": "G0d STING",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          3856,
+          3934
+        ],
+        "textSha256": "c1ec8422c3abc471bbca8997dcbb99214eba9bcf471c17cdd0e84e63725caa77",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hle_e1f4ff",
+      "kind": "resource-section",
+      "title": "G1 SABRE",
+      "text": "### G1 SABRE\n\n- **off** beam_wepons:190>G8, MissileTheory:380>G7\n- **sup** WarpTheory:140, FigateEngines:220>G1b\n- **dead** WarpTheory:140",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g1-sabre",
+        "title": "G1 SABRE",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          3936,
+          4074
+        ],
+        "textSha256": "3d418fe9c6f1b3ebf1855b56f04e757253ad4bdcb0b8286bf9ae477e9e38cb5e",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlf_e8e2d4",
+      "kind": "resource-section",
+      "title": "G1a TROOP",
+      "text": "### G1a TROOP\n\n- **sup** Fleet Supply:500>G11a, ShipboardAssault:600\n- **dead** ShipboardAssault:600",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g1a-troop",
+        "title": "G1a TROOP",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4076,
+          4176
+        ],
+        "textSha256": "4858866f8ea758738e70de8f6c763a701023debbe0d78c87605d35b1534a167d",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlg_862f46",
+      "kind": "resource-section",
+      "title": "G1b BOMBER",
+      "text": "### G1b BOMBER\n\n- **sup** Ace Training:410>G2\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g1b-bomber",
+        "title": "G1b BOMBER",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4178,
+          4236
+        ],
+        "textSha256": "4fb3eedcaa7b121dee1be052900a640afebec204ad3650d00878cfe563d98fce",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hli_79a9fc",
+      "kind": "resource-section",
+      "title": "G2 TORCH",
+      "text": "### G2 TORCH\n\n- **dead** Corvettes_2:600",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g2-torch",
+        "title": "G2 TORCH",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4238,
+          4278
+        ],
+        "textSha256": "72dc40b14f6c7618a8cbc16331140734209486c64e226858aaa84fa2ddff0b63",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hll_0fbfc3",
+      "kind": "resource-section",
+      "title": "G3 K'TINGA",
+      "text": "### G3 K'TINGA\n\n- **sup** WirelessPower:400>G4\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g3-k-tinga",
+        "title": "G3 K'TINGA",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4280,
+          4339
+        ],
+        "textSha256": "9569f1c0fa95d20832470803aa1cf73d714fcdc44964c52182e5fa91b4ce7dcf",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hln_8bf58e",
+      "kind": "resource-section",
+      "title": "G3b BOMBER",
+      "text": "### G3b BOMBER\n\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g3b-bomber",
+        "title": "G3b BOMBER",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4341,
+          4369
+        ],
+        "textSha256": "5d311282c80dde1f70b13ab666c6de8dae65109d0b56b50e584931e3de7d0bff",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlp_4d6b51",
+      "kind": "resource-section",
+      "title": "G4 BIRD",
+      "text": "### G4 BIRD\n\n- **off** PlasmaThrowers:180, Ionic Weaponry:350, PlasmaVectoringII:360>G5\n- **dead** PlasmaThrowers:180, Ionic Weaponry:350",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g4-bird",
+        "title": "G4 BIRD",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4371,
+          4508
+        ],
+        "textSha256": "dcc522c66e2208f9ffc5bceead558199ed1717d3c3025a05e20ba57f074b7145",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlq_1115c5",
+      "kind": "resource-section",
+      "title": "G5 BLAZE",
+      "text": "### G5 BLAZE\n\n- **off** AutoTuretsMk1:160>G10c, AutoTuretsMk2:1060>G10b\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g5-blaze",
+        "title": "G5 BLAZE",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4510,
+          4594
+        ],
+        "textSha256": "d076790316f2323d09f3c215ab6bd88a27732ad70fea1876bf4b78b6c9ef7481",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hls_dbb12a",
+      "kind": "resource-section",
+      "title": "G6 PURPLE",
+      "text": "### G6 PURPLE\n\n- **off** Plasma Vectoring III:1740\n- **dead** Plasma Vectoring III:1740",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g6-purple",
+        "title": "G6 PURPLE",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4596,
+          4683
+        ],
+        "textSha256": "6f265a3ed53bff1717af3603dba58a41cdce611493f61eb0153789c4b3c8fce3",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlt_911f06",
+      "kind": "resource-section",
+      "title": "G7 MISSILE",
+      "text": "### G7 MISSILE\n\n- **off** MissileTurret:820, MRM_mk1:2000>G8\n- **dead** MissileTurret:820",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g7-missile",
+        "title": "G7 MISSILE",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4685,
+          4774
+        ],
+        "textSha256": "e149ab195275503f6bd428a730be32c5521119e5ab4a5402a4b2b6c3b6248e49",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlv_783585",
+      "kind": "resource-section",
+      "title": "G8 PREDATOR",
+      "text": "### G8 PREDATOR\n\n- **dead** FrigateConstruction_2:2000",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g8-predator",
+        "title": "G8 PREDATOR",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4776,
+          4830
+        ],
+        "textSha256": "9bc10f2c77864653dac99809bcd55413e2344f5bd73088bb0e2bf79b07dee913",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlw_006439",
+      "kind": "resource-section",
+      "title": "G8b HARRIER",
+      "text": "### G8b HARRIER\n\n- **off** PhotonTorpedo_Mk2:1060>G10b, Advanced_Torpedos:3860>G10a\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g8b-harrier",
+        "title": "G8b HARRIER",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4832,
+          4928
+        ],
+        "textSha256": "41b334f1c4cf61e58ce54a79295f0e861b7b9f12eb46015454e1a84b725bcc34",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hly_83fd22",
+      "kind": "resource-section",
+      "title": "G9 BLUE",
+      "text": "### G9 BLUE\n\n- **off** Plasma Vectoring IV:2880>G10\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g9-blue",
+        "title": "G9 BLUE",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4930,
+          4994
+        ],
+        "textSha256": "6d99a8c6c1983613b275367abccba3cb9851c9f9a3d7d9dc6198db204bb773cb",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hlz_851b0d",
+      "kind": "resource-section",
+      "title": "G10 KVORT",
+      "text": "### G10 KVORT\n\n- **dead** Spaceport:200, Shipyards:400, SmallStations:1000",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g10-kvort",
+        "title": "G10 KVORT",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          4996,
+          5070
+        ],
+        "textSha256": "ab2a178d1c4a882fe3aebbfcac107d64cd6f17cfe120b31b24cd102acec1a4c2",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hm0_63094b",
+      "kind": "resource-section",
+      "title": "G10a SENTINEL",
+      "text": "### G10a SENTINEL\n\n- **def** Heavy_Shields:1500>G10b\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g10a-sentinel",
+        "title": "G10a SENTINEL",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5072,
+          5137
+        ],
+        "textSha256": "3a6f2258296c1badf8d6c3ca412d003c558fd362a054597a79e01574e0f92407",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hm2_11ca87",
+      "kind": "resource-section",
+      "title": "G10b ANVIL",
+      "text": "### G10b ANVIL\n\n- **def** frigate_shealds:2650>G11\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g10b-anvil",
+        "title": "G10b ANVIL",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5139,
+          5202
+        ],
+        "textSha256": "4c5375e160e1b689d50dfbe551f1ae11d9a7798aee6b589e0415d01942895306",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hm3_157813",
+      "kind": "resource-section",
+      "title": "G10c AEGIS",
+      "text": "### G10c AEGIS\n\n- **def** Armored_Shield:3100>G12, CanopyShields:5500>G13b\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g10c-aegis",
+        "title": "G10c AEGIS",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5204,
+          5291
+        ],
+        "textSha256": "37b722e0058704147c5f155c38e5ffffb10f197ad0e954c39a2b9c7437609b46",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hm4_64abc0",
+      "kind": "resource-section",
+      "title": "G11 HAMMER",
+      "text": "### G11 HAMMER\n\n- **off** HeavyPhotonTorpedo_Mk1:2860>G11b\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g11-hammer",
+        "title": "G11 HAMMER",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5293,
+          5364
+        ],
+        "textSha256": "9713c1b6dfc34b574210bf900f85738cd2f5e1fc36071732ebf4f72aa7c2472f",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hm5_02a133",
+      "kind": "resource-section",
+      "title": "G11a HIVE",
+      "text": "### G11a HIVE\n\n- **sup** FighterTheory:550, BattleRaiders:2250, Shuttlebay_5x9:4250, crusier_dock:4250\n- **dead** FighterTheory:550, BattleRaiders:2250, Shuttlebay_5x9:4250, crusier_dock:4250",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g11a-hive",
+        "title": "G11a HIVE",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5366,
+          5557
+        ],
+        "textSha256": "cc7fb9792a01b48e5228f8a95523b5396a800555feedf9fcb1d9d228e1b9e81f",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hm7_68ae6e",
+      "kind": "resource-section",
+      "title": "G11b WARDEN",
+      "text": "### G11b WARDEN\n\n- **off** beam_wepons_mk2:400, beam_wepons_mk3:850, AntiFighterSystems:900, prototype_beams:3100>G12\n- **def** HeavyPD:1200>G13\n- **dead** beam_wepons_mk2:400, beam_wepons_mk3:850, AntiFighterSystems:900",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g11b-warden",
+        "title": "G11b WARDEN",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5559,
+          5779
+        ],
+        "textSha256": "c0432c4679476e1bc8a5337af3debf1efb1990a41690f742697296477e383c60",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hm8_518a4e",
+      "kind": "resource-section",
+      "title": "G12 KRON",
+      "text": "### G12 KRON\n\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g12-kron",
+        "title": "G12 KRON",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5781,
+          5807
+        ],
+        "textSha256": "48b839978ae9601f424a22fd4c4b1cf9cc9c82b05198cee468682664dd3f16f0",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hma_063df5",
+      "kind": "resource-section",
+      "title": "G13 BLOODWING",
+      "text": "### G13 BLOODWING\n\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g13-bloodwing",
+        "title": "G13 BLOODWING",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5809,
+          5840
+        ],
+        "textSha256": "9b8ae1a36dbee604069ddcfb8ced04c4adee7ae8029b32852d6d73fb2c746b97",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hmb_34fc8a",
+      "kind": "resource-section",
+      "title": "G13a BLOODWING2",
+      "text": "### G13a BLOODWING2\n\n- **off** Advanced_Torpedos_mk2:6860>G14\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g13a-bloodwing2",
+        "title": "G13a BLOODWING2",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5842,
+          5916
+        ],
+        "textSha256": "4d10c2f0f4e352cc03044ba230e146a7f1a0cc1d009a6074b6e7e60c966df058",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hmc_cea24d",
+      "kind": "resource-section",
+      "title": "G13b IRONCLAD",
+      "text": "### G13b IRONCLAD\n\n- **def** platform_armour:500, advanced_platform_armour:3100>G13c\n- **dead** platform_armour:500, networked_Systems:2001",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g13b-ironclad",
+        "title": "G13b IRONCLAD",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          5918,
+          6057
+        ],
+        "textSha256": "79b245ab51f7f2f631107831915816bf85ab623283b522c56957fa477e149b68",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hmd_e78525",
+      "kind": "resource-section",
+      "title": "G13c VANGUARD",
+      "text": "### G13c VANGUARD\n\n- **off** HeavyPhotonTorpedo_Mk2:5860>G14\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g13c-vanguard",
+        "title": "G13c VANGUARD",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          6059,
+          6132
+        ],
+        "textSha256": "9a0a795501d69ee6ae713ad5dde5594ce1262b72072180720f9df0bf8c6e31f0",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hmf_92440f",
+      "kind": "resource-section",
+      "title": "G14 TALON",
+      "text": "### G14 TALON\n\n- **def** prototype_platform_armour:5100>G15\n- **dead** -",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g14-talon",
+        "title": "G14 TALON",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          6134,
+          6206
+        ],
+        "textSha256": "5ddacc7595e31e0d07a626465b41d919e9653896aca5b8638da283c33ea02140",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hmg_4277c0",
+      "kind": "resource-section",
+      "title": "G16 WARBRINGER",
+      "text": "### G16 WARBRINGER\n\n- **def** platform_biomechinal_armour:10570\n- **dead** dreadnoughts:9000, platform_biomechinal_armour:10570",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g16-warbringer",
+        "title": "G16 WARBRINGER",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          6208,
+          6335
+        ],
+        "textSha256": "6028e947a05110bd68c5bea080e8f061828b6fab2b7961a538bbd7fbeed68161",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6hmh_c40ab9",
+      "kind": "resource-section",
+      "title": "G15 RAMPAGE",
+      "text": "### G15 RAMPAGE\n\n- **off** AutoTuretsMk3:2960, AutoTuretsMk4:4560\n- **sup** FrigateConstruction:380, FusionReactor:450, ExtremeFusionReactor:1000, AntiMatter:2500\n- **dead** FrigateConstruction:380, FusionReactor:450, ExtremeFusionReactor:1000, AntiMatter:2500, AutoTuretsMk3:2960, AutoTuretsMk4:4560",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/klingon-line-groups.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g15-rampage",
+        "title": "G15 RAMPAGE",
+        "concept": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md",
+        "span": [
+          6337,
+          6637
+        ],
+        "textSha256": "12946e6b2c5f16b6c812372799382cbe2ed52d22c734b7f4f0f180080c293d96",
+        "fileSha256": "f810623529dec2d007b72b61d076ed738ad05967771fd0700f69de3744e45e62",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/klingon-line-groups.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6hmj_78ec54"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__klingon-line-groups.md"
+        }
+      ]
+    }
+  ]
+}

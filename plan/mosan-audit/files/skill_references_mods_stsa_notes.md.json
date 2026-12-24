@@ -1,0 +1,281 @@
+{
+  "file_path": "skill/references/mods/stsa/notes.md",
+  "file_node": {
+    "id": "n_mxok6fje_53d37d",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/notes.md as graph nodes (4 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/notes.md",
+      "sha256": "30a1a85475eceff0202922a470d902f665412e3878bb043f17901f10ee5c9ac2",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 5554,
+      "nodes": [
+        {
+          "id": "n_mxok6fj1_2d9fb5",
+          "key": "star-trek-shattered-alliance-notes",
+          "title": "Star Trek: Shattered Alliance - notes",
+          "kind": "resource-section",
+          "textSha256": "c8d842f954a59500c7017143904d84d44330965203e4745ee24ccdfacdad3f76"
+        },
+        {
+          "id": "n_mxok6fj9_cdb0fb",
+          "key": "loading",
+          "title": "Loading",
+          "kind": "resource-section",
+          "textSha256": "54f9c8747f979a3bf944a4c4152347c066263d86548adffd8aa0aef6ceaf27fc"
+        },
+        {
+          "id": "n_mxok6fjb_7a2dc3",
+          "key": "dataset-caveats",
+          "title": "Dataset caveats",
+          "kind": "resource-section",
+          "textSha256": "16eb0f9c40842ce94ed85e5ec0d7fd5fd6c7b608adfcc3ea7ec69b1522c2b519"
+        },
+        {
+          "id": "n_mxok6fjc_28d69a",
+          "key": "dead-content",
+          "title": "Dead content",
+          "kind": "resource-section",
+          "textSha256": "e3f9fab20db411ebb27411e18d92f8823da3249d158e1fdc9bc790d9f7e8de90"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fj1_2d9fb5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fj9_cdb0fb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fjb_7a2dc3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fjc_28d69a"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fj1_2d9fb5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fj9_cdb0fb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fjb_7a2dc3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fjc_28d69a"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/notes.md"
+      }
+    ]
+  },
+  "section_count": 4,
+  "sections": [
+    {
+      "id": "n_mxok6fj1_2d9fb5",
+      "kind": "resource-section",
+      "title": "Star Trek: Shattered Alliance - notes",
+      "text": "# Star Trek: Shattered Alliance - notes\n\nmod: Star Trek: Shattered Alliance\nkind: notes\nid: -\nscope: loading, dataset caveats, dead content, gaps\n\nData only; the method is `../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/notes.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "star-trek-shattered-alliance-notes",
+        "title": "Star Trek: Shattered Alliance - notes",
+        "concept": "concept:file:skill__references__mods__stsa__notes.md",
+        "span": [
+          0,
+          192
+        ],
+        "textSha256": "c8d842f954a59500c7017143904d84d44330965203e4745ee24ccdfacdad3f76",
+        "fileSha256": "30a1a85475eceff0202922a470d902f665412e3878bb043f17901f10ee5c9ac2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__notes.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__notes.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__notes.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/notes.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fje_53d37d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__notes.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fj9_cdb0fb",
+      "kind": "resource-section",
+      "title": "Loading",
+      "text": "## Loading\n\nTwo checks, both in the executable:\n\n- **`UseVanillaShips` decides what loads.** `False` reads only `Mods/Star Trek/ShipDesigns`; the 1,801\n  vanilla designs in the pristine tree are then absent, not merely unbuildable. `True` reads vanilla\n  first and lets the mod's files override by name.\n- **`ModName` decides what may spawn** (`GlobalStats.IsShipValidForCurrentMod`). No mod active: an\n  empty `ModName` only. Mod active with vanilla ships: empty or the mod's exact name. Mod active\n  without them: **only the exact mod name**. Refusal reads `Failed to find ship template`.\n\nA design written for this mod therefore cannot be flown from a modless tree. Blank `ModName=` on the\ntest copy, never in `designs/`; `Name=` must still equal the file name.\n\nSTSA designs carry `ModName=Star Trek`. All 647 `.design` files under\n`/mnt/fire/StarDrive/game/Content/ShipDesigns` carry no `ModName` at all.",
+      "meta": {
+        "path": "skill/references/mods/stsa/notes.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "loading",
+        "title": "Loading",
+        "concept": "concept:file:skill__references__mods__stsa__notes.md",
+        "span": [
+          194,
+          1103
+        ],
+        "textSha256": "54f9c8747f979a3bf944a4c4152347c066263d86548adffd8aa0aef6ceaf27fc",
+        "fileSha256": "30a1a85475eceff0202922a470d902f665412e3878bb043f17901f10ee5c9ac2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__notes.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__notes.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/notes.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fje_53d37d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__notes.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__notes.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fjb_7a2dc3",
+      "kind": "resource-section",
+      "title": "Dataset caveats",
+      "text": "## Dataset caveats\n\n- **`<RootNode>0</RootNode>` is not a root node.** `IsRootNode` is `RootNode != 0`; reading the\n  element's presence frees 8 mod techs and puts 56 nodes at reach 0. `era-scan.py` does this;\n  `tech-line.py` and `tech-walk.py` do not, so quote their ladder.\n- **`UnlockedMod/Type` is the race gate.** `era-scan.py` prices a module by the cheapest tech listing\n  it, whoever's `<Type>` is on the entry; for a design only empty, `ALL` or the race's own `ShipType`\n  counts.\n- **Module role flags are the yard filter.** A `StationModule`/`PlatformModule` battery has every ship\n  role false; the in-game builder will not offer it.\n- **The install's Content is not vanilla.** The patcher copied 544 files into `game/Content/`; a tool\n  run against the install double-counts the mod. Use the pristine tree as the base.\n- **380 scanned techs are not the runtime tree.** `UseVanillaTechs: false` is ignored by the merge, so\n  7 vanilla leftovers (`advamplifier`, `armoredshield`, `crystalarmor`, `energyshielding`,\n  `fighter shields`, `heavyshields`, `integrated systems`) are counted. The real tree is 368\n  (`tech-line.py --switches`: 292 tree + 46 secret + 14 hidden + 16 free). In 0014 the pair was\n  319 scanned / 312 real. (0014 numbers kept here only for traceability.)\n- **`UseVanillaRaces: false` (0017).** Race files, defaults and traits are the mod's own, not vanilla's.\n  Race dials in `ladder.md` were re-read under this flag; vanilla trait assumptions no longer apply.\n- **`EnableHullPlates: true` (0017).** Hull plates on. Plate values in `ladder.md` are 0017 live.\n- **Folder is not race.** Attribution uses `Style` first and falls back to the folder; the game does\n  not gate major empires on style. Cardassia's `StartingScout` is `Style=Terran`, so it surveys as\n  Human.\n- **Two races share `ShipType` `Corsair`** (Corsairs and Orion Syndicate), so `Style=Corsair` is\n  ambiguous; the scan is first-match-wins. Do not read Orion's count as authoritative.\n- **Duplicate design names silently delete a twin** (`RemoveDuplicateShipDesigns`); several Klingon\n  designs exist in both the race folder and the root.\n- **Pages caches for 600 s.** Verify a deploy by md5-comparing `docs/*.html` against the bytes at\n  `https://crunchygremlin.github.io/STSA-Ship/?cb=$(date +%s)`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/notes.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "dataset-caveats",
+        "title": "Dataset caveats",
+        "concept": "concept:file:skill__references__mods__stsa__notes.md",
+        "span": [
+          1105,
+          3407
+        ],
+        "textSha256": "16eb0f9c40842ce94ed85e5ec0d7fd5fd6c7b608adfcc3ea7ec69b1522c2b519",
+        "fileSha256": "30a1a85475eceff0202922a470d902f665412e3878bb043f17901f10ee5c9ac2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__notes.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__notes.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/notes.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fje_53d37d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__notes.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__notes.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fjc_28d69a",
+      "kind": "resource-section",
+      "title": "Dead content",
+      "text": "## Dead content\n\nNine modules no tech in this content root unlocks. A design mounting one is unbuildable for every\nrace; fixing one is a tech-file job.\n\n| module | designs mounting it |\n|---|---:|\n| `Raider Bay` | 15 |\n| `MeteorPart` | 7 |\n| `Pirate Inhibitor` | 6 |\n| `PirateAssaultBay` | 6 |\n| `CombatEngine_2x2` | 5 |\n| `SalvageCargo1x1`, `SalvageCargo2x2` | 1 |\n| `TEST_ModuleAmplifier`, `TEST_ModuleShield` | 1 |\n\n33 hulls have no unlocking tech and are unreachable in play. 189 designs are broken (0017: 92\nunbuildable for their own race, 68 over their hull's cells, 69 overlap on hulls of races removed\nin 0017); 243 sit on another race's hull. (0014: 125 broken / 164 foreign.) Dead-module set is\nunchanged at 9.\n\n- **189 broken designs** (0017) = 68 overflow + 92 unbuildable (+69 removed-hull overlap). 33 hulls\n  have no unlocking tech; ~70 restored LLM designs target hulls of races removed in 0017 and report\n  \"hull file missing\" (preserved in `designs/`/installs, unplayable). Two stock Klingon bombers\n  (`LLM-B'rel Bomber mk1`, `LLM-D7 Bomber mk1`) overflow their hulls.\n\n- **C2 stops at E3** (13,000) while every other cluster reaches 21,000; 25 of its 29 designs are broken.\n  Content policy first: which modules a pirate faction may mount once the `Pirate*` and Ancient modules\n  are removed. (0014 cluster numbering; 0017 splits Corsairs C3 / Draugar C5 — re-verify.)\n- **Auxiliaries are almost all vanilla.** Only 4 construction and 13 colony designs exist mod-wide\n  in 0017 (role_totals); most races rely on the vanilla `Colony Ship`, `Terran Constructor`, `Human Troop`.\n- **Bombers and scouts are thin**: 16 bomber and 22 scout designs across 16 races (0017 role_totals);\n  6 clusters have no bomber (0014 count).\n- **Draugar has no hull at any rung** (three fighters on low techs, one flagship at `Titans`), and\n  Remnant is the bench, not a line.\n- **No STSA packer.** `mkdesign.py` is hardcoded to the vanilla tree and has no STSA module footprints;\n  the race pass uses `scripts/stsa/shiplayout.py` and `scripts/stsa/race-fill.py`.\n- **Roles absent per cluster** are listed in each cluster file; mod-wide none are absent.",
+      "meta": {
+        "path": "skill/references/mods/stsa/notes.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "dead-content",
+        "title": "Dead content",
+        "concept": "concept:file:skill__references__mods__stsa__notes.md",
+        "span": [
+          3409,
+          5560
+        ],
+        "textSha256": "e3f9fab20db411ebb27411e18d92f8823da3249d158e1fdc9bc790d9f7e8de90",
+        "fileSha256": "30a1a85475eceff0202922a470d902f665412e3878bb043f17901f10ee5c9ac2",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__notes.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__notes.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/notes.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fje_53d37d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__notes.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__notes.md"
+        }
+      ]
+    }
+  ]
+}

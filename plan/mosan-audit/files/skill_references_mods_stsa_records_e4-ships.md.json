@@ -1,0 +1,407 @@
+{
+  "file_path": "skill/references/mods/stsa/records/e4-ships.md",
+  "file_node": {
+    "id": "n_mxok6h13_60e683",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/e4-ships.md as graph nodes (6 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/e4-ships.md",
+      "sha256": "ca9cf0389cc28f161a50b04ddc5b6df2be38cbde1ce006fc5e2b8b5773224e1c",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 6137,
+      "nodes": [
+        {
+          "id": "n_mxok6h0k_0c56c6",
+          "key": "filling-era-4-with-ships-not-weapons",
+          "title": "Filling era 4 with ships, not weapons",
+          "kind": "resource-section",
+          "textSha256": "e891a07dbdb2d0ad808a6de7176bda254276ae58369b30b679477ffb91882a6b"
+        },
+        {
+          "id": "n_mxok6h0u_a456d6",
+          "key": "era-is-a-band-over-reach-cost-and-4-is-a-narrow-on",
+          "title": "Era is a band over reach cost, and 4 is a narrow one",
+          "kind": "resource-section",
+          "textSha256": "1c9a9cbb0a739d7081fa632894f31eca8c51438546406a8c92ba2ee1749364d5"
+        },
+        {
+          "id": "n_mxok6h0x_900bf0",
+          "key": "the-four-ships",
+          "title": "The four ships",
+          "kind": "resource-section",
+          "textSha256": "0343ddfa0a1ae8c592d526e16732ac0b6a49780456c50bbc9e3ccd3649ab76ac"
+        },
+        {
+          "id": "n_mxok6h0y_001536",
+          "key": "how-they-were-built",
+          "title": "How they were built",
+          "kind": "resource-section",
+          "textSha256": "bd3486e82bbe755aadb73c735762b460a03c5fc9179d354abab096ac45d0391e"
+        },
+        {
+          "id": "n_mxok6h10_2a6e48",
+          "key": "what-was-checked",
+          "title": "What was checked",
+          "kind": "resource-section",
+          "textSha256": "f260cbbb4c6764e1d745e6de8ed80c8f11e938f35182b64b86ae2cb6c934db62"
+        },
+        {
+          "id": "n_mxok6h11_0d29e0",
+          "key": "still-open",
+          "title": "Still open",
+          "kind": "resource-section",
+          "textSha256": "1b19657912167f65c794f5b3d6c1ca5711270b8f23dfeaa233e59c62a8c00429"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h0k_0c56c6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h0u_a456d6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h0x_900bf0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h0y_001536"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h10_2a6e48"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h11_0d29e0"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h0k_0c56c6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h0u_a456d6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h0x_900bf0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h0y_001536"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h10_2a6e48"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h11_0d29e0"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/e4-ships.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok6h0k_0c56c6",
+      "kind": "resource-section",
+      "title": "Filling era 4 with ships, not weapons",
+      "text": "# Filling era 4 with ships, not weapons\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nEra 4 is the empty rung: 18 of the mod's 2,099 designs sit in it, and Klingon,\nCardassia, Dominion and vulcan had none at all. This is four ships that fill it\nwith **existing** weapons — no new module, no new technology, no re-priced node.\nThe designs are in `designs/`, the generator is `scripts/stsa/stsa-pack.py`, the shopping\nlists are `~/Code/STSA-Ship/specs/ships/*.json`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/e4-ships.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "filling-era-4-with-ships-not-weapons",
+        "title": "Filling era 4 with ships, not weapons",
+        "concept": "concept:file:skill__references__mods__stsa__records__e4-ships.md",
+        "span": [
+          0,
+          578
+        ],
+        "textSha256": "e891a07dbdb2d0ad808a6de7176bda254276ae58369b30b679477ffb91882a6b",
+        "fileSha256": "ca9cf0389cc28f161a50b04ddc5b6df2be38cbde1ce006fc5e2b8b5773224e1c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/e4-ships.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h13_60e683"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h0u_a456d6",
+      "kind": "resource-section",
+      "title": "Era is a band over reach cost, and 4 is a narrow one",
+      "text": "## Era is a band over reach cost, and 4 is a narrow one\n\nA design's era is the band its most advanced requirement's **reach cost** falls in\n(cheapest cumulative path through the tree, secret nodes free). The bands the scan\ncuts are `[0–9000] [9600–10570] [13000] [16000] [20000] [21000+]`, so:\n\n| era | reach of the deepest tech |\n|---|---|\n| E3 | up to 13,000 |\n| **E4** | **13,001 – 16,000** |\n| E5 | 16,001 – 20,000 |\n| E6 | 21,000+ |\n\nThat is worth stating plainly, because the 18,200-reach signature weapons\n(`Klingon_cloaked_torpedo`, `cardassian_prototype_torpedo`, `dom_torpedo_BARAGE`,\n`vul_torpedo_BARAGE`, `Fed_Photonstorm`) are **E5** steps, not E4. The E4 rung is\nmade by a hull tech or by a mid-tier module:\n\n- `Battleships_2`, cost 8,000 → reach 14,781\n- `AC`, 14,400 · `Hellstorm`, 15,200\n\n`Battleships_2` is the useful one, because it unlocks exactly the right hulls:\n\n| race | hull unlocked there | role | cells |\n|---|---|---|---|\n| Klingon | `Klingon/Kling_QehRal` | capital | 1,188 |\n| Cardassia | `Cardassia/Car_Brinok` | capital | 1,000 |\n| Dominion | `dominion/Dom_Demolisher` | battleship | 708 |\n| vulcan | `vulcan/Vul_Vultres` | battleship | 762 |\n| StarFleet | `Terran/Fed_Nebula` | capital | 778 |\n\nStarFleet already has E4 (`Terran-Fed-Nebula mk2`/`mk2a`), so it did not need one\nof these. The other four hulls were unused at that era, which is why a ship built\non them lands at E4 and nothing else has to change.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/e4-ships.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "era-is-a-band-over-reach-cost-and-4-is-a-narrow-on",
+        "title": "Era is a band over reach cost, and 4 is a narrow one",
+        "concept": "concept:file:skill__references__mods__stsa__records__e4-ships.md",
+        "span": [
+          580,
+          2023
+        ],
+        "textSha256": "1c9a9cbb0a739d7081fa632894f31eca8c51438546406a8c92ba2ee1749364d5",
+        "fileSha256": "ca9cf0389cc28f161a50b04ddc5b6df2be38cbde1ce006fc5e2b8b5773224e1c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/e4-ships.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h13_60e683"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h0x_900bf0",
+      "kind": "resource-section",
+      "title": "The four ships",
+      "text": "## The four ships\n\nEvery weapon on them already exists and is researchable at E3 or below. The era\ncomes entirely from the hull.\n\n| design | race | hull | role | cells | cost | hp |\n|---|---|---|---|---|---:|---:|\n| `LLM-Qeh'Ral Class carrier mk1` | Klingon | `Kling_QehRal` | carrier | 1,060/1,188 | 8,312 | 2.37 M |\n| `LLM-Brinock mk1` | Cardassia | `Car_Brinok` | capital | 861/1,000 | 6,452 | 2.46 M |\n| `LLM-Demolisher Class mk1` | Dominion | `Dom_Demolisher` | battleship | 584/708 | 4,357 | 1.15 M |\n| `LLM-Vultres Class mk1` | vulcan | `Vul_Vultres` | battleship | 657/762 | 6,631 | 2.71 M |\n\nBattery, all existing modules:\n\n| design | main guns | torpedoes | PD | hangar |\n|---|---|---|---|---:|---|\n| Qeh'Ral mk1 | 6× `Kling_DisruptorBeamMk3`, 4× `Kling_DisruptorCannonMk3` | 4× `Kling_TriTorpedoMk2` | 8 | 6× `FighterBay` |\n| LLM-Brinock mk1 | 8× `Car_DisruptorBeamMk3`, 6× `Car_DisruptorCannonMk2` | 4× `Car_PhotonTorpedoMk4` | 4 | 4× `FighterBay` |\n| LLM-Demolisher Class mk1 | 2× `dom_particalPhasor_beam_mk4`, 2× `dom_phased_cannon_mk3` | 3× `dom_hevey_torpedo_mk2` | 5 | 2× `Raider_Bay` |\n| LLM-Vultres Class mk1 | 4× `vul_particalPhasor_beam_mk4`, 2× `vul_phased_cannon_mk3` | 3× `vul_advanced_energy_torpoedo_mk2` | 6 | `Shuttlebay_5x9` |\n\nWhy these weapons: each is the race's own line at the top of E3, so the ship is\nthe best hull the race can field with everything it could already research — the\ngap is that nobody had built the ship, not that the gun was missing. PD is\ndeliberate: only 4 of 44 Klingon E1 combatants carry any, and `EnergyPDHeavy`\n(2x2, reach 4,650) is the one every race can mount cheaply.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/e4-ships.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-four-ships",
+        "title": "The four ships",
+        "concept": "concept:file:skill__references__mods__stsa__records__e4-ships.md",
+        "span": [
+          2025,
+          3656
+        ],
+        "textSha256": "0343ddfa0a1ae8c592d526e16732ac0b6a49780456c50bbc9e3ccd3649ab76ac",
+        "fileSha256": "ca9cf0389cc28f161a50b04ddc5b6df2be38cbde1ce006fc5e2b8b5773224e1c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/e4-ships.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h13_60e683"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h0y_001536",
+      "kind": "resource-section",
+      "title": "How they were built",
+      "text": "## How they were built\n\n`scripts/stsa/stsa-pack.py` reads the modules and hulls from the same XML the game loads\n(vanilla `Content` first, the mod's `ShipModules`/`Hulls` over it) and lays a\nspec out in the order a ship has to work in:\n\n1. power plants, inside\n2. engines, at the aft edge and next to plating they can be powered from\n3. weapons, shields, hangars and command, biggest first\n4. armour into what is left\n5. one 1x1 plant (`PowerSolar`, else `BosonTransmiter`) beside anything still\n   dark — the same way the mod's own designs are powered, since none of them runs\n   a conduit trunk\n\nA spec is `~/Code/STSA-Ship/specs/ships/<race>-<class>.json`; regenerate with\n\n    python3 scripts/stsa/stsa-pack.py ~/Code/STSA-Ship/specs/ships/klingon-qehrral-mk1.json\n    python3 scripts/stsa/stsa-pack.py --list hulls --style Klingon\n    python3 scripts/stsa/stsa-pack.py --list modules --grep Torpedo\n\nand copy the result out of the install into `designs/`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/e4-ships.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "how-they-were-built",
+        "title": "How they were built",
+        "concept": "concept:file:skill__references__mods__stsa__records__e4-ships.md",
+        "span": [
+          3658,
+          4618
+        ],
+        "textSha256": "bd3486e82bbe755aadb73c735762b460a03c5fc9179d354abab096ac45d0391e",
+        "fileSha256": "ca9cf0389cc28f161a50b04ddc5b6df2be38cbde1ce006fc5e2b8b5773224e1c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/e4-ships.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h13_60e683"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h10_2a6e48",
+      "kind": "resource-section",
+      "title": "What was checked",
+      "text": "## What was checked\n\n`python3 scripts/stsa/stsa-scan.py --repo stardrives/stardrive1 --mod \"Star Trek\" --out /tmp/stsa-final`:\n\n- 2,103 mod designs (2,099 shipped + 4), techs 319 (unchanged), eras unchanged\n- each new design: `era=E4`, `buildable=True`, hull style matches its race\n  (`foreign=False`), modules within the hull's cells, no name collision\n- the shipped checks are untouched: 121 broken, 158 foreign, 0 missing defaults,\n  34 hulls without tech — the same as before the ships were added\n\nNot checked: how they fly. The arena cannot load STSA\n(`UnitTests/StarDriveTestContext.cs:59` clears the active mod), so these are\nstat-sheet ships. `docs/` is deliberately not regenerated — it is the survey of\nthe mod *as shipped*.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/e4-ships.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-was-checked",
+        "title": "What was checked",
+        "concept": "concept:file:skill__references__mods__stsa__records__e4-ships.md",
+        "span": [
+          4620,
+          5354
+        ],
+        "textSha256": "f260cbbb4c6764e1d745e6de8ed80c8f11e938f35182b64b86ae2cb6c934db62",
+        "fileSha256": "ca9cf0389cc28f161a50b04ddc5b6df2be38cbde1ce006fc5e2b8b5773224e1c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/e4-ships.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h13_60e683"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h11_0d29e0",
+      "kind": "resource-section",
+      "title": "Still open",
+      "text": "## Still open\n\n- **StarFleet E4 is carriers only.** `Terran-Fed-Nebula mk2`/`mk2a` carry fighters;\n  a gunship variant would need a layout that fits `Fed_Photonstorm` (6x6).\n- **Cardassia has no battleship at any era.** `LLM-Brinock mk1` is a capital; the\n  class gap is older than the era gap.\n- **Dominion and vulcan E4 are thin light.** One design each, and the Demolisher\n  carries only two beams at 3x5 — the hull's shape limits how many fit (see\n  `--list hulls`), so a second Dominion E4 would want a different hull.\n- **The E4 rung is one ship deep per race.** A `mk2` of each, using the 18,200\n  signature weapons, is the E5 step — a separate, larger job.\n- **Civil roles still stop at E1** (bomber, scout, supply, construction, colony,\n  troop). That is the next gap, not this one.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/e4-ships.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "still-open",
+        "title": "Still open",
+        "concept": "concept:file:skill__references__mods__stsa__records__e4-ships.md",
+        "span": [
+          5356,
+          6147
+        ],
+        "textSha256": "1b19657912167f65c794f5b3d6c1ca5711270b8f23dfeaa233e59c62a8c00429",
+        "fileSha256": "ca9cf0389cc28f161a50b04ddc5b6df2be38cbde1ce006fc5e2b8b5773224e1c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/e4-ships.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h13_60e683"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__e4-ships.md"
+        }
+      ]
+    }
+  ]
+}

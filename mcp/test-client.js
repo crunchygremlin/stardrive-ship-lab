@@ -213,6 +213,28 @@ async function main() {
     assert(!live2.includes("### q1 — shiplab_query") || !live2.includes("### q1 — shiplab_query") || !/### q1 .*_used in pl2_/.test(live2), "old plan refs are not marked in the new plan");
     console.log("ok live log + shiplab_plan");
 
+    // Plan mode: plan + milestones with done_when proof (Mosan 0.23.0): (mosan: p_mxzyjnso_7deb15).
+    const planState = await call(child, "shiplab_state", { plan: "Plan mode test", milestones: [{ title: "First", done_when: "test-client passes", status: "active" }, { title: "Second", done_when: "second proof" }] });
+    assert(planState.includes("state updated") && planState.includes("Plan mode test"), "shiplab_state saves plan");
+    assert(planState.includes("\"id\": \"m1\"") && planState.includes("\"status\": \"open\""), "milestone defaults id and status");
+    const planStatus = await call(child, "shiplab_status");
+    assert(planStatus.includes("current milestone: m1") && planStatus.includes("test-client passes"), "status shows current milestone");
+    let planBad = "";
+    try { planBad = await call(child, "shiplab_state", { milestones: [{ title: "No proof" }] }); } catch (e) { planBad = String(e.message || e); }
+    assert(/done_when/.test(planBad), "milestone needs done_when, got " + planBad.slice(0, 160));
+    console.log("ok plan mode + milestones");
+
+    // Role calls (Mosan 0.24.0): playtest {goals, achieved, evidence} then director {decision, reason}.
+    const roleState = await call(child, "shiplab_state", { playtest: { goals: "check passes", achieved: true, evidence: "test-client passes" }, director: { decision: "advance", reason: "first proof passed" } });
+    assert(roleState.includes("state updated") && roleState.includes("\"playtest\"") && roleState.includes("\"achieved\": true") && roleState.includes("\"director\"") && roleState.includes("\"decision\": \"advance\""), "playtest and director calls saved");
+    assert(roleState.includes("\"id\": \"m1\"") && roleState.includes("\"status\": \"done\"") && roleState.includes("\"id\": \"m2\"") && roleState.includes("\"status\": \"active\""), "director advance moves to next milestone, got " + roleState.slice(0, 400));
+    const roleStatus = await call(child, "shiplab_status");
+    assert(roleStatus.includes("current milestone: m2") && roleStatus.includes("playtest: achieved=true") && roleStatus.includes("director: advance"), "status shows role calls and m2");
+    let roleBad = "";
+    try { roleBad = await call(child, "shiplab_state", { playtest: { goals: "m2", achieved: false }, director: { decision: "advance", reason: "try" } }); } catch (e) { roleBad = String(e.message || e); }
+    assert(/achieved/i.test(roleBad), "director cannot advance without achieved playtest, got " + roleBad.slice(0, 160));
+    console.log("ok role calls: playtester + director");
+
     // rotation: a new server session moves current -> prev-1 -> prev-2 and keeps 3 logs
     const firstLog = readLive("current.md");
     child.kill();

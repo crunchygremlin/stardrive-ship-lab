@@ -6,7 +6,7 @@ Style=Draylok
 Size=6,3
 GridCenter=3,2
 DefaultAIState=DoNothing
-DefaultCombatState=AttackRuns
+DefaultCombatState=Artillery
 Cluster=fighter
 ClassChampion=False
 ShipPackReady=True
@@ -17,16 +17,16 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=NuclearReactorSmall;Engine;PowerConduit;HVVulcanCannon;Cockpit;OrdnanceLockerSmall
+ModuleUIDs=NuclearReactorSmall;WarpEngine_1x1;Engine;HVVulcanCannon;Cockpit;RocketLauncher;OrdnanceLockerSmall;PowerConduit
 Modules=11
 1,1;0
 2,1;0
 2,2;1
-3,2;1
-3,1;2
+3,2;2
 4,1;3;1,2
 0,2;4
-1,2;5
-5,2;5
 1,0;5
-4,0;5
+4,0;6
+1,2;6
+5,2;6
+3,1;7

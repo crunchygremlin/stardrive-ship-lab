@@ -1,0 +1,50 @@
+{
+ "name": "LLM Terran Gunboat",
+ "hull": "Terran/Gunboat",
+ "role": "frigate",
+ "style": "Terran",
+ "combatState": "ShortRange",
+ "strict": false,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "NuclearReactorMed",
+   1
+  ],
+  [
+   "WarpEngine_2x2",
+   1
+  ],
+  [
+   "Engine",
+   4
+  ],
+  [
+   "MicroTorpedo",
+   3
+  ],
+  [
+   "IonCannon1x2",
+   2
+  ],
+  [
+   "HVVulcanCannon",
+   2
+  ],
+  [
+   "OrdnanceLockerSmall",
+   8
+  ],
+  [
+   "SteelArmorSmall",
+   40
+  ],
+  [
+   "Internal Bulkhead",
+   20
+  ]
+ ]
+}

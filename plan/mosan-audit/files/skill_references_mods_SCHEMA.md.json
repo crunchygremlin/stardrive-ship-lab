@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/mods/SCHEMA.md",
+  "file_node": {
+    "id": "n_mxok6ezj_b9ee10",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/SCHEMA.md as graph nodes (5 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/SCHEMA.md",
+      "sha256": "dbfba01f8ecb2e6b422e3c8222af5e2708e5d712296e63f7bca3aa7c49a8e896",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 3701,
+      "nodes": [
+        {
+          "id": "n_mxok6ez4_28d8d1",
+          "key": "mod-resource-schema",
+          "title": "Mod resource schema",
+          "kind": "resource-section",
+          "textSha256": "9a72050a1c5db9c36775e97c102f1e963919ea6c4d55e42175bbd1c12636d807"
+        },
+        {
+          "id": "n_mxok6ezc_a0bca7",
+          "key": "kinds",
+          "title": "Kinds",
+          "kind": "resource-section",
+          "textSha256": "1ca471811deeccf3c706bb260cc625acc11434bd17afb043590ccb0990d8b2a2"
+        },
+        {
+          "id": "n_mxok6ezf_17dfce",
+          "key": "header-block",
+          "title": "Header block",
+          "kind": "resource-section",
+          "textSha256": "205a09200f9b0f377e4e0db51ad3301dd268fbacdd09f6b540dcb42405b70f4e"
+        },
+        {
+          "id": "n_mxok6ezg_1ac0dd",
+          "key": "naming",
+          "title": "Naming",
+          "kind": "resource-section",
+          "textSha256": "7c92f51b3745a68f4572a42f33173e53d26e4f8ab454347c37dfd08e87ff44ef"
+        },
+        {
+          "id": "n_mxok6ezi_d85141",
+          "key": "required-sections",
+          "title": "Required sections",
+          "kind": "resource-section",
+          "textSha256": "fd90a9056bd274882a57385527580af7e768e3c933f206753a7094690e805d72"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ez4_28d8d1"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ezc_a0bca7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ezf_17dfce"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ezg_1ac0dd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6ezi_d85141"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ez4_28d8d1"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ezc_a0bca7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ezf_17dfce"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ezg_1ac0dd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6ezi_d85141"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/SCHEMA.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6ez4_28d8d1",
+      "kind": "resource-section",
+      "title": "Mod resource schema",
+      "text": "# Mod resource schema\n\n`references/mods/` holds **one directory per mod** and nothing else. The skill\n(`../../SKILL.md`) is the only entry point to a mod; it cites that mod's `00-index.md` and never a\nfile below it.\n\n```\nreferences/mods/\n  SCHEMA.md\n  <mod-slug>/\n    00-index.md            # kind: index - flags, divergences, inventory, races, file map\n    ladder.md              # kind: ladder - research rungs, prices, cost/hp dials, the built line\n    tech-strategies.md     # kind: tech-strategies - the mod's own research strategies and their evidence\n    clusters/\n      c1-<slug>.md         # kind: cluster - one per tech cluster\n      c2-<slug>.md\n      ...\n    notes.md               # kind: notes - loading, dataset caveats, gaps\n    records/               # kind: records (optional) - migrated source evidence/line plans/rig notes\n```",
+      "meta": {
+        "path": "skill/references/mods/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "mod-resource-schema",
+        "title": "Mod resource schema",
+        "concept": "concept:file:skill__references__mods__SCHEMA.md",
+        "span": [
+          0,
+          846
+        ],
+        "textSha256": "9a72050a1c5db9c36775e97c102f1e963919ea6c4d55e42175bbd1c12636d807",
+        "fileSha256": "dbfba01f8ecb2e6b422e3c8222af5e2708e5d712296e63f7bca3aa7c49a8e896",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ezj_b9ee10"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ezc_a0bca7",
+      "kind": "resource-section",
+      "title": "Kinds",
+      "text": "## Kinds\n\n| kind | file | holds | does not hold |\n|---|---|---|---|\n| `index` | `00-index.md` | which vanilla systems the mod replaces or inherits, its divergences, where its working copy and dataset live, the command per table, the counts, the races, and a row for every other file | module numbers, hull tables |\n| `ladder` | `ladder.md` | rungs and what each buys, research vs real points, per-race cost/hp dials, plate, the line's built record | how to fly or report a design |\n| `tech-strategies` | `tech-strategies.md` | the mod's research strategies, each with the number that proves it and the log that printed it | the vanilla strategy set (`../../strategies/`), a procedure, or a rule about the executable |\n| `cluster` | `clusters/<id>-<slug>.md` | one cluster: its races, catalogue, numbers, theme, gaps | anything that applies to another cluster |\n| `notes` | `notes.md` | loading rules, dataset caveats, dead content, what is missing | numbers already in a cluster or the ladder |\n\nSplit by **cluster**, never by race, rung, system or table. A cluster is the module catalogue a design\nis built from, so it is the unit a build branches on; a race is a line inside one. Cluster files are\nbounded (this mod has 11) and every one is listed in the index, so routing stays one load plus one\nlookup.\n\nNo file may hold a rule about the executable, a procedure, or a copy of a vanilla table. Those belong\nin the skill. No YAML frontmatter: these files are data, not skills.",
+      "meta": {
+        "path": "skill/references/mods/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "kinds",
+        "title": "Kinds",
+        "concept": "concept:file:skill__references__mods__SCHEMA.md",
+        "span": [
+          848,
+          2326
+        ],
+        "textSha256": "1ca471811deeccf3c706bb260cc625acc11434bd17afb043590ccb0990d8b2a2",
+        "fileSha256": "dbfba01f8ecb2e6b422e3c8222af5e2708e5d712296e63f7bca3aa7c49a8e896",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ezj_b9ee10"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ezf_17dfce",
+      "kind": "resource-section",
+      "title": "Header block",
+      "text": "## Header block\n\nEvery file opens with the same block, so a file read alone says what it belongs to:\n\n```\n# <MOD> / <ID> <name> - <kind>\nmod: <mod name, exactly as Globals.yaml spells it>\nkind: index | ladder | cluster | notes\nid: <C1 ... Cn, or ->\nscope: <races, systems, or \"whole mod\">\n```\n\nThen one line saying the method is in `SKILL.md` and this file is data.",
+      "meta": {
+        "path": "skill/references/mods/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "header-block",
+        "title": "Header block",
+        "concept": "concept:file:skill__references__mods__SCHEMA.md",
+        "span": [
+          2328,
+          2693
+        ],
+        "textSha256": "205a09200f9b0f377e4e0db51ad3301dd268fbacdd09f6b540dcb42405b70f4e",
+        "fileSha256": "dbfba01f8ecb2e6b422e3c8222af5e2708e5d712296e63f7bca3aa7c49a8e896",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ezj_b9ee10"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ezg_1ac0dd",
+      "kind": "resource-section",
+      "title": "Naming",
+      "text": "## Naming\n\n- Directory: the mod slug, lower case, hyphens (`stsa`, `combined-arms`).\n- Cluster file: `<cluster id lower>-<label slug>.md` (`c1-cordrazine.md`, `c10-fed.md`).\n- A cluster file name never changes once written; a label change is a heading change, not a rename.\n- One cluster file per cluster, no matter how many races it holds.",
+      "meta": {
+        "path": "skill/references/mods/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "naming",
+        "title": "Naming",
+        "concept": "concept:file:skill__references__mods__SCHEMA.md",
+        "span": [
+          2695,
+          3035
+        ],
+        "textSha256": "7c92f51b3745a68f4572a42f33173e53d26e4f8ab454347c37dfd08e87ff44ef",
+        "fileSha256": "dbfba01f8ecb2e6b422e3c8222af5e2708e5d712296e63f7bca3aa7c49a8e896",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ezj_b9ee10"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6ezi_d85141",
+      "kind": "resource-section",
+      "title": "Required sections",
+      "text": "## Required sections\n\n**index**: `## Divergences`, `## Flags`, `## Where the data lives`, `## Inventory`, `## Races`,\n`## Files`.\n**ladder**: `## Rungs`, `## What a rung buys`, `## Race dials`, `## Plate`, `## The built line`.\n**tech-strategies**: `## Strategies`, `## How the lines use them`, `## What the logs do not have`.\n**cluster**: `## Numbers`, `## Catalogue`, `## Theme`, `## Gaps`, `## Printed by`.\n**notes**: `## Loading`, `## Dataset caveats`, `## Dead content`, `## Missing`.\n\nEvery table names the tool or command that printed it, in the section or under the table. A number\nwithout a command is a memory, and memories are what this schema exists to replace.",
+      "meta": {
+        "path": "skill/references/mods/SCHEMA.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "required-sections",
+        "title": "Required sections",
+        "concept": "concept:file:skill__references__mods__SCHEMA.md",
+        "span": [
+          3037,
+          3709
+        ],
+        "textSha256": "fd90a9056bd274882a57385527580af7e768e3c933f206753a7094690e805d72",
+        "fileSha256": "dbfba01f8ecb2e6b422e3c8222af5e2708e5d712296e63f7bca3aa7c49a8e896",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__SCHEMA.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/SCHEMA.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6ezj_b9ee10"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__SCHEMA.md"
+        }
+      ]
+    }
+  ]
+}

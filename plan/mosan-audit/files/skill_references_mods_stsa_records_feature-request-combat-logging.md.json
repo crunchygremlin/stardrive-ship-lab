@@ -1,0 +1,659 @@
+{
+  "file_path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+  "file_node": {
+    "id": "n_mxok6h7p_4908ab",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/feature-request-combat-logging.md as graph nodes (10 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+      "sha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 10971,
+      "nodes": [
+        {
+          "id": "n_mxok6h75_13f417",
+          "key": "feature-request-log-combat-outcomes",
+          "title": "Feature request: log combat outcomes",
+          "kind": "resource-section",
+          "textSha256": "f8eeb0c6d5a93825286719010b7acae32e577f800a3291fd9d15df9a751d3034"
+        },
+        {
+          "id": "n_mxok6h7b_01ab54",
+          "key": "the-problem",
+          "title": "The problem",
+          "kind": "resource-section",
+          "textSha256": "bc16454f054aa7ec38007387c445701dfcffd4d8defba2cac6a0c971753ea724"
+        },
+        {
+          "id": "n_mxok6h7d_1e083b",
+          "key": "what-we-could-not-answer-from-a-duel-log",
+          "title": "What we could not answer from a duel log",
+          "kind": "resource-section",
+          "textSha256": "027e03bb3c2fc9f8f2c8e526b81157c60f17e910d1c2cb2984dbea731e146013"
+        },
+        {
+          "id": "n_mxok6h7f_01a553",
+          "key": "the-change-we-are-asking-for",
+          "title": "The change we are asking for",
+          "kind": "resource-section",
+          "textSha256": "16090a3ecc5d8dba062f4d5e6d7a37a94eed06fb3c0c72786102b2619acf2209"
+        },
+        {
+          "id": "n_mxok6h7h_8e6710",
+          "key": "the-boarding-gate-the-case-that-led-to-the-rest",
+          "title": "The boarding gate (the case that led to the rest)",
+          "kind": "resource-section",
+          "textSha256": "1b8533225bbd048a579fde17d69ba20e94a5f3662e23d6ebbaa322c79ea42aca"
+        },
+        {
+          "id": "n_mxok6h7i_3deddd",
+          "key": "why-log-warningverbose-and-not-log-info",
+          "title": "Why `Log.WarningVerbose` and not `Log.Info`",
+          "kind": "resource-section",
+          "textSha256": "17fd8f8cb251852c9bff10b736112e9fac6cc949f73e7156b232e608e8e97e03"
+        },
+        {
+          "id": "n_mxok6h7j_58f384",
+          "key": "volume",
+          "title": "Volume",
+          "kind": "resource-section",
+          "textSha256": "4fa8864653c819da599650d4e31e7a49a8c781e6ebcdc5896e7feae32a23c28f"
+        },
+        {
+          "id": "n_mxok6h7l_6742cd",
+          "key": "what-we-did-on-our-side-for-reference-not-part-of-",
+          "title": "What we did on our side (for reference, not part of the ask)",
+          "kind": "resource-section",
+          "textSha256": "904ede5a4b548fc81bc7918ea104e3065e5304b5038a32137d0c1bca529ccf6e"
+        },
+        {
+          "id": "n_mxok6h7m_5587a8",
+          "key": "non-goals",
+          "title": "Non-goals",
+          "kind": "resource-section",
+          "textSha256": "f7a60082870e945ace85c0e6cb4f87bd8911dde863a549cbc48603dbaf495cab"
+        },
+        {
+          "id": "n_mxok6h7o_a1c37e",
+          "key": "acceptance",
+          "title": "Acceptance",
+          "kind": "resource-section",
+          "textSha256": "6017fed9a8275ee2d42486ff677b4df35432ec740133efdd6c80a1a1cc3def06"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h75_13f417"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7b_01ab54"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7d_1e083b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7f_01a553"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7h_8e6710"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7i_3deddd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7j_58f384"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7l_6742cd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7m_5587a8"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6h7o_a1c37e"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h75_13f417"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7b_01ab54"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7d_1e083b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7f_01a553"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7h_8e6710"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7i_3deddd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7j_58f384"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7l_6742cd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7m_5587a8"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6h7o_a1c37e"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+      }
+    ]
+  },
+  "section_count": 10,
+  "sections": [
+    {
+      "id": "n_mxok6h75_13f417",
+      "kind": "resource-section",
+      "title": "Feature request: log combat outcomes",
+      "text": "# Feature request: log combat outcomes\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nSubmitted 2026-11-30 as https://github.com/TeamStarDrive/StarDrive/issues/568\nTitle used: `[ENHANCEMENT] Add verbose logging for combat outcomes`\nType: diagnostic only — no behaviour change. Line numbers are from our 2026-11-29\ncheckout of `main`.\n\n---\n\n**Title:** Combat outcomes are invisible in `blackbox.log`: log the death, the module\nloss, the launch, the boarding, the landing and the capture, behind the existing\nverbose switch",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "feature-request-log-combat-outcomes",
+        "title": "Feature request: log combat outcomes",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          0,
+          634
+        ],
+        "textSha256": "f8eeb0c6d5a93825286719010b7acae32e577f800a3291fd9d15df9a751d3034",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7b_01ab54",
+      "kind": "resource-section",
+      "title": "The problem",
+      "text": "## The problem\n\nA whole fight can happen and `blackbox.log` will not say a word about it.\n\nNo line when a ship dies. No line when a gun gets shot off. No line when a carrier\nlaunches, or when it should launch and doesn't. No line when a boarding works. No\nline when troops land. No line when a planet changes hands.\n\nSo the only record is the summary box on screen and whatever the player happened to\nbe looking at. Every \"why did this ship blow up\", \"why did the carrier never launch\",\n\"why did that planet flip\" turns into a guessing game: watch the hull number tick\ndown and try to work backwards.\n\nThe game already knows all of these answers when they happen. It just doesn't write\nthem down.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-problem",
+        "title": "The problem",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          636,
+          1332
+        ],
+        "textSha256": "bc16454f054aa7ec38007387c445701dfcffd4d8defba2cac6a0c971753ea724",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7d_1e083b",
+      "kind": "resource-section",
+      "title": "What we could not answer from a duel log",
+      "text": "## What we could not answer from a duel log\n\nWe fly scripted fights with no UI, then read `blackbox.log`. Here is what kept\nhappening:\n\n- **A ship dies and nothing says what killed it.** One fight had the defender at\n  98.9% hull in the last log sample and \"defender destroyed\" in the result. Nothing\n  in the log covered the jump from 98.9% to zero. Which hit? Which weapon? No idea.\n- **Module damage can't be traced.** We see hull percent fall, but not which modules\n  broke, where on the ship, or what broke them. A weapon that always misses looks\n  exactly like a weapon whose damage is all soaked up by armour.\n- **Missiles vanish unaccounted for.** Point defence either works or doesn't, and the\n  only evidence is that the missile isn't there any more.\n- **A carrier that won't launch looks the same as one that never tried.** On\n  2026-11-29 a CV17 and a stock dropship each flew 20 fights at boarding range with\n  marines aboard: zero launches, no error, no log line.\n- **Boarding, landings and invasions are silent.** A freighter taken by troops, a\n  troop landing on a world, a colony captured — none of it gets logged. The\n  `Notifications` popup only goes to the player, not to the file.\n\nEach one of those is a single line of text, written at the spot where the game has\nalready made the decision. Nothing is missing from the code that decides. Only the\nreporting is missing.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-we-could-not-answer-from-a-duel-log",
+        "title": "What we could not answer from a duel log",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          1334,
+          2724
+        ],
+        "textSha256": "027e03bb3c2fc9f8f2c8e526b81157c60f17e910d1c2cb2984dbea731e146013",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7f_01a553",
+      "kind": "resource-section",
+      "title": "The change we are asking for",
+      "text": "## The change we are asking for\n\nOne line per event, printed at the place that already knows the answer, and only\nwhen `GlobalStats.VerboseLogging` is on (see the switch note below). Everything in\nthe line is a value the site already has.\n\n| event | where | line should carry | why we can't work it out today |\n|---|---|---|---|\n| hull lost | `Ship.Die` | ship name, hull % and hp/max, killing weapon UID, attacker ship, source type, `cleanupOnly`, `ReallyDie`, position, speed | hull samples stop the frame the ship leaves; the killing hit left with the projectile |\n| module lost | `ShipModule.Die` | parent, module UID, module type, grid `Pos` and `XSize`x`YSize`, max hp, explosive, critical (bridge / power plant), source kind, weapon UID, parent hull % | hull numbers show damage happened, not where; a fight can't be replayed as a damage map |\n| missile shot down | `Projectile.DamageMissile` | interceptor weapon and ship, missile weapon UID, killing damage, position | a missile that disappears proves nothing right now |\n| carrier launch | `Ship.OnShipLaunched` | carrier, launched design, hangar module, launch cost | 20 fights with no launch and no line is how we found this |\n| ship boarded | `LoyaltyChangeDueToBoarding` | ship, old empire, new empire, hull %, troops still aboard | the only sign is the ship changing colour on screen |\n| troop lands on a hull | `Troop.LandOnShip` | hull boarded, hull it came from, that hull's empire | boarding parties and cargo moves look the same |\n| troop lands on a world | `Troop.AssignTroopToTile` | planet, owner, troop level, host ship it came from | an invasion and a lost troop are both silent |\n| colony captured | `Planet.ChangeOwnerByInvasion` | planet, old owner, new owner, planet level, troops | the notification is player-facing only |\n| boarding declined | `AssaultShipCombat.TryBoardShip` / `AssaultTargetShip` | the gate that returned, plus its operands (role, committed vs half defence, range) | see below; this is the one that started it |\n\nThe two that matter most, as copyable sketches:\n\n```csharp\n// Ship.Die — one line per ship lost\nstring weapon   = LastDamagedByWeapon ?? \"none\";\nstring attacker = LastDamagedBy is Ship s ? s.Name : \"none\";\nstring source   = pSource != null ? pSource.GetType().Name : \"none\";\nLog.WarningVerbose($\"SHIPDIED {Name} hull={HealthPercent*100f:0.0}% ({Health:0}/{HealthMax:0}) \"\n                 + $\"lastWeapon={weapon} attacker={attacker} src={source} \"\n                 + $\"cleanup={cleanupOnly} pos={Position} speed={Velocity.Length():0}\");\n```\n\n```csharp\n// ShipModule.Die — one line per module lost, at the cell it occupied\nif (!cleanupOnly) // the bulk pass at ship removal would log the whole grid\n    Log.WarningVerbose($\"MODULEDIED {Parent.Name} {UID} type={ModuleType} at={Pos.X},{Pos.Y} \"\n                     + $\"size={XSize}x{YSize} hp={ActualMaxHealth:0} explosive={Explodes} \"\n                     + $\"critical={(IsCommandModule ? \"bridge\" : ModuleType == ShipModuleType.PowerPlant ? \"power\" : \"none\")} \"\n                     + $\"by={sourceKind(source)} weapon={weaponUID(source)} shipHull={Parent.HealthPercent*100f:0.0}%\");\n```\n\nTwo small things the sites need before the line can tell the truth:\n\n- **Remember which weapon landed the hit.** By the time a module or ship dies, the\n  projectile no longer carries its weapon (or it was a beam and is gone). So save the\n  weapon UID when the damage arrives — one string field on `ShipModule` and one on\n  `Ship`, set in `ApplyDamage` / `SetLastDamagedBy` — and read it when the thing dies.\n- **Keep that field separate from `LastDamagedBy`.** Blast damage with no source\n  clears `LastDamagedBy`, which is right for gameplay but would also wipe the weapon\n  exactly in the chain reactions where we most want to know what started it.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-change-we-are-asking-for",
+        "title": "The change we are asking for",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          2726,
+          6528
+        ],
+        "textSha256": "16090a3ecc5d8dba062f4d5e6d7a37a94eed06fb3c0c72786102b2619acf2209",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7h_8e6710",
+      "kind": "resource-section",
+      "title": "The boarding gate (the case that led to the rest)",
+      "text": "## The boarding gate (the case that led to the rest)\n\n`AssaultShipCombat.TryBoardShip()` gives up without a word. Four bare `return;` lines\nat 24, 28, 30 and 34 (no owner / still spooling / player turned it off; no troop bay\nor no marines; target role at or below `RoleName.drone`; nothing worth committing),\nand `AssaultTargetShip()` has three `return false` guards at 46, 50 and 53 (2 s spawn\ndelay; same team, can't be boarded, or may-not-board; no assault ops, or target\noutside `DesiredCombatRange * 2`). Between them sits one silent skip: the\ncommit-vs-defence check, where `totalTroopStrengthToCommit` has to beat half the\ndefender's `BoardingDefenseTotal` and the loser is never named.\n\nWhat we measured: a CV17 and a stock dropship each flew 20 fights and never launched.\nThe same CV17 against a stock `Neutron Mk1` captures in 5 of 6 fights, in 39–68 s —\nagain with no line either way. Ordered by hand (`shuttle.AI.OrderTroopToBoardShip`),\nits shuttles board straight away. So the ship can do it; the order is what's missing.\nAnd that is the whole point: \"never got the order\" and \"got the order and refused\"\nleave the same evidence today. One gate is broad on purpose — line 29 turns down any\nnon-faction target at or below `drone`, and carriers, bombers, support ships and troop\nships all sit there.\n\n```csharp\nLog.WarningVerbose($\"[board {Owner.Name}] declined: role {Target?.ShipData.Role} <= drone, non-faction\");\nLog.WarningVerbose($\"[board {Owner.Name}] declined: commit {totalTroopStrengthToCommit:0} <= \"\n                 + $\"defense {enemyStrength:0} at range {Owner.Position.Distance(Target?.Position ?? Owner.Position):0}\");\n\n// AssaultTargetShip returns a bare bool: either log at each return false,\n// or give it an out string gate that TryBoardShip logs once. ~15 lines either way.\n```",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-boarding-gate-the-case-that-led-to-the-rest",
+        "title": "The boarding gate (the case that led to the rest)",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          6530,
+          8340
+        ],
+        "textSha256": "1b8533225bbd048a579fde17d69ba20e94a5f3662e23d6ebbaa322c79ea42aca",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7i_3deddd",
+      "kind": "resource-section",
+      "title": "Why `Log.WarningVerbose` and not `Log.Info`",
+      "text": "## Why `Log.WarningVerbose` and not `Log.Info`\n\n`Log.Info` is `[Conditional(\"DEBUG\")]` (`Utils/Log.cs:616`), which means the compiler\ndeletes the call in a release build. It can never reach a player's log, no matter what\nthe settings say.\n\n`Log.WarningVerbose` (`:637`) checks `GlobalStats.VerboseLogging`, a saved config\noption (`GlobalStats.cs:394`). That option is forced on in DEBUG builds (`:397-399`)\nand whenever a debugger is attached (`Log.cs:143`). So: our debug runs always print\nit, a release player who turns the option on gets the reasons in the log they would\npaste into a bug report, and everyone else gets nothing.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "why-log-warningverbose-and-not-log-info",
+        "title": "Why `Log.WarningVerbose` and not `Log.Info`",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          8342,
+          8973
+        ],
+        "textSha256": "17fd8f8cb251852c9bff10b736112e9fac6cc949f73e7156b232e608e8e97e03",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7j_58f384",
+      "kind": "resource-section",
+      "title": "Volume",
+      "text": "## Volume\n\nA handful of lines per event, not per frame. A 240 s duel gives a few lines per ship\nkilled plus one per module, and only with the option on. The per-hit and per-shot\ndetail we also read locally is far higher volume, and we are **not** asking for it\nhere — if anyone wants it, it needs its own switch, not this one.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "volume",
+        "title": "Volume",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          8975,
+          9301
+        ],
+        "textSha256": "4fa8864653c819da599650d4e31e7a49a8c781e6ebcdc5896e7feae32a23c28f",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7l_6742cd",
+      "kind": "resource-section",
+      "title": "What we did on our side (for reference, not part of the ask)",
+      "text": "## What we did on our side (for reference, not part of the ask)\n\nWe collected this from a headless duel runner, using a small static `CombatTelemetry`\nclass of `Action` hooks (`OnDamage`, `OnModuleDestroyed`, `OnMissileIntercepted`,\n`OnShipLaunched`, `OnShipBoarded`, `OnTroopLanded`, `OnPlanetCaptured`) called at the\nsites in the table, plus `STARDRIVE_LOG_FILE` so parallel headless runs each get their\nown `blackbox.log`. That shape is right for a test harness and wrong to ask for as a\ngame feature: every call site needs a null check, it adds public API, and normal play\nnever sets any of the hooks. The log lines above give a player the same answers with\nno new API. We are happy to match whatever shape upstream prefers — lines in place,\nhooks, or both.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-we-did-on-our-side-for-reference-not-part-of-",
+        "title": "What we did on our side (for reference, not part of the ask)",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          9303,
+          10064
+        ],
+        "textSha256": "904ede5a4b548fc81bc7918ea104e3065e5304b5038a32137d0c1bca529ccf6e",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7m_5587a8",
+      "kind": "resource-section",
+      "title": "Non-goals",
+      "text": "## Non-goals\n\n- No change to any condition, threshold or order. A fight must play out identically\n  with the option on and off.\n- No new environment variable, config entry or UI. `GlobalStats.VerboseLogging`\n  already exists and stays the only switch.\n- No new file. Output goes into the existing `blackbox.log`.\n- Nothing written when the option is off: the log is byte-for-byte what it is today,\n  debug or release.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "non-goals",
+        "title": "Non-goals",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          10066,
+          10483
+        ],
+        "textSha256": "f7a60082870e945ace85c0e6cb4f87bd8911dde863a549cbc48603dbaf495cab",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6h7o_a1c37e",
+      "kind": "resource-section",
+      "title": "Acceptance",
+      "text": "## Acceptance\n\nWith `VerboseLogging` on, a duel that ends in a kill writes: one `SHIPDIED` line\nnaming the winning weapon, one `MODULEDIED` line per module lost including its grid\nposition, a line for every launch and every interception, one line each for boardings,\ntroop landings and planet captures, and — for a carrier that gets to boarding range\nand still doesn't launch — exactly one line naming the gate that stopped it and the\nvalues it compared. With the option off, `blackbox.log` is unchanged.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/feature-request-combat-logging.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "acceptance",
+        "title": "Acceptance",
+        "concept": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md",
+        "span": [
+          10485,
+          10989
+        ],
+        "textSha256": "6017fed9a8275ee2d42486ff677b4df35432ec740133efdd6c80a1a1cc3def06",
+        "fileSha256": "410ca61a1e5e554ca7c8862703dfd10c609819b4480a172c6944c446b0ac861a",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/feature-request-combat-logging.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6h7p_4908ab"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__feature-request-combat-logging.md"
+        }
+      ]
+    }
+  ]
+}

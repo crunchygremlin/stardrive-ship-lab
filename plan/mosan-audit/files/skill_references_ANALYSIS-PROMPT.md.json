@@ -1,0 +1,281 @@
+{
+  "file_path": "skill/references/ANALYSIS-PROMPT.md",
+  "file_node": {
+    "id": "n_mxok6aqu_76cc73",
+    "kind": "resource-file-graph",
+    "text": "skill/references/ANALYSIS-PROMPT.md as graph nodes (4 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/ANALYSIS-PROMPT.md",
+      "sha256": "2baafa9433f7d7c57df89eabf7ffcdf76af4c1a9034fe21dcdd70ad27c80c41c",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 3433,
+      "nodes": [
+        {
+          "id": "n_mxok6aqh_4f763b",
+          "key": "handoff-prompt-why-is-this-win-loss-split-so-lopsi",
+          "title": "Handoff prompt — why is this win/loss split so lopsided?",
+          "kind": "resource-section",
+          "textSha256": "3ba9a96d6759ffadc83b57b5774768e5e2c218e844b72f40175bd4558e4a5170"
+        },
+        {
+          "id": "n_mxok6aqo_ff7b1f",
+          "key": "where-things-are",
+          "title": "Where things are",
+          "kind": "resource-section",
+          "textSha256": "83e0ac6b0ed788ce38e0ecf954bd1f19c821eaae5ce9dccbc852a232c27166b8"
+        },
+        {
+          "id": "n_mxok6aqq_1b3c48",
+          "key": "what-the-experiment-is",
+          "title": "What the experiment is",
+          "kind": "resource-section",
+          "textSha256": "5def58e14bfe509de977722e4e56ab2ba48f57baa88572d28bfc6ffe22e0b421"
+        },
+        {
+          "id": "n_mxok6aqr_e7a29f",
+          "key": "the-questions",
+          "title": "The questions",
+          "kind": "resource-section",
+          "textSha256": "e176bcafd231577ed24c67424de4d949658ead365c46e429190f58c9866bdc5c"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6aqh_4f763b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6aqo_ff7b1f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6aqq_1b3c48"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6aqr_e7a29f"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6aqh_4f763b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6aqo_ff7b1f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6aqq_1b3c48"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6aqr_e7a29f"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/ANALYSIS-PROMPT.md"
+      }
+    ]
+  },
+  "section_count": 4,
+  "sections": [
+    {
+      "id": "n_mxok6aqh_4f763b",
+      "kind": "resource-section",
+      "title": "Handoff prompt — why is this win/loss split so lopsided?",
+      "text": "# Handoff prompt — why is this win/loss split so lopsided?\n\nPaste the block below into a new Freebuff session (it can read `/mnt/fire/StarDrive` directly).\n\n---\n\nI have a StarDrive combat dataset being generated on this machine and I need the win/loss result\nexplained before I trust it. Do not change the running job; read the data and tell me what is\nactually happening.",
+      "meta": {
+        "path": "skill/references/ANALYSIS-PROMPT.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "handoff-prompt-why-is-this-win-loss-split-so-lopsi",
+        "title": "Handoff prompt — why is this win/loss split so lopsided?",
+        "concept": "concept:file:skill__references__ANALYSIS-PROMPT.md",
+        "span": [
+          0,
+          372
+        ],
+        "textSha256": "3ba9a96d6759ffadc83b57b5774768e5e2c218e844b72f40175bd4558e4a5170",
+        "fileSha256": "2baafa9433f7d7c57df89eabf7ffcdf76af4c1a9034fe21dcdd70ad27c80c41c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/ANALYSIS-PROMPT.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6aqu_76cc73"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6aqo_ff7b1f",
+      "kind": "resource-section",
+      "title": "Where things are",
+      "text": "## Where things are\n\n- Repo: `/mnt/fire/StarDrive` (C# game + the combat harness in `UnitTests/Ships/CombatDataCollectionTests.cs`).\n- Data contract: `/home/danny/Code/stardrive-ship-lab/skill/references/nn/SCHEMA.md`.\n- Live run output: `/mnt/fire/sdrun-run1/inst*/combat-data/arena-*.json` (one index per map, 400 pairs each).\n  Each pair carries: `attackerDesign`, `defenderDesign`, `startRange`, `winner` (`A:`/`B:`/`none`/`draw`),\n  `endReason` (`timeout`/`defender destroyed`/`attacker destroyed`/`both destroyed`), `duration`,\n  `hitCount`, `dealt` (damage by A), `taken` (damage by B), `costA`, `costB`, and paths to that pair's\n  hit and sample csv.\n- The server side of it: `<root>.fly.log` is the driver log (`/mnt/fire/sdrun-run1.fly.log`).\n- Spec: `/mnt/fire/StarDrive/combat-data/arena-ai-first-run.txt` (244 attacker AI designs x 168 FULL\n  defender designs = 40,992 flights, one each).\n- Dashboard: `/mnt/fire/StarDrive/combat-data/dashboard.html` (`python3 tools/dashboard.py` regenerates it).",
+      "meta": {
+        "path": "skill/references/ANALYSIS-PROMPT.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "where-things-are",
+        "title": "Where things are",
+        "concept": "concept:file:skill__references__ANALYSIS-PROMPT.md",
+        "span": [
+          374,
+          1384
+        ],
+        "textSha256": "83e0ac6b0ed788ce38e0ecf954bd1f19c821eaae5ce9dccbc852a232c27166b8",
+        "fileSha256": "2baafa9433f7d7c57df89eabf7ffcdf76af4c1a9034fe21dcdd70ad27c80c41c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/ANALYSIS-PROMPT.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6aqu_76cc73"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6aqq_1b3c48",
+      "kind": "resource-section",
+      "title": "What the experiment is",
+      "text": "## What the experiment is\n\nAttacker side = the 244 Terran `AI …` prototype designs (the ships the game's own AI builds).\nDefender side = the 168 `FULL …` designs our builder generated (7 hulls x 4 weapon families x 2\ndefences x 3 stances, built with every module in the tree unlocked).\nBoth fly on the stock AI, start about 10 s of travel apart (~370–1,470 units, hull edge to hull\nedge), 120 s clock. A timeout with a 10:1 damage ratio is scored as a win for the side ahead.",
+      "meta": {
+        "path": "skill/references/ANALYSIS-PROMPT.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-experiment-is",
+        "title": "What the experiment is",
+        "concept": "concept:file:skill__references__ANALYSIS-PROMPT.md",
+        "span": [
+          1386,
+          1861
+        ],
+        "textSha256": "5def58e14bfe509de977722e4e56ab2ba48f57baa88572d28bfc6ffe22e0b421",
+        "fileSha256": "2baafa9433f7d7c57df89eabf7ffcdf76af4c1a9034fe21dcdd70ad27c80c41c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/ANALYSIS-PROMPT.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6aqu_76cc73"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6aqr_e7a29f",
+      "kind": "resource-section",
+      "title": "The questions",
+      "text": "## The questions\n\n1. The split is lopsided in both directions and I do not believe either end. Why do the AI ships\n   beat most `FULL` designs (they are max-tech, the AI ships are era builds), and why do a few\n   `FULL` designs win almost everything?\n2. A block of `FULL Battleship` designs deal **exactly 0 damage in every flight** while taking\n   heavy damage (`FULL Battleship guided shield Artillery` with `QTCannon`,\n   `FULL Battleship beam plate ShortRange` with `DisintegratorArray`, and neighbours). They carry a\n   single gun on a 400–600 cell hull with one `PowerPlant`. Is this a power budget, an arc/hardpoint,\n   a range, or a builder placement bug? Check the per-pair hit csv / samples csv to see whether the\n   weapon ever fired at all, and the `samples` csv for charge/energy if it is there.\n3. Does the 120 s cap cut fights that would resolve, and does the 10:1 standoff rule flatter one\n   side? Compare timeout share and damage ratio by stance and by family.\n4. Is there a map-level artefact? Pairs are packed on a 200,000-unit grid and all ships on a map run\n   in one universe — check whether a pair's outcome correlates with its position, its neighbours, or\n   which chunk it landed in.\n5. Then tell me what the first fix should be, with numbers.\n\nStart by summarising the split overall, per defender design, and per attacker hull, then dig into\nthe zero-damage designs. Read `/home/danny/Code/stardrive-ship-lab/scripts/tools/erapool.py` for how the designs were built, and\n`nn/SCHEMA.md` for what each field means before you conclude anything from it.",
+      "meta": {
+        "path": "skill/references/ANALYSIS-PROMPT.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-questions",
+        "title": "The questions",
+        "concept": "concept:file:skill__references__ANALYSIS-PROMPT.md",
+        "span": [
+          1863,
+          3439
+        ],
+        "textSha256": "e176bcafd231577ed24c67424de4d949658ead365c46e429190f58c9866bdc5c",
+        "fileSha256": "2baafa9433f7d7c57df89eabf7ffcdf76af4c1a9034fe21dcdd70ad27c80c41c",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/ANALYSIS-PROMPT.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6aqu_76cc73"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__ANALYSIS-PROMPT.md"
+        }
+      ]
+    }
+  ]
+}

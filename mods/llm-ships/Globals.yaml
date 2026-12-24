@@ -1,0 +1,21 @@
+# LLM Ships - our own test mod.
+# Vanilla BlackBox content: every Globals value is inherited from
+# Content/Globals.yaml (vanilla); only the Mod block below is set.
+# UseVanillaShips: false -> the game loads no vanilla (BlackBox) ship design
+# and uses only the designs in this mod's ShipDesigns folder.
+# Build the mod folder in the game tree with scripts/tools/make-mod.py.
+Globals:
+  Mod:
+    Name: "LLM Ships"
+    Version: "0.1"
+    FormatVersion: 1
+    SupportedBlackBoxVersions: "jupiter-1.60"
+    IconPath: mod_icon.png
+    Description: "Vanilla BlackBox content with our ship designs only (no vanilla ships)."
+    Author: "ship-lab"
+    UseVanillaShips: false
+    UseVanillaTechs: true
+    UseVanillaWeapons: true
+    UseVanillaModules: true
+    UseVanillaBuildings: true
+    UseVanillaRaces: true

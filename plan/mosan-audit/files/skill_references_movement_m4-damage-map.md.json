@@ -1,0 +1,722 @@
+{
+  "file_path": "skill/references/movement/m4-damage-map.md",
+  "file_node": {
+    "id": "n_mxok6jv9_36aa49",
+    "kind": "resource-file-graph",
+    "text": "skill/references/movement/m4-damage-map.md as graph nodes (11 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/movement/m4-damage-map.md",
+      "sha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 13908,
+      "nodes": [
+        {
+          "id": "n_mxok6jun_d2ac46",
+          "key": "damage-map-where-a-hull-takes-hits-and-how-to-spen",
+          "title": "Damage map - where a hull takes hits, and how to spend armor",
+          "kind": "resource-section",
+          "textSha256": "feda85710c4d41e43a16e97d252153e9bb8a2aefc90d82e19e8304e29a096f24"
+        },
+        {
+          "id": "n_mxok6juu_d0cfe5",
+          "key": "mechanism",
+          "title": "Mechanism",
+          "kind": "resource-section",
+          "textSha256": "74445d54a0d17c5c87648d54f402b11db7d7ff1581f4440ea94844fb870bcaef"
+        },
+        {
+          "id": "n_mxok6juv_d3f86f",
+          "key": "evidence",
+          "title": "Evidence",
+          "kind": "resource-section",
+          "textSha256": "7855c6e742096117692b3d2a0a72fcc1c1486fce5a5da1636fdde58f91c747e1"
+        },
+        {
+          "id": "n_mxok6juy_a964fa",
+          "key": "what-the-map-shows-b4p-flanker-20x28-hull",
+          "title": "What the map shows (B4p Flanker, 20x28 hull)",
+          "kind": "resource-section",
+          "textSha256": "92af62d72f84abab6bf18e5f0c8992fe067ef8d403ae08bad087ca9d00de3ef4"
+        },
+        {
+          "id": "n_mxok6juz_342378",
+          "key": "findings",
+          "title": "Findings",
+          "kind": "resource-section",
+          "textSha256": "74062db0e2f076810a2ca79ab2e2ce381ef46cf14300eaf54736bff3326d8757"
+        },
+        {
+          "id": "n_mxok6jv1_d8bafa",
+          "key": "design-implications-armor-placement",
+          "title": "Design implications (armor placement)",
+          "kind": "resource-section",
+          "textSha256": "f5dad23a4b95040b8462009d98e873ce0eab556d7ea57a7c3c120fad81b8fd7b"
+        },
+        {
+          "id": "n_mxok6jv2_11d913",
+          "key": "open",
+          "title": "Open",
+          "kind": "resource-section",
+          "textSha256": "1382e2d3961a82254e0c61907442452bab98b770d785d93af3ef10eb104b3e4c"
+        },
+        {
+          "id": "n_mxok6jv4_2446df",
+          "key": "placement-knob-reading-a-map-and-moving-one-dial",
+          "title": "Placement knob: reading a map and moving one dial",
+          "kind": "resource-section",
+          "textSha256": "551536c6f75d3cc9faf2d0cc51fd66af97c18422c08525f64e5bac4c484c6500"
+        },
+        {
+          "id": "n_mxok6jv5_759c7e",
+          "key": "review-contract-by-exception-do-this-don-t-schedul",
+          "title": "Review contract (by exception - do this, don't schedule a review day)",
+          "kind": "resource-section",
+          "textSha256": "f2277e7fb3e2edb67ccb70fc6c5bf3ce96622d76d9c50df629629a0b0349273e"
+        },
+        {
+          "id": "n_mxok6jv6_510817",
+          "key": "fighter-example-microtorpedo-edge-o-armor-0-4-meas",
+          "title": "Fighter example: MicroTorpedo, `edge_O_armor` 0 -> 4 (measured, 1 seed)",
+          "kind": "resource-section",
+          "textSha256": "ff3b171a363c6bcdfbe6a3d522b16717f3adefc59f208bed337c093292c3ff01"
+        },
+        {
+          "id": "n_mxok6jv8_b4461f",
+          "key": "stance-observations-measured",
+          "title": "Stance observations (measured)",
+          "kind": "resource-section",
+          "textSha256": "d4c448919f70ca6bada834f792c30c479401d174efaf8d3d3f203d1b40c91f5f"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6jun_d2ac46"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6juu_d0cfe5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6juv_d3f86f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6juy_a964fa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6juz_342378"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6jv1_d8bafa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6jv2_11d913"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6jv4_2446df"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6jv5_759c7e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6jv6_510817"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6jv8_b4461f"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6jun_d2ac46"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6juu_d0cfe5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6juv_d3f86f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6juy_a964fa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6juz_342378"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6jv1_d8bafa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6jv2_11d913"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6jv4_2446df"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6jv5_759c7e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6jv6_510817"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6jv8_b4461f"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/movement/m4-damage-map.md"
+      }
+    ]
+  },
+  "section_count": 11,
+  "sections": [
+    {
+      "id": "n_mxok6jun_d2ac46",
+      "kind": "resource-section",
+      "title": "Damage map - where a hull takes hits, and how to spend armor",
+      "text": "# Damage map - where a hull takes hits, and how to spend armor\n\nkind: measured\nscope: vanilla (a mod adds hull numbers, not these mechanics)\ntopic: damage-map\nreview: by exception, never by calendar (see Review contract below)\nlast-measured: 2026-12-09, seed 12345, 1-seed CV probe (N=1, see M61)",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "damage-map-where-a-hull-takes-hits-and-how-to-spen",
+        "title": "Damage map - where a hull takes hits, and how to spend armor",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          0,
+          296
+        ],
+        "textSha256": "feda85710c4d41e43a16e97d252153e9bb8a2aefc90d82e19e8304e29a096f24",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6juu_d0cfe5",
+      "kind": "resource-section",
+      "title": "Mechanism",
+      "text": "## Mechanism\n\nCombat hits are recorded per module cell by the arena harness (`CombatDataCollectionTests`,\n`OnDamage` -> `CombatHitRow` with `moduleX`/`moduleY` from `ShipModule.Pos`). The hits CSV now\ncarries the grid coordinate of the module that absorbed each hit, so a flight can be turned into\na per-cell damage heatmap of the victim hull.",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "mechanism",
+        "title": "Mechanism",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          298,
+          641
+        ],
+        "textSha256": "74445d54a0d17c5c87648d54f402b11db7d7ff1581f4440ea94844fb870bcaef",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6juv_d3f86f",
+      "kind": "resource-section",
+      "title": "Evidence",
+      "text": "## Evidence\n\nSource: `/mnt/fire/StarDrive/UnitTests/Ships/CombatDataCollectionTests.cs`\n- `CombatHitRow.ModuleX` / `ModuleY` populated from `e.VictimModule.Pos.X/Y` (two `OnDamage`\n  handlers, around lines 1255 and 1514).\n- Written to both `HitsCsv` (static, pair-prefixed) and `WriteHitsCsv` (instance) outputs.\n\nFlight: `combat-data/arena-dmgmap.txt` (B4p Flanker / B4p AttackRun vs B3 Screen), 240 s,\nseeded by arena runner. Outputs `duel-dmgmap-0-*` (artillery) and `duel-dmgmap-1-*` (attackrun).",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "evidence",
+        "title": "Evidence",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          643,
+          1143
+        ],
+        "textSha256": "7855c6e742096117692b3d2a0a72fcc1c1486fce5a5da1636fdde58f91c747e1",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6juy_a964fa",
+      "kind": "resource-section",
+      "title": "What the map shows (B4p Flanker, 20x28 hull)",
+      "text": "## What the map shows (B4p Flanker, 20x28 hull)\n\nTop damaged cells (raw damage):\n\n| cell (x,y) | module | raw | hits | note |\n|---|---|---|---|---|\n| (7,3) | Main Engineering (4x4) | 27054 | 28 | centre of mass, biggest target |\n| (6,7) | Main Engineering | 22808 | 36 | port-mid, behind nose armour |\n| (10,7) | Main Engineering | 12793 | 33 | starboard-mid |\n| (6,2) | Crystal Armor | 10026 | 18 | port nose, first line of defence |\n| (4,4) | Crystal Armor | 9843 | 15 | port forward |\n| (7,1) | Crystal Armor | 9667 | 12 | centre nose |\n| (5,3) | Crystal Armor | 9596 | 20 | port nose |\n| (4,5) | Crystal Armor | 8557 | 19 | port forward |\n| (8,0) | Crystal Armor | 5977 | 13 | starboard nose |\n| (11,3) | Cockpit | 2238 | 6 | starboard nose, thin armour |\n| (4,6) | Crystal Armor | 1793 | 7 | port mid |\n| (12,1) | Crystal Armor | 1738 | 1 | starboard nose |\n| (9,0) | Crystal Armor | 1526 | 12 | starboard nose |",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-map-shows-b4p-flanker-20x28-hull",
+        "title": "What the map shows (B4p Flanker, 20x28 hull)",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          1145,
+          2062
+        ],
+        "textSha256": "92af62d72f84abab6bf18e5f0c8992fe067ef8d403ae08bad087ca9d00de3ef4",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6juz_342378",
+      "kind": "resource-section",
+      "title": "Findings",
+      "text": "## Findings\n\n1. **The nose is the kill zone.** Cells (y=0..3) absorb the most fire in both stances.\n   Armour at (6,2),(7,1),(8,0),(9,0),(10,0),(5,3),(4,4) all took >5 k raw. The\n   centre nose (7,1) and port nose (5,3),(6,2) are the heaviest-hit armour cells.\n\n2. **Main Engineering is the second kill zone.** The 4x4 block at (6,7)-(9,10) and the\n   4x4 at (7,3)-(10,6) together absorbed ~62 k raw (48 % of all damage taken). It is\n   the biggest single target on the hull and sits directly behind the nose armour, so\n   any shot that punches through the nose hits it.\n\n3. **The cockpit is under-armoured.** At (11,3) it has only (10,0),(12,1),(13,2) as\n   forward armour - 1-2 cells of cover. It took 6 hits / 2238 raw in Artillery and\n   7 hits / 2307 raw in AttackRuns, including one killing blow (2000 raw, exploded)\n   in the earlier stance-A/B duel. A single HVTurret hit (1330 dmg) can kill it.\n\n4. **Stance changes the aspect.** Artillery holds a steady aspect: damage concentrates on\n   port + centre (x=4-10, y=0-7); the starboard nose (x=12-15) is barely touched.\n   AttackRuns weaves: damage spreads to both sides (x=8-13 also hit), but total\n   damage taken is lower because the ship is harder to track. Spread is real; total\n   is not reduced by stance alone (seed-dependent, see open).\n\n5. **Shields absorb first.** In both runs the shield absorbed ~15-20 k before armour\n   started taking hits. Shield placement is uniform (Fighter Shield module) so no\n   cell-level optimisation is possible for shields; armour is the lever.",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "findings",
+        "title": "Findings",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          2064,
+          3607
+        ],
+        "textSha256": "74062db0e2f076810a2ca79ab2e2ce381ef46cf14300eaf54736bff3326d8757",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6jv1_d8bafa",
+      "kind": "resource-section",
+      "title": "Design implications (armor placement)",
+      "text": "## Design implications (armor placement)\n\n- **Thicken the nose.** Cells (5,3),(6,2),(7,1),(8,0),(9,0) are the first line. Add\n  a second layer of Crystal Armor behind them (at (5,4),(6,3),(7,2),(8,1),(9,1))\n  to delay nose penetration.\n- **Shield the Main Engineering block.** It is the largest single target and sits\n  behind the nose. Either move it aft (y>12) or add armour on its forward face\n  (cells (6,6),(7,6),(8,6),(9,6) and (6,7)... wait, those are already engineering).\n  Better: add armour at (5,7),(10,7),(5,8),(10,8) to flank the block.\n- **Protect the cockpit.** Add armour at (10,2),(10,3),(12,2),(12,3) to give it\n  2+ cells of cover on each side. Currently only (10,0),(12,1),(13,2) protect it.\n- **Port bias.** Artillery stance presents port more often; if the ship will run\n  Artillery, thicken port armour (x=4-6) over starboard (x=12-15).\n- **AttackRuns spreads damage.** If running AttackRuns, distribute armour evenly\n  across the nose rather than concentrating on one side.",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "design-implications-armor-placement",
+        "title": "Design implications (armor placement)",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          3609,
+          4607
+        ],
+        "textSha256": "f5dad23a4b95040b8462009d98e873ce0eab556d7ea57a7c3c120fad81b8fd7b",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6jv2_11d913",
+      "kind": "resource-section",
+      "title": "Open",
+      "text": "## Open\n\n- `needs re-measure` - none known; add a line here whenever a dependency changes\n  (game build, content module stats, hull grid, instrument) per Review contract rule 3.\n- Single seed per stance (N=1). Need 5-7 seeds to confirm aspect bias and total\n  damage differences (skill noise rule: 7 seeds).\n- Cockpit death threshold: one HVTurret hit (1330 raw) kills it (hp ~500 after\n  shields). Need to confirm cockpit HP and whether a 2-cell armour buffer is enough.\n- Multi-cell module positions: the heatmap uses top-left cell only. A 4x4 module\n  hit at any cell reports the same top-left coordinate, so damage \"inside\" a\n  module is not tracked. Consider adding hit-offset within module if precision\n  matters.\n- Shield cell-level data: shields are per-ship, not per-cell. No cell-level shield\n  map is possible without changing the shield model.",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "open",
+        "title": "Open",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          4609,
+          5464
+        ],
+        "textSha256": "1382e2d3961a82254e0c61907442452bab98b770d785d93af3ef10eb104b3e4c",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6jv4_2446df",
+      "kind": "resource-section",
+      "title": "Placement knob: reading a map and moving one dial",
+      "text": "## Placement knob: reading a map and moving one dial\n\nThe map above is an arena/hits-CSV per-tick heatmap. The same file is the procedure for the\nfleet instrument, where there is no per-hit CSV: `MODULEDIED` gives one line per module lost,\nwith its grid cell, so pooling the lines for one design over its flights gives a deaths-by-cell map\nthe same way `moduleX/moduleY` does. The steps never change:\n\n1. Pool the deaths (arena: sum raw by cell; fleet: count `MODULEDIED` by cell). Kill by one name\n   the weapon/owner that opens the lane - fleet logs now carry `owner=` (the firing ship; a\n   `Projeto`/`Projectile` line's `by` is the object type, not a ship). If the deaths attribute to\n   several weapons or pool to zero, there is no map: do not place armour from a blank page.\n2. Name the kill chain, not just the hottest cell: which cells die first, in hull-% order, and\n   what is behind them. The spine/plant/command cells (`I`/`E`/`EC` restrictions) are usually the\n   chain's end and cannot take armour - the lever is the exposed cells **in front of and beside**\n   the chain that the hull's restrictions let you armour.\n3. Step **one** placement knob, cells swapped 1:1. The named dial is the composition on the\n   changeable cells, e.g. `edge_O_armor` = how many exposed `O`-restriction slots hold\n   `Crystal Armor Small` (7,600 hp, `Restrictions=O`) vs `OrdnanceLockerSmall` (500 hp, IO, 22 ord).\n   Record what the step trades (ord, mass, slots) - never report the step without its price.\n4. Re-fly the identical spec/seed/harness and re-pool. If the new pool is empty, there is nothing\n   to re-place: stop, record the row, and let n>=3 promote the sentence. If the chain moved,\n   that moved lane is the next one-knob step.\n\nSplit of ownership (general vs content):\n\n- **This file is general.** How modules take damage (shield first, then armour/system by\n  `ShipModule` cell; death is module loss at `ShipDestroyThreshold`, M39), the instruments\n  (hits CSV `moduleX/moduleY`; `MODULEDIED` by cell + `owner=`/`weapon=`), and this loop are\n  game code/gameplay and do not change with the loaded content.\n- **Module availability and numbers are content data.** Which modules exist, their footprints,\n  `Restrictions`, HP, prices and tech gates live in the loaded content's resource directory\n  (`references/mods/<content>/` - vanilla is a content here, `UseVanilla*` decides what it\n  inherits). A placement step names the content modules it spends; if a mod lacks them, the\n  step is not legal there and must be restated from that content's numbers.\n\nPromotion follows the skill's matrix protocol (SKILL.md §0.1/§9.3/§11): one knob, both seats,\nn>=3 before a sentence in this file becomes a rule; a failed replication stays in this file with\nthe observation attached. Measured rows are appended below; they are evidence, not laws, until the\nmatrix row says so.",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "placement-knob-reading-a-map-and-moving-one-dial",
+        "title": "Placement knob: reading a map and moving one dial",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          5466,
+          8342
+        ],
+        "textSha256": "551536c6f75d3cc9faf2d0cc51fd66af97c18422c08525f64e5bac4c484c6500",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6jv5_759c7e",
+      "kind": "resource-section",
+      "title": "Review contract (by exception - do this, don't schedule a review day)",
+      "text": "## Review contract (by exception - do this, don't schedule a review day)\n\nNo calendar review, no \"reviewed on\" stamp to refresh. A claim in this file is trusted until one\nof three things happens, and then the claim itself is reopened - only that claim, not the file:\n\n1. **Promotion review.** Before any sentence here moves from evidence to rule (body/matrix), the\nauthor must check its contract line in the table below (`Evidence needed`) and tick every box:\nseed count met, both arms flown, instrument named (`owner=`/`weapon=` in the pooled log, or\n`moduleX/moduleY` in the hits CSV), price recorded. Miss one box = it stays evidence. No exceptions\nfor a result that \"looks obviously right\".\n2. **Contradiction review.** Every flight of a design this file makes a claim about is a test of\nthat claim. State the claim's prediction before flying (in the run notes), then compare. If the\nnew pool contradicts it (deaths did not fall, kills moved the wrong way on >=2 seeds, chain did\nnot move as predicted), demote the claim to the Open table below with the contradicting run\nattached - in the same session, before any new placement work on that hull.\n3. **Dependency review.** If the game build, the loaded content's module stats, the hull, or the\ninstrument changes (e.g. `owner=` tag rebuilt, Crystal HP changed, hull grid re-authored), every\nclaim resting on it gets `needs re-measure` in the Open table. Unrelated claims are untouched.\n\nCheap spot-check (optional, only when already working in this area): re-fly the oldest cheap probe\nnamed in the Open table and tick/retract it. Never schedule it, never block other work on it.\n\n| Claim | Prediction to test | Evidence needed to promote | Reopen if | Status |\n|---|---|---|---|---|\n| Edge-O Crystal swap removes fighter module deaths (M61) | Fighter `MODULEDIED` = 0/pool shrinks on the swapped arm, same spec/seed | >=3 seeds, both arms, `owner=`-tagged pool, price (ord/mass) recorded | Pool empty-but-kills-down on >=2 seeds, or deaths persist on the edge lane | Measured N=1 (seed 12345). Open: 7-seed B6+CV matrix |",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "review-contract-by-exception-do-this-don-t-schedul",
+        "title": "Review contract (by exception - do this, don't schedule a review day)",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          8344,
+          10421
+        ],
+        "textSha256": "f2277e7fb3e2edb67ccb70fc6c5bf3ce96622d76d9c50df629629a0b0349273e",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6jv6_510817",
+      "kind": "resource-section",
+      "title": "Fighter example: MicroTorpedo, `edge_O_armor` 0 -> 4 (measured, 1 seed)",
+      "text": "### Fighter example: MicroTorpedo, `edge_O_armor` 0 -> 4 (measured, 1 seed)\n\nDesigns: `FB Worker MicroTorpedo` (4x `MicroTorpedo` 1x3, the maximum disjoint pack on the\nOpteris Worker; 2x `NuclearReactorSmall`; cockpit/conduit/engine/warp/manoeuvre spine;\n1x `OrdnanceLocker` at (3,0); 8x `OrdnanceLockerSmall`) -> `FB Worker MicroTorpedo Mk2`.\nCarrier arm: `FB CV LongRange`, 180 s, seed 12345, `fleet=clear`, wing launched in both arms\n(`data/wmt_probe2/12345`, `data/wmt2_probe/12345`).\n\nPooled baseline deaths across both 1-seed MT probes (16 fighter `MODULEDIED`, all\n`weapon=Hellstorm owner=LLM M10R Hellstorm PD4`): (3,0) big locker x3, (3,2) reactor x3,\n(5,1) torpedo anchor x2, (3,3) conduit x2, (4,2) reactor x2, (4,3) cockpit x2, (7,3) small\nlocker x1, (4,5) manoeuvre x1. Kill chain: front locker -> both central reactors ->\ncockpit+conduit spine. The reactors/cockpit/conduit cells are `I`/`E` and cannot take Crystal\n(`Crystal Armor Small` is `Restrictions=O`); the changeable exposed cells are the `O` lockers.\n\nStep (one knob only): (0,3),(0,4),(7,3),(7,4) `OrdnanceLockerSmall` -> `Crystal Armor Small`.\nEverything else identical - same four torpedo anchors (1,2)(2,1)(5,1)(6,2), big locker, spine.\nPrice: ord 342 -> 254 (~24 shots), mass 314 -> 338, STL 56.4 -> 52.4; power/flow unchanged.\n\nProbe result (owner-tagged log, same spec/seed): baseline 6 fighter `MODULEDIED` + 1 fighter\n`SHIPDIED` (died at 40.0% hull, `lastWeapon=Hellstorm attacker=LLM M10R Hellstorm PD4`),\n54 MicroTorpedo `MODULEDIED` credited to the fighter as `owner=`; Mk2 **0** fighter\n`MODULEDIED`, **0** fighter `SHIPDIED`, 62 credited. Fleet line moved the other way on kills\nthis seed (defenders 24/36 left baseline vs 28/36 Mk2; escorts 6/10 hp 5.77 vs 8/10 hp 7.24).\n\nRead honestly: this is a 1-seed signal, not a rule (seed spread exceeds arm spread in this lab;\nthe kills delta may be variance or fewer torpedo-seconds from lower ammo). The remaining lever\nif the front lane matters - swapping the (3,0) big locker for 2x Crystal on the (3,0)/(4,0) `O`\nrow - costs ord 254 -> 168 and is **not** flown. Nothing to re-place from an empty pool.",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fighter-example-microtorpedo-edge-o-armor-0-4-meas",
+        "title": "Fighter example: MicroTorpedo, `edge_O_armor` 0 -> 4 (measured, 1 seed)",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          10423,
+          12560
+        ],
+        "textSha256": "ff3b171a363c6bcdfbe6a3d522b16717f3adefc59f208bed337c093292c3ff01",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6jv8_b4461f",
+      "kind": "resource-section",
+      "title": "Stance observations (measured)",
+      "text": "## Stance observations (measured)\n\nFrom the same flights (B4p Flanker Artillery vs B4p AttackRun AttackRuns, both vs\nB3 Screen, 240 s):\n\n- Artillery: engaged (AttackTarget) until ~45 s, then AwaitingOrders/inactive. Dealt\n  42000 raw / 284 ticks, took 105374 raw. Destroyed at 240 s.\n- AttackRuns: engaged until ~45 s, then AwaitingOrders but stayed active until 240 s.\n  Dealt 73598 raw / 279 ticks, took 96072 raw. Survived to timeout (not destroyed).\n- AttackRuns dealt more (73598 vs 42000) and took less (96072 vs 105374) in this\n  seed, contradicting the earlier \"reduces damage done and taken\" hypothesis in\n  one direction (dealt more, not less) but supporting it in the other (took less).\n- Damage spread: AttackRuns hit 6 module types on the victim vs 4 for Artillery\n  (added Fighter Shield 19 k and Cockpit 2.2 k in the first duel). Confirms\n  \"chaotic movement spreads damage\" on the defender side.\n- Earlier stance-A/B (same hull, stance only, B4p vs B3 Screen, 56.8 s) showed\n  AttackRuns dealt more AND took more, with more module types hit. Seed-dependent.\n\nConclusion: stance effect on damage is real but direction is seed-dependent. Need\n5-7 seeds before writing a rule. AttackRuns tends to be more aggressive (more\ndamage dealt) and more spread (more module types hit on both sides). Survival\ntime is not consistently longer for either stance.\nPY",
+      "meta": {
+        "path": "skill/references/movement/m4-damage-map.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stance-observations-measured",
+        "title": "Stance observations (measured)",
+        "concept": "concept:file:skill__references__movement__m4-damage-map.md",
+        "span": [
+          12562,
+          13928
+        ],
+        "textSha256": "d4c448919f70ca6bada834f792c30c479401d174efaf8d3d3f203d1b40c91f5f",
+        "fileSha256": "89359138efc046cffb4076efbeb92b131f64be14cfdafc54e6fa66ba912816b6",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m4-damage-map.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6jv9_36aa49"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m4-damage-map.md"
+        }
+      ]
+    }
+  ]
+}

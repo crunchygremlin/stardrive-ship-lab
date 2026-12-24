@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/mods/stsa/records/cardassia-line-plan.md",
+  "file_node": {
+    "id": "n_mxok6fpz_95daf0",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/cardassia-line-plan.md as graph nodes (5 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/cardassia-line-plan.md",
+      "sha256": "ea08a6b3b6936937299a16f5f8f8941c9ab85ea1f1999b30780190b070c324b3",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 5912,
+      "nodes": [
+        {
+          "id": "n_mxok6fpg_04a7c9",
+          "key": "cardassia-line-plan-c3",
+          "title": "Cardassia line - plan (C3)",
+          "kind": "resource-section",
+          "textSha256": "05b2d7db523834b9e6e9e234a90132166461b8ecedab8320312153586342777c"
+        },
+        {
+          "id": "n_mxok6fpt_791b29",
+          "key": "theme-the-gunboat-that-arrives-with-more-tubes-tha",
+          "title": "Theme - the gunboat that arrives with more tubes than it should",
+          "kind": "theme",
+          "textSha256": "bc686563f5bc2e15ee54eed0037c02d496dec58796183edb0e26f76eaec901d1"
+        },
+        {
+          "id": "n_mxok6fpv_db7adb",
+          "key": "the-hulls",
+          "title": "The hulls",
+          "kind": "resource-section",
+          "textSha256": "7cf37018ff75402e6d1737996b28bc687e4803501bae74dec5ce7e6cf4b6188f"
+        },
+        {
+          "id": "n_mxok6fpw_18978e",
+          "key": "built-and-flown-2026-12-01",
+          "title": "Built and flown (2026-12-01)",
+          "kind": "resource-section",
+          "textSha256": "2f11b95e11fd44413a64c2fb1cbd5217c8d9247c076ee13aaa7de492d99430df"
+        },
+        {
+          "id": "n_mxok6fpy_10742e",
+          "key": "traps-found-so-far",
+          "title": "Traps found so far",
+          "kind": "resource-section",
+          "textSha256": "d10f75a051ab2504a84f3e19db6e55c14b41dc22f7498ea495060e3132a77bc1"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fpg_04a7c9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fpt_791b29"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fpv_db7adb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fpw_18978e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fpy_10742e"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fpg_04a7c9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fpt_791b29"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fpv_db7adb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fpw_18978e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fpy_10742e"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/cardassia-line-plan.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6fpg_04a7c9",
+      "kind": "resource-section",
+      "title": "Cardassia line - plan (C3)",
+      "text": "# Cardassia line - plan (C3)\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nCardassia is one race in its own cluster (C3) and the second line started after the\nKlingons and StarFleet. Written the way the skill asks: the theme first, because it\nsettles which families the rungs spend on.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cardassia-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "cardassia-line-plan-c3",
+        "title": "Cardassia line - plan (C3)",
+        "concept": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md",
+        "span": [
+          0,
+          399
+        ],
+        "textSha256": "05b2d7db523834b9e6e9e234a90132166461b8ecedab8320312153586342777c",
+        "fileSha256": "ea08a6b3b6936937299a16f5f8f8941c9ab85ea1f1999b30780190b070c324b3",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cardassia-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fpz_95daf0"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fpt_791b29",
+      "kind": "theme",
+      "title": "Theme - the gunboat that arrives with more tubes than it should",
+      "text": "## Theme - the gunboat that arrives with more tubes than it should\n\nCardassia is the cheap aggressor: **Forced Labour (-25% build)** and a free corvette,\nso the line can afford to field more hulls than anyone and lose them. Aim is better\nthan a Klingon's (Militaristic and Eagle Eyed both on the race), which is what makes\na massed torpedo boat work at a bill where a beam ship would miss.\n\n- **Torpedoes are the line.** `Car_PhotonTorpedoMk1` (560, 1x4, 2,382 dps, 45&#176;,\n  4,500), Mk2 (2x3, 5,273, 7,200), `Car_HeavyPhotonTorpedoMk1/Mk2` (3x6 and 3x8,\n  90&#176;/180&#176;), and `torpedo_bomb_mk1` (2x5, 11,250, 30&#176;) at the capital\n  rungs. The free `LaserBeamTurret2x2` (120 dps, 3,500) is the only gun the first rung\n  can carry and stays as the close-range filler.\n- **Disruptors are the second family**, not the first: `Car_DisruptorCannonMk1/2/3`\n  (2x2, 360&#176; on the mk3) and `Car_DisruptorBeamMk1/2/3` (the 3x8 spinal lance at\n  mk3). A Cardassian ship answers a flank with a cannon and the bow with tubes.\n- **The generic plates are dead; the race's own plate is free.** `SteelArmorSmall`,\n  `PlaSteelArmorSmall` and the composite alloys are DEAD for Cardassia\n  (`design-bill.py --race Cardassia`), but `Car_SteelArmorSmall` is live at **reach 0**\n  through free `ArmorTheory` (`race-brief.py --race Cardassia`, corrected 2026-12-03).\n  `Car_Ceramic_Armor_Small` (1,550) is the first upgrade, `Car_Crystal_Armor_Small`\n  8,550, `Car_ablative_armor_Small` 19,720. Note `Forced Labour` is **-25% build and\n  -25% module hp**, so Cardassian plate is cheaper and weaker than the catalogue says.\n- **Shields are Cardassian-specific:** `Car_frigate_shealds` (9,436 hp/cell, the best\n  per cell in the content, frigate-only), `Car_advanced_crusier_sheaild` on cruisers,\n  `Car_ArmoredShield4x4`, `Car_CanopyShield` and `Car_advanced_CanopyShields` later.\n- **Stance:** `ShortRange` while the battery is 45&#176; tubes; `Artillery` once the\n  90&#176;/180&#176; heavy tubes and the 3x8 beam are on, the same switch as StarFleet.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cardassia-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "theme-the-gunboat-that-arrives-with-more-tubes-tha",
+        "title": "Theme - the gunboat that arrives with more tubes than it should",
+        "concept": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md",
+        "span": [
+          401,
+          2444
+        ],
+        "textSha256": "bc686563f5bc2e15ee54eed0037c02d496dec58796183edb0e26f76eaec901d1",
+        "fileSha256": "ea08a6b3b6936937299a16f5f8f8941c9ab85ea1f1999b30780190b070c324b3",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cardassia-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fpz_95daf0"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fpv_db7adb",
+      "kind": "resource-section",
+      "title": "The hulls",
+      "text": "## The hulls\n\n`tech-line.py --race Cardassia`: 20 combat hulls, top reach 23,781. The line takes the\ncheapest hull per rung and refits it once:\n\n| rung | hull | cells | role | why |\n|--:|:--|--:|:--|:--|\n| 0 | `Car_Rasilak` | 44 | corvette | free, and the cheapest chassis to lose |\n| 600 | `Car_Kimal` | 100 | corvette | the torpedo corvette; `Car_Norin` (82) is the cheaper sister |\n| 1,280 | `Car_Makur` | 390 | cruiser | the first 390-cell hull; Legate 304 and Barkus 286 are alternatives |\n| 2,600 | `Car_GulVystan` | 260 | frigate | the Mk2 photon (7,200 range) on a frigate |\n| 4,780 | `Car_Loknar` | 449 | cruiser | `torpedo_bomb_mk1` arrives: 11,250 dps for 10 cells |\n| 6,600 | `Car_Kulinor` | 460 | cruiser | the second 6600 hull; refit of the Loknar's tech |\n| 11,280 | `Car_Hutet` | 978 | capital | the first capital |\n| 14,781 | `Car_Brinok` | 1,000 | capital | already has an era-4 design (see below) |\n| 23,781 | `Car_Tonga` | 1,126 | capital | the top |\n\nThe existing `designs/e4/LLM-Brinock mk1` is a capital on `Car_Brinok` that mounts\n**CompositeAlloys**, which are dead for Cardassia, so it cannot be the line's rung -\nit is kept as the era-4 filler only.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cardassia-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-hulls",
+        "title": "The hulls",
+        "concept": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md",
+        "span": [
+          2446,
+          3622
+        ],
+        "textSha256": "7cf37018ff75402e6d1737996b28bc687e4803501bae74dec5ce7e6cf4b6188f",
+        "fileSha256": "ea08a6b3b6936937299a16f5f8f8941c9ab85ea1f1999b30780190b070c324b3",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cardassia-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fpz_95daf0"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fpw_18978e",
+      "kind": "resource-section",
+      "title": "Built and flown (2026-12-01)",
+      "text": "## Built and flown (2026-12-01)\n\n| group | design | rung | cells | build | record |\n|:--|:--|--:|--:|--:|:--|\n| C0 DAGGER | LLM-Rasilak Dagger mk1 | 0 | 44/44 | 191 | 0W 0D 6L in 3 matchups: the free B'rel (50.7/100), the 350 Buckler (56.3/100), its own Javelin |\n| C1 JAVELIN | LLM-Kimal Javelin mk1 | 560 | 100/100 | 596 | **8W 0D 0L in 4 matchups**: B'rel, D12 Flak (520), D12 Sting (710), Dagger |\n\n`records/cardassia.txt`, tags `car-`, 12 flights, 90 s, four installs.\n\n- **The solar skin is a power choice, not a plate shortage.** A 44-cell corvette\n  needs flow for eight free weapons on one cell of inner ring, and `PowerSolar` gives\n  15 flow *and* a hull cell, so the Dagger's outer cells are solar. `Car_SteelArmorSmall`\n  is free and would give 1,476 hp a cell instead, so a refit can trade some of that\n  power for plate once the ring carries a 2x2 reactor. The Corvette hull is free\n  because Cardassia is Militaristic, not because the ship is good.\n- **The Javelin is the line's first real ship.** Six 1x4 tubes in two bow columns and\n  a midship pair give 14,289 dps on 100 cells at 45&#176;, and it beat everything at\n  or below its bill in both directions. The two bow tubes at x2 and x9 could not be\n  powered (nothing but empty space within a plant's reach of the bow tips), so the\n  columns sit at x3-4 and x7-8 - the same \"the packer decides the layout\" rule as the\n  Fed nacelles.\n- **Next:** the ceramic step (1,550) as a refit of the Javelin, then `Car_Makur`\n  (1,280) with the Mk1 photon and the first cruiser shield.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cardassia-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "built-and-flown-2026-12-01",
+        "title": "Built and flown (2026-12-01)",
+        "concept": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md",
+        "span": [
+          3624,
+          5168
+        ],
+        "textSha256": "2f11b95e11fd44413a64c2fb1cbd5217c8d9247c076ee13aaa7de492d99430df",
+        "fileSha256": "ea08a6b3b6936937299a16f5f8f8941c9ab85ea1f1999b30780190b070c324b3",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cardassia-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fpz_95daf0"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fpy_10742e",
+      "kind": "resource-section",
+      "title": "Traps found so far",
+      "text": "## Traps found so far\n\n1. **`Hull:` is the HullName tag.** `Cardassian/Car_Kimal` resolves as a *path* and\n   compiles, then the game refuses it: `Warning: Hull='Cardassian/Car_Kimal' does not\n   exist`. The tag is `Cardassia/Car_Kimal` (same for `Cardassia/Car_Rasilak`). Every\n   Cardassian design must use the tag or the arena aborts on\n   `Failed to find ship template`.\n2. **Half the armour catalogue is dead for this race** - the same trap as the\n   Klingon composite alloys, from the other side: `Car_CompositeAlloys_*` is live\n   here, the generic plates are not.\n3. **A design name must equal its file name.** A probe written as\n   `wip-probe.design` with `Name=LLM-Akira Probe mk1` fails the same way; the game\n   keys designs by file name.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/cardassia-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "traps-found-so-far",
+        "title": "Traps found so far",
+        "concept": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md",
+        "span": [
+          5170,
+          5920
+        ],
+        "textSha256": "d10f75a051ab2504a84f3e19db6e55c14b41dc22f7498ea495060e3132a77bc1",
+        "fileSha256": "ea08a6b3b6936937299a16f5f8f8941c9ab85ea1f1999b30780190b070c324b3",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/cardassia-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fpz_95daf0"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__cardassia-line-plan.md"
+        }
+      ]
+    }
+  ]
+}

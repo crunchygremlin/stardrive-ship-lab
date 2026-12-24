@@ -1,4 +1,4 @@
-# Evolutions — lineage depth of the 305 content designs
+# Evolutions — lineage depth of the 311 content designs
 
 `Evolutions=N` in a `.design` header is the number of recorded evolution steps
 from the design's **root** in its own testing lineage. The root is `0`; each
@@ -23,11 +23,11 @@ Rules used to derive the counts:
   L2/L3` and the two packer layouts `LLM M10R Hellstorm PD4 G/Gs` are each
   parallel variants of their stated parent, not steps from each other.
 - A stance or armour-grade swap recorded against one parent is one step.
-- All 305 content designs were checked: **83 are nonzero** (1–15 steps) and
+- All 311 content designs were checked: **89 are nonzero** (1–15 steps) and
   **222 are 0** (no recorded predecessor: fresh race-line packs, STSA crawl
   rungs, vulfen-line/all-hulls, old one-off test arms). Race lines were
   validated starters and not ablation-tuned; only the three Kulrathi tuned
-  variants carry a step.
+  variants and the six Opteris beam refits carry a step.
 
 ## Source transcripts and records
 
@@ -129,8 +129,17 @@ Session transcripts live under
 - `LLM Support Frigate L1` `0` → `LLM Support Frigate L2` `1` (3 supply bays, no LRM/bomb bay), `LLM Support Frigate L3` `1` (2 supply bays, drone, 3 large lockers, no armament)
 - `LLM Locker Frigate L1` `0` (one-off locker test)
 
+### Opteris
+
+- `LLM Opteris Chitin` `0` (race-line starter) → `LLM Opteris Chitin Beam` `1` (signature beam refit: Phasor battery, Extreme Fusion Reactor plant, warp drive; Artillery stance)
+- `LLM Opteris Drone` `0` (race-line starter) → `LLM Opteris Drone Beam` `1` (2× Beam1x2 + 1× RocketLauncher, 4× NuclearReactorSmall plant + OrdnanceLockerSmall + BasicFuelCell, WarpEngine_1x1 + Engine; Artillery stance — rebuilt 2026-12-23 after the AttackRuns fit failed Gate 2)
+- `LLM Opteris Worker` `0` (race-line starter) → `LLM Opteris Worker Beam` `1` (2× FusionTurret2x2 + RocketLauncher + OrdnanceLockerSmall, 2× Structure, Extreme Fusion Reactor + WarpEngine_2x2; Artillery stance; 2026-12-23 rocket fit for Gate 2 vs b2c5)
+- `LLM Opteris Soldier` `0` (race-line starter) → `LLM Opteris Soldier Beam` `1` (5× FusionTurret2x2 + 2× LaserCannon, 3× Extreme Fusion Reactor; ShortRange stance)
+- `LLM Opteris Hiver` `0` (race-line starter) → `LLM Opteris Hiver Beam` `1` (8× PhasorTurret3x3 + 24× PhasorTurret2x2 + 3× LaserCannon, 27× Extreme Fusion Reactor, BosonTransmiter relay; Artillery stance)
+- `LLM Opteris Queen` `0` (race-line starter) → `LLM Opteris Queen Beam` `1` (12× PhasorTurret3x3 + 36× PhasorTurret2x2 + 6× LaserCannon, 41× Extreme Fusion Reactor, BosonTransmiter relay; Artillery stance)
+
 ### Zero-count groups
 
 - STSA crawl rungs (18 races; `LLM-*-... r<rung>`): generated rungs from the crawl tool, no recorded predecessor.
-- Race-line packs other than the three Kulrathi tuned variants and vulfen-line/vulfen-all-hulls: validated starters, not ablation-tuned.
+- Race-line packs other than the three Kulrathi tuned variants, vulfen-line/vulfen-all-hulls and the six Opteris beam refits: validated starters, not ablation-tuned.
 - Old one-off test fits without a recorded parent: `LLM Beam Band`, `LLM PD Probe`, `LLM Armour 48`/`LLM Spread Broad`/`LLM Plain Escort`/`LLM Aegis BS`, `LLM Support Frigate L1`, `LLM S *`/`LLM G * S1`, `LLM Kestrel CV/Talon/FA1`, `LLM Wasp Interceptor`, `LLM Hammer Bomber`, `LLM M10R Rocket/Hellstorm`, `LLM Terran *` pack starters, `FB G1`, and fresh FB finals.

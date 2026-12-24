@@ -1,0 +1,659 @@
+{
+  "file_path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+  "file_node": {
+    "id": "n_mxok6i0t_829004",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/orbital-doctrine.md as graph nodes (10 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+      "sha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 9033,
+      "nodes": [
+        {
+          "id": "n_mxok6i08_240e3c",
+          "key": "orbital-doctrine-what-a-station-should-buy",
+          "title": "Orbital doctrine: what a station should buy",
+          "kind": "resource-section",
+          "textSha256": "5940112cb4711193866436fd642561c720543391c42d754ad67842fbeac4dff9"
+        },
+        {
+          "id": "n_mxok6i0g_be8447",
+          "key": "a-station-is-a-hull-that-cannot-move",
+          "title": "A station is a hull that cannot move",
+          "kind": "resource-section",
+          "textSha256": "2c3f8c1413b375f1fa15d64f652b9c1e061d03813c0418a694491328e94980d0"
+        },
+        {
+          "id": "n_mxok6i0i_9f6a3e",
+          "key": "how-it-takes-damage",
+          "title": "How it takes damage",
+          "kind": "resource-section",
+          "textSha256": "22c6703ca52b98b42510c5de386ba30f6338c156dd319c6d36ccedcf96421ac2"
+        },
+        {
+          "id": "n_mxok6i0k_b8920e",
+          "key": "the-three-levers-with-the-numbers",
+          "title": "The three levers, with the numbers",
+          "kind": "inventory",
+          "textSha256": "f66268f69a7f0e19ef0f00455056a1da5e7fb8e3b3ed8b9e04e3d16233c6d74f"
+        },
+        {
+          "id": "n_mxok6i0l_fe1e50",
+          "key": "a-huge-sensor-array-not-a-damage-lever",
+          "title": "A huge sensor array: not a damage lever",
+          "kind": "resource-section",
+          "textSha256": "abcf7246a7eb5376b0468165f277bd4882d9ce70f25c9f314fa1d2f428acf876"
+        },
+        {
+          "id": "n_mxok6i0n_3f8a1d",
+          "key": "hangars-a-mobile-screen-not-a-second-battery",
+          "title": "Hangars: a mobile screen, not a second battery",
+          "kind": "resource-section",
+          "textSha256": "741b9809d7214803effe3b2b58f99bd5e5f0cf1d8556fb8b666e7b5aac023ab5"
+        },
+        {
+          "id": "n_mxok6i0o_43e1fa",
+          "key": "long-range-weapons-the-station-s-only-opening-move",
+          "title": "Long-range weapons: the station's only opening move",
+          "kind": "resource-section",
+          "textSha256": "d1069c265375b63762fbe2836bc25301e38ce08cc8e2f07e77809b1592f24362"
+        },
+        {
+          "id": "n_mxok6i0p_438b7b",
+          "key": "the-recommendation",
+          "title": "The recommendation",
+          "kind": "resource-section",
+          "textSha256": "69a96e0f112d7a8c0eec8d7e64d03691384cd6098759f65cfcfa9e984ee2de84"
+        },
+        {
+          "id": "n_mxok6i0r_8d1fa0",
+          "key": "flying-it-the-planetary-defence-scenario",
+          "title": "Flying it: the planetary-defence scenario",
+          "kind": "resource-section",
+          "textSha256": "bdcb3d0eb0241d8cf2069a29819f608cdd45654b37722dd0229defd0b9f55639"
+        },
+        {
+          "id": "n_mxok6i0s_ff6751",
+          "key": "what-the-line-does-now",
+          "title": "What the line does now",
+          "kind": "resource-section",
+          "textSha256": "bbf55a2f4798c65c3dbbdaddb511147e53633e78bc7516512f5cd7987595fa69"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i08_240e3c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0g_be8447"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0i_9f6a3e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0k_b8920e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0l_fe1e50"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0n_3f8a1d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0o_43e1fa"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0p_438b7b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0r_8d1fa0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6i0s_ff6751"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i08_240e3c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0g_be8447"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0i_9f6a3e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0k_b8920e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0l_fe1e50"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0n_3f8a1d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0o_43e1fa"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0p_438b7b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0r_8d1fa0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6i0s_ff6751"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+      }
+    ]
+  },
+  "section_count": 10,
+  "sections": [
+    {
+      "id": "n_mxok6i08_240e3c",
+      "kind": "resource-section",
+      "title": "Orbital doctrine: what a station should buy",
+      "text": "# Orbital doctrine: what a station should buy\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\n**2026-12-04.** What a station is, how it takes damage, and which of the three\nlevers - a huge sensor array, hangars, or long-range weapons - actually keeps it\nalive. Read with `records/orbital-lines.md` (the designs) and\n`records/stsa-planet.md` (the planet-attack scenario).",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "orbital-doctrine-what-a-station-should-buy",
+        "title": "Orbital doctrine: what a station should buy",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          0,
+          482
+        ],
+        "textSha256": "5940112cb4711193866436fd642561c720543391c42d754ad67842fbeac4dff9",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0g_be8447",
+      "kind": "resource-section",
+      "title": "A station is a hull that cannot move",
+      "text": "## A station is a hull that cannot move\n\n`ShipStats.IsStationaryHull` is true for `RoleName.station` and `RoleName.platform`.\nFrom there the whole fight changes:\n\n- `GetThrust` returns `(0, 0, 0)` for a stationary hull, so it cannot close,\n  retreat or kite. `UpdateVelocityAndPosition` treats thrust 0 as\n  `EnginesKnockedOut`.\n- `ApplyImpulse` returns early, so hits and blasts never push it.\n- `RollsFromHits` is false, so it never banks from a hit. This is visual, not a\n  damage reduction: a station takes the same hit a ship does, it just cannot\n  present a fresh side.\n- It does not need engines at all. Every cell a ship spends on thrust is a cell\n  a station spends on a battery, a shield, plate or PD. A 2 276-cell Klingon\n  star base carries ~600 modules and 100% of its cells are payload.\n\nThe one thing immobility does **not** cost is coverage, as long as the guns are\n360°. The Klingon `Kli_orbital_defence_torpedo` and\n`Kli_station_torpedo_launcher_mk1` are `FieldOfFire 360`, so the station's dps\nis the same on every bearing. A 180° beam does not: C1's\n`station_phasor_beem_mk2` is 77 100 dps at 180°, and on a hull that cannot turn\nthat is a hemisphere the enemy can sit in. That is why the line's primary is\nfull circle first and damage second.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "a-station-is-a-hull-that-cannot-move",
+        "title": "A station is a hull that cannot move",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          484,
+          1747
+        ],
+        "textSha256": "2c3f8c1413b375f1fa15d64f652b9c1e061d03813c0418a694491328e94980d0",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0i_9f6a3e",
+      "kind": "resource-section",
+      "title": "How it takes damage",
+      "text": "## How it takes damage\n\nThe exchange is the same shield → armour → module chain a ship uses, with three\nstation-specific consequences:\n\n1. **Shields are a rate gate, and a station cannot disengage to recharge.** A\n   station's shield recharge is its modules' `ShieldRechargeRate`; sustained\n   fire is the counter, because the station cannot break contact. The planet\n   work in `records/stsa-planet.md` measured the same law from the other side:\n   `packed` recharges 1 shield per 5 s, and anything under ~12 bombs a minute is\n   invisible to it.\n2. **A module lost is a battery lost, and the battery is the station.** Ships\n   lose thrust first and can still shoot; a station's guns are on the outer\n   ring (`Restrictions O`), so the same hits that would take a ship's drive take\n   the station's launchers. PD and shields protect the battery; armour does not\n   cover an `O`-only mount.\n3. **The station cannot choose the range.** A ship picks its `DesiredCombatRange`\n   (`WeaponsMaxRange * 0.8` in `Artillery`); the station fights where it is\n   built. Its only range decision is the one made in the designer.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "how-it-takes-damage",
+        "title": "How it takes damage",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          1749,
+          2864
+        ],
+        "textSha256": "22c6703ca52b98b42510c5de386ba30f6338c156dd319c6d36ccedcf96421ac2",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0k_b8920e",
+      "kind": "inventory",
+      "title": "The three levers, with the numbers",
+      "text": "## The three levers, with the numbers",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-three-levers-with-the-numbers",
+        "title": "The three levers, with the numbers",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          2866,
+          2903
+        ],
+        "textSha256": "f66268f69a7f0e19ef0f00455056a1da5e7fb8e3b3ed8b9e04e3d16233c6d74f",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0l_fe1e50",
+      "kind": "resource-section",
+      "title": "A huge sensor array: not a damage lever",
+      "text": "### A huge sensor array: not a damage lever\n\n`ShipStats` starts `SensorRange` at 1 000 and takes the best module's. A\nplatform gets a 10 000 floor (`if (S.IsPlatform) SensorRange = LowerBound(10000)`);\na star base does not. The old orbital designs carried **no sensor at all**, so a\n2 276-cell star base detected at 1 000 while its launcher reached 13 500.\n\nWhat a sensor does **not** do is extend ship weapon range. Only a planet's\nweapons are capped by sensor range (`Planet.cs`: `weaponRange = weaponRange\n.UpperBound(SensorRange)`); a ship's `WeaponsMaxRange` is the maximum of its\nweapons' own ranges. A sensor array does not make a 13 500 gun hit at 90 000.\n\nWhat it does buy:\n\n- **Detection and target pickup.** In a real game the station acquires what\n  enters its sensor radius; the arena's `OrderAttackSpecificTarget` bypasses\n  that, which is why a flight cannot measure this lever.\n- **The fighter leash.** `CarrierBays` returns a fighter to the carrier when\n  `rangeToCarrier > Owner.SensorRange`, and uses the carrier's sensor range as\n  the hangar range floor. A carrier station with a 1 000 sensor cannot operate a\n  wing; a `SubspaceSensors` (2x2, 90 000, 15 draw) can.\n- **Fleet sensor coverage.** A station is a fixed listening post; that is a\n  real job, but it is a *second* station's job, not the gun line's.\n\nSo: **fit one `SubspaceSensors` (2x2, 90 000) on every station** - the line does\nnow - and do not spend a 3x3, 600-draw `Astrometrics_3x3` on a gun platform.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "a-huge-sensor-array-not-a-damage-lever",
+        "title": "A huge sensor array: not a damage lever",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          2905,
+          4394
+        ],
+        "textSha256": "abcf7246a7eb5376b0468165f277bd4882d9ce70f25c9f314fa1d2f428acf876",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0n_3f8a1d",
+      "kind": "resource-section",
+      "title": "Hangars: a mobile screen, not a second battery",
+      "text": "### Hangars: a mobile screen, not a second battery\n\n`FighterBay` is 3x4, 9 600 hp, 10 draw, `IO`, and launches one fighter or\ncorvette at a time, respawning on a cooldown. It is legal on a station (the\nmod's own `Klingon-klingon Star Base mk1` carries a `FighterBay` and a\n`SubspaceSensors`), and it gives the station the one thing it cannot otherwise\nhave: something that moves.\n\nBut the wing is attrition, and the station's main battery cannot help it:\n`Kli_orbital_defence_torpedo` and `Kli_station_torpedo_launcher_mk2` are both\n`ExcludesFighters = true`. Enemy fighters and bombers are therefore a job for\n`FlakAA Cannon` (120° arc, 4 000 range) and other PD, and a 120° mount only\ncovers a third of the sky per mount - a station needs several, spread around\nthe hull, not one.\n\nA hangar is worth it when the station is a **carrier post** (a forward base that\nprojects a wing) and not when it is a **battery** (a star base that wants maximum\ndps per cell). On the line hull, four bays cost 48 cells and 40 draw, and the\nfighters do not add to the 300k dps the torpedoes already put on a capital ship.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "hangars-a-mobile-screen-not-a-second-battery",
+        "title": "Hangars: a mobile screen, not a second battery",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          4396,
+          5501
+        ],
+        "textSha256": "741b9809d7214803effe3b2b58f99bd5e5f0cf1d8556fb8b666e7b5aac023ab5",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0o_43e1fa",
+      "kind": "resource-section",
+      "title": "Long-range weapons: the station's only opening move",
+      "text": "### Long-range weapons: the station's only opening move\n\nThe Klingon launcher mk2 reaches 15 300; the defence tube 10 800. The arena\nspawns a duel at 10 000 plus both radii (`StartDistance` in\n`CombatDataCollectionTests`), so the station is already inside its own reach when\nthe fight starts, and a ship closing to 0.8 of its own range stops inside the\nstation's envelope anyway. Range buys the opening seconds, not a free kill.\n\nRange also costs power. `Kli_station_torpedo_launcher_mk2` is\n`PowerRequiredToFire 4 000` on a 4 s delay = 1 000/s per mount; the defence tube\nis 1 500 on 3 s = 500/s. The O5 star base's ten tubes plus four launchers ask for\n**9 000/s sustained**, and `shiplayout.py` does not model flow - it checks draw\nradius, not `PowerRequiredToFire`. A battery that cannot be fed fires at the\nreactor's rate, so the real ceiling is the reactor, not the cell count.\n\nThe right long-range fit is therefore a small number of 360° launchers with the\nreactors to feed them, not a hull full of tubes.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "long-range-weapons-the-station-s-only-opening-move",
+        "title": "Long-range weapons: the station's only opening move",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          5503,
+          6516
+        ],
+        "textSha256": "d1069c265375b63762fbe2836bc25301e38ce08cc8e2f07e77809b1592f24362",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0p_438b7b",
+      "kind": "resource-section",
+      "title": "The recommendation",
+      "text": "## The recommendation\n\nFor the line (a station that holds a colony or a yard, one per system):\n\n1. **One 360° torpedo battery as the primary**, sized by\n   `max(1, min(4, cells // 120))`, because a station cannot turn and the torpedo\n   is the only full-circle heavy mount.\n2. **A shield that the rung has bought**, and PD in several arcs. PD is the\n   answer to fighters and bombers; the main battery cannot target them.\n3. **One `SubspaceSensors`**, not a huge array. It is the detection radius and\n   the fighter leash, and it costs 4 cells.\n4. **No hangar on the line hull.** A wing is a carrier post's job; on a battery\n   it is 48 cells and 40 draw that do not add to the exchange.\n5. **A reactor that can feed the battery.** The flow, not the paper dps, is what\n   the station actually fires.\n\nThat is the \"make the enemy think twice\" station: it cannot chase, it cannot\ndodge, and it cannot leave - but it opens at 13 500-15 300 with full-circle\ntorpedoes, it has a shield and PD, and taking it costs a fleet more time than\nbypassing it.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-recommendation",
+        "title": "The recommendation",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          6518,
+          7563
+        ],
+        "textSha256": "69a96e0f112d7a8c0eec8d7e64d03691384cd6098759f65cfcfa9e984ee2de84",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0r_8d1fa0",
+      "kind": "resource-section",
+      "title": "Flying it: the planetary-defence scenario",
+      "text": "## Flying it: the planetary-defence scenario\n\nThe scenario in `records/stsa-planet.md` is ships against a planet. The station's\nversion is the same arena with the station as one side and a matched ship (or a\nsquadron) as the other, at the same rung - the station is the fleet that does not\nleave. `records/orbital-bench.txt` is that spec:\n\n```bash\nbash scripts/stsa/arena-parallel.sh records/orbital-bench.txt 8 90 4\npython3 scripts/stsa/aar.py --race Klingon --tag orb-\n```\n\nArms: the line star base against the C9 Rampage and the D7 K'tinga, in both\ndirections, plus a two-ship squadron arm. Read `dealt/taken`, `Duration` against\n`MaxSeconds` (a cap hit is censored, not a draw), and the per-weapon rows - a\nstation that never fires is a power or sensor failure, not a bad design.\n\n**It has not been flown.** This session's display cannot create a GL context\n(`glxinfo` fails `X_GLXCreateContext` on the current Xwayland `:0`, and `Xvfb`\nis not installed), so `TestRunner.dll arena` dies at\n`StarDriveTestContext.InitializeStarDriveTests` before spawning. The spec is the\nresume point; run it on a display where the arena works.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flying-it-the-planetary-defence-scenario",
+        "title": "Flying it: the planetary-defence scenario",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          7565,
+          8696
+        ],
+        "textSha256": "bdcb3d0eb0241d8cf2069a29819f608cdd45654b37722dd0229defd0b9f55639",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6i0s_ff6751",
+      "kind": "resource-section",
+      "title": "What the line does now",
+      "text": "## What the line does now\n\n`records/orbital-lines.md`: 79 designs, one per rung, the battery priced by the\nship tech that unlocks it (patch 0002), a 360° primary, a reach-filtered plate,\nshield, PD, reactor and sensor, and a verified bill. The station is part of the\nship tree: research the ship's torpedoes and the station's launchers arrive with\nthem.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/orbital-doctrine.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-line-does-now",
+        "title": "What the line does now",
+        "concept": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md",
+        "span": [
+          8698,
+          9051
+        ],
+        "textSha256": "bbf55a2f4798c65c3dbbdaddb511147e53633e78bc7516512f5cd7987595fa69",
+        "fileSha256": "d93f9cd2acd4127230c79b7c00c07f5ee4f927e23794363c27771ad847c8e440",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/orbital-doctrine.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6i0t_829004"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__orbital-doctrine.md"
+        }
+      ]
+    }
+  ]
+}

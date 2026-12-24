@@ -1,0 +1,1226 @@
+{
+  "file_path": "skill/references/mods/stsa/records/federation-line-plan.md",
+  "file_node": {
+    "id": "n_mxok71x7_5c8b07",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/federation-line-plan.md as graph nodes (19 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+      "sha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 41453,
+      "nodes": [
+        {
+          "id": "n_mxok71vw_f97bce",
+          "key": "starfleet-line-plan-c10",
+          "title": "StarFleet line - plan (C10)",
+          "kind": "resource-section",
+          "textSha256": "0a9cfda5caa432649920b5e65e6166617c3bdd297e1d1659d80e495aa024a6ea"
+        },
+        {
+          "id": "n_mxok71w7_d9bb09",
+          "key": "theme-the-rule-the-designs-follow",
+          "title": "Theme - the rule the designs follow",
+          "kind": "theme",
+          "textSha256": "fb7a3dd657600bcff10645d4d0f1b378657f500cbc636f0e3114ba920e7f6a98"
+        },
+        {
+          "id": "n_mxok71wa_afa7dc",
+          "key": "the-six-hulls",
+          "title": "The six hulls",
+          "kind": "resource-section",
+          "textSha256": "852006c5b97d9bf36eedfa6fc275c738d0d6d41c1a29f1c22573fb4d23183283"
+        },
+        {
+          "id": "n_mxok71wd_d77cfe",
+          "key": "what-canon-says-about-these-names-flavour-not-a-co",
+          "title": "What canon says about these names (flavour, not a constraint)",
+          "kind": "resource-section",
+          "textSha256": "171b4752734a6521fe00962cb071fa3bde695582e1791f2d61d934242db9bc74"
+        },
+        {
+          "id": "n_mxok71wj_998158",
+          "key": "the-fifteen-groups",
+          "title": "The fifteen groups",
+          "kind": "resource-section",
+          "textSha256": "624a803564651b4c8c8d8b617b1142e491c98f471a6be848b72ace5f01d0ee31"
+        },
+        {
+          "id": "n_mxok71wk_97b3a9",
+          "key": "what-each-group-buys",
+          "title": "What each group buys",
+          "kind": "resource-section",
+          "textSha256": "aaeb0c9e285715949a1fc94cbf118700e0574ab1a8f57d6e3880ec14123b6e17"
+        },
+        {
+          "id": "n_mxok71wm_a189a7",
+          "key": "loadouts",
+          "title": "Loadouts",
+          "kind": "resource-section",
+          "textSha256": "40bb8113fe4e60fb8dd6539d4bd9db676becfa84218a04e7bfbfd9de872c84f6"
+        },
+        {
+          "id": "n_mxok71wo_9d7514",
+          "key": "layout-rules-for-fed-hulls",
+          "title": "Layout rules for Fed hulls",
+          "kind": "resource-section",
+          "textSha256": "bfc18d5835543956032c3c91c7e98cdbb0096bc842a1f64f19e88a4416cf8fef"
+        },
+        {
+          "id": "n_mxok71wp_03e986",
+          "key": "what-the-numbers-say-traps-found-in-planning",
+          "title": "What the numbers say (traps found in planning)",
+          "kind": "inventory",
+          "textSha256": "2c7d1fcfcb541e70e8fa93d6f44e9124d7d357fa6d4b58965a2b5e8e910a40bf"
+        },
+        {
+          "id": "n_mxok71wr_6f9d98",
+          "key": "first-flights-when-the-rig-is-free",
+          "title": "First flights, when the rig is free",
+          "kind": "resource-section",
+          "textSha256": "4427d2196f3bdf9ef383544df706caee625623aeddb5b94301bd2484417c7833"
+        },
+        {
+          "id": "n_mxok71ws_dca444",
+          "key": "built-and-flown-2026-12-01-akira-2026-12-02",
+          "title": "Built and flown (2026-12-01, Akira 2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "a4a60c1c9a9ccf2c3ac14cfd4eadc928f2c4f235ddd40edd005078b48f69b922"
+        },
+        {
+          "id": "n_mxok71wu_0f5954",
+          "key": "the-five-excelsior-refits-flown-2026-12-01",
+          "title": "The five Excelsior refits, flown (2026-12-01)",
+          "kind": "resource-section",
+          "textSha256": "58a1bb27003c635e31844c9dace98c765c2e958c756f1d3488e34053753c8d11"
+        },
+        {
+          "id": "n_mxok71wv_fb698d",
+          "key": "g3-the-akira-a-relay-not-a-conduit-2026-12-02",
+          "title": "G3 the Akira: a relay, not a conduit (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "8730543096546c71cc47300c2cfa54992a6228153b5858de35dd853826ac00ab"
+        },
+        {
+          "id": "n_mxok71wx_09f1a9",
+          "key": "the-spear-what-it-took-to-fly-2026-12-02",
+          "title": "The Spear: what it took to fly (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "d1ad4873216ca006ca9ab4ca1bb5e6f6c6146b0f21092b854a4024b2818c3784"
+        },
+        {
+          "id": "n_mxok71wz_287503",
+          "key": "fed-vs-klingon-matched-bill-90-s-both-directions-2",
+          "title": "Fed vs Klingon, matched bill, 90 s, both directions (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "abd570e1686c94e7185045c18020cf74515dd90984ab1671ab0500a481e387d1"
+        },
+        {
+          "id": "n_mxok71x1_95677b",
+          "key": "the-lance-a-bearing-upgrade-not-a-damage-one-2026-",
+          "title": "The Lance: a bearing upgrade, not a damage one (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "317b40a675aeb9fa62da8b9ce6271019c7403cfc09b5b3eb2285ca76ef155acd"
+        },
+        {
+          "id": "n_mxok71x2_1a5b3f",
+          "key": "the-lance-flown-2026-12-02",
+          "title": "The Lance flown (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "56c27991a2875fd11cd81a4443942ffb431b3aec6af01fd11740126d2dbe3abb"
+        },
+        {
+          "id": "n_mxok71x4_8c1abc",
+          "key": "what-that-leaves-for-g4-and-above",
+          "title": "What that leaves for G4 and above",
+          "kind": "resource-section",
+          "textSha256": "119dc05010eaafb8c307fc7e73da0672ce3d00b413de81068f5ca673dde72ca7"
+        },
+        {
+          "id": "n_mxok71x5_0ac755",
+          "key": "open-choices",
+          "title": "Open choices",
+          "kind": "resource-section",
+          "textSha256": "66639bdf82e5abf1e02a5919efd68ad315aaabd9635683db8e885f5d02991eb7"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok71vw_f97bce"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71w7_d9bb09"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wa_afa7dc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wd_d77cfe"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wj_998158"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wk_97b3a9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wm_a189a7"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wo_9d7514"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wp_03e986"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wr_6f9d98"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71ws_dca444"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wu_0f5954"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wv_fb698d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wx_09f1a9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71wz_287503"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71x1_95677b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71x2_1a5b3f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71x4_8c1abc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71x5_0ac755"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok71vw_f97bce"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71w7_d9bb09"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wa_afa7dc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wd_d77cfe"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wj_998158"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wk_97b3a9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wm_a189a7"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wo_9d7514"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wp_03e986"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wr_6f9d98"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71ws_dca444"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wu_0f5954"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wv_fb698d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wx_09f1a9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71wz_287503"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71x1_95677b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71x2_1a5b3f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71x4_8c1abc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71x5_0ac755"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+      }
+    ]
+  },
+  "section_count": 19,
+  "sections": [
+    {
+      "id": "n_mxok71vw_f97bce",
+      "kind": "resource-section",
+      "title": "StarFleet line - plan (C10)",
+      "text": "# StarFleet line - plan (C10)\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nPlanning only: **no `.design` files exist yet and nothing has been flown.** The\nnumbers are `tech-line.py`'s reach and the same closure model `line-groups.py`\nprices a line with (`Ladder(REPO, 'StarFleet')`), so a group's key is the sticker\ncost of every node a design's modules and hull need, each once, and `step` is the\npart no earlier group bought. When the designs exist, `line-groups.py --md` should\nreproduce this table exactly; if it does not, the build has drifted from the plan.\n\n**Six hulls, fifteen research steps, 72,041 planned** (offence 17,820 / defence\n22,880 / support 2,960 / hull 30,381). Thirteen of the fifteen are built and priced:\nthose come to **47,840** (offence 13,960 / defence 16,680 / support 5,820 / hull\n11,380), and the last two rows are still estimates. The G4 row below is the tool's\nnumber: `CapitalEngines` is already on the line at the Spear, which mounts\n`CapEngines`, so the Sovereign's step is 12,360, not the 14,360 planned. The Federation does not field many classes:\none design per hull, and every other step is a refit of a hull already on the line.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "starfleet-line-plan-c10",
+        "title": "StarFleet line - plan (C10)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          0,
+          1284
+        ],
+        "textSha256": "0a9cfda5caa432649920b5e65e6166617c3bdd297e1d1659d80e495aa024a6ea",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71w7_d9bb09",
+      "kind": "theme",
+      "title": "Theme - the rule the designs follow",
+      "text": "## Theme - the rule the designs follow\n\nDiplomacy with a big stick: the ship holds the range, shows the shield, and then\nanswers with more force than the other side brought.\n\n- **Phasers first, as wide arcs.** `Fed_PhaserCannon` (90°) is free, the 2x2 is\n  180° at 150, the 3x3 is **360°** at 2,210, the 4x4 heavy is 180° at 6,070.\n- **Phasor beams are bow lances, not broadsides.** `Phasor_Beam_mk1` is **15°**,\n  mk2 45°, mk3 90° - they go on the centreline, ahead of the tubes. The mk3 (3x8,\n  11,000 range) is the spinal mount a capital fires every pass.\n- **Photon torpedoes are the signature.** Mk1 (1x3, 45°) and Mk2 (2x6, 45°) as a\n  massed bow rake; Heavy Mk1 (3x6, 90°) and Heavy Mk2 (3x8, **180°**) as the\n  standoff battery. No quantum torpedoes on the line: 5,480 and 12,340 buy cells\n  and range, not research, and photons are the stated identity.\n- **Shields are the identity, armour is the cushion.** 2x2 1KW cells everywhere,\n  canopy blocks forward, plate under it. Per cell: 1KW 3,166 hp, canopy 5,586,\n  bioplates 18,810, organic crystal 25,080.\n- **Good warp, mediocre STL.** Warp-only nacelles carry the fleet between systems;\n  two or four STL engines give it just enough thrust to hold a line, not to run.\n- **Stance.** `ShortRange` while the main battery is 45° photons (5,000 range);\n  `Artillery` from the Lance on, when the 180° heavy tubes (11,000) arrive. Fed\n  ships do not attack-run; they close once, then volley.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "theme-the-rule-the-designs-follow",
+        "title": "Theme - the rule the designs follow",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          1286,
+          2732
+        ],
+        "textSha256": "fb7a3dd657600bcff10645d4d0f1b378657f500cbc636f0e3114ba920e7f6a98",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wa_afa7dc",
+      "kind": "resource-section",
+      "title": "The six hulls",
+      "text": "## The six hulls\n\n| hull | reach | cells | role | kept because |\n|:--|--:|--:|:--|:--|\n| `Terran/Fed_Oberth` | 100 | 46 | corvette | the cheapest combat hull above the 12-cell shuttle; the corvette gate is 100 |\n| `Terran/Fed_Miranda` | 480 | 208 | frigate | biggest of the three 480 hulls (Constitution 196, Centaur 126) |\n| `Terran/Fed_Excelsior` | 1,380 | 450 | cruiser | the mid-game workhorse; 22 legal 2x2 engine origins |\n| `Terran/Fed_Akira` | 4,880 | 642 | battleship | 3x3 nacelles fit (38 origins); bigger and cheaper than the Steamrunner (534 @ 6,700) |\n| `Terran/Fed_Sovereign` | 11,380 | 1,096 | capital | 4x4 nacelles fit (41 origins); 1,096 cells for 11,380 |\n| `Terran/Galaxy Class` | 23,881 | 2,038 | battleship | the top hull, and the only design that gets `dreadnoughts` |\n\nSkipped on purpose: Defiant (82 cells @ 700), Intrepid/Constellation (248/224 @\n2,700), Steamrunner (6,700), Nebula (778 @ 14,881 - see the Galaxy gate below),\nand the fighter hulls (a wing is a carrier branch, not a line rung).",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-six-hulls",
+        "title": "The six hulls",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          2734,
+          3756
+        ],
+        "textSha256": "852006c5b97d9bf36eedfa6fc275c738d0d6d41c1a29f1c22573fb4d23183283",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wd_d77cfe",
+      "kind": "resource-section",
+      "title": "What canon says about these names (flavour, not a constraint)",
+      "text": "### What canon says about these names (flavour, not a constraint)\n\nThe six are canon classes, and their service histories agree with the jobs the plan\ngives them. The mod's `Role=` field wins where it disagrees (Oberth is a *science\nvessel* in canon but `corvette` here; Akira is a *heavy cruiser* but `battleship`).\n\n- **Oberth** - the dedicated science surveyor from 2278 to the 2370s: ~150 m,\n  crew 80, two light phaser banks and a single probe/photon tube. It still flew at\n  Wolf 359 and Sector 001 because there was nothing else to send. That is G0\n  exactly: the cheapest hull that can hold a line, and expected to be lost.\n- **Miranda** - the 23rd-century workhorse still on front lines in the 2370s, with\n  a roll bar full of torpedo tubes and more variants than any other class. It is\n  the right chassis for four G1 refits.\n- **Excelsior** - 2285, \"the Great Experiment\": built around transwarp drive,\n  which failed, and then served as the standard heavy cruiser for eighty years.\n  The mod hands it the first useful nacelle (`WarpEngine_2x2`), which is the same\n  joke in reverse.\n- **Akira** - 2371, a post-Wolf 359 design: torpedo pod forward, three shuttle\n  bays, sold as a heavy cruiser and flown as a light carrier. Spear and Lance are\n  that ship - photon rake first, hangar second.\n- **Sovereign** - 2369, the tactical ship that took the Excelsior's place at the\n  centre of the fleet, quantum torpedoes and all. The plan stays photon-only on\n  purpose; canon is where the quantum option comes from if the line ever wants it.\n- **Galaxy** - 2362, 641 m, crew 1,000: the explorer that was also the largest\n  thing in the fleet, and the class that lost the *Odyssey* to the Jem'Hadar. At\n  2,038 cells it is the only hull here where a 6x6 canopy wall and a broadside\n  both fit.\n\nThe skipped hulls are canon-correct too: Defiant the ablative pulse-phaser escort\n(the mod's own ablative armour text already names it), Nebula the Galaxy's cheaper\nsister (buying it first only cuts the Galaxy hull chain from 19,001 to 11,001 while\nadding a hull the line never flies), Steamrunner the Miranda replacement, Intrepid\nthe long-range scout. One naming caveat: **Sabre/Saber is its own 2370s scout\nclass**, not a Miranda variant, so `LLM-Miranda Sabre mk1` is a ship name rather\nthan a class reference.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-canon-says-about-these-names-flavour-not-a-co",
+        "title": "What canon says about these names (flavour, not a constraint)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          3758,
+          6072
+        ],
+        "textSha256": "171b4752734a6521fe00962cb071fa3bde695582e1791f2d61d934242db9bc74",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wj_998158",
+      "kind": "resource-section",
+      "title": "The fifteen groups",
+      "text": "## The fifteen groups\n\n`step` is what the ladder pays here; `key` is the design's whole bill; `rung` is\nits deepest node. A key can run far ahead of its rung - Phalanx is rung 10,700 and\nbills 23,700 - so pick opponents by bill, as the Klingon reports do.\n\n| group | off | def | sup | hull | step | key | rung | design |\n|:--|--:|--:|--:|--:|--:|--:|--:|:--|\n| G0 OBERTH CUTTER | 0 | 210 | 0 | 100 | 310 | 310 | 210 | LLM-Oberth Cutter mk1 |\n| G1 MIRANDA SABRE | 710 | 0 | 0 | 380 | 1090 | 1400 | 560 | LLM-Miranda Sabre mk1 |\n| G1a MIRANDA BULWARK | 0 | 1050 | 0 | 0 | 1050 | 2450 | 660 | LLM-Miranda Bulwark mk1 |\n| G1b MIRANDA FLAK | 320 | 520 | 0 | 0 | 840 | 3290 | 660 | LLM-Miranda Flak mk1 |\n| G2 EXCELSIOR HALBERD | 190 | 0 | 360 | 900 | 1450 | 4740 | 1380 | LLM-Excelsior Halberd mk1 |\n| G2a EXCELSIOR RAMPART | 0 | 4700 | 0 | 0 | 4700 | 9440 | 4260 | LLM-Excelsior Rampart mk1 |\n| G2b EXCELSIOR AEGIS | 2060 | 0 | 0 | 0 | 2060 | 11500 | 4260 | LLM-Excelsior Aegis mk1 |\n| G2c EXCELSIOR SENTINEL | 900 | 1200 | 0 | 0 | 2100 | 13600 | 4260 | LLM-Excelsior Sentinel mk1 |\n| G2d EXCELSIOR SHIELD | 0 | 4600 | 0 | 0 | 4600 | 18200 | 5200 | LLM-Excelsior Shield mk1 |\n| G2e EXCELSIOR PHALANX | 0 | 5500 | 0 | 0 | 5500 | 23700 | 10700 | LLM-Excelsior Phalanx mk1 |\n| G3 AKIRA SPEAR | 1060 | 0 | 600 | 3500 | 5160 | 28860 | 10700 | LLM-Akira Spear mk1 |\n| G3a AKIRA LANCE | 2860 | 0 | 0 | 0 | 2860 | 34460 | 10700 | LLM-Akira Lance mk1 |\n| G4 SOVEREIGN VANGUARD | 5860 | 0 | 0 | 6500 | 12360 | 47840 | 11380 | LLM-Sovereign Vanguard mk1 |\n| G4a SOVEREIGN BASTION | 3860 | 5100 | 0 | 0 | 8960 | 56290 | 11380 | LLM-Sovereign Bastion mk1 |\n| G5 GALAXY BASTION | 0 | 0 | 0 | 19001 | 19001 | 68791 | 23881 | LLM-Galaxy Bastion mk1 |\n| **total** | 17820 | 22880 | 2960 | 30381 | 72041 | | | 15 steps |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-fifteen-groups",
+        "title": "The fifteen groups",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          6074,
+          7872
+        ],
+        "textSha256": "624a803564651b4c8c8d8b617b1142e491c98f471a6be848b72ace5f01d0ee31",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wk_97b3a9",
+      "kind": "resource-section",
+      "title": "What each group buys",
+      "text": "### What each group buys\n\n**G0 Oberth Cutter - key 310, step 310.** `Corvettes:100`, `ArmorTheory:210`.\nStarFleet's free set is Colonization, Energy, Logistics, Physics, SpaceWeapons,\nStarshipConstruction, StarshipDefences and Startrek_Weapons - no free armour, so\nunlike the free Klingon corvette this line's first hull costs 210. The free\n`Fed_PhaserCannon`, `Engine` and `WarpEngine_1x1` come with it.\n\n**G1 Miranda Sabre - key 1,400, step 1,090.** `FrigateConstruction:380`,\n`Cannons:150`, `PhotonTorpedo_Mk1:560`. The 2x2 phaser (237 dps, 180°) and the\n1x3 photon (2,734 dps, 45°) arrive together: the first ship that can hurt\nsomething.\n\n**G1a Miranda Bulwark - key 2,450, step 1,050.** `Fighter_Shields:250`,\n`Energy_Shielding:350`, `Advanced Materials:450`. The 1KW cell is 12,665 hp in 4\ncells - the shield line starts here, and every later ship mounts it.\n\n**G1b Miranda Flak - key 3,290, step 840.** `KineticWeapons:160`,\n`AutoTuretsMk1:160`, `Point Defense:520`. A 180° 600-dps turret plus 1x1\ninterceptors; the answer to Klingon torpedoes and wings.\n\n**G2 Excelsior Halberd - key 4,740, step 1,450.** `Cruisers:900`, `beam_wepons:190`,\n`WarpTheory:140`, `FigateEngines:220`. The cruiser hull, the first beam (a 15°\nlance - mounted on the centreline), and the 2x2 warp nacelle (`WarpEngine_2x2`,\n468k warp each; `FrigateEngine` 61.2k thrust).\n\n**G2a Excelsior Rampart - key 9,440, step 4,700.** `CeramicArmor:1,100`,\n`platform_armour:500`, `advanced_platform_armour:3,100`. Organic bioplates are\n**18,810 hp/cell** for less research than composite alloys' 5,894 at 4,360 - the\nsingle best defensive step in the line, and it gates the organic crystal later.\n\n**G2b Excelsior Aegis - key 11,500, step 2,060.** `Cannons_mk2:2,060`. The 3x3\n**360°** phaser array (383 dps, 5,000 range): from here a Fed ship answers a stern\nor flank attack without turning.\n\n**G2c Excelsior Sentinel - key 13,600, step 2,100.** `AntiFighterSystems:900`,\n`HeavyPD:1,200`. `EnergyPDHeavy` (2x2, 120°) - the real interceptor, and the node\nevery later hull mounts.\n\n**G2d Excelsior Shield - key 18,200, step 4,600.** `Heavy_Shields:1,500`,\n`Armored_Shield:3,100`. The 4x4 armoured shield is 34,485 hp (2,155/cell, worse\nthan 1KW) - it is bought as the gate to the canopy, and mounted because a 4x4 block\nfits where four 2x2 cells do not.\n\n**G2e Excelsior Phalanx - key 23,700, step 5,500.** `CanopyShields:5,500`.\n100,556 hp per 3x6 block, two side by side = a 6x6, 201k bow wall. This is the\n\"heavy forward shields\" the theme promises.\n\n**G3 Akira Spear - key 28,860, step 5,160.** `Battleships:3,500`,\n`PhotonTorpedo_Mk2:1,060`, `CruiserEngines:600`. 642 cells, eight 2x6 photon tubes\n(6,054 dps, 45°, 8,000 range), and the 3x3 nacelle: 1.37M warp each.\n\n**G3a Akira Lance - key 34,460, step 2,860 (planned 4,110).**\n`HeavyPhotonTorpedo_Mk1:2,860` on the line; `beam_wepons_mk2:400` and\n`beam_wepons_mk3:850` are bought by nobody, because the 3x8 beam has no legal\norigin on the Akira that is not the canopy wall (see the Lance section below).\nSix 3x6 heavy photons (90°) go where the Mk2 rake was; the ship switches to\n`Artillery` here.\n\n**G4 Sovereign Vanguard - key 47,840, step 12,360.** `Titans:6,500` and\n`HeavyPhotonTorpedo_Mk2:5,860`; `CapitalEngines:2,000` was already paid at the\nSpear, which mounts `CapEngines`. The capital hull and the **180°** heavy tube\n(8,593 dps, 11,000): eight of them fire without pointing the bow, which is what\nmakes a standoff line work. 4x4 nacelles fit here and nowhere below (41 origins;\n3.17M warp each) - but they do not light (see the flight section), so the hull flew\nwith 3x3 engines and a relay column.\n\n**G4a Sovereign Bastion - key 56,290, step 8,960.** `Cannons_mk3:3,860`,\n`prototype_platform_armour:5,100`. The 180° heavy phaser (4x4, 728 dps) and organic\ncrystal plate at **25,080 hp/cell** - the best plate in the content.\n\n**G5 Galaxy Bastion - key 68,791, step 19,001.** `Battleships_2:8,000`,\n`networked_Systems:2,001`, `dreadnoughts:9,000`. Hull only: 2,038 cells, no new\nmodule. This is the one step in the line that buys no gun and no plate.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-each-group-buys",
+        "title": "What each group buys",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          7874,
+          11965
+        ],
+        "textSha256": "aaeb0c9e285715949a1fc94cbf118700e0574ab1a8f57d6e3880ec14123b6e17",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wm_a189a7",
+      "kind": "resource-section",
+      "title": "Loadouts",
+      "text": "## Loadouts\n\nCounts are the planning figure; the layout decides the exact cells. \"Shield\" is the\ncumulative module hp of the canopy blocks, 1KW cells and 4x4 armoured shield carried\nat that step, not including plate.\n\n| step | hull | bow / spinal | all-round | shields | plate | engines | warp / thrust |\n|:--|:--|:--|:--|:--|:--|:--|:--|\n| Cutter | Oberth 46 | 2x phaser 1x3 (90°) | - | - | steel | 1 Engine + 4 WarpEngine_1x1 | 224k / 12.7k |\n| Sabre | Miranda 208 | 4x photon Mk1 (45°) | 6x phaser 1x3 + 4x 2x2 | - | steel | Engine + WarpEngine_1x1 | 280k / 25k |\n| Bulwark | Miranda | same | same | 8x 1KW = 101k | plastic | same | same |\n| Flak | Miranda | same | + 8x LaserCannon, 2x auto turret (180°) | 101k | plastic | same | same |\n| Halberd | Excelsior 450 | 6x photon Mk1, 2x beam mk1 (15°) | 8x 2x2 (180°) | 8x 1KW = 101k | plastic | 2x WarpEngine_2x2 + 2x FrigateEngine + 4x CombatEngine_2x1 | 0.94M / 365k |\n| Rampart | Excelsior | same | same | 101k | bioplates | same | same |\n| Aegis | Excelsior | same | 6x 3x3 (360°) | 101k | bioplates | same | same |\n| Sentinel | Excelsior | same | same + 6x EnergyPDHeavy | 101k | bioplates | same | same |\n| Shield | Excelsior | same | same | + 4x ArmoredShield = 239k | bioplates | same | same |\n| Phalanx | Excelsior | same | same | + 2x canopy = 440k (201k forward) | bioplates | same | same |\n| Spear | Akira 642 | 8x photon Mk2 (45°) | 6x 3x3 (360°) + 6x EnergyPDHeavy | 641k (4 canopy) | bioplates | 6x WarpEngine_3x3 + 4x CapEngines | 8.2M / 672k |\n| Lance | Akira | 6x Heavy Mk1 (90°), no beam | 6x 3x3 (360°) + 6x EnergyPDHeavy | same | bioplates | same | same |\n| Vanguard | Sovereign 1096 | 8x Heavy Mk2 (180°) | 8x 3x3 + 12x EnergyPDHeavy | 1.04M (8 canopy) | bioplates | 8x WarpEngine_4x4 + 4x Titan | 25.4M / 1.38M |\n| Bastion | Sovereign | + 4x heavy phaser (180°) | same | 1.04M | organic crystal | same | same |\n| Galaxy | Galaxy 2038 | 12x Heavy Mk2 (180°) | 12x 3x3 + 16x EnergyPDHeavy | 1.44M (12 canopy) | organic crystal | 12x WarpEngine_4x4 + 6x Titan | 38M / 2.07M |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "loadouts",
+        "title": "Loadouts",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          11967,
+          14014
+        ],
+        "textSha256": "40bb8113fe4e60fb8dd6539d4bd9db676becfa84218a04e7bfbfd9de872c84f6",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wo_9d7514",
+      "kind": "resource-section",
+      "title": "Layout rules for Fed hulls",
+      "text": "## Layout rules for Fed hulls\n\n- Fed hulls are saucers with nacelle columns: E is **3 wide** on the Akira (x0-2\n  and x21-23, rows 18-38 of 39) and **2 wide** on the Miranda and Excelsior.\n- `WarpEngine_4x4` and `Titan Engine` have **0 legal origins** on the Oberth,\n  Miranda, Excelsior and Akira; the 3x3 pair has 0 on the first three. Verify with\n  `python3 scripts/stsa/shiplayout.py --fits <hull> <module>` before writing a layout.\n- Put the 45°/90° tubes on the centreline (`x = Size/2`) as a column so their arcs\n  overlap into one bow cone; the 360° 3x3 arrays ring the saucer's O band; the\n  canopy blocks sit on the forward IO band, two side by side for the bow wall.\n- `Fill:` per era: `Fed_SteelArmorSmall`, `Fed_PlaSteelArmorSmall`,\n  `Fed_Ceramic_Armor_Small`, `Fed_Organic_Bioplates_Small`,\n  `Fed_Organic_cristal_Small`. Never composite, crystal or ablative (below).\n- PD on the rim where a 2x2 fits; the compiler's plumbing needs an orthogonal\n  reactor next to every mount, and Fed saucers are wide enough that the filler\n  handles it.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "layout-rules-for-fed-hulls",
+        "title": "Layout rules for Fed hulls",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          14016,
+          15069
+        ],
+        "textSha256": "bfc18d5835543956032c3c91c7e98cdbb0096bc842a1f64f19e88a4416cf8fef",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wp_03e986",
+      "kind": "inventory",
+      "title": "What the numbers say (traps found in planning)",
+      "text": "## What the numbers say (traps found in planning)\n\n1. **`Fed_frigate_shealds` is frigate-only.** `FrigateModule=true`, all other role\n   flags false. It is the best shield in the content per cell (37,745 in 4 cells =\n   9,436/cell) and it is **not** mountable on a cruiser, battleship or capital\n   without bypassing the yard. Either it is a Miranda upgrade or it is off the\n   line; this plan leaves it off.\n2. **Armour: organic dominates.** Bioplates 18,810 hp/cell at 4,260; organic\n   crystal 25,080 at 9,360; composite 5,894 at 4,360; crystal 8,276 at 8,760;\n   ablative ship plate 20,652 at 19,330. Composite and crystal are dominated by a\n   cheaper node, and ablative is **worse per cell** than organic crystal for\n   9,970 more research. That is the Klingon organic-vs-ablative lesson again.\n3. **Shield modules that look big are not efficient.** 10KW 1,978/cell, armoured\n   4x4 2,155/cell, advanced cruiser 6,995/cell (and cruiser-only), canopy\n   5,586/cell, advanced canopy 6,945/cell at 18,200. Only the canopy earns its\n   place as a *forward block*; the 1KW cell is the all-around filler and the\n   frigate shield is the efficiency king the yard will not give a capital.\n4. **Beam arcs are 15/45/90.** \"Beams with good firing arcs\" is delivered by the\n   phaser *cannon* family (90/180/360/180) and by the 180° heavy photon; the 3x8\n   beam is a 90° spinal lance, and the mk1 at 15° is a bow-only gun.\n5. **The Galaxy gate is 19,001 of pure hull.** Its chain runs through\n   `Battleships_2` (8,000 - the Nebula's tech) and `networked_Systems` (2,001)\n   before `dreadnoughts` (9,000). Building the Nebula at 14,881 first would cut\n   the Galaxy step to 11,001, at the price of a seventh hull (778 cells).\n6. **StarFleet has no free armour or weapon beyond `Startrek_Weapons`.** The line\n   cannot start at literal 0; the free Klingon corvette has no Fed equivalent.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-numbers-say-traps-found-in-planning",
+        "title": "What the numbers say (traps found in planning)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          15071,
+          16952
+        ],
+        "textSha256": "2c7d1fcfcb541e70e8fa93d6f44e9124d7d357fa6d4b58965a2b5e8e910a40bf",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wr_6f9d98",
+      "kind": "resource-section",
+      "title": "First flights, when the rig is free",
+      "text": "## First flights, when the rig is free\n\nBuild in order; fly each new step against the Klingon design at the nearest bill\n(the Klingon line's records are on disk) and against its own predecessor:\n\n- `Sabre` vs `LLM-D12 Sting mk1` (710) and `LLM-D12 Flak mk1` (520) - does a 45°\n  photon rake + 180° phaser beat a cannon/torpedo corvette?\n- `Bulwark` vs `Sabre` - is 1,050 research of 1KW shield worth 101k hp on 208 cells?\n- `Phalanx` vs `LLM-Excelsior Shield mk1` - is the 5,500 canopy worth it on 450\n  cells, or does it repeat the Klingon Aegis result (0W 2L)?\n- `Vanguard` vs `LLM-C9 Warblood Rampage mk1` (key 50,110) - do massed 180° heavy\n  tubes win the standoff against a Klingon beam/torpedo capital?\n\nRead the last sample's `HealthPercent` on both sides (±5% is a draw), not\n`Winner`; check `ShipA.Weapons` is non-empty and `MaxSTLSpeed` is as expected\n(the Fed plan is deliberately slow); a zero `MissileKills` against a torpedo\nopponent is a PD gap.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "first-flights-when-the-rig-is-free",
+        "title": "First flights, when the rig is free",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          16954,
+          17915
+        ],
+        "textSha256": "4427d2196f3bdf9ef383544df706caee625623aeddb5b94301bd2484417c7833",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71ws_dca444",
+      "kind": "resource-section",
+      "title": "Built and flown (2026-12-01, Akira 2026-12-02)",
+      "text": "## Built and flown (2026-12-01, Akira 2026-12-02)\n\nTwelve of the fifteen steps are `.design` files in `designs/fed/`, authored as\n`~/Code/STSA-Ship/specs/layouts/LLM-*.layout` and compiled by `shiplayout.py`; all twelve compile with 0\nerrors. Price them with `design-bill.py --race StarFleet` - the tool defaults to Klingon,\nand on the default a Fed design reads rung 0 with every module \"DEAD\".\n\n| group | design | rung | key | cells | build | vs its step | record |\n|:--|:--|--:|--:|--:|--:|--:|:--|\n| G0 OBERTH CUTTER | LLM-Oberth Cutter mk1 | 210 | 310 | 46/46 | 216 | 0.70 House | 1W 0D 1L vs the free B'rel, 0W 0L vs Buckler |\n| G1 MIRANDA SABRE | LLM-Miranda Sabre mk1 | 560 | 1,400 | 194/208 | 1,466 | 1.35 Gilded | **2W 0D 0L vs Klingon Flak (520)**, **2W 0D 0L vs Sting (710)** |\n| G1a MIRANDA BULWARK | LLM-Miranda Bulwark mk1 | 660 | 2,450 | 194/208 | 1,503 | 1.43 Gilded | **2W 0D 0L vs Sabre** |\n| G1b MIRANDA FLAK | LLM-Miranda Flak mk1 | 660 | 3,290 | 194/208 | 1,595 | 1.90 Gilded | **2W 0D 0L vs Sabre** |\n| G2 EXCELSIOR HALBERD | LLM-Excelsior Halberd mk1 | 1,380 | 4,740 | 427/450 | 2,917 | 2.11 Gilded | **6W 0D 0L**: Blaze (1,280) 1W 1D, K'tinga (4,780) 2W, Flak 2W |\n| G2a EXCELSIOR RAMPART | LLM-Excelsior Rampart mk1 | 4,260 | 9,440 | 427/450 | 3,532 | 0.83 House | **2W 0D 0L vs the Halberd** (96.9% / 51.8%) |\n| G2b EXCELSIOR AEGIS | LLM-Excelsior Aegis mk1 | 4,260 | 11,500 | 427/450 | 3,368 | 0.79 House | **1W 1D 0L vs the Rampart** |\n| G2c EXCELSIOR SENTINEL | LLM-Excelsior Sentinel mk1 | 4,260 | 13,600 | 427/450 | 3,471 | 0.81 House | **2W 0D 0L vs the Aegis**; 93 PD kills in the pair |\n| G2d EXCELSIOR SHIELD | LLM-Excelsior Shield mk1 | 5,200 | 18,200 | 427/450 | 3,678 | 0.71 House | **2W 0D 0L vs the Sentinel**; draws/loses to the 16,360 Warden at 180 s |\n| G2e EXCELSIOR PHALANX | LLM-Excelsior Phalanx mk1 | 10,700 | 23,700 | 427/450 | 3,850 | 0.36 Lean | 0W 2D 1L: draws Shield and Sentinel, loses to the 21,310 Bloodwing |\n| G3 AKIRA SPEAR | LLM-Akira Spear mk1 | 10,700 | 31,600 | 642/642 | 5,061 | 0.64 House | **2W 0D 0L vs the Kron Warhammer (4,540)**, 2W vs the C9 Hive, 2 draws vs the Phalanx |\n| G3a AKIRA LANCE | LLM-Akira Lance mk1 | 10,700 | 34,460 | 642/642 | 4,554 | 0.57 House | 4W 5D 3L: **2W each vs the Warhammer (4,540) and the Hive (5,129)**, 2 draws vs the Spear, 1D 1L to the 8,703 Iron Talon, 2L to the 7,932 Rampage |\n| G4 SOVEREIGN VANGUARD | LLM-Sovereign Vanguard mk1 | 11,380 | 47,840 | 1096/1096 | 8,350 | 1.05 Gilded | **4W 4D 2L**: **2W each over the Rampage (7,932) and the Fek'Lhr Bloodwing mk2**, 2 draws vs the Lance and the 8,703 Iron Talon, 2L to the Negh'Var Warbringer |\n\n`records/fed-first.txt`, tags `fed-`: 12 flights, both directions, 90 s, two installs.\n`records/fed-halberd.txt`, tags `fed-halberd-`: the G2 step's 6 flights the same way.\n`records/akira-lance.txt`, tags `lan-`: the G3a step's 10 flights.\n`records/sovereign-vanguard.txt`, tags `sov-`: the G4 step's 10 flights.\n\n- **The Sabre is the pick of the four.** Four 1x3 photon tubes and eight phasers beat the\n  Klingon Flak and Sting in every flight at 100% health - a 45&#176; torpedo rake and a\n  180&#176; phaser ring is simply more gun than a Klingon corvette at the same bill.\n- **The Cutter is a floor, not a ship.** Two free phasers (232 dps) on 46 cells; it split\n  with the free B'rel and lost both to the 350-research Buckler (60% vs 100%). That is the\n  expected shape for the cheapest hull, but it is the weakest rung in either line.\n- **The refits work.** Bulwark and Flak each took the Sabre 2-0, so the shield and the\n  flak steps both buy something measurable on a 208-cell hull.\n- **Posture is Gilded from the Sabre on** (1.35, 1.43, 1.90 against each step's own\n  marginal). Fed modules are cheap in research and dear in build, and the first build\n  spent the cells; a later pass can lean the Sabre or accept that the Federation fields\n  fewer, richer hulls, which is the theme.\n- **Two layout constraints found the hard way.** A bow-row mount on the Miranda is more\n  than a plant's reach from the only I cells (the packer will not leave a gun dark), so\n  the tubes sit on the rim rows beside the wing root; and the Flak's bow turrets need\n  explicit `BosonTransmiter` relays because the nearest I cell is five rows away.\n- **The Halberd beats everything at its own bill.** The Blaze (1,280) went 1W 1D - the draw\n  is a 90 s timeout at 98% against 30%, i.e. a frigate that could not be caught - and the\n  D7 K'tinga (4,780) and its own Flak went 2-0 each. 16,406 of its 18,308 dps is the\n  six-tube photon rake, so the 45 degree bow cone is the ship, not the beam.\n- **The beam is 3 dps, not a gun.** `Phasor_Beam_mk1` is 15 damage every 5 s, 15 degrees,\n  6,600 range. The plan's first loadout asked for four; that is 12 dps for 16 cells of a\n  450-cell hull. Two are mounted because the 190-credit node is what buys the mk2 and mk3\n  later - the pair is a deposit, not a battery.\n- **The nacelle is a trap for engines, and the loadout table was wrong about it.** The\n  Excelsior's nacelles are E at y20-26 and y35-40 with I only at y27-34, and a 1x1 fission\n  plant reaches 3.25 cells. The only powerable 2x2 origins are y24-25, y35-36 and y37-38 -\n  three per column, six in all - so the plan's ten 2x2 engines **cannot be lit**. Thrust\n  came from `CombatEngine_2x1` (44,800 each) in the two single rows still in reach (y26 and\n  y37): 365,100 total against the 245k planned, but 0.94M warp instead of 2.8M.\n- **95% fill is the ceiling on this hull.** The 23 cells at the dark end of both nacelles\n  stay empty: nothing can be powered there and no armour fits an E cell.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "built-and-flown-2026-12-01-akira-2026-12-02",
+        "title": "Built and flown (2026-12-01, Akira 2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          17917,
+          23559
+        ],
+        "textSha256": "a4a60c1c9a9ccf2c3ac14cfd4eadc928f2c4f235ddd40edd005078b48f69b922",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wu_0f5954",
+      "kind": "resource-section",
+      "title": "The five Excelsior refits, flown (2026-12-01)",
+      "text": "### The five Excelsior refits, flown (2026-12-01)\n\n`records/fed-refits.txt` (tags `fed-refit-`, 90 s), `records/fed-refits-180.txt`\n(`fed-long-`, 180 s), `records/fed-phalanx2.txt` and `records/fed-phalanx3.txt` (`fed-p2-`,\n`fed-p3-`, 180 s). Each refit flies the step below it both ways; the top two also fly\nthe Klingon line at a comparable bill. All five keep the Halberd's 427/450 cells, its\nengines, its six-tube photon rake and its two lances - the refit swaps plate, shields\nand arrays only.\n\n- **Bioplates are the block's best 4,260.** One filler line (`Fill:\n  Fed_Organic_Bioplates_Small ...`) took the Rampart 2-0 against the Halberd: 96.9% to\n  51.8% one way, 84.7% to 83.8% the other. 205 plate cells at 18,810 hp each is 3.86M\n  hull points where the Halberd's plastic gives 0.57M, and nothing else on the ship\n  changed. This is the single cheapest upgrade in the line.\n- **Six 360-degree arrays beat eight 180-degree ones.** The Aegis carries 2,297 dps in\n  six 3x3s (2,298 in theory) against the Halberd's 1,896 in eight 2x2s, and it answers\n  every bearing: the compile's coverage line reads 2.3k at bow, beam and stern where\n  the Halberd reads 1.9k at bow and 0 at the stern quarter. Flown, it beat the Rampart\n  99.5% to 70.2% one way and drew the reverse 89.4% to 89.5% - the arrays kill, but\n  the draw is the plate doing its job.\n- **Interceptors are a real step, not a token.** The Sentinel's six `EnergyPDHeavy`\n  took 93 missile kills across its two Aegis flights and won both (96.4/75.4,\n  99.3/78.7). A 240-dps battery that costs 2,100 research is worth more than another\n  phaser on a hull that already has 18k dps against torpedoes.\n- **The 4x4 armoured shield is a gate that also fights.** `Fed_ArmoredShield4x4` is\n  34,485 hp in 16 cells (2,155/cell, worse than a 1KW cell) but it tiles the saucer's\n  flanks where four 2x2s do not, so the Shield carries four of them, keeps the belt and\n  two stern arrays, and beats the Sentinel 2-0 (100/79.7, 100/83.2). Against the 16,360\n  Kron Warden it draws at 90 s (95/100, 100/89.6) and loses at 180 s - a 450-cell\n  cruiser holding a battleship to a split is the right answer at this rung.\n- **The canopy is the block's flat note, exactly as the Klingon Aegis was.** The\n  Phalanx's 6x6 bow wall (two `Fed_CanopyShield`, 201k hp) forced the belt into the\n  neck and cost two of the six arrays and two interceptors. It draws the Shield\n  (99.2/100, 100/85.5) and loses to the 21,310-bill Bloodwing (94/100, 86.6/100). A\n  rebalance that traded two 4x4s back for two arrays (four arrays, two armoured\n  shields) was worse still: the Shield then won 100% to 61.9%. So the canopy stays as\n  the gate to the Akira/Sovereign blocks, not as a combat step - the wall it buys is\n  2.2M hp on a hull that already has 2.6M, and the guns it costs are what fought.\n- **Nothing on this hull can be gilded into a winner at 21,410.** The Bloodwing\n  (21,310) is a 6,600-rung cruiser with a 48,650 bill; the Phalanx answers it with\n  half the research and holds 94%. That gap closes with the Akira, not with another\n  module on 450 cells.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-five-excelsior-refits-flown-2026-12-01",
+        "title": "The five Excelsior refits, flown (2026-12-01)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          23561,
+          26660
+        ],
+        "textSha256": "58a1bb27003c635e31844c9dace98c765c2e958c756f1d3488e34053753c8d11",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wv_fb698d",
+      "kind": "resource-section",
+      "title": "G3 the Akira: a relay, not a conduit (2026-12-02)",
+      "text": "### G3 the Akira: a relay, not a conduit (2026-12-02)\n\nThe Akira's nacelles are **3-wide E columns (x0-2 and x21-23, y18-38) separated from\nthe saucer by two empty columns** (x3-4 empty from y18 to y28). A 1x1 plant can only\nstand on a hull cell, and `shiplayout.py`'s plumbing needs one within 3.25 cells of a\nmount's origin (1.25 on an outer cell, where it can only place a `PowerSolar`). The\nnearest non-E cell to an engine origin is x3 at y29-31 - three cells away and outer -\nand that is the only place on the whole hull where a nacelle engine touches the ship.\n\nMeasured with a throwaway probe (`~/Code/STSA-Ship/specs/wip/akira-power.layout`, written with\n`--force`, 60 s flights, tags `akiraprobe-`): two `WarpEngine_3x3` and two\n`CapEngines`, one of each per nacelle, compiled **3 unpowered errors and 90 unlit\nengine stubs dropped**; in the arena the ship reports **thrust 168,000** (one of the\ntwo CapEngines) and **MaxSTLSpeed 61.5**, against the Excelsior Shield's 365,100 and\n93.9. So the engines are dark in the game too, not just in the model: the nacelle\nblock has no power path.\n\nThe diagnosis named the wrong module. **`BosonTransmiter` was already in the content**:\n1x1, `ModuleType PowerPlant`, **`Restrictions IOE`**, `PowerRadius 4`, `PowerFlowMax 1`,\n10 power draw, 8 build - \"carries power across a ship\" - and the mod's own\n`Akira mk3.design` puts six of them down its nacelles. It is a *wireless* relay: it may\nstand on an engine cell and radiate power onward, and relays light each other, so a run of\nthem carries power to the far end of a detached nacelle. The packer never placed one; it\nonly ever offered `NuclearReactorSmall`/`PowerSolar`, and a plant cannot stand on E.\n\nSo the fix is 40 lines in `shiplayout.py`, not a new module:\n\n- `power_lit()` computes the lit set as a **fixed point** - plants first, then the relays\n  that are themselves lit, repeated until nothing changes - and `dark_modules()` uses it.\n  A mount no plant can reach gets a `BosonTransmiter` on the nearest cell whose radius\n  covers it and which a plant can feed; the next pass feeds the relay from a plant beside\n  it. Relays are reported in `plumbing:` and priced in the design like anything else.\n\n**Verified in the arena, not just in the model.** `~/Code/STSA-Ship/specs/wip/akira-power2.layout` mounts\nboth topologies at once - a solar-fed relay on the port nacelle, a four-relay chain on the\nstarboard one - and the duel's module dump reports **every module `Powered=True`** (5\nrelays, 2 `CapEngines`, 64 filler engines), thrust **1,148,800** exactly as the model\nsummed it, and `MaxSTLSpeed` 383.8, against the old probe's 168,000 and 61.5. Relays work\nin the game and the model agrees with the game to the credit.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "g3-the-akira-a-relay-not-a-conduit-2026-12-02",
+        "title": "G3 the Akira: a relay, not a conduit (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          26662,
+          29392
+        ],
+        "textSha256": "8730543096546c71cc47300c2cfa54992a6228153b5858de35dd853826ac00ab",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wx_09f1a9",
+      "kind": "resource-section",
+      "title": "The Spear: what it took to fly (2026-12-02)",
+      "text": "### The Spear: what it took to fly (2026-12-02)\n\n`LLM-Akira Spear mk1` fills all **642 of 642 cells** with 0 errors: eight 2x6 Mk2 photon\ntubes down the rims, six 3x3 360-degree arrays, six `EnergyPDHeavy`, two canopy blocks\nforward, seventeen 1KW cells, bioplates, and **six 3x3 warp engines plus four\n`CapEngines`** in the nacelles - five 3x3 slots a side, each column carrying its own\nrelay row so every engine is powered. It compiles to 50,972 dps, thrust 1,002,200, bill\n5,061 at rung 10,700 (0.64, House).\n\nThe first flight of that ship still did **zero damage** and ended at `Power` 0. Relays\nsolved the nacelles; the power budget did not exist. Flow was **2,601 against a 5,189\ndraw**, and the largest single term was the shield line itself: a `Fed_CanopyShield` draws\n**900** power, so four of them are 3,600 before a gun fires. Two changes fixed it:\n\n- **the rear canopy pair became 1KW cells.** 12,665 hp for 45 power beats 100,556 hp for\n  900 when the alternative is a ship that cannot shoot; the bow keeps its two-block wall.\n- **the plant is `small_antimatter_reactor`** (1x1, `I`, **110 flow**, 300 store, radius 5,\n  15 build) instead of `NuclearReactorSmall` (57 flow, 100 store) - the same swap the C9\n  Rampage needed. That is 3,950 of research behind it (`FusionReactor` 450,\n  `ExtremeFusionReactor` 1,000, `AntiMatter` 2,500) and it is the Akira's real power bill:\n  a 642-cell hull with eight 45-degree tubes, six arrays, two canopies and six interceptors\n  does not run on fission. The rung stays 10,700 - the canopy is the deeper node.\n\nAfter both: flow **7,476**, store **20,100**, draw **3,834**, and every flight of the\nfinished ship ends with the plant still full.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-spear-what-it-took-to-fly-2026-12-02",
+        "title": "The Spear: what it took to fly (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          29394,
+          31088
+        ],
+        "textSha256": "d1ad4873216ca006ca9ab4ca1bb5e6f6c6146b0f21092b854a4024b2818c3784",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71wz_287503",
+      "kind": "resource-section",
+      "title": "Fed vs Klingon, matched bill, 90 s, both directions (2026-12-02)",
+      "text": "### Fed vs Klingon, matched bill, 90 s, both directions (2026-12-02)\n\n`records/fed-vs-klingon.txt`, tags `fkv-`: every built Fed step against the Klingon design\nnearest its build bill. Score is the last sample's health on both sides; a margin inside\n5% is a draw.\n\n| Fed step (build) | Klingon (build) | both ways (Fed% / theirs) | record |\n|:--|:--|:--|:--|\n| Oberth Cutter 216 | D12 Buckler 187 | 47.0 / 100, 40.6 / 100 | 0W 0D 2L |\n| Oberth Cutter 216 | D12 Rampart 241 | 89.5 / 91.0, 59.3 / 91.2 | 0W 1D 1L |\n| Miranda Sabre 1,466 | D7 Sentinel 1,604 | 57.6 / 100, 71.8 / 100 | 0W 0D 2L |\n| Miranda Sabre 1,466 | D7 Anvil 1,564 | 53.5 / 90.1, 70.9 / 93.5 | 0W 0D 2L |\n| Miranda Bulwark 1,503 | D7 Anvil 1,564 | 37.5 / 83.8, 45.1 / 83.5 | 0W 0D 2L |\n| Miranda Flak 1,595 | D7 Sentinel 1,604 | 89.8 / 100, 100 / 100 | 0W 1D 1L |\n| Excelsior Halberd 2,917 | D7 K'tinga 2,752 | **100 / 70.8, 67.3 / 52.3** | **2W 0D 0L** |\n| Excelsior Halberd 2,917 | Fek'Lhr Bloodwing 2,697 | 51.1 / 100, 35.8 / 100 | 0W 0D 2L |\n| Excelsior Rampart 3,532 | D7 K'tinga 2,752 | **100 / 74.3, 74.2 / 68.6** | **2W 0D 0L** |\n| Excelsior Aegis 3,368 | Kron Warden 3,378 | 76.8 / 100, 84.1 / 100 | 0W 0D 2L |\n| Excelsior Sentinel 3,471 | Kron Warden 3,378 | 92.3 / 100, 83.9 / 99.2 | 0W 0D 2L |\n| Excelsior Shield 3,678 | Bloodwing mk2 2,904 | 96.2 / 100, 94.6 / 100 | 0W 1D 1L |\n| Excelsior Phalanx 3,850 | Kron Warden 3,378 | 96.9 / 100, 94.7 / 100 | 0W 2D 0L |\n| **Akira Spear 5,061** | Kron Warhammer 4,540 | **100 / 49.3, 100 / 30.7** | **2W 0D 0L** |\n| **Akira Spear 5,061** | C9 Hive 5,129 | **100 / 87.2, 100 / 49.2** | **2W 0D 0L** |\n| Akira Spear 5,061 | Excelsior Phalanx 3,850 | 100 / 98.2, 100 / 99.1 | 0W 2D 0L |\n\n- **The Sabre's 4-0 record was against corvettes.** At its own bill (1,466) it loses both\n  ways to the 1,564-1,604 D7s, and so do the Bulwark and the Flak. Cheap research, dear\n  build on a 208-cell hull is a real disadvantage once the opponent is a frigate that\n  spends its research on guns; the Miranda block tops out two rungs below the D7 block.\n- **The Halberd is the first Fed ship that beats a same-bill Klingon**, and the Rampart\n  repeats it: both take the D7 K'tinga 2-0 without dropping below 67%, and the K'tinga is\n  the Klingon line's own complete-ship rung. The Fed photon rake wins the cruiser fight.\n- **Then the Kron/Bloodwing wall.** Bloodwing mk1 (2,697) beats the Halberd 2-0 and\n  Bloodwing mk2 holds the Shield to a draw and a loss; the Kron Warden (3,378) beats the\n  Aegis and the Sentinel and only draws the Phalanx. Between 2,700 and 3,900 bills the\n  Klingon line has better hulls per credit, which is exactly what its b/r sits at.\n- **The Akira is the break.** At 5,061 it wins every flight against the 4,540 Warhammer and\n  the 5,129 Hive and holds 100% in three of four, and it draws its own predecessor twice.\n  That is the jump the Excelsior block could not make at 21,410 key: 642 cells, eight\n  tubes, six 360-degree arrays and a powered nacelle.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fed-vs-klingon-matched-bill-90-s-both-directions-2",
+        "title": "Fed vs Klingon, matched bill, 90 s, both directions (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          31090,
+          34079
+        ],
+        "textSha256": "abd570e1686c94e7185045c18020cf74515dd90984ab1671ab0500a481e387d1",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71x1_95677b",
+      "kind": "resource-section",
+      "title": "The Lance: a bearing upgrade, not a damage one (2026-12-02)",
+      "text": "### The Lance: a bearing upgrade, not a damage one (2026-12-02)\n\n`LLM-Akira Lance mk1` is the Spear's layout with one swap: the eight 2x6 Mk2 tubes come\noff the rims and six 3x6 `Fed_HeavyPhotonTorpedo_Mk1` go on in their place. Three per\nside is the most the rim holds - two side by side at y6-11 and a third in the band the\nrim narrows through at y12-17 - so the plan's six heavies are exactly what the geometry\nallows. Everything else is the Spear: the canopy wall, six 360-degree arrays, six\ninterceptors, the 1KW belt, bioplates, the relay-fed nacelles, and `Combat: Artillery`.\nIt compiles 642/642 with 0 errors at **28,481 dps in six heavies** (31,018 total),\nthrust 1,002,200, build **4,554** - 507 cheaper than the Spear, because six launchers\ncost less than eight and the power bill is smaller.\n\n**The mk3 beam is not mountable, and that is why the step is 2,860 and not 4,110.**\n`Phasor_Beam_mk3` is 3x8 at 90 degrees, and `shiplayout.py --fits` shows its legal\norigins exist only in the bow triangle (y0-16). The one 3-wide by 8-tall run big enough\nfor it, x10-12 at y0-7, is the canopy wall: mounting a beam means deleting a\n`Fed_CanopyShield` block, which is 100,556 hp for a weapon the armoury prices at **9\ndps** (56 damage every 6 s). So no beam goes on the hull, `beam_wepons_mk2` and\n`beam_wepons_mk3` (1,250 of research) are bought by nothing on the line, and the G3a\ngroup's real marginal is just `HeavyPhotonTorpedo_Mk1` at 2,860. The line total drops\nfrom 75,291 to 74,041 for the same reason.\n\n**On paper the rake wins on dps and loses on bearing.** A Mk2 tube is 505 dps per cell\nagainst the heavy's 264 - eight of them are 48,435 dps where six heavies are 28,481. But\nthe compile's coverage line is the other half of the story: the Spear reads **bow 51.0k /\nfwd45 2.5k**, the Lance reads **bow 31.0k / fwd45 31.0k**. The heavy battery keeps firing\nwhen the target is 45 degrees off the bow and opens at 10,000 instead of 8,000.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-lance-a-bearing-upgrade-not-a-damage-one-2026-",
+        "title": "The Lance: a bearing upgrade, not a damage one (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          34081,
+          36034
+        ],
+        "textSha256": "317b40a675aeb9fa62da8b9ce6271019c7403cfc09b5b3eb2285ca76ef155acd",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71x2_1a5b3f",
+      "kind": "resource-section",
+      "title": "The Lance flown (2026-12-02)",
+      "text": "### The Lance flown (2026-12-02)\n\n`records/akira-lance.txt`, tags `lan-`: ten flights, both directions, 90 s, four installs.\nScore is the last sample's health; a margin inside 5% is a draw.\n\n| Lance (build 4,554) | opponent (build) | both ways (Lance% / theirs) | record |\n|:--|:--|:--|:--|\n| Akira Lance | Akira Spear 5,061 | 100 / 98.8, 100 / 97.9 | 0W 2D 0L |\n| Akira Lance | Kron Warhammer 4,540 | **99.9 / 47.6, 100 / 20.2** | **2W 0D 0L** |\n| Akira Lance | C9 Hive 5,129 | **100 / 78.0, 100 / 72.1** | **2W 0D 0L** |\n| Akira Lance | C9 Warblood Rampage 7,932 | 54.4 / 100, 64.6 / 99.9 | 0W 0D 2L |\n| Akira Lance | Qeh'Ral Iron Talon 8,703 | 79.5 / 100, 100 / 100 | 0W 1D 1L |\n\n- **Against its own step it is a stalemate, not a pass.** Both ships end a 90 s duel at\n  ~100%: on a 642-cell hull with 156 bioplate cells the health pool is larger than either\n  battery can chew through in the clock, so the head-to-head says nothing about which\n  gun is better - only that neither is a downgrade. The Lance does the same job for 507\n  less build, which is the honest case for it.\n- **It beats the two Klingon ships at its own bill 2-0 each, holding 100%**, exactly as\n  the Spear did: the Warhammer (4,540) down to 47.6 / 20.2 and the Hive (5,129) to 78.0 /\n  72.1. The 90-degree arcs are what make the second flight look better than the Spear's -\n  the Hive is a carrier that manoeuvres, and the Lance's battery stays on it.\n- **Its ceiling is about 1.7x its bill.** The C9 Warblood Rampage (7,932) takes it 2-0\n  and the Qeh'Ral Iron Talon (8,703) takes it once and draws once at 100/100 - the two\n  ships are 3,400-4,100 dearer, so losing is the expected shape, but 54% against the\n  Rampage is a real gap, not a clock artefact. That gap is the Sovereign's job.\n- **Power holds.** 308 modules, every one `Powered=True`, and the plant still has\n  charge at the end of the fight; the relay rows that light the nacelles are unchanged\n  from the Spear.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-lance-flown-2026-12-02",
+        "title": "The Lance flown (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          36036,
+          37989
+        ],
+        "textSha256": "56c27991a2875fd11cd81a4443942ffb431b3aec6af01fd11740126d2dbe3abb",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71x4_8c1abc",
+      "kind": "resource-section",
+      "title": "What that leaves for G4 and above",
+      "text": "### What that leaves for G4 and above\n\n**The Sovereign is built and flew its trial (2026-12-02, `records/sovereign-vanguard.txt`,\ntags `sov-`).** 1,096 of 1,096 cells, 0 compile errors, 8,350 build, rung 11,380, and\n70,637 dps in eight 180° heavy tubes with bow 70.6k / fwd45 70.6k / beam 70.3k coverage.\nTen flights, 90 s, both directions, four installs:\n\n| Vanguard (8,350) | opponent (rung) | both ways (Vanguard% / theirs) | record |\n|:--|:--|:--|:--|\n| Sovereign Vanguard | C9 Warblood Rampage (11,380) | **96.2 / 66.8, 97.0 / 65.4** | **2W 0D 0L** |\n| Sovereign Vanguard | Fek'Lhr Bloodwing mk2 (12,340) | **99.8 / 60.1, 99.7 / 62.0** | **2W 0D 0L** |\n| Sovereign Vanguard | Akira Lance (10,700) | 100 / 98.7, 100 / 98.9 | 0W 2D 0L |\n| Sovereign Vanguard | Qeh'Ral Iron Talon (14,881) | 100 / 98.3, 99.6 / 97.8 | 0W 2D 0L |\n| Sovereign Vanguard | Negh'Var Warbringer (23,881) | 83.1 / 98.6, 82.8 / 98.5 | 0W 0D 2L |\n\n- **It closes the Lance's ceiling.** The two ships that beat the Lance 2-0 (the\n  7,932 Rampage) or took it to 1D 1L (the 8,703 Iron Talon) are now a 2-0 win and a\ndraw: the 180° battery keeps firing while the ship holds the range, which is the\nwhole case for the step. The Iron Talon draw is 100 vs 98.3 - inside the ±5%\nmargin, so it is the clock, not the guns, that ends it.\n- **The 180° tube is what the Akira lacked.** Same rung as the Lance in practice\n  (11,380 vs 10,700) but eight tubes that bear off the bow: against the Rampage\n  the Lance went 54% and 65%, the Vanguard gives 66% back.\n- **The flagship is still out of reach.** The 23,881 Negh'Var Warbringer wins 2-0\n  with the Vanguard at 83% - about the same ratio the Lance showed at 1.7x its bill.\n  That gap is what G4a (Bastion) and G5 (Galaxy) are for.\n- **The 4x4 engine does not light, and that is a hull fact.** A nacelle has exactly\n  one plant site, the I band at y51-54; a radius-5 reactor lights ~5 rows and a\n  `BosonTransmiter` relay reaches 3, while a 4x4 block leaves no column for a relay\n  run (the 3x3 column at x1-3 plus relay at x4 is the shape that works - the same\n  trick as the Akira). Twelve 4x4 engines is what the cells allow and four is what\n  the power allows, so the hull flew four 3x3 warp engines and four `CapEngines` at\n  1.34M thrust, the plan's figure, and every cell lit.\n- **The canopy wall and the rake share the bow.** Seven 3x6 canopy blocks through\n  the B/I band (804k shield) plus a keel block; the eight 3x8 tubes take the strict\n  O band, four across the tip at y2-9 and two per rim at y10-17. Eight 3x3 360°\n  arrays do not fit once the rake is down, so the hull carries four arrays and nine\n  `EnergyPDHeavy` - 512 PD hp against the Lance's 132.\n\nThe Galaxy's 19,001 hull chain is still the line's worst step per credit.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-that-leaves-for-g4-and-above",
+        "title": "What that leaves for G4 and above",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          37991,
+          40748
+        ],
+        "textSha256": "119dc05010eaafb8c307fc7e73da0672ce3d00b413de81068f5ca673dde72ca7",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71x5_0ac755",
+      "kind": "resource-section",
+      "title": "Open choices",
+      "text": "## Open choices\n\n- **Nebula as the cheap second capital.** 14,881 for 778 cells, and it makes the\n  Galaxy 8,000 cheaper. Only worth it if the line wants two capitals.\n- **Frigate shields on the Miranda.** 4,150 once `Heavy_Shields` is on the line, for\n  37,745 hp per 4 cells on a hull the line leaves behind; the \"old hulls stay useful\"\n  argument, not the current plan.\n- **Advanced canopy (18,200).** 125,019 per 3x6, +25% over the canopy for +70%\n  research; a late luxury, not on the line.\n- **Carrier / troop branch.** `FighterBay` at 1,060 and `ShipboardAssault` at 1,100\n  are cheap, but a wing is only as good as the fighter design and the Klingon\n  experiment showed a bigger dock buys nothing. Off-line until a Fed wing exists.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/federation-line-plan.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "open-choices",
+        "title": "Open choices",
+        "concept": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md",
+        "span": [
+          40750,
+          41489
+        ],
+        "textSha256": "66639bdf82e5abf1e02a5919efd68ad315aaabd9635683db8e885f5d02991eb7",
+        "fileSha256": "5be3519e5d5a4c4cdafcf1aa0fe35bba5573543c500d9cd5b31317c71e11d0ac",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/federation-line-plan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71x7_5c8b07"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__federation-line-plan.md"
+        }
+      ]
+    }
+  ]
+}

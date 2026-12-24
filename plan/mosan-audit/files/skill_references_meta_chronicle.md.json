@@ -1,0 +1,407 @@
+{
+  "file_path": "skill/references/meta/chronicle.md",
+  "file_node": {
+    "id": "n_mxok6cn3_16baa6",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/chronicle.md as graph nodes (6 nodes, coverage 99.4%).",
+    "meta": {
+      "path": "skill/references/meta/chronicle.md",
+      "sha256": "e6127a04e081488840638b7f69f9482b0f12e20aff9cc538cd2dcc83065beab1",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.4,
+      "coveredChars": 1930,
+      "nodes": [
+        {
+          "id": "n_mxok6cmm_de1d28",
+          "key": "chronicle-ship-lab-updated-2026-12-13",
+          "title": "Chronicle — ship lab (updated 2026-12-13)",
+          "kind": "resource-section",
+          "textSha256": "8d740c3b437f1a37fe1f281954008d44e3846cb770df6fc8dc42f3aa67bf799e"
+        },
+        {
+          "id": "n_mxok6cmv_f25a5e",
+          "key": "goal",
+          "title": "Goal",
+          "kind": "resource-section",
+          "textSha256": "3c321a7f51b9bd92ae33330fa4fcdf26d5a7f4fb74904fc4666fc562eabf3ef8"
+        },
+        {
+          "id": "n_mxok6cmx_05437f",
+          "key": "decision-rule",
+          "title": "Decision rule",
+          "kind": "resource-section",
+          "textSha256": "e8c9cff7fb97bf2beb424bfd9ad9ef1edec5aed864e026886b57d86f2884698f"
+        },
+        {
+          "id": "n_mxok6cmy_f8251a",
+          "key": "state-now",
+          "title": "State now",
+          "kind": "resource-section",
+          "textSha256": "5555e4dc2c4ea6329541c5c96920d15552add030af53db8f6b76470389166a89"
+        },
+        {
+          "id": "n_mxok6cn0_87dfe4",
+          "key": "standing-lessons",
+          "title": "Standing lessons",
+          "kind": "resource-section",
+          "textSha256": "f0d6a3e083b55c587c0d71353ecba57001a3b44e24ebc84df293ab28c7225642"
+        },
+        {
+          "id": "n_mxok6cn2_fd7fe2",
+          "key": "pointers",
+          "title": "Pointers",
+          "kind": "resource-section",
+          "textSha256": "21fbee9ef8827729e91477a0173aa90c9a4534b6714dc02eecf3029d5252395b"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cmm_de1d28"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cmv_f25a5e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cmx_05437f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cmy_f8251a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cn0_87dfe4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6cn2_fd7fe2"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cmm_de1d28"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cmv_f25a5e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cmx_05437f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cmy_f8251a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cn0_87dfe4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6cn2_fd7fe2"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/chronicle.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok6cmm_de1d28",
+      "kind": "resource-section",
+      "title": "Chronicle — ship lab (updated 2026-12-13)",
+      "text": "# Chronicle — ship lab (updated 2026-12-13)\n\nkind: chronicle\ntopic: Tier-0 state of the ship-building lab\nscope: whole skill — read before building; detail lives in evidence.md and the clusters",
+      "meta": {
+        "path": "skill/references/meta/chronicle.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "chronicle-ship-lab-updated-2026-12-13",
+        "title": "Chronicle — ship lab (updated 2026-12-13)",
+        "concept": "concept:file:skill__references__meta__chronicle.md",
+        "span": [
+          0,
+          193
+        ],
+        "textSha256": "8d740c3b437f1a37fe1f281954008d44e3846cb770df6fc8dc42f3aa67bf799e",
+        "fileSha256": "e6127a04e081488840638b7f69f9482b0f12e20aff9cc538cd2dcc83065beab1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/chronicle.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6cn3_16baa6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6cmv_f25a5e",
+      "kind": "resource-section",
+      "title": "Goal",
+      "text": "## Goal\n\nA weapon family and a tech tree in, a line a human player would think\nabout out. G1 a four-role line, G2 clean Gate 1, G3 fires, G4 median\nL ≤ 0.90 vs the family baseline (n≥3, both seats), G5 survives 10 s vs\nthe mirror, G6 beats the champion set. (SKILL.md, \"The goal\".)",
+      "meta": {
+        "path": "skill/references/meta/chronicle.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "goal",
+        "title": "Goal",
+        "concept": "concept:file:skill__references__meta__chronicle.md",
+        "span": [
+          195,
+          476
+        ],
+        "textSha256": "3c321a7f51b9bd92ae33330fa4fcdf26d5a7f4fb74904fc4666fc562eabf3ef8",
+        "fileSha256": "e6127a04e081488840638b7f69f9482b0f12e20aff9cc538cd2dcc83065beab1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/chronicle.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6cn3_16baa6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6cmx_05437f",
+      "kind": "resource-section",
+      "title": "Decision rule",
+      "text": "## Decision rule\n\nL = taken/dealt, median over n. |ΔL| < 0.11 is the seat effect. n<3 is a\nsignal (OPEN), not MEASURED. Both seats. (evidence.md.)",
+      "meta": {
+        "path": "skill/references/meta/chronicle.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "decision-rule",
+        "title": "Decision rule",
+        "concept": "concept:file:skill__references__meta__chronicle.md",
+        "span": [
+          478,
+          624
+        ],
+        "textSha256": "e8c9cff7fb97bf2beb424bfd9ad9ef1edec5aed864e026886b57d86f2884698f",
+        "fileSha256": "e6127a04e081488840638b7f69f9482b0f12e20aff9cc538cd2dcc83065beab1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/chronicle.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6cn3_16baa6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6cmy_f8251a",
+      "kind": "resource-section",
+      "title": "State now",
+      "text": "## State now\n\nProgress to the net **48%** (2026-12-11): environment and telemetry done;\ncorpus 9/25 (62 rows, 16 OPEN); training 0/15; evaluation 2/10 — G6\nuntestable with one imported champion.",
+      "meta": {
+        "path": "skill/references/meta/chronicle.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "state-now",
+        "title": "State now",
+        "concept": "concept:file:skill__references__meta__chronicle.md",
+        "span": [
+          626,
+          820
+        ],
+        "textSha256": "5555e4dc2c4ea6329541c5c96920d15552add030af53db8f6b76470389166a89",
+        "fileSha256": "e6127a04e081488840638b7f69f9482b0f12e20aff9cc538cd2dcc83065beab1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/chronicle.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6cn3_16baa6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6cn0_87dfe4",
+      "kind": "resource-section",
+      "title": "Standing lessons",
+      "text": "## Standing lessons\n\n- 2026-12-13 — Romulan crawl (6 rungs): 5/5 transitions, exchange 0.09 →\n  64.22; band 4,780 (58 `micro_torpedo`). Top rungs deal 0 to the Support\n  Drone — `plasma_torpedo` `ExcludesCorvettes`, Drone HullRole corvette —\n  so an exclusion flag reads as `dealt 0`, never a weak fit.\n- 2026-12-13 — Cardassia crawl (8 rungs): 7/7 transitions, exchange 0.08 →\n  110.87; the 0014 failures at 1,280 and 6,600 do not repeat on 0018. Above\n  4,780 the bench dies in the window, so score those rungs on **kill time**\n  (60 → 40.7 → 9.5 s).\n- 2026-12-13 — Species8472 crawl (6 rungs, 36 flights): exchange 0.03 →\n  77.93; frigate r380 fails `hp share up`. Race dial prints\n  (`ShipCostMod -0.20`, `ModHpModifier +0.20`).\n- 2026-12-12 — One ledger row + index row per attempt, before the result;\n  beliefs in evidence.md, changes in attempt-index.md.\n- Range rung > tonnage > stance (SKILL.md §3.1, §4.1).",
+      "meta": {
+        "path": "skill/references/meta/chronicle.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "standing-lessons",
+        "title": "Standing lessons",
+        "concept": "concept:file:skill__references__meta__chronicle.md",
+        "span": [
+          822,
+          1738
+        ],
+        "textSha256": "f0d6a3e083b55c587c0d71353ecba57001a3b44e24ebc84df293ab28c7225642",
+        "fileSha256": "e6127a04e081488840638b7f69f9482b0f12e20aff9cc538cd2dcc83065beab1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/chronicle.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6cn3_16baa6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6cn2_fd7fe2",
+      "kind": "resource-section",
+      "title": "Pointers",
+      "text": "## Pointers\n\n- Attempts `attempt-index.md` · lockbox `lockbox.md` · evidence `evidence.md`\n- Runs `runs/` · entry `../../SKILL.md` (mod routes via `00-index.md`)\n- Audit: `audit.md` — see the register",
+      "meta": {
+        "path": "skill/references/meta/chronicle.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "pointers",
+        "title": "Pointers",
+        "concept": "concept:file:skill__references__meta__chronicle.md",
+        "span": [
+          1740,
+          1940
+        ],
+        "textSha256": "21fbee9ef8827729e91477a0173aa90c9a4534b6714dc02eecf3029d5252395b",
+        "fileSha256": "e6127a04e081488840638b7f69f9482b0f12e20aff9cc538cd2dcc83065beab1",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__chronicle.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/chronicle.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6cn3_16baa6"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__chronicle.md"
+        }
+      ]
+    }
+  ]
+}

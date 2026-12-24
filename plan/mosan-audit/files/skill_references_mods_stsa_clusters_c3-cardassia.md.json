@@ -1,0 +1,530 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+  "file_node": {
+    "id": "n_mxojvzb0_350a88",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c3-cardassia.md as graph nodes (7 nodes, coverage 99.6%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+      "sha256": "1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7",
+      "source": "llm-plan",
+      "plan": "c3-cardassia.graph.json",
+      "coveragePct": 99.6,
+      "coveredChars": 3670,
+      "nodes": [
+        {
+          "id": "n_mxojvzan_061629",
+          "key": "identity",
+          "title": "C3 Cardassia cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "adaf3fc6ced160154df050ca9fe5fe81519c7e81b3d318ecf2e86193e4f806d7"
+        },
+        {
+          "id": "n_mxojvzas_b9eb41",
+          "key": "inventory",
+          "title": "C3 inventory totals and race line",
+          "kind": "inventory",
+          "textSha256": "a7c32ffca48ab823c1e69e291851d187b1e09e7c1a2192492e82cabd77b2a8bc"
+        },
+        {
+          "id": "n_mxojvzat_6a8b96",
+          "key": "catalogue",
+          "title": "C3 catalogue: torpedoes, disruptors, shields, armour, hull path",
+          "kind": "observation",
+          "textSha256": "4b5e9953854b2dbd1ea2c3ff649d771c1cdbe9dbcb13c83e454cc4a5011c775c"
+        },
+        {
+          "id": "n_mxojvzav_a39df1",
+          "key": "theme",
+          "title": "C3 theme and Kimal/Sabre line",
+          "kind": "theme",
+          "textSha256": "c80c17840c88c3eb8024577a9826370e04ab8724ef9af6beace209426bbdf22e"
+        },
+        {
+          "id": "n_mxojvzaw_2d6f85",
+          "key": "crawl",
+          "title": "C3 crawl 2026-12-13 v1.60.0018 (8 rungs)",
+          "kind": "result",
+          "textSha256": "a47188909631522f9287829713f1446c569f4fb3557ea5301173c0212425a3b4"
+        },
+        {
+          "id": "n_mxojvzay_f82950",
+          "key": "gaps",
+          "title": "C3 gaps",
+          "kind": "gaps",
+          "textSha256": "43d8aa01af077161c6ad2a25516972d6cfe63b30ef52e098809fa5cd911e58a3"
+        },
+        {
+          "id": "n_mxojvzaz_886220",
+          "key": "printed-by",
+          "title": "C3 printed by",
+          "kind": "tool",
+          "textSha256": "a697a239eaf8ff420666f74c331fd47650ad699e80aaa54923db1263596ee39b"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxojvzan_061629"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojvzas_b9eb41"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojvzat_6a8b96"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojvzav_a39df1"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojvzaw_2d6f85"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojvzay_f82950"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojvzaz_886220"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxojvzan_061629"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojvzas_b9eb41"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojvzat_6a8b96"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojvzav_a39df1"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojvzaw_2d6f85"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojvzay_f82950"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojvzaz_886220"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c3-cardassia.md"
+      }
+    ]
+  },
+  "section_count": 7,
+  "sections": [
+    {
+      "id": "n_mxojvzan_061629",
+      "kind": "cluster-scope",
+      "title": "C3 Cardassia cluster identity and scope",
+      "text": "# STSA / C3 Cardassia - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C3\nscope: Cardassia\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+        "source": "llm-plan",
+        "plan": "c3-cardassia.graph.json",
+        "key": "identity",
+        "title": "C3 Cardassia cluster identity and scope",
+        "concept": "concept:cluster:C3",
+        "span": [
+          0,
+          155
+        ],
+        "textSha256": "adaf3fc6ced160154df050ca9fe5fe81519c7e81b3d318ecf2e86193e4f806d7",
+        "fileSha256": "1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c3-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojvzb0_350a88"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojvzas_b9eb41",
+      "kind": "inventory",
+      "title": "C3 inventory totals and race line",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 143 |\n| broken | 1 |\n| on another race's hull | 10 |\n| by era (E1..E6) | 95 · 14 · 6 · 2 · 24 · 2 |\n| roles present | 12 of 19 |\n| race | Cardassia (`ShipType Cardassia`), 135 modules |\n\nAbsent roles: battleship, colony, construction, platform, prototype, ssp, supply.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+        "source": "llm-plan",
+        "plan": "c3-cardassia.graph.json",
+        "key": "inventory",
+        "title": "C3 inventory totals and race line",
+        "concept": "concept:cluster:C3",
+        "span": [
+          157,
+          466
+        ],
+        "textSha256": "a7c32ffca48ab823c1e69e291851d187b1e09e7c1a2192492e82cabd77b2a8bc",
+        "fileSha256": "1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C3"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c3-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojvzb0_350a88"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C3"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojvzat_6a8b96",
+      "kind": "observation",
+      "title": "C3 catalogue: torpedoes, disruptors, shields, armour, hull path",
+      "text": "## Catalogue\n\nTorpedoes first: `Car_PhotonTorpedoMk1` 560, Mk2 2x3 5,273, `Car_HeavyPhotonTorpedoMk1/2`,\n`torpedo_bomb_mk1` 2x5 11,250. Disruptors second: `Car_DisruptorCannonMk1-3` and the 3x8\n`Car_DisruptorBeamMk3`. Free `LaserBeamTurret2x2` as filler. Race shields: `Car_frigate_shealds`,\n`Car_advanced_crusier_sheaild`, `Car_ArmoredShield4x4`, `Car_CanopyShield`.\n\n**The generic plates are dead here; the race's own is not.** `SteelArmorSmall`,\n`PlaSteelArmorSmall` and `CompositeAlloys` are DEAD for Cardassia, but `Car_SteelArmorSmall` is live at\n**reach 0** from free `ArmorTheory` (`race-brief.py --race Cardassia`). Ceramic (1,550) is the first\nupgrade. `PowerSolar` on the Dagger is a power decision, not a plate shortage.\n\n`Hull:` takes the HullName tag (`Cardassia/Car_Kimal`, not `Cardassian/Car_Kimal`); the wrong path\ncompiles and then the game refuses it.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+        "source": "llm-plan",
+        "plan": "c3-cardassia.graph.json",
+        "key": "catalogue",
+        "title": "C3 catalogue: torpedoes, disruptors, shields, armour, hull path",
+        "concept": "concept:cluster:C3",
+        "span": [
+          468,
+          1339
+        ],
+        "textSha256": "4b5e9953854b2dbd1ea2c3ff649d771c1cdbe9dbcb13c83e454cc4a5011c775c",
+        "fileSha256": "1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "notes",
+            "dst": "concept:race:Cardassia"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:module:PlaSteelArmorSmall"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:module:SteelArmorSmall"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:race:Cardassia"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:tool:race-brief.py"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c3-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojvzb0_350a88"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "notes",
+          "dst": "concept:race:Cardassia"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C3"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojvzav_a39df1",
+      "kind": "theme",
+      "title": "C3 theme and Kimal/Sabre line",
+      "text": "## Theme\n\nThe gunboat that arrives with more tubes than it should. Forced Labour (-25 % build, -25 % module hp)\nplus a free corvette hull: more hulls, leaner. Militaristic + Eagle Eyed, so massed 45-degree torpedoes\nland at bills where a beam ship would miss. `ShortRange` on tubes, `Artillery` from the 90/180° heavy\nbattery. `LLM-Kimal Javelin mk1` (rung 560, 100 cells, 14,289 dps in six tubes) went 8-0 in four\nmatchups; the corvette pass is `LLM-Sabre Kimal` mk1-mk3 at rung 600, exchange 1.95x / 3.30x / 3.85x.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+        "source": "llm-plan",
+        "plan": "c3-cardassia.graph.json",
+        "key": "theme",
+        "title": "C3 theme and Kimal/Sabre line",
+        "concept": "concept:cluster:C3",
+        "span": [
+          1341,
+          1857
+        ],
+        "textSha256": "c80c17840c88c3eb8024577a9826370e04ab8724ef9af6beace209426bbdf22e",
+        "fileSha256": "1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "produces",
+            "dst": "concept:ship:LLM-Kimal Javelin mk1"
+          },
+          {
+            "rel": "produces",
+            "dst": "concept:ship:LLM-Sabre Kimal"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c3-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojvzb0_350a88"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "produces",
+          "dst": "concept:ship:LLM-Kimal Javelin mk1"
+        },
+        {
+          "rel": "produces",
+          "dst": "concept:ship:LLM-Sabre Kimal"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojvzaw_2d6f85",
+      "kind": "result",
+      "title": "C3 crawl 2026-12-13 v1.60.0018 (8 rungs)",
+      "text": "## Crawl (2026-12-13, v1.60.0018)\n\nEight rungs from the 44-cell `Car_Janissary` to the 1,126-cell `Car_Tonga`, six flights a rung on the\nRemnant bench (`records/crawl-ledger-cardassia.md`). Exchange 0.08 -> 1.53 -> 6.08 -> 37.59 -> 65.29 ->\n92 -> 104 -> 111, `taken/hp` falling at every transition. The line holds: no `hp share up` row anywhere,\nand the 0014 crawl's two failures (1,280 and 6,600) do not reproduce on 0018.\n\n| rung | hull | cells | battery | median kill window |\n|---:|---|---:|---|---:|\n| 0 | Car_Janissary | 44 | 4 x `FlakTurret` | 60 s (no kill) |\n| 380 | Car_Vasad | 216 | 8 x `auto_turets_mk1` | 60 s (no kill) |\n| 1,280 | Car_Makur | 390 | 34 x `Car_PhotonTorpedoMk1` | 60 s |\n| 4,780 | Car_Loknar | 449 | 26 x `Car_PhotonTorpedoMk2` | 60 s |\n| 6,600 | Car_Kulinor | 460 | 14 x `Car_PhotonTorpedoMk3` | 40.7 s |\n| 11,280 | Car_Hutet | 978 | 34 x `Car_PhotonTorpedoMk3` | 40.7 s |\n| 14,781 | Car_Brinok | 1,000 | 34 x `Car_PhotonTorpedoMk3` | 9.5 s |\n| 23,781 | Car_Tonga | 1,126 | 39 x `Car_PhotonTorpedoMk3` | 9.5 s |\n\nThe 6,600 band is the war winner: 14 x `Car_PhotonTorpedoMk3` at 12,000 on a 460-cell hull\n(160,150 dps, exchange 65) does what the 978-cell Hutet's 34 tubes do at the same kill window.\nAbove 4,780 the bench dies inside the window, so `dealt` is target-capped and only the kill time\nranks the rungs - `Car_Hutet` at 11,280 is a level step for 2.4x the battery.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+        "source": "llm-plan",
+        "plan": "c3-cardassia.graph.json",
+        "key": "crawl",
+        "title": "C3 crawl 2026-12-13 v1.60.0018 (8 rungs)",
+        "concept": "concept:cluster:C3",
+        "span": [
+          1859,
+          3262
+        ],
+        "textSha256": "a47188909631522f9287829713f1446c569f4fb3557ea5301173c0212425a3b4",
+        "fileSha256": "1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "see_also",
+            "dst": "file:skill/references/mods/stsa/clusters/records/crawl-ledger-cardassia.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c3-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojvzb0_350a88"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/mods/stsa/clusters/records/crawl-ledger-cardassia.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojvzay_f82950",
+      "kind": "gaps",
+      "title": "C3 gaps",
+      "text": "## Gaps\n\nNo battleship **design** at any era and no colony, construction, platform, supply or prototype design;\nE4 has no combat ship. Hulls are a different matter - the crawl reaches a 1,126-cell battleship-class\n`Car_Tonga` at reach 23,781, so the missing battleship is a design gap, not a hull gap.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+        "source": "llm-plan",
+        "plan": "c3-cardassia.graph.json",
+        "key": "gaps",
+        "title": "C3 gaps",
+        "concept": "concept:cluster:C3",
+        "span": [
+          3264,
+          3565
+        ],
+        "textSha256": "43d8aa01af077161c6ad2a25516972d6cfe63b30ef52e098809fa5cd911e58a3",
+        "fileSha256": "1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C3"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c3-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojvzb0_350a88"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C3"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojvzaz_886220",
+      "kind": "tool",
+      "title": "C3 printed by",
+      "text": "## Printed by\n\n`python3 tools/race-brief.py --race Cardassia --json` for the live plate and hulls; scan for counts.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c3-cardassia.md",
+        "source": "llm-plan",
+        "plan": "c3-cardassia.graph.json",
+        "key": "printed-by",
+        "title": "C3 printed by",
+        "concept": "concept:cluster:C3",
+        "span": [
+          3567,
+          3682
+        ],
+        "textSha256": "a697a239eaf8ff420666f74c331fd47650ad699e80aaa54923db1263596ee39b",
+        "fileSha256": "1f021353c48054e46f4df06a5b964afe51385156bc700b39b7797bcc79c1aca7",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C3"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c3-cardassia.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojvzb0_350a88"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C3"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

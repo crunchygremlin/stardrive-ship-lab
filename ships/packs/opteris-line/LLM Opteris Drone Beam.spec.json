@@ -1,0 +1,110 @@
+{
+ "name": "LLM Opteris Drone Beam",
+ "hull": "Opteris/Drone",
+ "role": "fighter",
+ "style": "Opteris",
+ "combatState": "Artillery",
+ "strict": false,
+ "seed": 5,
+ "slack": 0.0,
+ "preplace": [
+  [
+   1,
+   1,
+   "NuclearReactorSmall"
+  ],
+  [
+   1,
+   2,
+   "NuclearReactorSmall"
+  ],
+  [
+   2,
+   1,
+   "NuclearReactorSmall"
+  ],
+  [
+   3,
+   3,
+   "NuclearReactorSmall"
+  ],
+  [
+   1,
+   3,
+   "Engine"
+  ],
+  [
+   2,
+   3,
+   "WarpEngine_1x1"
+  ],
+  [
+   0,
+   1,
+   "Beam1x2"
+  ],
+  [
+   3,
+   1,
+   "Beam1x2"
+  ],
+  [
+   2,
+   2,
+   "Cockpit"
+  ],
+  [
+   2,
+   0,
+   "RocketLauncher"
+  ],
+  [
+   0,
+   3,
+   "OrdnanceLockerSmall"
+  ],
+  [
+   1,
+   0,
+   "BasicFuelCell"
+  ]
+ ],
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "NuclearReactorSmall",
+   4
+  ],
+  [
+   "WarpEngine_1x1",
+   1
+  ],
+  [
+   "Engine",
+   1
+  ],
+  [
+   "Beam1x2",
+   2
+  ],
+  [
+   "RocketLauncher",
+   1
+  ],
+  [
+   "OrdnanceLockerSmall",
+   1
+  ],
+  [
+   "BasicFuelCell",
+   1
+  ],
+  [
+   "Structure",
+   6
+  ]
+ ]
+}

@@ -1,0 +1,722 @@
+{
+  "file_path": "skill/references/mods/stsa/records/stsa-planet.md",
+  "file_node": {
+    "id": "n_mxok72bt_8ce274",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/stsa-planet.md as graph nodes (11 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/stsa-planet.md",
+      "sha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 22321,
+      "nodes": [
+        {
+          "id": "n_mxok72b5_412434",
+          "key": "flying-stsa-designs-against-a-planet",
+          "title": "Flying STSA designs against a planet",
+          "kind": "resource-section",
+          "textSha256": "881ab9ca4fc22a89a46f942ad2084ee3d15407a3c2ce07f10f022a1d7928d349"
+        },
+        {
+          "id": "n_mxok72bd_f43ea6",
+          "key": "the-route",
+          "title": "The route",
+          "kind": "resource-section",
+          "textSha256": "81b83d8724604450351550a801590dfdae0c9e0f823cf8ed44f85c082276b7e4"
+        },
+        {
+          "id": "n_mxok72bg_d0ce4c",
+          "key": "why-each-part-is-needed",
+          "title": "Why each part is needed",
+          "kind": "resource-section",
+          "textSha256": "4452fba5f5dfe9ba3020fb82cd83ad414eaea12da73fa6cf509ba64082b7730e"
+        },
+        {
+          "id": "n_mxok72bh_58f313",
+          "key": "first-measurements",
+          "title": "First measurements",
+          "kind": "resource-section",
+          "textSha256": "be3d2efc678b9ed93dfead05c8e14eba9b23d7b71f8960ec218eff9d2b961df7"
+        },
+        {
+          "id": "n_mxok72bj_324739",
+          "key": "arriving-with-the-fleet-s-warships-2026-12-01",
+          "title": "Arriving with the fleet's warships (2026-12-01)",
+          "kind": "resource-section",
+          "textSha256": "e4d90c0ed3b03ae222bc6174224c4aa2374afe7b71b6d1f99d7a9220d32600ed"
+        },
+        {
+          "id": "n_mxok72bk_f0ab67",
+          "key": "what-a-bomb-is-actually-worth-2026-12-01",
+          "title": "What a bomb is actually worth (2026-12-01)",
+          "kind": "resource-section",
+          "textSha256": "7bf09edd2890a4ad3a2625f4b04ecb73902be831d86692cfde466bc669232764"
+        },
+        {
+          "id": "n_mxok72bm_3d6754",
+          "key": "what-it-means-for-the-line",
+          "title": "What it means for the line",
+          "kind": "resource-section",
+          "textSha256": "9b1757a691fab3a2bb0e20b93622114d3ab3eaec37aef296132a6cad27f04b39"
+        },
+        {
+          "id": "n_mxok72bn_d4124c",
+          "key": "bombs-on-the-line-llm-c9-warblood-bombardier-mk1-2",
+          "title": "Bombs on the line: `LLM-C9 Warblood Bombardier mk1` (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "b9bc9dc8f04e2af8de23a2647b54565801c912dea587da211d20434ae48bfece"
+        },
+        {
+          "id": "n_mxok72bo_7f0881",
+          "key": "the-defence-tech-gate-where-the-bomber-stops-payin",
+          "title": "The defence-tech gate: where the bomber stops paying (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "6c70ccefe6b4631d11866d0554728f20b40cb0963df201c5dda94dcfcb578f06"
+        },
+        {
+          "id": "n_mxok72bq_da0486",
+          "key": "bombs-on-the-line-at-pd-ii-2026-12-02",
+          "title": "Bombs on the line at PD II (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "698055581f1f5f4b6ae3ed1fbde3fc9b6e265d97de7bdf89ac7d9803a2350c43"
+        },
+        {
+          "id": "n_mxok72br_b984bc",
+          "key": "which-class-carries-the-bill-2026-12-02",
+          "title": "Which class carries the bill (2026-12-02)",
+          "kind": "resource-section",
+          "textSha256": "1b14f73153411ecdba4bd1cd41d27cada5350b02d838db26dcb8432b447a4f85"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok72b5_412434"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bd_f43ea6"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bg_d0ce4c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bh_58f313"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bj_324739"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bk_f0ab67"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bm_3d6754"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bn_d4124c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bo_7f0881"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72bq_da0486"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok72br_b984bc"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok72b5_412434"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bd_f43ea6"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bg_d0ce4c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bh_58f313"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bj_324739"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bk_f0ab67"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bm_3d6754"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bn_d4124c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bo_7f0881"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72bq_da0486"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok72br_b984bc"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+      }
+    ]
+  },
+  "section_count": 11,
+  "sections": [
+    {
+      "id": "n_mxok72b5_412434",
+      "kind": "resource-section",
+      "title": "Flying STSA designs against a planet",
+      "text": "# Flying STSA designs against a planet\n\n> Migrated 2026-12-10 from `~/Code/STSA-Ship` (deprecated; STSA = Star Trek: Shattered Alliance). Paths/numbers below may reference the original repo layout.\n\nThe arena rig is ship-vs-ship only. Planet assaults are flown by the **vanilla**\ntest runner (it has the `planet` verb) against an STSA install's merged Content.\nMeasured 2026-12-01, all flights `PASS planet`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flying-stsa-designs-against-a-planet",
+        "title": "Flying STSA designs against a planet",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          0,
+          408
+        ],
+        "textSha256": "881ab9ca4fc22a89a46f942ad2084ee3d15407a3c2ce07f10f022a1d7928d349",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bd_f43ea6",
+      "kind": "resource-section",
+      "title": "The route",
+      "text": "## The route\n\n```bash\nINST=~/Code/STSA-Ship/stardrives/stardrive1\n\n# 1. the design the spec names must be in the merged tree, with ModName blanked\nmkdir -p \"$INST/game/Content/ShipDesigns/STSA\"\ncp designs/\"LLM-D7 Bomber mk1.design\" \"$INST/game/Content/ShipDesigns/STSA/\"\nsed -i 's/^ModName=Star Trek/ModName=/' \\\n  \"$INST/game/Content/ShipDesigns/STSA/LLM-D7 Bomber mk1.design\"\n\n# 2. run from three levels under game/, so the test's ../../../game lands on the install\ncd \"$INST/UnitTests/bin/Debug\"\nSTARDRIVE_COMBAT_DATA=/tmp/stsa-planet \\\nSTARDRIVE_LOG_FILE=\"$INST/blackbox-planet.log\" \\\nWINEPREFIX=\"$INST/prefix\" WINEDEBUG=-all \\\n  wine 'C:\\Program Files\\dotnet\\dotnet.exe' \\\n    'Z:\\mnt\\fire\\StarDrive\\UnitTests\\bin\\Debug\\TestRunner.dll' planet \"$PWD/spec.txt\"\n```\n\n`TestRunner.dll` and `UnitTests.dll` come from `/mnt/fire/StarDrive/UnitTests/bin/Debug`\n(built 2026-12-01, with the planet verb and the seed/telemetry seams). The game\nbinaries they load are the vanilla ones next to them, which is why the install's\nolder `game/StarDrive.dll` is not used.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-route",
+        "title": "The route",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          410,
+          1468
+        ],
+        "textSha256": "81b83d8724604450351550a801590dfdae0c9e0f823cf8ed44f85c082276b7e4",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bg_d0ce4c",
+      "kind": "resource-section",
+      "title": "Why each part is needed",
+      "text": "### Why each part is needed\n\n| rule | what breaks without it |\n|---|---|\n| `ModName=` blank on the install copy | `IsShipValidForCurrentMod` accepts only an empty `ModName` with no mod active: the ship fails as `Failed to find ship template` |\n| designs under `Content/ShipDesigns/**` | `LoadStarterShipsForTesting` resolves names through `GatherFilesUnified(\"ShipDesigns\")`, which is Content plus the active mod |\n| install Content, not `/mnt/fire/StarDrive/game/Content` | the install's tree has STSA hulls, modules, weapons, races and 2,171 designs merged; vanilla has none of the mod's hulls |\n| not `STARDRIVE_TEST_MOD` | the harness hard-codes vanilla `Platform Base mk1-a`, `Eletron Mk1` and `Ling mk1`, and `UseVanillaShips: false` would load designs only from the mod, which ships none of them |\n| one arm per spec | `seed=` pins the planet, not the universe: the planet's own turns run on `SeededRandom(index+1+steps)` and the scenario's position follows its line number, so the **slot** an arm sits in changes its run. Two *identical* arms in one batch (`llm-base`, `llm-sr`) gave 8 bombs each but `ordnanceMax` 22 vs 44 and hull 0.08 vs 0.15. For an A/B, give each arm its own one-line spec so both run at index 0 (`~/Code/STSA-Ship/specs/stsa-planet-fleet-*.txt`) |\n\n`designs/` keeps `ModName=Star Trek`; only the copy inside the install is blanked.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "why-each-part-is-needed",
+        "title": "Why each part is needed",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          1470,
+          2832
+        ],
+        "textSha256": "4452fba5f5dfe9ba3020fb82cd83ad414eaea12da73fa6cf509ba64082b7730e",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bh_58f313",
+      "kind": "resource-section",
+      "title": "First measurements",
+      "text": "## First measurements\n\nSpec `records/stsa-planet.txt`. Attackers are `LLM-D7 Bomber mk1` unless stated,\npreset `packed` (level 4, 1,900 shield, 23 defenders, 12 combat buildings,\n10 docked launch-pad ships), 300 s.\n\nThe table is one run of the consolidated spec (all `seed=41600`), so it is the\nreference batch - read it for directions, not for exact A/B deltas: the arms sit at\ndifferent slots, and the slot alone moves the result (see the row above).\n\n| arm | bombs | first bomb | ordnance max | hull at end | escorts | notes |\n|---|---:|---:|---|---:|---|---|\n| `bare`, 120 s | **98** | 5.67 s | 208 -> 208 | 1.00 | - | the whole magazine: 208 ordnance / 2 = 104, 98 delivered, bays untouched |\n| `packed` base | 8 | 5.58 s | 208 -> 22 | 0.08 | - | one volley, then the bays are gone |\n| `packed`, `dock=0;money=0` | 16 | 5.60 s | 208 -> 148 | 0.47 | - | no defenders left; bays take half the loss |\n| `packed` + 4x `LLM-D7 Anvil mk1` | **61** | 5.58 s | 208 -> 66 | 0.25 | 4/4 | best delivery of the batch; shield 1,900 -> 1,898 |\n| `packed`, `spawnat=1100` | 16 | 1.93 s | 208 -> 208 | 0.46 | - | arrives inside the well: every bay survives, but it still stops after two volleys |\n| `DefaultCombatState=Artillery` | 8 | 5.58 s | 208 -> 140 | 0.22 | - | same first-bomb time as `ShortRange` |\n| `LLM-B'rel Bomber mk1` (3 bays) | 3 | 5.50 s | 78 -> 30 | 0.58 | - | one volley, hull survives |\n| `LLM-C9 Warblood Rampage mk1` | 0 | - | 6,800 -> 1,800 | 0.81 | - | no bomb bays; `Bombard` state but nothing to drop |\n\nWhat the table settles:\n\n- **Bay attrition, not ammo, is the ceiling on a defended world.** A D7's magazine\n  is 104 bombs and it empties it on a bare planet. Under the packed planet the\n  `ordnanceMax` reading collapses whenever bombs stop (208 -> 22-148) because\n  `OrdnanceMax` is the surviving bays plus lockers, and the bays are what died.\n  `NuclearBombBay2x2` is 2,000 hp over four cells (500 hp/cell) against 1,791/cell\n  for steel plate, and `Restrictions O` means a bay always sits on the outer ring,\n  so no plate can cover one.\n- **Escorts are the one lever that clearly moves delivery** (8-16 -> 61 bombs in the\n  same batch, escorts 4/4 alive, launch-pad ships cleared). They buy the bomber time,\n  not bay hit points: the bays still lost two thirds of their capacity.\n- **The shield is a rate gate.** A `packed` world recharges 1 shield per 5 s = 12/min;\n  61 bombs in 300 s is 12.2/min, which only just reached the shield (1,900 -> 1,898).\n  Anything under ~12 bombs/min sustained is invisible to a shielded world, whatever\n  its magazine.\n- **Arriving inside the well saves the bays but not the clock:** 208 -> 208 capacity\n  with 16 bombs, still only two volleys before the ship left orbit.\n\nAlso measured: the first volley's bombs land at 5.58 s, from ~4,700 units out, before\nthe hull has closed - `Orbit.InOrbit` is a state flag, not a distance test. Stance\n(`ShortRange` vs `Artillery`) did not change the bomb clock at all.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "first-measurements",
+        "title": "First measurements",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          2834,
+          5799
+        ],
+        "textSha256": "be3d2efc678b9ed93dfead05c8e14eba9b23d7b71f8960ec218eff9d2b961df7",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bj_324739",
+      "kind": "resource-section",
+      "title": "Arriving with the fleet's warships (2026-12-01)",
+      "text": "## Arriving with the fleet's warships (2026-12-01)\n\nDoes a bomber that arrives with the fleet's orbiting warships deliver more than one\ngoing in alone? `escort=` is exactly that order - warships spawned in an aggressive\norbit of the target, as `Fleet.OrbitWhileTroopsLand` sends them in while troops go\ndown. Three arms, each the only line in its own spec so it runs at index 0 (same\nuniverse, planet, spawn and RNG): `~/Code/STSA-Ship/specs/stsa-planet-fleet-{alone,k4,mixb}.txt`,\n`packed`, `seed=41600`, 600 s. Three runs of each arm gave the same numbers.\n\n| arm | bombs | volleys | bombed until | shield low | bomber at the end | escorts |\n|---|---:|---:|---:|---:|---|---|\n| alone | 8 | 1 | 5.7 s | 1,892 | 23% hp, `AwaitingOrders`, 1,078 units out | - |\n| + 4x `LLM-D7 K'tinga mk1` | **40** | 5 | 42.7 s | 1,867 | 14% hp, `Flee` at 45 s | 0/4, all gone by 161 s |\n| + `LLM-C9 Warblood Rampage mk1` + 2x K'tinga | **48** | 6 | 36.9 s | 1,858 | 22% hp, `Flee` at 40 s | 1/3 (the C9, 30% hp) |\n\n- **Yes, by five to six times: 8 -> 40-48 bombs, and it is passes, not bays or\n  ammunition.** Alone, the bomber closes for 5.6 s, drops one volley from 4,853\n  units, is at 1,078 units and 23% hull by 40 s and never gets back into orbit (its\n  `velocityMax` falls 1,356 -> 266, so the planet's fire has its engines). With\n  escorts it holds the battlefield: 662 units, five or six volleys between 5.6 and\n  42.7 s, and its bays still hold 92-140 capacity with 112-128 ordnance in the locker\n  when it leaves.\n- **The escort does two jobs, and the battleship does more of both.** Four frigates\n  cut the launch-pad ships to 2 by 30 s and to 0 by 60; the C9 clears them before\n  30 s. The frigates soak and die (0/4 after 161 s); the C9 holds the orbit and is\n  still alive at 600 s.\n- **None of it reaches the city.** Every bomb in all three arms is a shield hit\n  (`shieldHits` = bombs, 0 aimed, 0 building damage): the shield bottoms at\n  1,858-1,892 of 1,900 and is full again by 180-240 s. 48 bombs cost a peak of ~42\n  shield against 600 s of recharge (120). **Against a shielded world, escorting the\n  bomber still is not the lever** - the delivery only counts once the fleet has\n  brought the shield down or the bomber can keep bombing past a minute.\n- **With escorts the limit moves off the bays and onto the bomber's own survival.**\n  It leaves at 25-31% hull with a live bay and over half its locker (112-128 of 208).\n  For the line, the\n  escort rung is worth more hull and a later `Flee` threshold (or a bomber that keeps\n  bombing while damaged) rather than more magazines or more bay hit points.\n\nMethod note: the first version of this comparison was one 6-line spec, arms\ninterleaved and repeated. It gave 8/52/24/8/24/24, twice over - identical repeats,\nbut 52 for the first K'tinga arm and 24 for the second. That is the slot effect, not\nthe escort, which is why the numbers above come from three one-line specs.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "arriving-with-the-fleet-s-warships-2026-12-01",
+        "title": "Arriving with the fleet's warships (2026-12-01)",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          5801,
+          8728
+        ],
+        "textSha256": "e4d90c0ed3b03ae222bc6174224c4aa2374afe7b71b6d1f99d7a9220d32600ed",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bk_f0ab67",
+      "kind": "resource-section",
+      "title": "What a bomb is actually worth (2026-12-01)",
+      "text": "## What a bomb is actually worth (2026-12-01)\n\nDelivering 40-48 bombs only matters if a bomb is worth something. Against a colony it\nis worth almost nothing:\n\n- `Weapons/Bombs/NuclearBomb.xml` (stock content - byte-identical to\n  `/mnt/fire/StarDrive/game/Content`) is `DamageAmount 0`, `BombHardDamage 1`,\n  `BombTroopDamage 1`, `BombPopulationKillPerHit .025`. `GeodeticManager.DropBomb`\n  takes `BombHardDamageMax` off the planetary shield - **one point per bomb** - and\n  once the shield is down `OrbitalDrop.DamageColonySurface` spends the same 1 point on\n  the tile and, after a 10-95% roll against the building's `Defense`, on one\n  building's hp.\n- The `packed` planet's 1,900 shield is three buildings' `PlanetaryShieldStrengthAdded`\n  (`Planetary Shield` 600 + `Planet Fortification` 1,000 + `Colony Shield` 300), so it\n  is a real colony's shield, not a harness number.\n\nTwo arms, each alone in its spec, same fleet and seed\n(`~/Code/STSA-Ship/specs/stsa-planet-dmg-{sh100,noshield}.txt`, `packed`, `seed=41600`, 600 s):\n\n| planet | bombs | aimed | shield | building hp | population |\n|---|---:|---:|---|---:|---:|\n| `packed`, `shield=100` | 48 | 0 | 100 -> 100, floor 58 | 218 -> 218 | 2.16 -> 2.16 B |\n| shield buildings removed (shield 0) | 61 | 32 | - | 143 -> 139, repaired to 143 | 2.16 -> 1.25 B |\n\n- **48 bombs cannot empty even a 100-point shield**: 8 a volley against 1 hp per 5 s\n  turn bottoms at 58 and is full again at 245 s, so the 1,900-point shield was never in\n  play.\n- **With no shield at all, 61 bombs did 4 building hp of 143 and killed 0.91 B people.**\n  The payload is population; buildings mostly shrug (10-95% connect chance against\n  `Defense`, 1 hp a hit, 40 hp Bunker), and the 4 points were repaired inside 2 minutes\n  (`RepairBuildings(1)` per turn, `CanRepairOrHeal` rolling `100 - intensity` at\n  intensity 74-99) while the 0.91 B dead never came back.\n- **The fleet's rate was below the recharge.** Regen under threat is `max(1, ...)` per\n  5 s turn = 0.2 bombs/s to break even; the best arm delivered 48/600 s = 0.08/s, so\n  its shield only fell to 1,858 because it started full - it would never have reached\n  0. Breaking 1,900 takes ~1,900 bombs, and ~3.4/s to do it inside 600 s (42x the\n  observed rate).\n- The locker caps it anyway: 208 ordnance at 2 a bomb = **104 bombs a sortie**, i.e.\n  104 shield points - 5% of one `packed` shield.\n- **The vanilla lab already flew this at scale, and it is the better citation:** on the\n  same `packed` planet 16 `Neutron Bomber Mk2` delivered 1,107-1,515 bombs and still\n  ended at 1,900 (floor 405), and 32 of them wiped the colony at ~87 s\n  (`/mnt/fire/StarDrive/combat-data/BOMBER-SCENARIOS.md` §10.1, `def-packed-16/32`).\n  Our 48-bomb arm is the low end of that curve - the law is the lab's, not a new find.\n\nSo 8 -> 48 is a survival result, not a siege result: the escort keeps the bomber\nalive and bombing, but 48 one-point hits are noise against a colony's shield.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-a-bomb-is-actually-worth-2026-12-01",
+        "title": "What a bomb is actually worth (2026-12-01)",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          8730,
+          11694
+        ],
+        "textSha256": "7bf09edd2890a4ad3a2625f4b04ecb73902be831d86692cfde466bc669232764",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bm_3d6754",
+      "kind": "resource-section",
+      "title": "What it means for the line",
+      "text": "## What it means for the line\n\nThe bomber rungs are not short of bays, magazine or research. They are short of\nsurviving bays, and no amount of plate protects an `O`-only module. Within the\ndesign rules the levers are: stay out of the long-range buildings' envelope until\nthe fleet's warships have taken them (the game's own order sends only warships\nin), use escorts to hold the launch pads off, and treat a bomber's delivery as\nits bay hit points rather than its magazine. And never plan a bombing run to strip a\ndeveloped colony: a bomb is 1 hard damage against a 1,900 shield, so the bomber is a\nspace-combat hull with a bay, not a siege unit.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-it-means-for-the-line",
+        "title": "What it means for the line",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          11696,
+          12343
+        ],
+        "textSha256": "9b1757a691fab3a2bb0e20b93622114d3ab3eaec37aef296132a6cad27f04b39",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bn_d4124c",
+      "kind": "resource-section",
+      "title": "Bombs on the line: `LLM-C9 Warblood Bombardier mk1` (2026-12-02)",
+      "text": "## Bombs on the line: `LLM-C9 Warblood Bombardier mk1` (2026-12-02)\n\nThe follow-up question was whether a *warship* with a few bays helps, and whether enough of them\nremove the need for a bomber hull. Answer: it does not merely help, it out-delivers the bomber\nwing, because the bay count is the payload and the hull decides how much of it is ever fired.\n\nThe hull is the fleet's battleship with a bomb fit and nothing removed:\n`~/Code/STSA-Ship/specs/layouts/LLM-C9 Warblood Bombardier mk1.layout` -> `designs/LLM-C9 Warblood Bombardier mk1.design`,\n4 x `NuclearBombBay2x2` + 2 x `OrdnanceLocker` in the port wing band. 24 of 1,124 cells (2.1 %),\n22 credits, 0 compile errors, rung unchanged at 11,280, bomb surface 1.4 % - so `Role` stays\n`battleship` and the fleet keeps it in a flank.\n\n**The magazine was already aboard.** `OrdinanceMax` 7,076 = 2 `Kling_HeavyPhotonTorpedoMk2` x 500 +\n4 `Kling_TriTorpedoMk1` x 1,000 + 4 `auto_turets_mk4` x 450 + the two lockers' 260 + 16 base.\n`baseOrdnanceMax` sums every module's `OrdinanceCapacity` into one pool and `DropBombsAtGoal`\nspends from it, so the bays draw on the torpedo store: 2,091 bombs cost 4,182 of 56,608, and each\nship ended at 6,516/7,076. On a torpedo hull the lockers are 3.7 % of the magazine.\n\n| spec | force | bombs | shield @60/120/180/240/300 | end |\n|---|---|---:|---|---|\n| `bbombs-base.txt` | 1 x Rampage, no bays | **0** | 1900 / 1900 / 1900 / 1900 / 1900 | untouched, 1/1 alive at 75 % |\n| `bbombs-1.txt` | 1 x Bombardier | 54 | 1868 / 1872 / 1880 / 1892 / 1900 | dead; one hull is a target |\n| `bbombs-8.txt` | 8 x Bombardier (32 bays) | **2 091** | 1618 / 1165 / 708 / 250 / **0** | **wiped 290 s**, 8/8 at 100 % |\n| `bbombs-8d7.txt` | 4 x `LLM-D7 Bomber mk1` (32 bays) | 389 | 1647 / 1534 / 1546 / 1558 / 1570 | all 4 dead by 80 s |\n| `bbombs-8noshield.txt` | 8 x Bombardier, shield buildings stripped | 985 (853 aimed) | 0 throughout | wiped 44 s, 9 -> 4 buildings, 143 -> 55 hp, free tiles 26 -> 32 |\n\nAll `packed`, `seed=41600`, 600 s, `money=0;dock=0`, one arm per spec, one run each (no repeat yet).\n\n- **Equal bays, 5.4x the delivery.** 32 bays on 8 battleships against 32 bays on 4 D7 bombers:\n  2,091 vs 389 bombs, and only the battleship arm survived. The vanilla lab's 32-bay arms agree\n  (4 Neutron Mk2 = 652, 16 Maggots = 254; `BOMBER-SCENARIOS.md` §13.3).\n- **It matches a 256-bay bomber strike** with 32 bays and no losses: 8 hulls x 4 bays wiped `packed`\n  at 290 s, against 32 Neutron Mk2 (2,295 bombs, wipe at 87 s) in §11.3. Slower to arrive, but the\n  payload is the same order with an eighth of the bays.\n- **One hull is worse than none.** The single Bombardier fired 54 bombs (1,900 -> 1,868 and back) and\n  died; the unarmed control lived. `Bombard` pulls it out of the line alone, which is where `packed`'s\n  long-range buildings want a battleship.\n- **It is not a siege answer and not a timing answer.** The shield still has to reach 0 before any\n  bomb touches the ground, and the first bomb lands at 14.0 s against the D7's 5.6 s - late for the\n  25 s `BombingLeadTurns`.\n- **Design rule:** on a line hull that already carries torpedo tubes, fit 4 bays + 2 lockers before\n  buying a bomber rung; on a clean gun hull the lockers have to carry the magazine themselves. Fly\n  the fit in squadron strength (8+), never as one ship. Full write-up: `BOMBER-SCENARIOS.md` §18.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "bombs-on-the-line-llm-c9-warblood-bombardier-mk1-2",
+        "title": "Bombs on the line: `LLM-C9 Warblood Bombardier mk1` (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          12345,
+          15717
+        ],
+        "textSha256": "b9bc9dc8f04e2af8de23a2647b54565801c912dea587da211d20434ae48bfece",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bo_7f0881",
+      "kind": "resource-section",
+      "title": "The defence-tech gate: where the bomber stops paying (2026-12-02)",
+      "text": "## The defence-tech gate: where the bomber stops paying (2026-12-02)\n\nThe planet's defence buildings are bought with research, so the shield they add is a **tech\nthreshold**, not a planet stat: `Military` 150 → nothing, `PlanetaryDefenseI` 650 → 300 shield,\n`PlanetaryDefenseII` 1 650 → 900, `PlanetaryDefenseIII` 3 850 → 1 900 plus the long-range\nbuildings. Fly the same wing up that ladder and the tier at which bombs stop reaching the ground\nis the bomber's expiry date.\n\nSpecs `~/Code/STSA-Ship/specs/stsa-tech-t{0..4}.txt` and `stsa-tech-t{3,4}-{8,16}.txt`: `bare` preset plus\n`buildings=` (only what that tech unlocks), `level=4;habitable=28;troops=23;money=0;dock=0`,\n`seed=41700`, 600 s, one arm per spec, **4 × `LLM-D7 Bomber mk1` = 32 bays** unless doubled\n(64) or quadrupled (128). `t3` was flown twice and repeated exactly. Data `/tmp/tech-stsa`.\n\n| tech | shield | bays | bombs (shield) | first/last | min shield | outcome |\n|---|---:|---:|---:|---|---:|---|\n| 0 | 0 | 32 | 382 | 5.7 / 77.5 | - | wiped 35 s |\n| 150 | 0 | 32 | 373 | 5.7 / 77.5 | - | wiped 34 s |\n| 650 | 300 | 32 | 392 (311) | 5.6 / 77.4 | 0 @ 59 | shield down; pop 3.33 → 1.14 B, troops 23 → 0, 1 building destroyed |\n| 1 650 | 900 | 32 | 407 (407) | 5.6 / 77.3 | 507 @ 78 | **nothing reaches the ground** |\n| 1 650 | 900 | 64 | 808 (808) | 5.6 / 78.5 | 106 @ 79 | still nothing on the ground |\n| 1 650 | 900 | 128 | 1 097 (910) | 5.6 / 57.6 | 0 @ 51 | **wiped 56 s**, 16/16 alive |\n| 3 850 | 1 900 | 32 | 393 | 5.6 / 77.5 | 1 521 @ 78 | 0/4 alive by 145 s |\n| 3 850 | 1 900 | 64 | 799 | 5.6 / 78.4 | 1 115 @ 79 | 0/8 alive |\n| 3 850 | 1 900 | 128 | 1 593 | 5.6 / 82.8 | 322 @ 83 | 16/16 alive, magazines empty, ends 426 |\n\n- **The crossover is `PlanetaryDefenseII`.** At PD I a 32-bay wing still kills the colony; at PD II\n  it cannot put one bomb on the ground, because 900 shield is 2.2× its whole magazine.\n- **The arithmetic is `shieldMax + 0.2 × seconds` against `bays × 104`.** One bomb is one shield\n  point and the colony recharges 1 per 5 s, so PD I costs ~314 bombs, PD II ~914, PD III ~1 915.\n  The wing's supply is 104 a hull; research raises the requirement and never the supply, which is\n  why the bay count a world costs quadruples per tier.\n- **PD III is attrition, not arithmetic.** 128 bays (16 hulls) live all 600 s and empty their\n  magazines 322 points short; the long-range buildings (`System Defence Torpedo`, `Cloud Peak`)\n  take 3 of 4 hulls at 32 bays. The 1 900 shield alone would already need ~19 hulls.\n- **Same wall as vanilla, different wing.** The seven military building XMLs and the three defense\n  techs are byte-identical in both installs, so the ladder is the rules, not the mod. What differs\n  is the hull: the D7 carries 104 bombs against the stock `Neutron Bomber Mk2`'s 169 (vanilla needs\n  ~6 hulls at PD II, the D7 ~9) but lands its first bomb at 5.6 s instead of 28.9 s, inside the\n  25 s `BombingLeadTurns`, and survives PD III at 128 bays where the Neutron wing is wiped. The\n  vanilla half of the ladder, and its table, live in `~/Code/stardrive-ship-lab`\n  (`skill/SKILL.md`, `combat-data/arena-tech-*.txt`).\n- **Design rule:** do not plan a 32-bay bombing run against PD II or better. A bomber rung is worth\n  buying while the target's reach is under 1 650; above it, bombs are a shield-stripping wave at\n  128+ bays, never a siege.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-defence-tech-gate-where-the-bomber-stops-payin",
+        "title": "The defence-tech gate: where the bomber stops paying (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          15719,
+          19082
+        ],
+        "textSha256": "6c70ccefe6b4631d11866d0554728f20b40cb0963df201c5dda94dcfcb578f06",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72bq_da0486",
+      "kind": "resource-section",
+      "title": "Bombs on the line at PD II (2026-12-02)",
+      "text": "### Bombs on the line at PD II (2026-12-02)\n\nIf the wing cannot carry the bill, does a hull that survives pay it? Three arms against the same\nPD II world (`bare` + the six PD II buildings, `seed=41700`, 600 s, specs `~/Code/STSA-Ship/specs/bb-shield-{2,4,8}.txt`):\n\n| arm | hulls | bays | bombs (shield) | shield 0 at | outcome |\n|---|---:|---:|---:|---:|---|\n| `sh2` | 2 × Bombardier | 8 | 1 120 (1 017) | 543 s | not wiped: pop 3.33 → 0.76 B, troops 0, 1 building |\n| `sh4` | 4 × Bombardier | 16 | 1 107 (958) | 263 s | **wiped 302 s**, 4/4 alive |\n| `sh8` | 8 × Bombardier | 32 | 1 090 (930) | 141 s | **wiped 162 s**, 8/8 alive |\n| (ladder) | 4 × `LLM-D7 Bomber mk1` | 32 | 407 (407) | never | floor 507, zero ground hits |\n\n- **16 battleship bays wipe the world that 32 bomber bays cannot touch**, and 8 bays break its\n  shield. Delivery here is the bay *rate*: 1.9 / 3.8 / 7.3 bombs a second at 8 / 16 / 32 bays, so the\n  clock to 900 + recharge is 543 / 263 / 141 s. Each C9 still ended with ~6 500 of 7 076 ordnance\n  (the torpedo fit is ~3 400 bombs a hull), so the magazine never binds - only bays and survival do.\n- **Two hulls is not enough at PD II** (breaks the shield at 543 s, no time left) and one is worse\n  than none (§18.3). **Four hulls is the working fit at PD II, eight at PD III.**",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "bombs-on-the-line-at-pd-ii-2026-12-02",
+        "title": "Bombs on the line at PD II (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          19084,
+          20389
+        ],
+        "textSha256": "698055581f1f5f4b6ae3ed1fbde3fc9b6e265d97de7bdf89ac7d9803a2350c43",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok72br_b984bc",
+      "kind": "resource-section",
+      "title": "Which class carries the bill (2026-12-02)",
+      "text": "## Which class carries the bill (2026-12-02)\n\nThe same PD II world, `bare` + the six PD II buildings, `seed=41700`, 600 s, one arm per file\n(`~/Code/STSA-Ship/specs/stsa-class-*.txt`). Bomb counts are the flight's `ordnanceMax / 2`, which includes the\nhull's base ordnance:\n\n| class (hull size) | design | bays | bombs a hull | arm | result |\n|---|---|---:|---:|---|---|\n| corvette (`Kling_D12Brel`, 10x9) | `LLM-B'rel Bomber mk1` | 3 | 39 | 6 hulls | 176 bombs, floor 737, **0/6 alive** |\n| cruiser (`Kling_D7Ktinga`, 20x28) | `LLM-D7 Bomber mk1` | 8 | 104 | 2 hulls | 204 bombs, floor 707, both alive, magazines empty |\n| cruiser (`Fed_Steamrunner`, 24x32) | `Steamrunner mk3 invasion ship` | 8 | 776 | 1 hull | 738 bombs, floor 238, fail |\n| | | | | 2 hulls | **1 111 bombs, wiped 310 s**, 2/2 alive |\n| dread (`Kling_C9Warblood`, 50x55) | `LLM-C9 Warblood Bombardier mk1` | 4 | ~3 700 | 2 hulls | shield 0 @543 s, pop 3.33 -> 0.76, not wiped |\n| | | | | 4 hulls | **wiped 302 s** |\n\n- **Corvettes and frigates cannot pay it at any sane count.** The B'rel's 39 bombs a hull is 4.4 %\n  of the bill and its 6-hull arm died before emptying a third of its magazines. What kills it is not\n  the magazine but the hull: PD II's Heavy Autocannon and garrison reach it first.\n- **The mod inverts the vanilla class rule.** In vanilla the magazine binds (bays are flat, lockers\n  are not); in STSA the mod's big lockers make every hull a magazine, so **bays bind**: the 8-bay\n  Steamrunner wipes at 2 hulls, while the 4-bay C9 needs 4 and the D7's 8 bays carry only 104 bombs\n  a hull. Pick bays per surviving hull, not tonnage.\n- **Two cruiser hulls is the STSA working fit at PD II**, one is a shield-stripper (floor 238), and\n  a dreadnought is the wrong buy: 4 C9 wipe at 302 s where 2 Steamrunners wipe at 310 s, for ~25x\n  the tonnage. The Steamrunner is a `troopShip` by role - it works because it is 8 bays in a\n  24x32 hull, which is the whole rule.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/stsa-planet.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "which-class-carries-the-bill-2026-12-02",
+        "title": "Which class carries the bill (2026-12-02)",
+        "concept": "concept:file:skill__references__mods__stsa__records__stsa-planet.md",
+        "span": [
+          20391,
+          22341
+        ],
+        "textSha256": "1b14f73153411ecdba4bd1cd41d27cada5350b02d838db26dcb8432b447a4f85",
+        "fileSha256": "d2ae2f58462854b260e6116888ee269817df2ca08f8bdaf2f96209babaf40030",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/stsa-planet.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok72bt_8ce274"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__stsa-planet.md"
+        }
+      ]
+    }
+  ]
+}

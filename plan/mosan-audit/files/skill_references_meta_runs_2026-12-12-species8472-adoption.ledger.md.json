@@ -1,0 +1,344 @@
+{
+  "file_path": "skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md",
+  "file_node": {
+    "id": "n_mxok6dq3_60010d",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md as graph nodes (5 nodes, coverage 99.6%).",
+    "meta": {
+      "path": "skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md",
+      "sha256": "b690653afd0bc7f2e116a14f3009cb9b7eebc6c91d71065bf5edebe701cbb217",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.6,
+      "coveredChars": 2535,
+      "nodes": [
+        {
+          "id": "n_mxok6dpn_d0a7f3",
+          "key": "run-ledger-2026-12-12-species8472-adoption",
+          "title": "Run ledger — 2026-12-12 species8472-adoption",
+          "kind": "resource-section",
+          "textSha256": "f6ab9d315b0b370b11eec7bd24542c0de2377088974e51c993ef3070e275650c"
+        },
+        {
+          "id": "n_mxok6dpw_5b07c9",
+          "key": "phase-1-analyst-numbers-only",
+          "title": "Phase 1 — Analyst (numbers only)",
+          "kind": "inventory",
+          "textSha256": "22e03644dc3ddff07cfdc03ea397b600577a395c34520e2de0e39b7c627e4f15"
+        },
+        {
+          "id": "n_mxok6dpy_3891c4",
+          "key": "phase-2-theorist-hypotheses",
+          "title": "Phase 2 — Theorist (hypotheses)",
+          "kind": "resource-section",
+          "textSha256": "fbfb9586d1126b5ab0f581329fd9518560d79e0c11bc8e2323759c737001183f"
+        },
+        {
+          "id": "n_mxok6dpz_05f077",
+          "key": "phase-3-decider-execution-log",
+          "title": "Phase 3 — Decider (execution log)",
+          "kind": "resource-section",
+          "textSha256": "8b2caafeb4667f01360e77df5b0b515c81e0edefaab753f5f834053eb1360b1e"
+        },
+        {
+          "id": "n_mxok6dq1_dcdbf6",
+          "key": "phase-4-consolidator-strategic-lesson",
+          "title": "Phase 4 — Consolidator (strategic lesson)",
+          "kind": "resource-section",
+          "textSha256": "0db5d6bedbfbe9667747242a91926defbddf392ab8da7256bc542225a0b0a624"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dpn_d0a7f3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dpw_5b07c9"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dpy_3891c4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dpz_05f077"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6dq1_dcdbf6"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dpn_d0a7f3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dpw_5b07c9"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dpy_3891c4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dpz_05f077"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6dq1_dcdbf6"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md"
+      }
+    ]
+  },
+  "section_count": 5,
+  "sections": [
+    {
+      "id": "n_mxok6dpn_d0a7f3",
+      "kind": "resource-section",
+      "title": "Run ledger — 2026-12-12 species8472-adoption",
+      "text": "# Run ledger — 2026-12-12 species8472-adoption\n\nproject: stardrive-ship-lab (STSA mod set)\nartefact: Species8472 race defaults, mod v1.60.0017 → v1.60.0018\nbaseline: 0017 with local 5-row tech patch (9/13 defaults gated off pre-fix)\nbudget: static checks only; no flights, no in-game load test",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "run-ledger-2026-12-12-species8472-adoption",
+        "title": "Run ledger — 2026-12-12 species8472-adoption",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md",
+        "span": [
+          0,
+          293
+        ],
+        "textSha256": "f6ab9d315b0b370b11eec7bd24542c0de2377088974e51c993ef3070e275650c",
+        "fileSha256": "b690653afd0bc7f2e116a14f3009cb9b7eebc6c91d71065bf5edebe701cbb217",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dq3_60010d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dpw_5b07c9",
+      "kind": "inventory",
+      "title": "Phase 1 — Analyst (numbers only)",
+      "text": "## Phase 1 — Analyst (numbers only)\n\n- 0017 pre-fix: 9 of 13 Species8472 defaults unbuildable — hulls or\n  modules never tech-unlocked for `Species8472`; only starting ship,\n  scout, prototype, research station buildable.\n- 0017 local fix: 5 `Species8472` unlock rows added to 4 tech files;\n  all 13 defaults then pass hull + module gates (static check).\n- Upstream 0018: 8 defaults repointed to own auxiliary designs\n  (`S8472 Small Transport/Troop/Colony/Constructor/Supply/Mining/\n  Basic Mining Station/Salvage Ship`); `ShipDesigns/Species8472/`\n  77 → 89 designs. All 4 local installs updated (`Version:\n  \"v1.60.0018\"`, local `LLM-*`/`KL *` designs preserved).\n- Post-update static check: 13/13 defaults pass in the upstream clone\n  and in all 4 installs. No flight or game-load measurement exists.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-1-analyst-numbers-only",
+        "title": "Phase 1 — Analyst (numbers only)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md",
+        "span": [
+          295,
+          1099
+        ],
+        "textSha256": "22e03644dc3ddff07cfdc03ea397b600577a395c34520e2de0e39b7c627e4f15",
+        "fileSha256": "b690653afd0bc7f2e116a14f3009cb9b7eebc6c91d71065bf5edebe701cbb217",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dq3_60010d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dpy_3891c4",
+      "kind": "resource-section",
+      "title": "Phase 2 — Theorist (hypotheses)",
+      "text": "## Phase 2 — Theorist (hypotheses)\n\n1. H: upstream's own auxiliaries load where borrowed designs did not —\n   knob = adopt 0018 wholesale vs keep the 0017 tech patch; predicts\n   13/13 defaults buildable in-game on a fresh Species8472 start;\n   overturned if any default still refuses to spawn.\n2. H: the 0017 patch is strictly inferior (borrowed hulls, generic\n   shield row upstream never needed) — knob = which fix ships;\n   overturned by a default that works under 0017-patch but not 0018.",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-2-theorist-hypotheses",
+        "title": "Phase 2 — Theorist (hypotheses)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md",
+        "span": [
+          1101,
+          1594
+        ],
+        "textSha256": "fbfb9586d1126b5ab0f581329fd9518560d79e0c11bc8e2323759c737001183f",
+        "fileSha256": "b690653afd0bc7f2e116a14f3009cb9b7eebc6c91d71065bf5edebe701cbb217",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dq3_60010d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dpz_05f077",
+      "kind": "resource-section",
+      "title": "Phase 3 — Decider (execution log)",
+      "text": "## Phase 3 — Decider (execution log)\n\n- Local 0017 patch applied to all 4 installs, then superseded: rsync\n  from upstream `fca11c69` (v1.60.0018) with local-design excludes;\n  `*.bak-8472fix` originals removed by the sync.\n- Distribution zip `~/Code/STSA-Species8472-LoadFix-v1.60.0017.zip`\n  built for 0017 installs; redundant on 0018.\n- No arena flights run (owner instruction: logic/static only).",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-3-decider-execution-log",
+        "title": "Phase 3 — Decider (execution log)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md",
+        "span": [
+          1596,
+          1996
+        ],
+        "textSha256": "8b2caafeb4667f01360e77df5b0b515c81e0edefaab753f5f834053eb1360b1e",
+        "fileSha256": "b690653afd0bc7f2e116a14f3009cb9b7eebc6c91d71065bf5edebe701cbb217",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dq3_60010d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6dq1_dcdbf6",
+      "kind": "resource-section",
+      "title": "Phase 4 — Consolidator (strategic lesson)",
+      "text": "## Phase 4 — Consolidator (strategic lesson)\n\n- Lesson: gate every race's 13 defaults (hull unlock + module unlock\n  per mounted module) before trusting a shipset; \"design exists\" is\n  not \"design buildable\". Recorded in cluster `c11-species8472.md`.\n- Stays OPEN: in-game load test of a Species8472 start on 0018;\n  redesign pass (bomber/carrier roles, two mis-labelled hull `Role`\n  fields) deferred by owner.\n- attempt-index rows: added (0017 patch superseded-by 0018 adoption).\n- chronicle updated: no (no claim in evidence.md changed tier).",
+      "meta": {
+        "path": "skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "phase-4-consolidator-strategic-lesson",
+        "title": "Phase 4 — Consolidator (strategic lesson)",
+        "concept": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md",
+        "span": [
+          1998,
+          2543
+        ],
+        "textSha256": "0db5d6bedbfbe9667747242a91926defbddf392ab8da7256bc542225a0b0a624",
+        "fileSha256": "b690653afd0bc7f2e116a14f3009cb9b7eebc6c91d71065bf5edebe701cbb217",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/runs/2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6dq3_60010d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__meta__runs__2026-12-12-species8472-adoption.ledger.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1037 @@
+{
+  "file_path": "skill/references/fleet-lab-README.md",
+  "file_node": {
+    "id": "n_mxok71p1_194688",
+    "kind": "resource-file-graph",
+    "text": "skill/references/fleet-lab-README.md as graph nodes (16 nodes, coverage 99.9%).",
+    "meta": {
+      "path": "skill/references/fleet-lab-README.md",
+      "sha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.9,
+      "coveredChars": 45519,
+      "nodes": [
+        {
+          "id": "n_mxok71o5_d0f58c",
+          "key": "fleet-lab-the-knobs-that-decide-a-fleet-fight",
+          "title": "Fleet lab — the knobs that decide a fleet fight",
+          "kind": "resource-section",
+          "textSha256": "72fce009cc776d4bcec9199aacd87920b89d8e9c98adbb386d149f4f5035c8c9"
+        },
+        {
+          "id": "n_mxok71od_a1d2f5",
+          "key": "the-mechanics-from-the-source",
+          "title": "The mechanics, from the source",
+          "kind": "resource-section",
+          "textSha256": "271d889072afd4a264f5b4e5da8cc1029d4eba1e1e21113d4dffd56c3124992c"
+        },
+        {
+          "id": "n_mxok71og_93d763",
+          "key": "measured",
+          "title": "Measured",
+          "kind": "resource-section",
+          "textSha256": "38ba60654f4f3c4ff996cc825d29337581843a102f0e406b88bf9de0f490373d"
+        },
+        {
+          "id": "n_mxok71oh_29fa8d",
+          "key": "stance-same-ships-same-defenders-three-seeds",
+          "title": "Stance — same ships, same defenders, three seeds",
+          "kind": "resource-section",
+          "textSha256": "0b18c2b42f6a0ffbb0cb2932d9a567ddcafb178dfdc2fe90879bbc1e75e35a3f"
+        },
+        {
+          "id": "n_mxok71oj_23325f",
+          "key": "fleet-stance-and-tactic-the-defenders-own-knobs",
+          "title": "Fleet stance and tactic — the defenders' own knobs",
+          "kind": "resource-section",
+          "textSha256": "0a1be74d518396b41064c07e0f1c94146e7cbbb842341cc45103cd566e36371f"
+        },
+        {
+          "id": "n_mxok71ok_1ccef3",
+          "key": "design-stance-in-an-ai-fleet-the-fleet-restances-m",
+          "title": "Design stance in an AI fleet — the fleet restances most of it away (2026-12-03)",
+          "kind": "resource-section",
+          "textSha256": "b1489e7f1e56032850be365664fe80acec44c0e8ce6d81526c5065ed31077dc3"
+        },
+        {
+          "id": "n_mxok71om_8f474e",
+          "key": "flank-target-range-the-stance-is-the-range-and-onl",
+          "title": "Flank target range: the stance *is* the range, and only GuardMode pays (2026-12-03)",
+          "kind": "resource-section",
+          "textSha256": "7fcbcde68e8d436faf6892859f9111a496549649307a2e1019c3efaadb55ef7e"
+        },
+        {
+          "id": "n_mxok71on_bd5bc0",
+          "key": "composition-carriers-and-support-at-cost-parity",
+          "title": "Composition — carriers and support at cost parity",
+          "kind": "resource-section",
+          "textSha256": "1f6cd0924885d04409a8bca2b2bbf7edfe65e993c95f76d514a77d638a6b8837"
+        },
+        {
+          "id": "n_mxok71op_ca2e17",
+          "key": "support-and-carriers-what-the-picker-s-two-slots-a",
+          "title": "Support and carriers: what the picker's two slots actually buy (2026-12-03)",
+          "kind": "resource-section",
+          "textSha256": "9c115069398398403b1d35ec703b3c1fb6a72ed8dc948450bf58f0f21c5fe9e7"
+        },
+        {
+          "id": "n_mxok71oq_ca72c2",
+          "key": "carriers-vs-fight-length-the-deck-survives-the-win",
+          "title": "Carriers vs fight length - the deck survives, the wing does nothing (2026-12-03)",
+          "kind": "resource-section",
+          "textSha256": "604e508ec077569a077b12ac23655fb36786b19132258cf0b8ef748272c5de94"
+        },
+        {
+          "id": "n_mxok71os_13d4b0",
+          "key": "which-support-hull-a-third-deck-or-no-guns-at-all-",
+          "title": "Which support hull: a third deck, or no guns at all (2026-12-03)",
+          "kind": "resource-section",
+          "textSha256": "b8f95ef59be5f8fdfa83b9be3a4d385d115ec7df0d7d7c4ae0b161e5a096ecc5"
+        },
+        {
+          "id": "n_mxok71ot_cd5591",
+          "key": "600-s-a-supplier-buys-survival-and-past-five-loads",
+          "title": "600 s: a supplier buys survival, and past five loads the pool runs the bays (2026-12-03)",
+          "kind": "resource-section",
+          "textSha256": "2eb0997f2db3a7584fc6daf05118d5ba28ef6af4494c633951c37ecd0a0129fd"
+        },
+        {
+          "id": "n_mxok71ov_43a1ef",
+          "key": "your-own-side-as-a-fleet-fleet-2026-12-03",
+          "title": "Your own side as a fleet - `fleet=` (2026-12-03)",
+          "kind": "resource-section",
+          "textSha256": "6d60adb4ce176dbba15db3e1c7cf71e22864d559380cfaa485e7e68e6877b160"
+        },
+        {
+          "id": "n_mxok71ow_20a703",
+          "key": "support-vs-guns-at-2x-and-3x-head-cost-2026-12-03",
+          "title": "Support vs guns at 2x and 3x head cost (2026-12-03)",
+          "kind": "resource-section",
+          "textSha256": "2e24efea057163dd66e41e521690f1f3b51b069d2f597aa6d3b1d8d364297ab7"
+        },
+        {
+          "id": "n_mxok71ox_6ba88c",
+          "key": "what-this-says-about-building-ships-for-a-fleet",
+          "title": "What this says about building ships for a fleet",
+          "kind": "resource-section",
+          "textSha256": "23c82f9c0d93ea4fcc6d07d14ac2ac12dedc2eea72bb9986d75bee9280b687d8"
+        },
+        {
+          "id": "n_mxok71oz_493e80",
+          "key": "hazards-and-limits",
+          "title": "Hazards and limits",
+          "kind": "resource-section",
+          "textSha256": "d528a7b9c2d955da1f02275e581182d1305718a6f1dd74e720b6929b89dd7613"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok71o5_d0f58c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71od_a1d2f5"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71og_93d763"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71oh_29fa8d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71oj_23325f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71ok_1ccef3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71om_8f474e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71on_bd5bc0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71op_ca2e17"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71oq_ca72c2"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71os_13d4b0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71ot_cd5591"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71ov_43a1ef"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71ow_20a703"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71ox_6ba88c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok71oz_493e80"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok71o5_d0f58c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71od_a1d2f5"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71og_93d763"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71oh_29fa8d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71oj_23325f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71ok_1ccef3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71om_8f474e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71on_bd5bc0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71op_ca2e17"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71oq_ca72c2"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71os_13d4b0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71ot_cd5591"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71ov_43a1ef"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71ow_20a703"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71ox_6ba88c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok71oz_493e80"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/fleet-lab-README.md"
+      }
+    ]
+  },
+  "section_count": 16,
+  "sections": [
+    {
+      "id": "n_mxok71o5_d0f58c",
+      "kind": "resource-section",
+      "title": "Fleet lab — the knobs that decide a fleet fight",
+      "text": "# Fleet lab — the knobs that decide a fleet fight\n\nSame instrument as `baseline-v2`: the planet harness, the 4-ship reference group, the\n`control` defender pool, 120 s (some rungs 180 s), seed 12345 unless a row says otherwise.\nOne knob per rung, one line per spec file, one flight per process. Nothing here sets `orders=`.\n\n    ./run.sh                       # every rung, seed 12345\n    DURATION=180 RUNGS=comp_lc ./run.sh\n    SEEDS='777 9' RUNGS='st_artillery' ./run.sh\n    python3 score.py               # one row per flight\n\n`score.py` reads only the per-flight JSON: `refSurvived` (last tick an attacker was alive),\n`firstLost` (first *sent* attacker down), `peakAtk` (most attacker ships at once = sent +\nlaunched hangar ships), `ordFloor` (lowest ordnance fraction per design), and the defender\nfleet's own sample timeline (`defendersEnd/Start`, `defLost`, hp, and `stanceMix`/`stanceEnd`:\nthe stance each fleet ship actually flies at the first and last sample). A rung may set its own length\n(`seconds=`) and put the attackers into a player fleet (`fleet=clear|glass|assault`).\n`designstance=` writes the stance into the defenders' *designs* before their hulls exist; see the\ndesign-stance section below for what the fleet does with it.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fleet-lab-the-knobs-that-decide-a-fleet-fight",
+        "title": "Fleet lab — the knobs that decide a fleet fight",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          0,
+          1245
+        ],
+        "textSha256": "72fce009cc776d4bcec9199aacd87920b89d8e9c98adbb386d149f4f5035c8c9",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71od_a1d2f5",
+      "kind": "resource-section",
+      "title": "The mechanics, from the source",
+      "text": "## The mechanics, from the source\n\n**A stance is two numbers and a movement tactic**, not a damage modifier.\n\n- `Ship.CalcDesiredDesiredCombatRange` (`Ship_Game/Ships/Ship.cs:1137`) sets the range the ship\n  tries to hold: `GuardMode` 0.9x max weapons range, `HoldPosition` max, `ShortRange` 0.9x\n  **min** range, `Artillery` 0.9x max, and the default arm — which is where `AttackRuns`,\n  `AssaultShip`, `BroadsideLeft/Right` and `OrbitLeft/Right` land — **0.9x average** range.\n  So the broadside and orbit stances close to average range even though the enum comment says\n  \"at max weapons range\": they are not in the switch.\n- `ShipAI.GetEnterCombatRangeFromCombatState` (`ShipAI.Combat.cs:835`) is the range at which a\n  ship joins a fight nobody ordered it into: sensor range for every stance except `GuardMode`\n  and `HoldPosition`, which use their short ranges. A ship in one of those two will sit while\n  a fleet dies in front of it.\n- A player ship on `HoldPosition` never enters combat from an `Aggressive` move order\n  (`ShipAI.Combat.cs:811`); the AI's own ships are converted out of `HoldPosition` the moment\n  they are in combat.\n- `CombatAI` (`AI/ShipAI/CombatAI.cs:44`) maps the stance to a movement plan: Artillery kites,\n  Broadsides orbit one side, OrbitLeft/Right orbit, AttackRuns loops in and out, HoldPosition\n  does not move, Evade flees. `GuardMode`, `AssaultShip` and `ShortRange` all run the Artillery\n  plan — the difference is only the range above.\n\n**A carrier is a timed factory, not a gun.**\n\n- `CarrierBays.DefaultHangarRange = 7500` (`Ships/CarrierBays.cs:41`). A design whose role is\n  `carrier` or `support`, or that has no weapons, launches out to **sensor range** instead\n  (`IsPrimaryCarrierRoleForLaunchRange`, `:45`), unless its stance is `ShortRange` or\n  `AttackRuns` — those two force weapons range (`IsInHangarLaunchRange`, `:779`).\n- Bays: `FighterBay` = one ship, 120 s respawn, max hull size 34, roles fighter/corvette.\n  `Raider Bay` = 80 s, max size 106, roles frigate/corvette/fighter. A destroyed hangar ship is\n  a cooldown, not a loss, so a carrier's damage is `bays x wing dps / cooldown` — it scales with\n  **fight length**, and a 2-minute fight buys each bay about one ship.\n- Fighters inherit the carrier's sensor and enter-combat range (`ShipAI.Combat.cs:835-842`); a\n  fighter whose carrier dies scuttles itself after 60 s (`CarrierBays.ScuttleHangarShips`).\n\n**Support is two separate things, and only one of them works under fire.**\n\n- Repair: `Ship.CanRepair` is false while in combat and for 5 s after the last hit\n  (`Ships/Ship_Repair.cs:25-33`); the repair drone heals only hulls under 90 % and only within\n  20 000 m (`Ships/ShipResupply.cs:23-25`). In a continuous fight a repair drone does nothing.\n- Ordnance: `OrdnanceSupplyBay` launches one shuttle per 60 s carrying **50 ordnance**, to a\n  ship under 10 % ordnance in combat (35 % out of combat) — `ShipResupply.cs:14`.\n  `OrdnanceSupplyBay.xml`, `hangerTimerConstant 60`. This is the part that pays in a fight.\n\n**Fleet slots carry target weights, and the tactic buttons are mostly inert.**\n\n- Each slot has `DefenderWeight`, `DPSWeight`, `SizeWeight`, `AssistWeight`, `VultureWeight`,\n  `ArmoredWeight`, `AttackShieldedWeight`, all defaulting to 0.5, plus `OrdersRadius` 500 000\n  (`FleetDesign.cs:21-29`). They decide *which enemy* a ship goes for.\n- `Fleet.OffensiveTactic` / `DefensiveTactic` only rewrite a weight that is still exactly 0.5\n  (`Fleets/FleetTactics/CombatPreferences.ChangeNodeWeight`). A requisitioned AI fleet has\n  already had its own tactics written at formation (`Fleet.SetAIDefaultTactics`), so by the time\n  a player would press the button there is nothing left at 0.5 — see the measured proof below.\n- Flanks are assigned once, at arrange time (`Fleet.SortIntoFlanks`): non-warships and carriers\n  to the **Rear**, tanks (`ArmorMax + ShieldMax >= average`) to the **Screen**, the command ship\n  and long-reach ships (`WeaponsMaxRange >= average`) to the **Center**, the rest alternate\n  **Left/Right**. So \"carrier in the rear, tanks in front, reach in the middle\" is the game's\n  own default, not a tactic to set.\n- Rear is every non-warship (`SortIntoFlanks`, `Fleets/Fleet.cs:397`), and **an AI fleet rewrites\nthe stance of its screen and its centre** at arrange: `SetAIDefaultTactics` (`:591`) gives a screen\nship `Artillery` if it is at least as fast as the fleet average and `ShortRange` if it is slower,\nand gives every centre ship `Artillery`. Left, right and rear are left alone, so they keep the\nstance their **design** was built with. Any later `ClearOrders` (`:2230`) puts the design stance back\non *every* ship: an AI fleet's slots are never `StanceChosen`, so a cleared order is a full reset to\nthe design field. A design stance is therefore live in a player's fleet, live on an AI fleet's\nflanks, and overwritten on its tanks and its long-reach ships for as long as the fleet keeps its\norders.\n- The design stance is a build-time field (`ShipDesign.DefaultCombatState`, written by the design\nscreen's stance buttons, `DesignStanceButtons.cs:21`) and reaches the AI at spawn\n(`Ship_Initialize.cs:620`). A yard cannot change it later; an empire builds the design it drew.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-mechanics-from-the-source",
+        "title": "The mechanics, from the source",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          1247,
+          6483
+        ],
+        "textSha256": "271d889072afd4a264f5b4e5da8cc1029d4eba1e1e21113d4dffd56c3124992c",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71og_93d763",
+      "kind": "resource-section",
+      "title": "Measured",
+      "text": "## Measured\n\nAttacker group = the 4 reference ships unless the rung says otherwise; the defender pool is\n`control`'s (2 KIN, 2 Hellstorm, 2 LRM, of which the fleet takes 4).",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "measured",
+        "title": "Measured",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          6485,
+          6658
+        ],
+        "textSha256": "38ba60654f4f3c4ff996cc825d29337581843a102f0e406b88bf9de0f490373d",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71oh_29fa8d",
+      "kind": "resource-section",
+      "title": "Stance — same ships, same defenders, three seeds",
+      "text": "### Stance — same ships, same defenders, three seeds\n\n| stance | alive (seeds 9 / 777 / 12345) | mean | first sent death | defenders lost |\n|---|---|---|---|---|\n| *(design default)* | 2 / 3 / 2 | 2.33 | 12 / 40 / 8 s | 0 |\n| `Artillery` | 3 / 2 / 3 | 2.67 | 8 / 8 / 4 s | 1 / 0 / 1 |\n| `ShortRange` | 4 / 2 / 2 | 2.67 | 0 / 8 / 4 s | 1 / 0 / 0 |\n| `AttackRuns` | 2 / 2 / 2 | **2.00** | 4 / 4 / 10 s | 1 / 0 / 0 |\n| `BroadsideLeft` | 3 / 2 / 2 | 2.33 | 37 / 9 / 4 s | 0 |\n| `OrbitLeft` | 4 / 2 / 2 | 2.67 | 0 / 9 / 4 s | 0 |\n| `GuardMode` | 3 / 2 / 3 | 2.67 | 8 / 8 / 8 s | 0 / 1 / 1 |\n| `HoldPosition` | 3 / 2 / 2 | 2.33 | 41 / 8 / 8 s | 0 |\n| `Evade` | 3 / 3 / 3 | **3.00** | 38 / 37 / 39 s | 0 |\n\n`AttackRuns` is the only stance that never reached 3/4 on any seed, and it lost its first ship\nearlier than the default. `Evade` is the only stance that is stable across seeds — and it killed\nno defenders at all: it survives by never being there. The spread inside one stance (2 to 4 of 4)\nis as large as the spread between stances, so **stance is a small knob** at this scale; picking\none is worth less than one more hull.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stance-same-ships-same-defenders-three-seeds",
+        "title": "Stance — same ships, same defenders, three seeds",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          6660,
+          7783
+        ],
+        "textSha256": "0b18c2b42f6a0ffbb0cb2932d9a567ddcafb178dfdc2fe90879bbc1e75e35a3f",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71oj_23325f",
+      "kind": "resource-section",
+      "title": "Fleet stance and tactic — the defenders' own knobs",
+      "text": "### Fleet stance and tactic — the defenders' own knobs\n\n| rung | attackers alive | first sent death | defenders end | lost |\n|---|---|---|---|---|\n| `screen` (6-ship pool with 2 PD) | 3/4 | 91 / 108 s | 4/4, 3/4 | 0 / 1 |\n| `screen_off` (`tactic=offensive`) | identical | identical | identical | identical |\n| `screen_def` (`tactic=defensive`) | identical | identical | identical | identical |\n| `screen_short` (`fleetstance=ShortRange`) | 3/4 | 53 s | 2/4 | 2 |\n| `screen_hold` (`fleetstance=HoldPosition`) | 3/4 | 50 s | 4/4 (hp 3.85) | 0 |\n\nThe tactic buttons are a **provable no-op here**: the fleet samples show the same weights on the\nsame slots with `tactic=offensive`, `tactic=defensive` and no tactic (`vult=1,dps=0.5,size=0` on\nan Intcept PD slot before any button was pressed), and the three flights are byte-identical in\nevery result field. Clamping the whole fleet to `ShortRange` made the defender close and lose two\nof four ships; `HoldPosition` cost it nothing and let the attackers come to it.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "fleet-stance-and-tactic-the-defenders-own-knobs",
+        "title": "Fleet stance and tactic — the defenders' own knobs",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          7785,
+          8795
+        ],
+        "textSha256": "0a1be74d518396b41064c07e0f1c94146e7cbbb842341cc45103cd566e36371f",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71ok_1ccef3",
+      "kind": "resource-section",
+      "title": "Design stance in an AI fleet — the fleet restances most of it away (2026-12-03)",
+      "text": "### Design stance in an AI fleet — the fleet restances most of it away (2026-12-03)\n\n`designstance=` writes `ShipDesign.DefaultCombatState` on the defenders' designs before their hulls\nexist, which is what a yard building the design with that stance produces; `fleetstance=` is the\nsame stance forced past the AI's own write. One AI fleet (2 KIN, 2 Hellstorm, 2 Broadside, 2\nIntcept, a Light Carrier and a Kwark support, of which the requisition takes 8), one 12-ship\nattacker group (15 438), 180 s, seeds 12345 / 777 / 4242. \"Flankers lost\" is the two Intcept PD\nthat landed in left and right, over six ships.\n\n| design stance | AI fleet kept (of 8) | flankers lost (of 6) | attackers killed (of 12) | fleet hp |\n|---|---|---|---|---|\n| the shipped mix (carrier/support Arty, Hellstorm+Intcept Runs, Broadside Broadsides) | 6, 6, 7 | 2 | 5, 6, 3 | 5.60 |\n| `Artillery` | 5, 7, 7 | 2 | 3, 6, 2 | 5.97 |\n| **`ShortRange`** | **7, 7, 7** | **0** | 5, 8, 5 | **6.25** |\n| `OrbitLeft` | 6, 5, 7 | 3 | 4, 4, 5 | 5.46 |\n| `AttackRuns` | 6, 6, 7 | 2 | 3, 5, 4 | 5.50 |\n| `GuardMode` | 6, 5, 5 | 5 | 5, 5, 5 | 5.20 |\n| `Evade` | 6, 5, 5 | 4 | 2, 3, 6 | 5.23 |\n| control `fleetstance=Artillery` (all 8) | 7, 7, 6 | 1 | 6, 3, 4 | 6.09 |\n| control `fleetstance=ShortRange` (all 8) | 5, 6, 7 | 3 | 5, 6, 7 | 5.64 |\n\n- **The design stance reaches 4 of the 8 ships, and the fleet sample says so.** With `designstance=`\non the whole pool the formation reads `center:Artillery=2, screen:Artillery=2, left:ShortRange=1,\nright:ShortRange=1, rear:ShortRange=2` - the two Broadsides (design `BroadsideLeft`) and the two\nHellstorms (design `AttackRuns`) fly the fleet's `Artillery` from the first tick to the 180th, on all\nthree seeds, and never once take the stance the design was built with. Only left, right and the\ncarrier/support rear keep it. So a stance on a tank or a long-reach design is dead weight in an AI\nfleet; the fleet's own write wins for the whole fight unless the fleet clears its orders.\n- **What decides whether the flankers live is the stance they kept.** `ShortRange` lost none of the\nsix flank-ship flights; `Artillery` and `AttackRuns` lost 2, `OrbitLeft` 3, `Evade` 4, `GuardMode` 5.\nThe samples show why: on `AttackRuns` the two Intcept orbit out to 24 km and one is caught alone\n(dead at 81 and 72 s); on `ShortRange` both hold at 9-11 km with the fleet and keep firing\n(`tgt=LLM KIN R6 Dual` at 150 s, hp 0.61 and 0.79 at 180 s); on `Evade` one dies at 19-26 s and the\nother parks at 30.1 km on `AwaitingOrders` with a target and never fires again.\n- **The screen tank dies in 27 of 27 mixed-fleet flights, by 12-42 s, whatever stance any design\nflies.** It is a Hellstorm in the screen, the front row, and the fleet restances it to `Artillery`\nanyway. Nothing in this table changes that; the arm differences are all in the other four ships.\n- **Forcing the winning stance past the fleet's own write is worse than leaving the fleet alone.**\n`dsf_short` and `dsf_art` restance all 8 including the two Broadsides; `dsf_short` keeps 5, 6, 7 and\nends at 5.64 hp where the design-stance arm that left the Broadsides on `Artillery` keeps 7, 7, 7 at\n6.25. The AI's habit of holding its missile boats at `Artillery` is worth more than the stance it\nthrows away, so the fix is to build the *flankers* for the stance, not to fight the fleet.\n- **`Evade` is a duel result that does not transfer to a fleet.** In the duel table `Evade` was the\nonly stance stable across seeds, because its ship was never in the fight. In a fleet it is the worst\narm on ships kept (5, 5, 6): the ship that leaves is out of the fight and the one that stays is\ncaught on the way out at 19-26 s.\n- **A homogeneous fleet has no design stance at all.** 8 identical Hellstorms: every hull is the\nfleet average, so `ScreenShip` is true for all of them, all land in the screen, and `SetAIDefaultTactics`\nwrites `Artillery` on every one. The samples read `screen:Artillery=3` whether the design says\n`ShortRange` or not - 0 of 3 ships kept it - so building a one-hull fleet makes the stance field\ninert, and the stance only exists for hulls the flank sort does not classify.\n- **One hull is the whole-fleet size of this effect at 3 seeds.** `ShortRange` is the best arm on\nall three columns (7.00 ships kept, 6.0 attackers killed, 6.25 hp) against the shipped mix's 6.33 /\n4.7 / 5.60, and the seed spread inside every arm is 2 ships. The flanker counts (0 of 6 against 2 of\n6) are the part that repeats; the fleet totals are one hull.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "design-stance-in-an-ai-fleet-the-fleet-restances-m",
+        "title": "Design stance in an AI fleet — the fleet restances most of it away (2026-12-03)",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          8797,
+          13300
+        ],
+        "textSha256": "b1489e7f1e56032850be365664fe80acec44c0e8ce6d81526c5065ed31077dc3",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71om_8f474e",
+      "kind": "resource-section",
+      "title": "Flank target range: the stance *is* the range, and only GuardMode pays (2026-12-03)",
+      "text": "### Flank target range: the stance *is* the range, and only GuardMode pays (2026-12-03)\n\n`DesiredCombatRange` is not a field anyone sets. It falls out of the stance on the ship's own weapon\nranges (`Ships/Ship.cs:1153`): `ShortRange` = min x 0.9, `AttackRuns` = avg x 0.9, `Artillery` and\n`GuardMode` = max x 0.9, `HoldPosition` = max, `Evade` = the unarmed range. So \"give the flanks a\ndifferent target range\" is \"give the flanks a different stance\", and on the `LLM Intcept PD` that\nlands in the flanks of most of these fleets the four options are 0.9, 3.1, 4.1 and 4.1 km.\n\n`flankstance=` sets `AI.CombatState` on the fleet's left and right ships after the arrange has run,\nand re-applies it when a cleared order puts the design's stance back. That is the result a change in\n`Fleet.SetAIDefaultTactics` would have, without touching game code. 6 defender fleets x 5 stances x\n3 seeds = 90 flights, 0 fail, the same 15 438 attacker group, 180 s, plus 16 more on the two pools\nGuardMode won in. Every cell is the mean of 3 seeds of ships the fleet kept out of what the\nrequisition gave it.\n\n| defender fleet (requisition kept) | shipped | ShortRange | AttackRuns | Artillery | GuardMode |\n|---|---|---|---|---|---|\n| mix: 2 Hellstorm, 2 Broadside, 2 Intcept, carrier, support (8 of 10) | 6.3 | 6.3 | 6.3 | 6.7 | 6.3 |\n| PD wall: 3 Hellstorm, 4 Intcept, 2 Broadside (9 of 12) | 6.7 | 7.3 | 6.7 | 5.0 | **9.0 of 9** |\n| swarm: 8 Intcept, 2 Hellstorm, carrier (9 of 11) | 1.7 | 1.3 | 3.3 | **0.0** | **4.7** |\n| 4-tank pool: 4 KIN, 2 Hellstorm, 2 Broadside, 2 Intcept (6 of 10 kept, no KIN) | 2.0 | 3.7 | 2.0 | **0.0** | 2.0 |\n| heavy: carrier, 2 Hellstorm, Broadside (4 of 6 kept, no KIN) | 3.0 | 3.0 | 3.0 | 3.0 | 3.7 |\n| LRM-only: 6 Broadside + carrier (7 of 9) | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |\n\nAttackers the fleet killed at the end of 180 s, same order of columns: mix 4.7 / 5.3 / 4.7 / 4.7 /\n4.0; PD wall 6.3 / 7.0 / 6.3 / 6.3 / 6.3; swarm 3.3 / 3.7 / 3.3 / 3.7 / 3.7; 4-tank 3.7 / 7.0 / 4.7 /\n4.0 / 4.7; heavy 3.3 / 4.0 / 3.3 / 4.0 / 3.3; LRM-only 0.7 / 0.7 / 0.3 / 0.7 / 0.3.\n\n- **GuardMode on the flanks is the only arm that never loses, and the only one that wins twice.**\n  +2.3 hulls in the PD wall (all four flankers alive, 8.20 fleet hp against 5.79) and +3.0 in the\n  swarm (3.0 of 6 flankers lost against 5.3); +0.7 in the heavy fleet; unchanged in the mix, the\n  4-tank and the LRM-only. It costs kills once, in the mix (4.0 against 4.7), and nowhere else.\n  Everything else on the flanks is either flat or worse: `ShortRange` helps the 4-tank (+1.7, the\n  one arm where it also takes 2 attackers off), `AttackRuns` helps the swarm, `Artillery` loses.\n- **Confirmed on 7 seeds in the two pools GuardMode won in** (the 3 above plus 1111 / 2222 / 3333 /\n  4444). PD wall, ships kept: 79 % on average under the shipped stance, with two seeds at 56 %,\n  against **95 %** under flank `GuardMode`, whose worst seed is 89 %; it costs about one attacker\n  kill (6.4 -> 5.6 killed). Swarm: **14 % against 43 %** (five seeds wiped against three) and\n  slightly more attackers killed (3.1 -> 3.7 of 12). So on a fleet of PD hulls the flank stance buys\n  hulls for a kill; on a fleet too light to trade, it turns a wipe into a fight about half the time.\n- **`Artillery` on the flanks is the one arm that reliably loses.** It wiped the 4-tank and the\n  swarm fleets outright and cost the PD wall 1.7 hulls: a flanker aiming at max x 0.9 while still\n  holding its slot is a flanker that shoots at nothing for a while, and the hulls it gives up are\n  the ones that were screening.\n- **Composition beats stance by an order of magnitude.** On the fleet's own stance the six fleets\n  keep between 0 % and 79 % of what they field; the stance knobs move that by at most 3 hulls. The\n  PD wall (Hellstorm PD4 in numbers) keeps 6.7 of 9 and kills 6.3 of 12; the LRM-only fleet is wiped\n  in every arm and kills 0.3-0.7. Cheapest hull wins only if it is a PD hull with friends.\n- **The requisition refused every `LLM KIN R6 Dual` in all 75 flights whose pool had one** - all\n  four in the 4-tank pool, both in the mix, the heavy and the LRM-only - while it took `LLM M10R Hellstorm PD4`\n  (also a cruiser) and `LLM Broadside LRM` in the same pools, and dropped one Hellstorm and two\n  Intcept in the PD wall instead. A hull the requisition will not take is a hull that never fights,\n  whatever it costs or carries; that is the first thing to check about a role, before any stance.\n- **Where the flankers' range actually went.** Sampled `DesiredCombatRange` on the flank ships, the\n  median over the flight: 3.1 km on `AttackRuns`, 4.1 km on `GuardMode`, 4.1 km on `Artillery`, and\n  0.9 km on `ShortRange` (the Intcept's own minimum, x 0.9). The gap they held to the ship they were\n  shooting at: 2.1-2.2 km on `AttackRuns`, 3.9 km on `GuardMode`. So GuardMode is *further out*\n  than the shipped stance, and the hulls it saves are saved by holding the slot, not by closing.\n- **This corrects the section above: the design-stance `ShortRange` win was not the flankers'.**\n  `fw_mix_base` reproduces `ds_base` exactly (7, 6, 6 kept; 5.685, 5.561, 5.567 hp on the same seeds),\n  so the two campaigns are comparable; but moving only the flanks to `ShortRange` keeps 7, 7, 5 at\n  5.82 hp where `ds_short` kept 7, 7, 7 at 6.25. The difference is the rear: `designstance=` also put\n  the carrier and the support on `ShortRange`, and this one leaves them on `Artillery`. Treat 7, 7, 7\n  as that arm's upper edge, not as a flanker result: the flanker count moved from 0 of 6 lost to 1 of\n  6 lost once the rear was left alone.\n- **No military task chooses a stance, so a runtime flank stance needs game code.** Every write of\n  `AI.CombatState` in the tree: the arrange (`Fleets/Fleet.cs:591` and `:610`, screen and centre\n  only), `ClearOrders` (`:2230`, slot stance or design default), `InvadeTactics` (`:2666`, resets\n  every ship to its design default), the order handlers (`ShipAI.OrderAction.cs:108` `HoldPosition`,\n  `:114` `GuardMode`, `:155` design default), the combat reactions (`ShipAI.Combat.cs:956` GuardMode\n  for an AI caught in HoldPosition, `:985` Evade for a civilian, `ShipAI.DoAction.cs:134` Evade for\n  an unarmed ship), spawn (`Ships/Ship_Initialize.cs:620`) and the player UI. `FleetTactics/\n  CombatPreferences.cs` - what `OffensiveTactic`/`DefensiveTactic` call - changes target weights and\n  `OrdersRadius`, never stance. Setting the flanks from the fleet side is a small change at\n  `SetAIDefaultTactics`; doing it from a task is a change in the task.\n- **Three parallel flights race on the wine config.** 1 of the 90 flights died on\n  `ConfigurationErrorsException: The configuration file has been changed by another program`\n  (`StarDrive.user.config`) and reflew clean alone; 3 shards of 30 is otherwise stable and roughly\n  4 times faster than serial.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "flank-target-range-the-stance-is-the-range-and-onl",
+        "title": "Flank target range: the stance *is* the range, and only GuardMode pays (2026-12-03)",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          13302,
+          20167
+        ],
+        "textSha256": "7fcbcde68e8d436faf6892859f9111a496549649307a2e1019c3efaadb55ef7e",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71on_bd5bc0",
+      "kind": "resource-section",
+      "title": "Composition — carriers and support at cost parity",
+      "text": "### Composition — carriers and support at cost parity\n\n| group | production | alive | launched | defenders lost |\n|---|---|---|---|---|\n| head group (ref) | 5 146 | 2/4 | 0 | 0 |\n| head group + 1 PD | 5 388 | **4/5** | 0 | 1 (2 at 180 s) |\n| Light Carrier + KIN + Hellstorm + PD | 7 613 (+48 %) | 2/4 | **8** | 0 |\n| Heavy Carrier + KIN + PD | 10 770 (+109 %) | 2/3 | **12** | 0 |\n| Heavy Carrier, wing pinned to `Spearhead mk1-a` (frigate) | 10 770 | 2/3 | 12 | 0 |\n| ref + `Kwark support mk1` (repair + supply) | 7 927 | **5/5, 5/5** | 4 | 1 |\n| gun group at the same cost: 2 KIN + Hellstorm + LRM | 7 265 | 2/4, 2/4 | 0 | 0 |\n| ref + KIN + PD (same cost, 2 hulls) | 7 749 | 5/6, 4/6 | 0 | 0 / 2 |\n| 4x `Broadside LRM` | 1 840 | 2/4 | 0 | 0 |\n| 4x LRM + Kwark support | 4 621 | 4/5 | 4 | 0 |\n\n- **Carriers did not pay at 120-180 s.** The light carrier group cost 48 % more than the head\n  group and did no better; the heavy carrier group cost twice as much and kept 2 of 3. The\n  cheaper gun groups killed defenders; no carrier group did. Bays are confirmed working (peak\n  attackers = sent + 8 or + 12), so this is the deck's cooldown and the wing's own weakness, not\n  a broken launch. A fight long enough to buy three or four respawns per bay is a different\n  question and is not measured here.\n- **One more hull is the biggest single lever measured.** Any 2.6-2.8k hull added to the head\n  group lifted survival from 2/4 to 4-5 of 5-6, carried the attackers past 180 s with nobody\n  lost, and cost the defender a ship.\n- **The support hull is the best of those hulls, not because of its repair bay.** It reached\n  5/5 on both seeds (the only arm that did) and no sent attacker died in 180 s — but the lab\n  cannot separate its repair/supply payload from the plain fact of a 2 781-production hull\n  soaking a share of the alpha, and in-combat repair is switched off by `CanRepair` anyway.\n  What *is* attributable is the resupply: the missile boat's ordnance ran\n  `1.00 -> 0.08` and **back to 1.00 at 60 s**, only in the flights with a supply bay. Without\n  one it never recovers (below).\n- **A missile boat is a magazine with a hull.** `LLM Broadside LRM` carries 72 ordnance, empties\n  in 15-40 s, and stays empty: the `lrm` rung ended with all four boats at 0.08 and the defender\n  fleet at 4/4, untouched. Four LRM boats (1 840 production) bought the same 2/4 survival as the\n  5 146-production head group and killed nothing.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "composition-carriers-and-support-at-cost-parity",
+        "title": "Composition — carriers and support at cost parity",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          20169,
+          22604
+        ],
+        "textSha256": "1f6cd0924885d04409a8bca2b2bbf7edfe65e993c95f76d514a77d638a6b8837",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71op_ca2e17",
+      "kind": "resource-section",
+      "title": "Support and carriers: what the picker's two slots actually buy (2026-12-03)",
+      "text": "### Support and carriers: what the picker's two slots actually buy (2026-12-03)\n\nThe AI picker asks for **1-2 support hulls and 3-5 carriers** at the cruiser tier\n(`FleetBuildRatios.yaml`), and the support slot is a *count*: `Ceiling(buildBudget /\nPerUnitMaintenanceMax)` where `buildBudget = PerUnitMaintenanceMax x capacity/totalFleetMaintenance x\nMinSupport`, so the design's own cost cancels out. A cheaper support hull does **not** buy more\nsupport slots; it only lowers that role's contribution to `TotalFleetMaintenanceMin`, the denominator\nevery other role's build capacity divides by. In the picker a cheap support hull is a hull that leaves\nmore maintenance for warships - which is only worth it if the hull survives.\n\nRole is inferred from module area (`RoleData.GetDesignRole`), and **bomber is checked before\nsupport**: >5 % bomb area becomes a bomber, then >10 % hangar a carrier, then >10 % supply/troop\nhangar or >10 % special (supply bay, repair drone, warp inhibitor, transporter) a support. On the\n94-slot Heavy Gunboat hull one 2x2 bomb bay is 4.26 % (still support), a second is 8.5 % (becomes a\nbomber).\n\n`LLM Support Frigate L1` was built to that line: Heavy Gunboat, 94/94 slots, 2 `OrdnanceSupplyBay`,\n1 `RepairDrone`, 1 `NuclearBombBay2x2`, 1 `LRMmk1`, 1 `EnergyPDRapid`, 1 `Shield_1KW`, 280\nproduction, 170 % power, 354 ordnance, `gunRange` 13 000 against the stock `Hellmaker mk1-a`'s 3 100.\n\n| arm (180 s) | production | alive | ref survived | first sent loss | defenders | hp |\n|---|---|---|---|---|---|---|\n| ref group (4 ships) | 5 146 | 2/4 | 180 | 40 s | 4/4 | 4.00 |\n| ref + support frigate | 5 426 | 4/5, 4/5 | 180, 180 | 10, 4 s | 3/4 | 3.00 |\n| ref + 2 support frigates | 5 706 | 5/6, 4/6 | 180, 180 | 123, 11 s | 3/4, 4/4 | 3.00, 3.73 |\n| ref + `Kwark support mk1` | 7 927 | 5/5, 5/5 | 180, 180 | 0, 0 s | 3/4 | 3.00 |\n| cost-matched gun group | 7 265 | 2/4, 2/4 | 180, 180 | 6 s | 4/4 | 4.00 |\n\n- **A 280-production hull does what the 2 781-production hull does.** 4/5 against 5/5, both survive\nthe full 180 s and both cost the defender a ship. In this window the support slot buys a hull that\nsoaks alpha, not a support system - the same conclusion the Kwark arm reached, now at 10 % of the\nprice.\n- **The resupply lands, once or twice, late.** The end-of-flight ordnance was the wrong measure: the\nper-sample series shows the missile boat 72 -> 6 by 45 s and back to **72** at 93 s (seed 12345), and\n6 -> 60 at 56 s (seed 777). What caps it is tempo, not the amount of ammunition - see the three-deck\narm below.\n- **Bombs on a support hull are cargo.** `FleetShips.BombSecsAvailable`, `GetBombers` and\n`Fleet.ReadyBombSecs` all gate on `DesignRole == bomber`, so one bay never counts toward a fleet's\nbomb budget; the assault task is only created if role-bombers supply the bomb seconds, and the\nsupport hull can only add bombs to a fleet that already qualified that way.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "support-and-carriers-what-the-picker-s-two-slots-a",
+        "title": "Support and carriers: what the picker's two slots actually buy (2026-12-03)",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          22606,
+          25519
+        ],
+        "textSha256": "9c115069398398403b1d35ec703b3c1fb6a72ed8dc948450bf58f0f21c5fe9e7",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71oq_ca72c2",
+      "kind": "resource-section",
+      "title": "Carriers vs fight length - the deck survives, the wing does nothing (2026-12-03)",
+      "text": "### Carriers vs fight length - the deck survives, the wing does nothing (2026-12-03)\n\nSame deck at 120, 300 and 600 s (each rung carries its own `seconds=`), against the cost-matched gun\ngroup at the same length, two seeds. `air` is every ship of ours in the system at the end and at its\npeak: the sent hulls plus everything the bays had launched.\n\n| length | deck 7 613: sent alive | deck: air end/peak | deck: defenders | deck: hp | guns 5 388: sent alive | guns: defenders | guns: hp |\n|---|---|---|---|---|---|---|---|\n| 120 s | 2/4, 3/4 | 10/12, 11/12 | 4/6, 4/6 | 4.00, 4.00 | 4/5, 3/5 | 3/6, 3/6 | 2.38, 3.00 |\n| 300 s | 1/4, 1/4 | 9/12, 9/12 | 4/6, 4/6 | 4.00, 3.98 | 3/5, 3/5 | 2/6, 3/6 | 2.00, 3.00 |\n| 600 s | 1/4, 1/4 | 7/12, 9/12 | 4/6, 4/6 | 4.00, 4.00 | 2/5, 1/5 | 1/6, 3/6 | 1.00, 3.00 |\n\n- **The launched ships are real and they are not damage.** The bay refills at every length: 8 wing\n  ships are in the air at 120, 300 and 600 s, and at 600 s the deck is the only sent hull of four\n  still alive with 7-9 ships around it. The defender fleet was at **full hp in all six flights** and\n  lost no hull in any of them: the wing never lands a shot.\n- **That is not the wing's fault.** Pinning a real fighter wing (`comp_lc_wasp`, `lc300_wasp`,\n  `lc600_wasp`, `wing=LLM Wasp Interceptor`) is the same result - air 9-11 of 12, defenders 4/6 at\n  full hp - so what the bay launches is not what the fight needs. Against a gun fleet the deck buys\n  ships that survive, and nothing else.\n- **The sent hull count is the wrong column for a carrier.** Read alone, `1/4` says the deck died; the\n  timeline says the deck lived and its three escorts died. A carrier arm has to be scored in ships in\n  the air, or a survivor reads as a loss.\n- **The gun group pays in kills at every length and dies doing it.** 5 388 production cost the\n  defender 3, 3-4 and 3-5 ships at 120, 300 and 600 s, and was down to 1-2 of 5 hulls at 600 s. The\n  deck at 41 % more production killed none, at any length.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "carriers-vs-fight-length-the-deck-survives-the-win",
+        "title": "Carriers vs fight length - the deck survives, the wing does nothing (2026-12-03)",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          25521,
+          27518
+        ],
+        "textSha256": "604e508ec077569a077b12ac23655fb36786b19132258cf0b8ef748272c5de94",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71os_13d4b0",
+      "kind": "resource-section",
+      "title": "Which support hull: a third deck, or no guns at all (2026-12-03)",
+      "text": "### Which support hull: a third deck, or no guns at all (2026-12-03)\n\nThe L1 brief asked for bombs and long-range weapons on the hull. Two variants on the same hull answer\nwhether those 8 two-cell recesses are well spent: **L2** is L1 with the bomb bay and LRM replaced by a\nthird supply bay, **L3** is L1 with them replaced by lockers. Each pair differs in exactly one thing,\nso L1 vs L3 is the armament and L2 vs L3 is the bay count. All three keep `Role=support` (12.8 % /\n17.0 % supply+drone area), pass the yard check at 100 % completion and 172-176 % power, and fly the\nsame 4-ship core against the same defender pool on seeds 12345 and 777.\n\n| hull | hull cost | components (all + drone + shield + PD) | ordnance | loads | deliveries | missile-boat mean ammo | fleet hp | support hp |\n|---|---|---|---|---|---|---|---|---|\n| L1 | 280 | 2 supply bays, bomb bay, LRM | 354 | 1, 2 | 1, 2 | 0.36, 0.37 | 3.683, 3.716 | 0.704, 0.743 |\n| L2 | 277 | 3 supply bays, 2 lockers | 698 | 5, 5 | 3, 3 | 0.42, 0.44 | 3.948, 3.950 | 1.00, 1.00 |\n| L3 | 255 | 2 supply bays, 3 lockers | 728 | 3, 4 | 2, 2 | 0.39, 0.40 | 3.948, 3.947 | 1.00, 1.00 |\n\nLoads are the mothership's clean pool drops (>60 in one sample), deliveries are the missile boat's\njumps back to full. Fleet arm cost = 5 146 + hull cost. Defender kills: **one in all six flights**.\n\n- **A shuttle carries ~141 ordnance, not the 50 the module text claims.** With no ammo weapon of its\nown the mothership's pool falls in clean steps of 141 (688 -> 547, 577 -> 436, 728 -> 587), so one\nshuttle can top up a 72-round missile boat twice over. Quantity was never the limit - 354 was enough\nfor two loads, and the armed L1 is the only hull that struggled to fund them.\n- **The limit is one launch per bay per `hangerTimerConstant` (60 s).** Two bays delivered twice in\n180 s and three bays three times: the third deck is worth exactly one extra refill inside three\nminutes, visible as +0.05 mean ammo on the missile boat. Removing the guns buys part of what a deck\nbuys: L3 delivered twice to L2's three, but for 22 less production and without taking a scratch.\n- **The support hull's own gun is paid for twice.** L1 cost 25 more than L3 and ended at 0.70-0.74 hp:\nit is the only ship in the arm that takes damage, and it takes all 26-30 % at 9 700 range before it\ncloses, while the unarmed variants fly to 400-3 000 m untouched. Its LRM also spends the reserve it\nis meant to ferry.\n- **None of it changed the fight.** Six flights, one defender lost in each, every sent ship still\nalive. What moved was ammo headroom and the support hull's own health, not kills. Do not quote a kill\ncount as a resupply result at this scale.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "which-support-hull-a-third-deck-or-no-guns-at-all-",
+        "title": "Which support hull: a third deck, or no guns at all (2026-12-03)",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          27520,
+          30195
+        ],
+        "textSha256": "b8f95ef59be5f8fdfa83b9be3a4d385d115ec7df0d7d7c4ae0b161e5a096ecc5",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71ot_cd5591",
+      "kind": "resource-section",
+      "title": "600 s: a supplier buys survival, and past five loads the pool runs the bays (2026-12-03)",
+      "text": "### 600 s: a supplier buys survival, and past five loads the pool runs the bays (2026-12-03)\n\n180 s never empties a magazine twice, so the same three hulls flew the reference four-ship arm for\n600 s on seeds 12345, 777 and 4242. Only the fifth slot changes: the core alone, or the core plus\nL1/L2/L3. One seed is a coin toss; three is the smallest read the difference survives.\n\n| arm (600 s) | prods | missile-boat death | refills | attackers left | defenders left | defender hp |\n|---|---|---|---|---|---|---|\n| core (4 ships) | 5 146 | 38, 40, 37 s | 0, 0, 0 | 0/4, 0/4, 0/4 | 0/4, 0/4, 0/4 | 0.00, 0.00, 0.00 |\n| + L1 | 5 426 | 488, 470, - | 1, 2, 2 | 0/5, 0/5, 2/5 | 0/4, 0/4, 3/4 | 0.00, 0.00, 3.00 |\n| + L2 | 5 423 | 430, -, - | 5, 4, 7 | 1/5, 4/5, 4/5 | 3/4, 2/4, 1/4 | 3.00, 2.00, 1.00 |\n| + L3 | 5 401 | 463, 435, - | 4, 5, 5 | 2/5, 0/5, 2/5 | 3/4, 0/4, 3/4 | 3.00, 0.00, 2.98 |\n\nSeeds 12345, 777, 4242 in that order; `-` is a ship still alive at 600 s. Refills are the missile\nboat's ammo jumps above 20 in its own sample series - only one Broadside is in the arm, so the\nseries is clean.\n\n- **The unsupported arm does not run dry, it dies at 39 s.** The Broadside is destroyed at 37-40 s on\n  every seed after spending about half its magazine (mean ammo 0.28-0.29), and the three survivors\n  then trade themselves for the four defenders: every flight ends with both sides empty. A 600 s\n  window does not measure resupply without a hull that survives the opening.\n- **What the supplier buys is the boat's life, and the fight with it.** L2 keeps the Broadside to\n  430-600 s and refills it 4-7 times, keeps 9 of 15 ships and wins all three seeds (an attacker alive\n  at 600 s). L3 refills 4-5 times, keeps 4 of 15 and wins two. L1 is dead at 174-211 s - before the\n  boat it is meant to supply - and wins one.\n- **Past about five loads the pool, not the bay count, is the limit.** L2 has three bays to L3's two,\n  yet over 600 s they refill 16 and 14 times: 698 and 728 ordnance fund roughly five 141-round\n  shuttles each, so the third bay idles once the lockers are empty. The 180 s result - a third bay\n  equals one extra delivery - is the bay-limited regime; 600 s is the pool-limited one. A bay is\n  worth its 25 production only while `pool / 141 > bays x window / 60`.\n- **L1 vs L3 still isolates the guns, and the guns lose.** Same two bays and drone: L3's extra\n  lockers and missing LRM give it 14 refills to L1's 5, 4 surviving ships to 2, and a hull that never\n  dies (L1 dies at 174-211 s). L3 also holds more ammo in the boat on two of the three seeds.\n- **A missile-heavy arm is a slot fight, not a resupply test.** Four missile boats against three plus\n  a supplier, at the same cost: seed 12345 gave the supplier arm 3 defender kills to 2 and 4 survivors\n  to 6; seed 777 gave the four-boat arm all four defenders and the supplier arm none. That is why the\n  clean arm above exists - a supplier that takes a missile boat's slot cannot be read as an addition.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "600-s-a-supplier-buys-survival-and-past-five-loads",
+        "title": "600 s: a supplier buys survival, and past five loads the pool runs the bays (2026-12-03)",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          30197,
+          33182
+        ],
+        "textSha256": "2eb0997f2db3a7584fc6daf05118d5ba28ef6af4494c633951c37ecd0a0129fd",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71ov_43a1ef",
+      "kind": "resource-section",
+      "title": "Your own side as a fleet - `fleet=` (2026-12-03)",
+      "text": "### Your own side as a fleet - `fleet=` (2026-12-03)\n\n`fleet=clear|glass|assault` puts the attackers into a real `Fleet` of the player's: on the task the\ndefender's own fleet has (`clear`, `ClearAreaOfEnemies`), on the AI's Doom Fleet task (`glass`,\n`GlassPlanet`), or on an invasion (`assault`). `tactic=` and `orders=` then act on **your** fleet and\n`stance=` on your ships after the fleet has arranged them.\n\n| arm (4 hulls, 5 146) | sent alive | defenders | defender hp | task after 20 s |\n|---|---|---|---|---|\n| `ref` loose | 2/4, 3/4 | 4/6, 4/6 | 4.00, 3.93 | - |\n| `af_clear` | 2/4, 3/4 | 4/6, 4/6 | 4.00, 3.96 | none |\n| `af_clear_off`, `af_clear_def` | 2/4, 3/4 | 4/6, 4/6 | 4.00, 3.96 | none |\n| `af_clear_short` | **3/4, 3/4** | 4/6, **3/6** | 3.95, 3.00 | none |\n\n| arm (8 hulls, 10 482) | sent alive | defenders | defender hp |\n|---|---|---|---|\n| `af_glass` | 8/8, 7/8 | 4/6, 4/6 | 3.95, 3.45 |\n| `af_glass_off`, `af_glass_def` | 8/8, 7/8 | 4/6, 4/6 | 3.95, 3.45 |\n| `af_glass_short` | **8/8, 8/8** | **1/6, 3/6** | 1.00, 2.89 |\n\n- **A player's slots are untouched, so the tactic knob is finally applied - and it still does\n  nothing.** `OffensiveTactic()` writes `def=1,dps=0.25,assist=0,vult=0,arm=0,shield=0` on the slots\n  (`Fleet.SetAIDefaultTactics` returns at once for a player's fleet), and `af_clear`,\n  `af_clear_off` and `af_clear_def` are identical in every column. Rewriting the target weights by\n  hand does not change a fight either.\n- **Your fleet fights like your loose ships.** `ref` and `af_clear` end identically on both seeds; the\n  task ends inside the first 20 s and the ships carry on with their own fight.\n- **A gun fleet cannot hold a planet task at all.** `af_glass` and `af_bomber` (four `LLM Hammer\n  Bomber` hulls) both lose their task on the first update: `DoGlassPlanet` ends itself when no ship of\n  the fleet is good for bombing for 60 s (`bombOk`), and the ref group has no bombs. A Doom Fleet is a\n  fleet of bombers or it is nothing.\n- **A bomber fleet keeps the task and still drops nothing.** `af_bomber_fleet` holds `GlassPlanet` at\n  step 4 with the wing split 4/0/0/0/0 - every hull a bomber, all of them in the screen - and no bomb\n  reaches the planet in 120 s, the same as `af_bomber` loose.\n- **`stance=` after the fleet arranged is a real knob, on your side.** `af_clear_short` keeps 3/4 on\n  **both** seeds where the loose group keeps 2/4 on one, and costs the defender a hull on one seed. On\n  the 8-hull arm it is larger: `af_glass_short` ends 8/8, 8/8 with the defender fleet down to 1/6 and\n  3/6 at hp 1.00 and 2.89, where `af_glass` ends 8/8, 7/8 and the defenders at 4/6 at hp 3.95 and\n  3.45. Same ships, same defenders, same seed - the stance your ships fly after the fleet formed is\n  the only knob that bites.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "your-own-side-as-a-fleet-fleet-2026-12-03",
+        "title": "Your own side as a fleet - `fleet=` (2026-12-03)",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          33184,
+          35967
+        ],
+        "textSha256": "6d60adb4ce176dbba15db3e1c7cf71e22864d559380cfaa485e7e68e6877b160",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71ow_20a703",
+      "kind": "resource-section",
+      "title": "Support vs guns at 2x and 3x head cost (2026-12-03)",
+      "text": "### Support vs guns at 2x and 3x head cost (2026-12-03)\n\nThe 1x arms said the 2 781-production support hull was the best thing to add. The same question at 2x\nand 3x the head group's 5 146, at 120 s and two seeds - the gun arms are 2 and 3 of each head-group\nweapon, the support arms the head group plus 2 and 4 support hulls:\n\n| arm | production | sent alive | defenders end | defender hp | own hp |\n|---|---|---|---|---|---|\n| 1x guns (`ref`) | 5 146 | 2/4, 3/4 | 4/6, 4/6 | 4.00, 3.93 | 1.98, 2.42 |\n| 1x support (ref + 1 Kwark) | 7 927 (+54 %) | **5/5, 5/5** | 3/6, 3/6 | 3.00, 3.00 | 4.66, 4.64 |\n| 1x guns at that cost (2 KIN + Hellstorm + LRM) | 7 265 (+41 %) | 2/4, 2/4 | 4/6, 4/6 | 4.00, 4.00 | 2.00, 1.99 |\n| 2x guns (2 of each) | 10 482 | 7/8, 6/8 | 3/6, 3/6 | 3.00, 3.00 | 6.61, 5.97 |\n| 2x support (ref + 2 Kwark) | 10 708 (+4 %) | 5/6, 5/6 | 3/6, 3/6 | 2.56, 2.25 | 5.00, 4.99 |\n| 3x guns (3 of each) | 15 438 | 11/12, 10/12 | **1/6, 1/6** | 1.00, 1.00 | 10.49, 9.53 |\n| 3x support (ref + 4 Kwark) | 16 270 (+5 %) | **8/8, 8/8** | 2/6, 1/6 | 1.56, 0.59 | 7.88, 7.86 |\n\n- **The support hull is a 1x purchase.** At 1x it is the only arm that keeps every hull (5/5) and the\n  only one that costs the defender a ship (3/6, where both gun arms leave it at 4/6). Cost-matched\n  guns at 1.4x cost do nothing at all.\n- **At 2x it is level.** 10 482 of guns keep 81 % of the fleet and kill the same 3 defender ships as\n  10 708 of support, which keeps 83 %; the support arm leaves the defender on less hp (2.4 against\n  3.0), and its own ships at 5.0 of 6 against 6.3 of 8.\n- **At 3x the two arms do different jobs.** 15 438 of guns nearly wipe the defender fleet (1/6 left,\n  hp 1.00) and lose 1-2 of 12 doing it; 16 270 of support keep **all 8 hulls** and leave 1-2 defender\n  ships at hp 0.6-1.6. Guns kill, support survives: once the fight is 10k a side the support hull is\n  no longer the thing that wins it.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "support-vs-guns-at-2x-and-3x-head-cost-2026-12-03",
+        "title": "Support vs guns at 2x and 3x head cost (2026-12-03)",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          35969,
+          37887
+        ],
+        "textSha256": "2e24efea057163dd66e41e521690f1f3b51b069d2f597aa6d3b1d8d364297ab7",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71ox_6ba88c",
+      "kind": "resource-section",
+      "title": "What this says about building ships for a fleet",
+      "text": "## What this says about building ships for a fleet\n\n1. **Count hulls that can take a hit before you optimize anything else.** Every arm that added a\n   ~2.7k hull beat every arm that added reach, stance or a deck.\n2. **A missile hull needs its supply bay in the same fleet**, or it is a single alpha strike. One\n   shuttle carries ~141 ordnance and a bay launches one per 60 s; a 72-round boat is topped to full\n   by the first delivery and starved until the next. Build the supplier unarmed - a gun on it spends\n   the reserve and draws the fire.\n3. **A carrier's decks are paid for in ships, not in damage.** `bays x wing / (80 or 120 s)`: the\n   deck is the last sent hull standing at 120-600 s and keeps 7-11 ships in the air, but its wing cost\n   the defender fleet nothing at any length. Pin the wing; a Dynamic bay in a test or low-tech empire\n   launches nothing.\n4. **Stance is the fine knob, not the coarse one.** Artillery is the safe default; ShortRange and\n   the orbit/broadside stances close to average range whether you meant it or not; Evade keeps\n   ships alive and kills nothing; Guard/Hold shorten the range at which a ship joins a fight and\n   can park a ship through the whole battle. **In an AI fleet the design stance only reaches the\n   flankers**: the fleet rewrites screen and centre, so build `ShortRange` into the mid-line\n   skirmishers (the ships that are neither your tankiest nor your longest-reach) and stop there -\n   that arm cost the AI no flanker in six flights, where AttackRuns and Artillery each cost two.\n   A stance on a tank, a long-reach or a one-design fleet is written and then overwritten.\n5. **Do not bother with the fleet tactic buttons, on either side.** An AI fleet has written its\n   weights at formation, and a player fleet's untouched slots take the rewritten weights\n   (`def=1,dps=0.25,assist=0,...`) without changing a result. What does move a player's fleet is the\n   stance its ships fly after the fleet has arranged them.\n6. **Build the support hull as small as the slot allows, and leave the guns off.** The slot is a\n   count, so production spent on it is production not spent on warships; 280 production bought the\n   same survival as 2 781 in the measured fight. Refills come from bays, not from lockers: reserve\n   only has to fund the next shuttle. A third bay buys one more refill per three minutes **while the\n   pool holds more loads than the bays can launch** - over 600 s two and three bays both delivered\n   about five loads of a 698-728 pool, and the pool was the limit.\n7. **Spend carrier slots last.** At 120, 300 and 600 s a 7 613 deck killed no defender ship and lost\n   its three escorts, where 5 388 of guns killed 3-5 defender ships. Score a carrier in ships in the\n   air, not in sent hulls: the deck does survive.\n8. **Buy support once, not twice.** A 2 781 support hull added to a 5 146 group is the best single\n   purchase measured (5/5 kept, a defender ship gone); the same money in guns at 2x and 3x is level\n   and then better at killing. Support is a 1x lever, and above that it is the arm that keeps its\n   hulls rather than the arm that wins.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-this-says-about-building-ships-for-a-fleet",
+        "title": "What this says about building ships for a fleet",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          37889,
+          41022
+        ],
+        "textSha256": "23c82f9c0d93ea4fcc6d07d14ac2ac12dedc2eea72bb9986d75bee9280b687d8",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok71oz_493e80",
+      "kind": "resource-section",
+      "title": "Hazards and limits",
+      "text": "## Hazards and limits\n\n- `designstance=` (writing `ShipDesign.DefaultCombatState` on the defenders' designs before spawn)\n  is new in the untracked `UnitTests/Planets/PlanetScenarioTests.cs` (2026-12-03). An AI fleet's\n  requisition takes only part of the pool it is given and its ratios cap how many hulls of one role\n  it wants: a pool of 8 identical cruisers became a 3-ship fleet, so read `ships=` in the log before\n  quoting a \"fleet\" arm.\n- A stance on a *carrier* is not only a movement choice: `IsInHangarLaunchRange`\n  (`Ships/CarrierBays.cs:779`) launches at weapons range instead of sensor range for `ShortRange`\n  and `AttackRuns`, so the `rear` ships in the arms above had both their own movement and their\n  bays' launch range changed at once. The wing here was the test empire's useless PD drone, so the\n  launch-range half is not measured.\n- `stanceMix`/`stanceEnd` in `score.py` are the fleet's first and last sample, so they prove which\n  stance each ship *flew*; they cannot prove why a ship died. The flanker mechanism above (orbit\n  out and get caught, hold and keep firing) is read from `distance`, `state`, `target` and `speed`\n  per ship, on seed 12345 only.\n- Attackers are loose ships (`escort=`), not a `Fleet`: every attacker knob is per-ship\n  (`stance=`), and only the defender has flanks, slots and a task. A fleet-vs-fleet stance test\n  needs the attacker side to be a fleet, which the harness does not do yet.\n- `seconds=` (a rung's own length) and `fleet=clear|glass|assault` (the attackers as a player fleet)\n  are new in the untracked `UnitTests/Planets/PlanetScenarioTests.cs` (2026-12-03). A player fleet\n  needs `Player.ShipsReadyForFleet`, which only the player's own turn builds, and `MilitaryTask.Fleet`\n  is read-only outside its class, so the harness makes the empty pool and hands the fleet over by\n  reflection. A gun fleet also cannot hold a planet task: `DoGlassPlanet` ends itself on `bombOk`.\n- No flight in this lab has ever dropped a bomb on the planet at 120 s: the ref group has no bombs,\n  and four `LLM Hammer Bomber` hulls, loose or in a fleet, reached none either. Every bomb column\n  here is 0 and the planet's shield never moved, so a bombing result needs a different setup.\n- `LLM Hammer Bomber` has no measured production (the arena cost run did not run for it), so its\n  arms are compared in hulls only.\n- `wing=` is new in the untracked `UnitTests/Planets/PlanetScenarioTests.cs` (2026-12-03): it\n  unlocks all designs for both sides and pins every hangar, the way the arena harness pins a\n  flight's wing. Without it a Dynamic bay has nothing its empire can build and launches nothing.\n- `fleetShipsStart` in the JSON counts every spawned defender (the old `4/6`), which is not the\n  fleet. `score.py` counts the fleet's own first sample instead.\n- Two or three seeds per rung, one defender pool, one 120-180 s length. Differences of one ship\n  are inside the seed noise unless they repeat (the support arm did; the stance arms did not).\n- The 600 s carrier arms ran without `wing=`, so the deck flew whatever the test empire could build\n  (`Ving Defender` class of thing) - which is what an AI fleet's carrier slot does, but a pinned\n  stronger wing is a different, unmeasured arm.\n- Repair under fire is untested because the code forbids it; a \"repair ship\" claim would need a\n  fight with lulls, which this scenario does not have.\n- The harness reports a design's `ordnanceMax` as 66 for the support frigate's first minute and 354\n  after, so an ordnance fraction has to divide by the largest value that design ever reported.\n  `score.py` does that now (`ordMean` was added for the same reason: the end-of-flight fraction hid\n  every refill).\n- A flight carrying two of the same design (`sup_small2`) interleaves their samples, so the per-design\n  series reads as noise there. Only the single-hull rungs give clean load and delivery steps.\n- The harness spawns escorts on a ring by **list index**, so moving a ship changes where it starts.\n  The 600 s arms keep the support in the fifth slot for that reason: a seventh-ship variant put it in\n  a different sector, 4 km from the defenders, and it died at 4 s on both seeds. Read a ship's death\n  time in an arm whose slot order changed as geometry, not as a design result.\n- A 600 s fight against this defender pool is a mutual wipe, not a grind: the unsupported core kills\n  all four defenders and loses all four ships on every seed. Kills alone cannot separate the arms;\n  read ships left at 600 s as well.",
+      "meta": {
+        "path": "skill/references/fleet-lab-README.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "hazards-and-limits",
+        "title": "Hazards and limits",
+        "concept": "concept:file:skill__references__fleet-lab-README.md",
+        "span": [
+          41024,
+          45549
+        ],
+        "textSha256": "d528a7b9c2d955da1f02275e581182d1305718a6f1dd74e720b6929b89dd7613",
+        "fileSha256": "d2bf81d50e91ffff42c4bb9a0f4e3ac8b57b2014b09b246efb1283adaed50fd4",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__fleet-lab-README.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/fleet-lab-README.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok71p1_194688"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__fleet-lab-README.md"
+        }
+      ]
+    }
+  ]
+}

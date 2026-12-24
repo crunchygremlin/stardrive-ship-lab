@@ -1,0 +1,155 @@
+{
+  "file_path": "skill/references/mods/stsa/records/crawl-ledger-species8472.md",
+  "file_node": {
+    "id": "n_mxok6gmz_4f6b0d",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/crawl-ledger-species8472.md as graph nodes (2 nodes, coverage 99.6%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/crawl-ledger-species8472.md",
+      "sha256": "1667b48f1065948b956d0e0e6a9476f897c66d772bbf4df885fdfdbb428cc10b",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.6,
+      "coveredChars": 949,
+      "nodes": [
+        {
+          "id": "n_mxok6gmo_2ed1c0",
+          "key": "stsa-tech-crawl-damage-ledger",
+          "title": "STSA tech crawl - damage ledger",
+          "kind": "result",
+          "textSha256": "d9f15cdabe00a3188699a21a0c41f377145b527758d2e8ecfb2c866527a8438c"
+        },
+        {
+          "id": "n_mxok6gmx_294858",
+          "key": "species8472",
+          "title": "Species8472",
+          "kind": "resource-section",
+          "textSha256": "d0e4150de39e2f59fb5c86c34a5814f33c7631811c1b29bad566b7e9fadfcf9c"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gmo_2ed1c0"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6gmx_294858"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gmo_2ed1c0"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6gmx_294858"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/crawl-ledger-species8472.md"
+      }
+    ]
+  },
+  "section_count": 2,
+  "sections": [
+    {
+      "id": "n_mxok6gmo_2ed1c0",
+      "kind": "result",
+      "title": "STSA tech crawl - damage ledger",
+      "text": "# STSA tech crawl - damage ledger\n\nFixed 60 s window, three Remnant opponents, both seats (6 flights per design).\n`taken/hp` is the share of the hull lost in the window; a step passes when `dealt`\ndoes not fall and `taken/hp` does not rise against the previous rung of the race.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-species8472.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stsa-tech-crawl-damage-ledger",
+        "title": "STSA tech crawl - damage ledger",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md",
+        "span": [
+          0,
+          278
+        ],
+        "textSha256": "d9f15cdabe00a3188699a21a0c41f377145b527758d2e8ecfb2c866527a8438c",
+        "fileSha256": "1667b48f1065948b956d0e0e6a9476f897c66d772bbf4df885fdfdbb428cc10b",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-species8472.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gmz_4f6b0d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6gmx_294858",
+      "kind": "resource-section",
+      "title": "Species8472",
+      "text": "## Species8472\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 0 | LLM-Undine S8472 Raider r0 | 6 | 3290 | 123291 | 0.57 | 0.03 | 69 | base |\n| 380 | LLM-Undine S8472 Frigate r380 | 6 | 267501 | 522780 | 0.66 | 0.51 | 79 | hp share up |\n| 1280 | LLM-Undine S8472 Cruiser r1280 | 6 | 2629259 | 480493 | 0.14 | 5.47 | 92 | ok |\n| 4780 | LLM-Undine S8472 Battleship r4780 | 6 | 3428556 | 43997 | 0.00 | 77.93 | 100 | ok |\n| 14781 | LLM-Undine S8472 Titan r14781 | 6 | 3950565 | 0 | 0.00 | 0.00 | 100 | ok |\n| 28350 | LLM-Undine S8472 Titan r28350 | 6 | 4013957 | 0 | 0.00 | 0.00 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-species8472.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "species8472",
+        "title": "Species8472",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md",
+        "span": [
+          280,
+          951
+        ],
+        "textSha256": "d0e4150de39e2f59fb5c86c34a5814f33c7631811c1b29bad566b7e9fadfcf9c",
+        "fileSha256": "1667b48f1065948b956d0e0e6a9476f897c66d772bbf4df885fdfdbb428cc10b",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-species8472.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6gmz_4f6b0d"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-species8472.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+  "file_node": {
+    "id": "n_mxojxcxh_a3cc0c",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c5-freeborg.md as graph nodes (7 nodes, coverage 99.6%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+      "sha256": "b6f520d1f6b073f738193e3bd493952120d9bb421e3f33772d0d62b03e3c8d71",
+      "source": "llm-plan",
+      "plan": "c5-freeborg.graph.json",
+      "coveragePct": 99.6,
+      "coveredChars": 3483,
+      "nodes": [
+        {
+          "id": "n_mxojxcx5_ca7e3e",
+          "key": "identity",
+          "title": "C5 FreeBorg cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "1466d4ceeb9c8ff680484e36929b4e09bf7e453dc04267d198bc16a9a3f3d86e"
+        },
+        {
+          "id": "n_mxojxcx8_cfe678",
+          "key": "inventory",
+          "title": "C5 inventory totals",
+          "kind": "inventory",
+          "textSha256": "ed58780309f561944b14fff3bbb54477b43f1720de18a84dec37985faab49272"
+        },
+        {
+          "id": "n_mxojxcxa_9e7135",
+          "key": "catalogue",
+          "title": "C5 catalogue: cheap build, weak modules/cores, hull ladder",
+          "kind": "observation",
+          "textSha256": "ce57482de56799c0ed50c1826e0125f63f05cef1fa20308ad32d41a7c1de677e"
+        },
+        {
+          "id": "n_mxojxcxb_d0cce3",
+          "key": "theme",
+          "title": "C5 theme and Node Interceptor corvette pass",
+          "kind": "theme",
+          "textSha256": "667c6a7addb1264b9d5df39ffd797637645436fd9fd4151941dcb99ba4a6f2b2"
+        },
+        {
+          "id": "n_mxojxcxd_ba1597",
+          "key": "crawl",
+          "title": "C5 line 0018 crawl (8 rungs)",
+          "kind": "result",
+          "textSha256": "842063597c7fc6fed5bd3c3ea36e58cdb715896bb71695954cd53e7f8e1d53fa"
+        },
+        {
+          "id": "n_mxojxcxe_2ae6de",
+          "key": "gaps",
+          "title": "C5 gaps",
+          "kind": "gaps",
+          "textSha256": "889c723d423314838c5488ce39893409c20c0ead95ab96eb2ee0df8b4c48f7e7"
+        },
+        {
+          "id": "n_mxojxcxg_1c7f89",
+          "key": "printed-by",
+          "title": "C5 printed by",
+          "kind": "tool",
+          "textSha256": "9f33579ae48a163e389d9b25409f2a85b2bf30084a4d3678512860939d425074"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxojxcx5_ca7e3e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojxcx8_cfe678"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojxcxa_9e7135"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojxcxb_d0cce3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojxcxd_ba1597"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojxcxe_2ae6de"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxojxcxg_1c7f89"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxojxcx5_ca7e3e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojxcx8_cfe678"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojxcxa_9e7135"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojxcxb_d0cce3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojxcxd_ba1597"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojxcxe_2ae6de"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxojxcxg_1c7f89"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c5-freeborg.md"
+      }
+    ]
+  },
+  "section_count": 7,
+  "sections": [
+    {
+      "id": "n_mxojxcx5_ca7e3e",
+      "kind": "cluster-scope",
+      "title": "C5 FreeBorg cluster identity and scope",
+      "text": "# STSA / C5 FreeBorg - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C5\nscope: FreeBorg\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+        "source": "llm-plan",
+        "plan": "c5-freeborg.graph.json",
+        "key": "identity",
+        "title": "C5 FreeBorg cluster identity and scope",
+        "concept": "concept:cluster:C5",
+        "span": [
+          0,
+          153
+        ],
+        "textSha256": "1466d4ceeb9c8ff680484e36929b4e09bf7e453dc04267d198bc16a9a3f3d86e",
+        "fileSha256": "b6f520d1f6b073f738193e3bd493952120d9bb421e3f33772d0d62b03e3c8d71",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c5-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojxcxh_a3cc0c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojxcx8_cfe678",
+      "kind": "inventory",
+      "title": "C5 inventory totals",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 167 |\n| broken | 1 |\n| on another race's hull | 164 |\n| by era (E1..E6) | 110 · 12 · 10 · 3 · 25 · 7 |\n| roles present | 13 of 19 |\n| race | FreeBorg (`ShipType FreeBorg`), 157 modules |\n\nAbsent roles: battleship, bomber, construction, platform, ssp, supply.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+        "source": "llm-plan",
+        "plan": "c5-freeborg.graph.json",
+        "key": "inventory",
+        "title": "C5 inventory totals",
+        "concept": "concept:cluster:C5",
+        "span": [
+          155,
+          454
+        ],
+        "textSha256": "ed58780309f561944b14fff3bbb54477b43f1720de18a84dec37985faab49272",
+        "fileSha256": "b6f520d1f6b073f738193e3bd493952120d9bb421e3f33772d0d62b03e3c8d71",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C5"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c5-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojxcxh_a3cc0c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C5"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojxcxa_9e7135",
+      "kind": "observation",
+      "title": "C5 catalogue: cheap build, weak modules/cores, hull ladder",
+      "text": "## Catalogue\n\n-30 % build, +20 % module hp, +10 % research, not Militaristic: the cheapest hull point in the game,\nwith weaker modules (`borg_torpedo` 751 dps/cell by 700, 45°, 4,500;\n`borg_gravametric_cannon_mk1` 83/cell by 480). `Bor_warpcore_6x6` is 803 flow/cell against the generic\n`warpcore_6x6`'s 944, so the race's own core is worse per cell. Hulls: `Borg_Scout` 84 at 100,\n`Borg_Coffin` 260 at 480, `Borg_Cylinder` 774 at 1,380, `Borg_Sphere` 1,148 at 4,880, `Pyramid` 1,984 at\n11,380, `Borg_Cube` 4,096 at 23,881.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+        "source": "llm-plan",
+        "plan": "c5-freeborg.graph.json",
+        "key": "catalogue",
+        "title": "C5 catalogue: cheap build, weak modules/cores, hull ladder",
+        "concept": "concept:cluster:C5",
+        "span": [
+          456,
+          979
+        ],
+        "textSha256": "ce57482de56799c0ed50c1826e0125f63f05cef1fa20308ad32d41a7c1de677e",
+        "fileSha256": "b6f520d1f6b073f738193e3bd493952120d9bb421e3f33772d0d62b03e3c8d71",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "notes",
+            "dst": "concept:race:FreeBorg"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:race:FreeBorg"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c5-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojxcxh_a3cc0c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "notes",
+          "dst": "concept:race:FreeBorg"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C5"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojxcxb_d0cce3",
+      "kind": "theme",
+      "title": "C5 theme and Node Interceptor corvette pass",
+      "text": "## Theme\n\nQuantity, not quality: the C1 Lean fit costs 30 % less here. Corvette pass `LLM-Node Interceptor`\nmk1-mk3 at rung 700, exchanges 2.86x / **5.73x** / 2.14x - the best damage exchange in the pass after\nRalyeh.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+        "source": "llm-plan",
+        "plan": "c5-freeborg.graph.json",
+        "key": "theme",
+        "title": "C5 theme and Node Interceptor corvette pass",
+        "concept": "concept:cluster:C5",
+        "span": [
+          981,
+          1198
+        ],
+        "textSha256": "667c6a7addb1264b9d5df39ffd797637645436fd9fd4151941dcb99ba4a6f2b2",
+        "fileSha256": "b6f520d1f6b073f738193e3bd493952120d9bb421e3f33772d0d62b03e3c8d71",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "produces",
+            "dst": "concept:ship:LLM-Node Interceptor"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c5-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojxcxh_a3cc0c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "produces",
+          "dst": "concept:ship:LLM-Node Interceptor"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojxcxd_ba1597",
+      "kind": "result",
+      "title": "C5 line 0018 crawl (8 rungs)",
+      "text": "## Line (0018 crawl, 2026-12-13)\n\nEight rungs, one design a rung, the biggest combat hull the tree unlocks so far, best affordable gun.\nGate 1 all eight `errors: 0`, no Critical; 48 flights, 3 Remnant opponents, both seats, 60 s.\n\n| rung | design | hull | cells | guns | core | exchange | taken/hp |\n|---:|---|---|---:|---|---|---:|---:|\n| 100 | `LLM-Node Scout` | `Borg_Scout` | 84 | 15 `primative_disrupter_cannon` | filler only | 0.01 | 0.22 |\n| 480 | `LLM-Node Coffin` | `Borg_Coffin` | 260 | 11 `auto_turets_mk1` | filler only | 1.17 | 0.53 |\n| 1380 | `LLM-Node Cylinder` | `Borg_Cylinder` | 774 | 68 `IG_PulseLaser` | filler only | 1.53 | 0.06 |\n| 4880 | `LLM-Node Sphere` | `Borg_Sphere` | 1,148 | 100 `IG_PulseLaser` | `AntiMatterReactor` | 2.22 | 0.02 |\n| 11380 | `LLM-Node Pyramid` | `Pyramid` | 1,984 | 116 `gravametric_torpedo` | `Bor_warpcore_2x2` | — (taken 0) | 0.00 |\n| 14881 | `LLM-Node TacticalPyramid` | `Borg_TacticalPyramid` | 2,180 | 120 `gravametric_torpedo` | `Bor_warpcore_3x3` | — (taken 0) | 0.00 |\n| 23881 | `LLM-Node Cube` | `Borg_Cube` | 4,096 | 120 `gravametric_torpedo` | `Bor_warpcore_4x4` | — (taken 0) | 0.00 |\n| 28350 | `LLM-Node Cube` | `Borg_Cube` | 4,096 | 120 `gravametric_torpedo` | `Bor_warpcore_6x6` | — (taken 0) | 0.00 |\n\n- **The plant is a module, and its count follows the guns.** `crawl/tech-crawl.py` used to place\n  `NuclearReactorSmall` as filler only, so every hull above the Corvette read `PowerBudget` 16-33 %\n  Critical; the fit now places the best affordable core at `ceil(guns * 300 * 1.15 / core flow)`.\n- **r28350 is a real FreeBorg step**: it unlocks `Bor_warpcore_6x6` (28,900 flow, 36 cells). The rung\n  key that skipped it compared hull/gun/shield/plate/engine and omitted the plant.\n- Only `Cylinder` is not at 100 % power (82 %, Minor) - no core unlocks below 3,950.\n- r480 is the weak rung: `CantTargetFighters` Major (no wide-arc gun at 480) and `hp share up` against\n  r100. Open.\n- Measured record: `records/crawl-ledger-freeborg.md`, `references/meta/runs/2026-12-13-freeborg-crawl.ledger.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+        "source": "llm-plan",
+        "plan": "c5-freeborg.graph.json",
+        "key": "crawl",
+        "title": "C5 line 0018 crawl (8 rungs)",
+        "concept": "concept:cluster:C5",
+        "span": [
+          1200,
+          3263
+        ],
+        "textSha256": "842063597c7fc6fed5bd3c3ea36e58cdb715896bb71695954cd53e7f8e1d53fa",
+        "fileSha256": "b6f520d1f6b073f738193e3bd493952120d9bb421e3f33772d0d62b03e3c8d71",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "see_also",
+            "dst": "file:skill/references/mods/stsa/clusters/records/crawl-ledger-freeborg.md"
+          },
+          {
+            "rel": "see_also",
+            "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c5-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojxcxh_a3cc0c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/meta/runs/2026-12-13-freeborg-crawl.ledger.md"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/references/mods/stsa/clusters/records/crawl-ledger-freeborg.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojxcxe_2ae6de",
+      "kind": "gaps",
+      "title": "C5 gaps",
+      "text": "## Gaps\n\n164 of 167 designs sit on another race's hull, and there is no battleship, bomber, construction,\nplatform, supply or prototype design.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+        "source": "llm-plan",
+        "plan": "c5-freeborg.graph.json",
+        "key": "gaps",
+        "title": "C5 gaps",
+        "concept": "concept:cluster:C5",
+        "span": [
+          3265,
+          3408
+        ],
+        "textSha256": "889c723d423314838c5488ce39893409c20c0ead95ab96eb2ee0df8b4c48f7e7",
+        "fileSha256": "b6f520d1f6b073f738193e3bd493952120d9bb421e3f33772d0d62b03e3c8d71",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C5"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c5-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojxcxh_a3cc0c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C5"
+        }
+      ]
+    },
+    {
+      "id": "n_mxojxcxg_1c7f89",
+      "kind": "tool",
+      "title": "C5 printed by",
+      "text": "## Printed by\n\n`python3 tools/race-brief.py --race FreeBorg --json`; scan for counts.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c5-freeborg.md",
+        "source": "llm-plan",
+        "plan": "c5-freeborg.graph.json",
+        "key": "printed-by",
+        "title": "C5 printed by",
+        "concept": "concept:cluster:C5",
+        "span": [
+          3410,
+          3495
+        ],
+        "textSha256": "9f33579ae48a163e389d9b25409f2a85b2bf30084a4d3678512860939d425074",
+        "fileSha256": "b6f520d1f6b073f738193e3bd493952120d9bb421e3f33772d0d62b03e3c8d71",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C5"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c5-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxojxcxh_a3cc0c"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C5"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

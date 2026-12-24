@@ -1,0 +1,84 @@
+{
+  "file_path": "skill/references/strategies/s1-kinetic-wall.md",
+  "file_node": {
+    "id": "n_mxok6kys_134460",
+    "kind": "resource-file-graph",
+    "text": "skill/references/strategies/s1-kinetic-wall.md as graph nodes (1 nodes, coverage 100%).",
+    "meta": {
+      "path": "skill/references/strategies/s1-kinetic-wall.md",
+      "sha256": "220c7a5532dd207304e6daa50de3661acaaff8a7a7579f7d0d9397e74fb5fc74",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 100,
+      "coveredChars": 4023,
+      "nodes": [
+        {
+          "id": "n_mxok6kyk_827402",
+          "key": "content",
+          "title": "skill/references/strategies/s1-kinetic-wall.md",
+          "kind": "resource-section",
+          "textSha256": "32b069f212bb4f2be2ddc0383864b1db4254f4105d1b698c89d28fdbc18e41b1"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6kyk_827402"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6kyk_827402"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/strategies/s1-kinetic-wall.md"
+      }
+    ]
+  },
+  "section_count": 1,
+  "sections": [
+    {
+      "id": "n_mxok6kyk_827402",
+      "kind": "resource-section",
+      "title": "skill/references/strategies/s1-kinetic-wall.md",
+      "text": "# S1 - kinetic wall\n\nstrategy: S1\nstatus: measured (E1 flown 2026-12-04)\nconcept: a gun line at the best kinetic range the tree has reached, behind a shield wall on the flank the stance holds.\n\nprimary:   kinetic\nsecondary: defence\ntertiary:  power\n\nratios (frigate, `LLM E1 Brawler`, 108 cells):\n\n| cluster | cells | share |\n|---|---:|---:|\n| kinetic (6 x `ArmoredTurret`) | 24 | 22 % |\n| defence (`Shield_1KW` 20 + armour 29) | 49 | 45 % |\n| power (5 x `Fusion Reactor`) | 20 | 19 % |\n| engines (`FrigateEngine`) | 4 | 4 % |\n| command + conduit | 11 | 10 % |\n\nwhy\n- **Kinetic is the cheap damage path**: `ArmoredTurret` is free at reach 0 and the whole fit is 810\n  research, so the line exists before any other cluster finishes paying. (M28, TECHLINES.)\n- **The wall is shields, not more armour**: at equal cells shields beat armour 0.65 vs 0.46 against\n  kinetic guns and 0.37 vs 0.15 against missiles, because absorbed damage regenerates and the guns\n  stay alive. (M6, ARCHETYPES §11.)\n- **Stance is part of the build**: `Artillery` is the anti-brawler stance and the only one no other\n  stance beats consistently; `BroadsideLeft` keeps the wall facing the enemy. S1 flies the frigate at\n  `Artillery` and the cruiser at `Artillery` - the wall is in `x`, the stance only chooses the range.\n- **Power is bought as store before flow**: 5 reactors = 500 store, enough for one `ArmoredTurret`\n  shot (no burst deficit), and 1,550 flow against 448 demand. (M23.)\n\nships\n\n| rung | design | hull | cells | bill (locked) | status | E1 same-rung L |\n|---|---|---|---:|---|---|---|\n| frigate | `LLM E1 Brawler` | Terran/Heavy Gunboat | 108 | 810 (free turret + plant + armour) | flown | **0.27** (3/4) |\n| frigate+ | `LLM KIN R5 Dual` | Terran/Heavy Gunboat | 108 | 1,830 (`SubspaceArtillery`) | measured earlier 0.22 | not in E1 |\n| cruiser | `LLM KIN R6 Cruiser` | Terran/LightCruiser | 270 | 1,680 hull (`Cruisers`) + 1,000 `MagneticTurrets` | flown | **0.30** (2/4) |\n\nresearch order (the picker's order, cheapest locked bill first)\n1. `ArmorTheory` 210 -> steel plate; `Energy` 50 + `FusionReactor` 450 -> the plant. Lands\n   `LLM E1 Brawler` at 810.\n2. `KineticWeapons` 160 -> `Railgun1x3`; `AdvancedKineticTurrets` 400 -> `AdvancedKineticTurret`\n   (reach 400); `MagneticArtillery` 530 -> `MassDriver2x4` (reach 530).\n3. `Cruisers` 1,200 -> `Terran/LightCruiser` (reach 1,680). Lands `LLM KIN R6 Cruiser`.\n4. `MagneticTurrets` 1,000 -> `MagneticTurret_2x2` (reach 1,400).\n5. `SubspaceArtillery` 1,300 -> `DualMassDriver_2x5` (reach 1,830). Lands `LLM KIN R5 Dual`.\n6. `Black matter weaponry` 1,200 -> `DarkMatterCannon` (the cluster's top; no ship built yet).\n\nThe kinetic cluster ends at 1,830 in practice: step 6 is the last node and it lands after the tree's\nlast hull step. Nothing else in the plan is bought before the launcher line (S2) outruns it.\n\nmeasured (E1 field, tag `e1` / `e1bench`, arena `arena-20261204-071817.json`)\n- `LLM E1 Brawler`: same-rung 0.27 median, 3 of 4 won; beat the standoff frigate 0.58 and the\n  gunline 0.17 / 0.27, and lost the seat where the standoff attacked first (killed before it closed,\n  zero damage dealt). vs `b2c5` 1.47 W / 0.98 W, vs `b3c6` 2.01 L.\n- `LLM KIN R6 Cruiser`: same-rung 0.30 median, 2 of 4 won; beat the beam cruiser 0.30 / 0.11, lost to\n  the missile cruiser 2.00. vs `b2c5` 0.57 / 0.81 W, vs `b3c6` 2.31 / 1.64 L.\n- The frigate is the better buy at equal cells; the cruiser's 18 x 7,700 guns do not out-trade the\n  missile cruiser's 18 x 13,000 launchers at any point in the flight.\n\nevolution\n- **The cruiser's gun is too short, not too few**: 18 turrets at 7,700 lose to 6-18 launchers at\n  13,000 because they never open fire before the exchange is decided. Next build moves the same hull\n  to `DualMassDriver_2x5` (10,500) before adding armour.\n- **The frigate's last rung is the 1,830 gun** (0.22 measured), so the line's evolution is a gun\n  swap, not a re-lay.\n- Re-open if a content change moves `ArmoredTurret`, `Shield_1KW` or `MagneticTurret_2x2`.",
+      "meta": {
+        "path": "skill/references/strategies/s1-kinetic-wall.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "content",
+        "title": "skill/references/strategies/s1-kinetic-wall.md",
+        "concept": "concept:file:skill__references__strategies__s1-kinetic-wall.md",
+        "span": [
+          0,
+          4023
+        ],
+        "textSha256": "32b069f212bb4f2be2ddc0383864b1db4254f4105d1b698c89d28fdbc18e41b1",
+        "fileSha256": "220c7a5532dd207304e6daa50de3661acaaff8a7a7579f7d0d9397e74fb5fc74",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__strategies__s1-kinetic-wall.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/strategies/s1-kinetic-wall.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6kys_134460"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__strategies__s1-kinetic-wall.md"
+        }
+      ]
+    }
+  ]
+}

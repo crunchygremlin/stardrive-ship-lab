@@ -1,0 +1,407 @@
+{
+  "file_path": "skill/references/mods/stsa/ladder.md",
+  "file_node": {
+    "id": "n_mxok6fco_d2f27b",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/ladder.md as graph nodes (6 nodes, coverage 99.8%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/ladder.md",
+      "sha256": "ade4556838c4ed6091b375c0463d682c3a79d357a6226d9c887086bc825eed70",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.8,
+      "coveredChars": 6628,
+      "nodes": [
+        {
+          "id": "n_mxok6fc9_193194",
+          "key": "star-trek-shattered-alliance-ladder",
+          "title": "Star Trek: Shattered Alliance - ladder",
+          "kind": "resource-section",
+          "textSha256": "5c3d1a4c9f26d7110321fb78e1dcbe92ffd1f1d7af72d10776a0d50a272c4e32"
+        },
+        {
+          "id": "n_mxok6fci_2eaea3",
+          "key": "rungs",
+          "title": "Rungs",
+          "kind": "resource-section",
+          "textSha256": "d7e87eb18fc280a41a0624d05fa7b9503bbf25d4a689f08129f0b6a284c156cf"
+        },
+        {
+          "id": "n_mxok6fcj_74db0c",
+          "key": "what-a-rung-buys",
+          "title": "What a rung buys",
+          "kind": "resource-section",
+          "textSha256": "efda4608ddbe246ea2c99a5253c03e0ae5f3ae5a883d028d1bf9672dd7788e69"
+        },
+        {
+          "id": "n_mxok6fcl_22a384",
+          "key": "race-dials",
+          "title": "Race dials",
+          "kind": "resource-section",
+          "textSha256": "4d077b218c69db6981a0db276ab11eea2b0a613d520487925f392c4fc227c6d1"
+        },
+        {
+          "id": "n_mxok6fcm_4de884",
+          "key": "plate",
+          "title": "Plate",
+          "kind": "resource-section",
+          "textSha256": "1aeb7b034e4751f26c2f7a853f00a0932d989955b5c3d43183356cae9cff15d9"
+        },
+        {
+          "id": "n_mxok6fcn_e68642",
+          "key": "the-built-line",
+          "title": "The built line",
+          "kind": "resource-section",
+          "textSha256": "867294987498b759fc97ed6533d5b4421fbdc662d06c1bf2dce99472493831ef"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fc9_193194"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fci_2eaea3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fcj_74db0c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fcl_22a384"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fcm_4de884"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6fcn_e68642"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fc9_193194"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fci_2eaea3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fcj_74db0c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fcl_22a384"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fcm_4de884"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6fcn_e68642"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/ladder.md"
+      }
+    ]
+  },
+  "section_count": 6,
+  "sections": [
+    {
+      "id": "n_mxok6fc9_193194",
+      "kind": "resource-section",
+      "title": "Star Trek: Shattered Alliance - ladder",
+      "text": "# Star Trek: Shattered Alliance - ladder\n\nmod: Star Trek: Shattered Alliance\nkind: ladder\nid: -\nscope: research rungs, prices, race dials, plate\n\nData only; the method is `../../../SKILL.md`. Re-verified 2026-12-08 on STSA v1.60.0017\n(`tech-line.py --race Klingon` / `--fruit`); hull rungs unchanged, weapon/plate numbers updated.",
+      "meta": {
+        "path": "skill/references/mods/stsa/ladder.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "star-trek-shattered-alliance-ladder",
+        "title": "Star Trek: Shattered Alliance - ladder",
+        "concept": "concept:file:skill__references__mods__stsa__ladder.md",
+        "span": [
+          0,
+          330
+        ],
+        "textSha256": "5c3d1a4c9f26d7110321fb78e1dcbe92ffd1f1d7af72d10776a0d50a272c4e32",
+        "fileSha256": "ade4556838c4ed6091b375c0463d682c3a79d357a6226d9c887086bc825eed70",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/ladder.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fco_d2f27b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fci_2eaea3",
+      "kind": "resource-section",
+      "title": "Rungs",
+      "text": "## Rungs\n\nReach = root-cumulative research; real = the mod's own points. Klingon, via\n`python3 scripts/stsa/tech-line.py --race Klingon`. Every race shares this skeleton except the trait-gated\nstart: 8 races start at 0, 7 at 100, Remnant's first combat hull is a 700 corvette, and five race files\nown none.\n\n| reach | real | hulls (cells) |\n|---|---:|---|\n| 0 | 0 | D12Brel corvette (48), KTar scout (18) |\n| 380 | 420 | D10Riskadh frigate (170), Kvek frigate (158) |\n| 600 | 720 | L24KomoVal corvette (130), D11OneWing corvette (70) |\n| 1,280 | 1,820 | Vorcha cruiser (358), SuQJagh cruiser (280) |\n| 1,600 | 2,450 | Kvort frigate (258), Raptor fighter (38) |\n| 2,600 | 4,850 | VoDleh frigate (280), D4Predator corvette (108) |\n| 4,780 | 9,560 | Kron battleship (758), BirdOfDeath (725), D7Ktinga frigate (262) |\n| 6,600 | 13,200 | FekLhr cruiser (438) |\n| 11,280 | 22,560 | C9Warblood capital (1,124) |\n| 14,781 | 29,560 | QehRal capital (1,188) |\n| 23,781 | 47,560 | NeghVar capital (1,665) |\n\nThe bottom three rungs are 720 real points together; 4,780 is 9,560 by itself, and everything past\nFekLhr at 6,600 is 34,360 of the 47,560 to the top. (0017 confirmed identical.)",
+      "meta": {
+        "path": "skill/references/mods/stsa/ladder.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "rungs",
+        "title": "Rungs",
+        "concept": "concept:file:skill__references__mods__stsa__ladder.md",
+        "span": [
+          332,
+          1507
+        ],
+        "textSha256": "d7e87eb18fc280a41a0624d05fa7b9503bbf25d4a689f08129f0b6a284c156cf",
+        "fileSha256": "ade4556838c4ed6091b375c0463d682c3a79d357a6226d9c887086bc825eed70",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/ladder.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fco_d2f27b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fcj_74db0c",
+      "kind": "resource-section",
+      "title": "What a rung buys",
+      "text": "## What a rung buys\n\n`tech-line.py --fruit` gives what a rung can buy off its own path (0017, Klingon). Ranges below are\nthe weapon stat; `reach` column in `--fruit` is max firing range (projectile reach can differ, e.g.\nPhotonTorpedoMk1 reach 1000 / real 1330). The last two are the trap: station/platform-only role flags.\n\n| module | reach (tech) | real | cells | dps | range | notes |\n|---|---:|---:|---|---:|---:|---|\n| `DisruptorBeam2x3` | 100 | 100 | 2x3 | 26 | 5,000 | |\n| `Kling_DisruptorCannonMk1` | 150 | 150 | 2x2 | 105 | 5,000 | 0017: FoF 360, Cost 15, HP 8760 |\n| `auto_turets_mk1` | 160 | 160 | 2x4 | 317 | 5,000 | |\n| `AdvancedKineticTurret_3x3` | 400 | 450 | 3x3 | 66 | 6,600 | |\n| `DisruptorTurret3x3` | 440 | 500 | 3x3 | 117 | 6,500 | |\n| `PlasmaThrower` | 530 | 620 | 2x2 | 840 | 800 | unchanged |\n| `Kling_PhotonTorpedoMk1` | 560 | 660 | 1x4 | 2,750 | 5,000 | 0017: HP 7366 (was 12617), reach 1000/real 1330 |\n| `Kling_DisruptorBeamMk2` | 590 | 700 | 3x8 | 69 | 7,200 | 0017: Cost 110, HP 58560 |\n| `MRM mk1` / `LRMmk2` | 3,200 | 6,400 | 2x2 / 3x3 | 50 / 92 | 5,000 / 13,000 | |\n| `PhasorBeam2x2` | 3,560 | 7,120 | 2x2 | 136 | 5,300 | 0017 (replaces older beam slot) |\n| `Klingon_kenetic_disrupter` | 4,540 | 9,080 | 4x6 | 2,080 | 10,800 | 0017: HP 26264 (was 44990) |\n| `Kling_PhotonTorpedoMk2` | 4,800 | 9,600 | 2x5 | 7,800 | 8,000 | reach 1090/real 1450 |\n| `Kling_TriTorpedoMk1` | 7,000 | 14,000 | 3x5 | 10,000 | 14,000 | reach 5920/real 11840 |\n| `Klingon_cloaked_torpedo` | 9,100 | 18,200 | 2x6 | 26,400 | 17,000 | reach 18640/real 37280 |\n| `Kli_orbital_defence_torpedo` | 480 | 550 | - | 5,992 | 9,000 | station only |\n| `Kli_station_hevey_torpedo_mk1` | 5,380 | - | 5x6 | 28,440 | 29,000 | station only |",
+      "meta": {
+        "path": "skill/references/mods/stsa/ladder.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-a-rung-buys",
+        "title": "What a rung buys",
+        "concept": "concept:file:skill__references__mods__stsa__ladder.md",
+        "span": [
+          1509,
+          3242
+        ],
+        "textSha256": "efda4608ddbe246ea2c99a5253c03e0ae5f3ae5a883d028d1bf9672dd7788e69",
+        "fileSha256": "ade4556838c4ed6091b375c0463d682c3a79d357a6226d9c887086bc825eed70",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/ladder.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fco_d2f27b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fcl_22a384",
+      "kind": "resource-section",
+      "title": "Race dials",
+      "text": "## Race dials\n\n`ShipDesign.GetCost` = module `Cost` sum x `ProductionPace` x (1 + `Traits.ShipCostMod`); the same\ntrait stack sets `ModHpModifier`. Printed by `race-brief.py --json`, 2026-12-02.\n\n| races | build cost | module hp | traits |\n|---|---:|---:|---|\n| StarFleet | **+25 %** | **+45 %** | Starfleet Standards + Skilled Engineers |\n| Cardassia | **-25 %** | **-25 %** | Forced Labour |\n| FreeBorg | -30 % | +20 % | Drone Shipyards + Collective Adaptation |\n| Klingon, Dominion | -20 % | +20 % | Naval Tradition + Skilled Engineers |\n| Vulfen | -20 % | **-20 %** | Naval Tradition + Haphazard Engineers |\n| Romulan, Cordrazine, vulcan | 0 | +20 % | Skilled Engineers |\n| Human, Remnant, Corsairs, Draugar, Orion | 0 | 0 | - |\n\n(0017: Kulrathi/Draylok/Ralyeh/Opteris/Pollops rows removed with those races; Species8472 dial unverified — re-read via `race-brief.py` before quoting.)\n\nFree kit, two shapes: 33 modules for the eight Militaristic peoples (Human, Vulfen,\nKlingon, Cardassia, Romulan, Dominion — 0014 list also named Kulrathi/Opteris, removed),\n23 for everyone else. The ten extra are steel plate, six laser\nbatteries and `Fighter_Shield` at 0 instead of 250; the same trait puts the free corvette at 0 instead\nof 100.",
+      "meta": {
+        "path": "skill/references/mods/stsa/ladder.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "race-dials",
+        "title": "Race dials",
+        "concept": "concept:file:skill__references__mods__stsa__ladder.md",
+        "span": [
+          3244,
+          4478
+        ],
+        "textSha256": "4d077b218c69db6981a0db276ab11eea2b0a613d520487925f392c4fc227c6d1",
+        "fileSha256": "ade4556838c4ed6091b375c0463d682c3a79d357a6226d9c887086bc825eed70",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/ladder.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fco_d2f27b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fcm_4de884",
+      "kind": "resource-section",
+      "title": "Plate",
+      "text": "## Plate\n\n`ArmorTheory` (210) unlocks steel; the module is per people. 0017 values (old 0014 in parens):\n\n| people | steel `SteelArmorSmall` |\n|---|---:|\n| generic (13 peoples) | 2,000 hp, 1 credit, mass 6 (unchanged) |\n| vulcan | `Vul_` 3,000 (was 2,640) |\n| StarFleet | `Fed_` 3,045 (was 2,508) |\n| FreeBorg | `Bor_` 2,244 |\n| Klingon | `Kli_` **950** (was 1,628); `Kli_PlaSteelArmorSmall` 1,045, 3 credits, mass 3 (was 1,791) |\n| Dominion | `dom_` 1,494 |\n| Romulan | `Rom_` 1,476 |\n| Cardassia | `Car_` **756** |\n| Species8472 | `S8472_` 3,000 (new in 0017) |\n\n`Structure` (200 hp, `IO`, free) is the 0-rung filler until the 210 is paid.",
+      "meta": {
+        "path": "skill/references/mods/stsa/ladder.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "plate",
+        "title": "Plate",
+        "concept": "concept:file:skill__references__mods__stsa__ladder.md",
+        "span": [
+          4480,
+          5121
+        ],
+        "textSha256": "1aeb7b034e4751f26c2f7a853f00a0932d989955b5c3d43183356cae9cff15d9",
+        "fileSha256": "ade4556838c4ed6091b375c0463d682c3a79d357a6226d9c887086bc825eed70",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/ladder.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fco_d2f27b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6fcn_e68642",
+      "kind": "resource-section",
+      "title": "The built line",
+      "text": "## The built line\n\n`designs/` by folder (2026-12-03): Klingon line in the root (39 files), `fed/` 16, `vul/` 6, `car/` 5,\n`rom/` 5, `cor/` 4, `e4/` 4, `c1/` 25, `dom/` 3, `borg/` 3, `orion/` 3, `wip/` 2. `docs/designs/` holds\nthe 40 published ones the line pages quote.\n\nThe era-2 corvette pass (`records/race-lines.md`): 18 races, one hull each, three fits, **52 designs**,\n256 bench flights at tags `<race>-`; rungs 480-700, bills 1,060-3,400, builds 543-2,283, **rung == hull\nrung** on all 52. Bench is `Support Drone` (winnable), `Captured Gunship` (10,000-range kiter) and\n`Ancient Frigate` (144 cells, rung 4,570, ceiling).\n\n| best | exchange | worst | exchange |\n|---|---:|---|---:|\n| Ralyeh `Priest` mk1 | 8.55x (550k / 64k) | Corsairs `Wake Corsair` mk1 | 0.11x |\n| FreeBorg `Interceptor` mk2 | 5.73x (1.2M / 201k) | `Taurik Lance` mk2 (missiles) | 0.21x |\n| Ralyeh `Priest` mk3 | 5.48x | Corsairs mk3 | 0.36x |\n| Cardassia `Sabre Kimal` mk3 | 3.85x | Pollops `Coppice` mk2/mk3 | 0.00x (zero shots) |\n| Vulfen `Type V` mk2 | 3.82x | Dominion `Insidious` mk2 | 0.48x |\n\nNewer rungs of record: `LLM-Hunter Lance mk1` (Human, 48 cells, rung 560, build 436) 2W 0D 2L;\n`LLM-Sovereign Vanguard mk1` (1,096 cells, build 8,350, rung 11,380, eight 3x8 heavy photon Mk2,\n70,637 dps) 4W 4D 2L at 90 s; `LLM-Akira Spear mk1` and `Lance mk1` (642 cells, rung 10,700), the\nLance trading 51k bow dps for 31k at fwd45 and 10,000 range. Per-design rows:\n`records/race-lines.md`; group prices: `scripts/stsa/line-groups.py`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/ladder.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "the-built-line",
+        "title": "The built line",
+        "concept": "concept:file:skill__references__mods__stsa__ladder.md",
+        "span": [
+          5123,
+          6638
+        ],
+        "textSha256": "867294987498b759fc97ed6533d5b4421fbdc662d06c1bf2dce99472493831ef",
+        "fileSha256": "ade4556838c4ed6091b375c0463d682c3a79d357a6226d9c887086bc825eed70",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/ladder.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6fco_d2f27b"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__ladder.md"
+        }
+      ]
+    }
+  ]
+}

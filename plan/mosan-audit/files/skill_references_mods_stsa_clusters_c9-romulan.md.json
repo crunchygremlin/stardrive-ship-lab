@@ -1,0 +1,486 @@
+{
+  "file_path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+  "file_node": {
+    "id": "n_mxok27wy_5d2190",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/clusters/c9-romulan.md as graph nodes (7 nodes, coverage 99.5%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+      "sha256": "60d7156c76463b4bf60cec8e9b4bcc13dd5839bf5e357c290f77186b13cc6600",
+      "source": "llm-plan",
+      "plan": "plan.json",
+      "coveragePct": 99.5,
+      "coveredChars": 2810,
+      "nodes": [
+        {
+          "id": "n_mxok27wd_e3e345",
+          "key": "identity",
+          "title": "C9 cluster identity and scope",
+          "kind": "cluster-scope",
+          "textSha256": "78e7af42ee069fe5b73941c7ac1e55ee1b2827aa7a1973c12c0f2a2f73cdfdce"
+        },
+        {
+          "id": "n_mxok27wm_50682a",
+          "key": "numbers",
+          "title": "C9 Numbers",
+          "kind": "inventory",
+          "textSha256": "f1c8080b7d65230a2c1289c8dc96b0c48db036aefc347628346573b0a8fc0fdc"
+        },
+        {
+          "id": "n_mxok27wo_e65d31",
+          "key": "catalogue",
+          "title": "C9 Catalogue",
+          "kind": "observation",
+          "textSha256": "bbee3bcd082833380f1fe02ff6d892b475f1a043de3963ef82a2055e29e49369"
+        },
+        {
+          "id": "n_mxok27wq_06d383",
+          "key": "theme",
+          "title": "C9 Theme",
+          "kind": "theme",
+          "textSha256": "8eceee1b382ee82abc848853802b3053bb6fa329dcbdc295486c65b88f00a94d"
+        },
+        {
+          "id": "n_mxok27wt_817aab",
+          "key": "crawl-2026-12-13-v1-60-0018",
+          "title": "C9 Crawl (2026-12-13, v1.60.0018)",
+          "kind": "result",
+          "textSha256": "95ee67a448bd1b612acd6e34c0f3b197f3a692915919279abe1068326980c47d"
+        },
+        {
+          "id": "n_mxok27wu_c36e9f",
+          "key": "gaps",
+          "title": "C9 Gaps",
+          "kind": "gaps",
+          "textSha256": "2bd6f6992c45733335a171f098319102979d08679d5e0560c5972a0ad0eb13bd"
+        },
+        {
+          "id": "n_mxok27ww_32880d",
+          "key": "printed-by",
+          "title": "C9 Printed by",
+          "kind": "tool",
+          "textSha256": "56b526226c587a5d8cbe83085941f5d185690f90dd2760e5b2224a56138f63d4"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok27wd_e3e345"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27wm_50682a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27wo_e65d31"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27wq_06d383"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27wt_817aab"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27wu_c36e9f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok27ww_32880d"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok27wd_e3e345"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27wm_50682a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27wo_e65d31"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27wq_06d383"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27wt_817aab"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27wu_c36e9f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok27ww_32880d"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/clusters/c9-romulan.md"
+      }
+    ]
+  },
+  "section_count": 7,
+  "sections": [
+    {
+      "id": "n_mxok27wd_e3e345",
+      "kind": "cluster-scope",
+      "title": "C9 cluster identity and scope",
+      "text": "# STSA / C9 Romulan - cluster\n\nmod: Star Trek: Shattered Alliance\nkind: cluster\nid: C9\nscope: Romulan\n\nData only; the method is `../../../../SKILL.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "identity",
+        "title": "C9 cluster identity and scope",
+        "concept": "concept:cluster:C9",
+        "span": [
+          0,
+          151
+        ],
+        "textSha256": "78e7af42ee069fe5b73941c7ac1e55ee1b2827aa7a1973c12c0f2a2f73cdfdce",
+        "fileSha256": "60d7156c76463b4bf60cec8e9b4bcc13dd5839bf5e357c290f77186b13cc6600",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C9"
+          },
+          {
+            "rel": "uses_method",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c9-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27wy_5d2190"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "uses_method",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27wm_50682a",
+      "kind": "inventory",
+      "title": "C9 Numbers",
+      "text": "## Numbers\n\n| | |\n|---|---:|\n| designs | 102 |\n| broken | 1 |\n| on another race's hull | 7 |\n| by era (E1..E6) | 71 · 3 · 5 · 2 · 18 · 3 |\n| roles present | 12 of 19 |\n| race | Romulan (`ShipType Romulan`), 144 modules |\n\nAbsent roles: colony, construction, freighter, prototype, ssp, supply, troop.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "numbers",
+        "title": "C9 Numbers",
+        "concept": "concept:cluster:C9",
+        "span": [
+          153,
+          452
+        ],
+        "textSha256": "f1c8080b7d65230a2c1289c8dc96b0c48db036aefc347628346573b0a8fc0fdc",
+        "fileSha256": "60d7156c76463b4bf60cec8e9b4bcc13dd5839bf5e357c290f77186b13cc6600",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C9"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C9"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c9-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27wy_5d2190"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C9"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27wo_e65d31",
+      "kind": "observation",
+      "title": "C9 Catalogue",
+      "text": "## Catalogue\n\nNo theme has been written down for this line. The only built evidence is the era-2 corvette pass on\n`Rom_V1 Starglider` (74 cells, rung 600): `LLM-Talon V1 Starglider` mk1-mk3 at builds 543 / 543 / 578,\nall 2W 0D 4L, exchange 1.70x / 1.92x / 0.95x. The mk2 added no cost over mk1 - a drive/gun fit that\ndoes not change the bill.\n\nThe plan file is `specs/romulan-line-plan.md`; module numbers come from\n`python3 tools/race-brief.py --race Romulan --json`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "catalogue",
+        "title": "C9 Catalogue",
+        "concept": "concept:cluster:C9",
+        "span": [
+          454,
+          922
+        ],
+        "textSha256": "bbee3bcd082833380f1fe02ff6d892b475f1a043de3963ef82a2055e29e49369",
+        "fileSha256": "60d7156c76463b4bf60cec8e9b4bcc13dd5839bf5e357c290f77186b13cc6600",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C9"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C9"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "about",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "about",
+          "dst": "concept:tool:race-brief.py"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c9-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27wy_5d2190"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C9"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27wq_06d383",
+      "kind": "theme",
+      "title": "C9 Theme",
+      "text": "## Theme\n\nUnwritten. Do not infer one from the hull names; run the brief first.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "theme",
+        "title": "C9 Theme",
+        "concept": "concept:cluster:C9",
+        "span": [
+          924,
+          1003
+        ],
+        "textSha256": "8eceee1b382ee82abc848853802b3053bb6fa329dcbdc295486c65b88f00a94d",
+        "fileSha256": "60d7156c76463b4bf60cec8e9b4bcc13dd5839bf5e357c290f77186b13cc6600",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C9"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C9"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c9-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27wy_5d2190"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C9"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27wt_817aab",
+      "kind": "result",
+      "title": "C9 Crawl (2026-12-13, v1.60.0018)",
+      "text": "## Crawl (2026-12-13, v1.60.0018)\n\nSix rungs, `Rom_V6GallantWing` r0 (44 cells) -> `Rom_DDeridex` r23781 (1,924 cells), 36 flights\non the Remnant bench, both seats, 0 FAIL. The line holds at every transition: `taken/hp`\n0.85 -> 0.51 -> 0.23 -> 0.08 -> 0.00 -> 0.00, exchange 0.09 -> 0.44 -> 0.43 -> 3.85 -> 78.61 ->\n64.22. No `dealt down` row.\n\nShape of the line: `FlakTurret` x4 (r0) -> `auto_turets_mk1` x5 (r380) -> `IG_PulseLaser` x43\n+ `LaserCannon` x5 (r1280) -> `micro_torpedo` x58 (r4780) -> `plasma_torpedo` x58 (r11280) ->\nx84 (r23781). r1280 is the loud dead end: 6,800 hits a flight into shields for 1,764 - 10,700\ndealt against the Ancient Frigate. r4780 is the band that matters: 58 micro torpedoes kill the\nSupport Drone and put 598 - 753 k into the Bomber for 3.85.\n\n`plasma_torpedo` carries `ExcludesCorvettes: true`, and the bench's Support Drone is a\ncorvette-hull (`Remnant/XenoGunship`) support ship. Both top rungs therefore deal **0** to it in\nboth seats, 0 hits both ways, range pinned at 5,415 - a weapon flag, not a ship fault\n(`Weapon.ShipTargetValid`, `Weapon.cs:768-786`). Detail: `records/crawl-ledger-romulan.md`.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "crawl-2026-12-13-v1-60-0018",
+        "title": "C9 Crawl (2026-12-13, v1.60.0018)",
+        "concept": "concept:cluster:C9",
+        "span": [
+          1005,
+          2149
+        ],
+        "textSha256": "95ee67a448bd1b612acd6e34c0f3b197f3a692915919279abe1068326980c47d",
+        "fileSha256": "60d7156c76463b4bf60cec8e9b4bcc13dd5839bf5e357c290f77186b13cc6600",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C9"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C9"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c9-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27wy_5d2190"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C9"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27wu_c36e9f",
+      "kind": "gaps",
+      "title": "C9 Gaps",
+      "text": "## Gaps\n\nNo colony, construction, freighter, troop, supply or prototype design, and E4 has two ships against\nE6's three. The typed theme is still unwritten: the crawl measured a full line but not what\nRomulan's guns are *for*.\n\nThe 4,780 band is measured; nothing above it adds an opponent. The top rung's fall from 78.61 to\n64.22 is dealt +2.9 % against taken +26 % on two opponents, and the Support Drone is invisible to\n`plasma_torpedo` - so a Romulan line asked to fight corvettes needs a second gun type\n(`micro_torpedo` already does it at r4780).",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "gaps",
+        "title": "C9 Gaps",
+        "concept": "concept:cluster:C9",
+        "span": [
+          2151,
+          2703
+        ],
+        "textSha256": "2bd6f6992c45733335a171f098319102979d08679d5e0560c5972a0ad0eb13bd",
+        "fileSha256": "60d7156c76463b4bf60cec8e9b4bcc13dd5839bf5e357c290f77186b13cc6600",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C9"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C9"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c9-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27wy_5d2190"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C9"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok27ww_32880d",
+      "kind": "tool",
+      "title": "C9 Printed by",
+      "text": "## Printed by\n\nScan for counts; `race-brief.py` for modules and hulls; `records/race-lines.md` for the corvette rows.",
+      "meta": {
+        "path": "skill/references/mods/stsa/clusters/c9-romulan.md",
+        "source": "llm-plan",
+        "plan": "plan.json",
+        "key": "printed-by",
+        "title": "C9 Printed by",
+        "concept": "concept:cluster:C9",
+        "span": [
+          2705,
+          2822
+        ],
+        "textSha256": "56b526226c587a5d8cbe83085941f5d185690f90dd2760e5b2224a56138f63d4",
+        "fileSha256": "60d7156c76463b4bf60cec8e9b4bcc13dd5839bf5e357c290f77186b13cc6600",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:cluster:C9"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:cluster:C9"
+          },
+          {
+            "rel": "uses_tool",
+            "dst": "concept:tool:race-brief.py"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/clusters/c9-romulan.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok27wy_5d2190"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:cluster:C9"
+        },
+        {
+          "rel": "uses_tool",
+          "dst": "concept:tool:race-brief.py"
+        }
+      ]
+    }
+  ]
+}

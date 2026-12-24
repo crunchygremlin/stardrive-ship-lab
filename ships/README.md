@@ -27,16 +27,21 @@ Every ship design is one `.design` file in the **content tree**:
   `content/vanilla/human/*` folder; other vanilla folders whose name is a hull
   role are role folders.
 
-Counts (moved 2026-12-20): **305 designs under `content/`** — 111 in
-`content/stsa/` (18 races; clusters c1..c11) and 194 in `content/vanilla/`
-(11 races; clusters and generic role folders). The 52 race-line designs from
+Counts (moved 2026-12-20, plus the two flank-utility designs 2026-12-21):
+**314 designs under `content/`** — 111 in `content/stsa/` (18 races; clusters
+c1..c11) and 203 in `content/vanilla/` (11 races; clusters and generic role
+folders). The two new ones, `LLM B5 Flank Support` and `LLM B6 Hangar Escort`,
+sit in `content/vanilla/human/support/` with `Cluster=support`,
+`FleetPosition=Flank` and `Evolutions=0` (pack: `ships/packs/flank-utility/`). The 52 race-line designs from
 9 single-cluster packs and 6 unclustered vulfen-line hulls were moved out of
 the mislabeled `ordnance` folders into generic role folders; the remaining
 `ordnance` folders hold only clustered designs (`human/ordnance` 16,
 `opteris/ordnance` 2 FB Worker hulls, `vulfen/ordnance` 1 recorded-cluster
 ship). Of the vanilla designs, 25 Vulfen carry a recorded cluster (15
 from the vulfen-line cluster fits, 10 from vulfen-all-hulls); the other 169
-were sorted by main tech from their name and modules. One superseded duplicate
+were sorted by main tech from their name and modules; the five new Opteris
+beam refits sit beside their starters in `content/vanilla/opteris/<role>/`
+with `Cluster=<role>` (as does `LLM Opteris Chitin Beam`). One superseded duplicate
 (`LLM Vulfen Corvette Beam mk1` from vulfen-line) is in `archive/superseded/`;
 the vulfen-all-hulls copy is the current one. Every old path and its new
 location is in `plan/content-reorg-manifest.tsv`; the rule is
@@ -71,13 +76,13 @@ See `../PLACEMENT.md` for the full rule.
 | `packs/kulrathi-line/` | 6 — Fang/Razor/Talon/Mauler/Ravager/Yamamoto | `content/vanilla/kulrathi/<role>/` |
 | `packs/vulfen-line/` | 6 — Type I/III/VII/X/XIII/XIX (+ 9 cluster fits) | `content/vanilla/vulfen/<role>/` (6 hulls) and `content/vanilla/vulfen/<cluster>/` |
 | `packs/draylok-line/` | 6 — Wisp/Crescent/Scythe/BirdofPrey/Warbird/Sentinel | `content/vanilla/draylok/<role>/` |
-| `packs/opteris-line/` | 6 — Drone/Worker/Soldier/Chitin/Hiver/Queen | `content/vanilla/opteris/<role>/` |
+| `packs/opteris-line/` | 6 starters + 6 beam refits — Drone/Worker/Soldier/Chitin/Hiver/Queen | `content/vanilla/opteris/<role>/` |
 | `packs/pollops-line/` | 6 — Thorn/Thicket/Fern/Chrysalis/CorpseFlower/Entangler | `content/vanilla/pollops/<role>/` |
 | `packs/ralyeh-line/` | 6 — Inquisitor/Missionary/Zion/Acolyte/Sceptre/Godcaller | `content/vanilla/ralyeh/<role>/` |
 | `packs/remnant-line/` | 6 — XenoFighter/XenoGunship/AncientFrigate/XenoCruiser/XenoHeavyCruiser/Behemoth | `content/vanilla/remnant/<role>/` |
 | `packs/draugar-line/` | 2 — DraugFighter/DraugFighterAdvanced (race has no larger combat hull) | `content/vanilla/draugar/fighter/` |
 | `packs/corsair-line/` | 2 — HeavyFrigate/CorsairFlagShip (race has no fighter/battleship hull) | `content/vanilla/corsairs/{frigate,cruiser}/` |
-| `packs/terran-line/` | 4 — Hunter/HeavyGunboat/Dreadnought (ordnance), LightCarrier (carrier) | `content/vanilla/human/{ordnance,carrier}/` |
+| `packs/terran-line/` | 5 — Hunter/Gunboat/HeavyGunboat/Dreadnought (ordnance), LightCarrier (carrier) | `content/vanilla/human/{ordnance,carrier}/` |
 | `packs/fb-line/` | Terran finals in kinetic, beam, carrier, ordnance; Opteris Worker hulls in ordnance and beam | `content/vanilla/human/<cluster>/`, `content/vanilla/opteris/<cluster>/` |
 | `vulfen-all-hulls/` | 10 — 7 combat hulls (beam), 3 freighters | `content/vanilla/vulfen/beam/` and `content/vanilla/vulfen/freighter/` |
 
@@ -110,7 +115,7 @@ and ignores keys it does not know; placement lines start only after `Modules=`.
   `LLM Wasp Duo` and `LLM Kestrel CV7`. `Talon Slayer mk1` is a champion but
   is not in the content tree.
 - `ShipPackReady=` — `True` when the design is ready to use in game with the
-  other ships in its pack. The 94 designs that came from `ships/packs/*` and
+  other ships in its pack. The 100 designs that came from `ships/packs/*` and
   `ships/vulfen-all-hulls` are `True`; the 211 older test designs and STSA
   crawl designs are `False`.
 - `Evolutions=` — integer count of recorded evolution steps from the design's
@@ -118,7 +123,7 @@ and ignores keys it does not know; placement lines start only after `Modules=`.
   stance, armour or layout change from its parent adds `1` (distance from
   root, the FIELD.md `evo` convention). Stock designs used as skeletons are
   the start of a line (not a step); recorded intermediates not in `content/`
-  still count. 83 of the 305 content designs are nonzero (1–15 steps) and 222
+  still count. 89 of the 311 content designs are nonzero (1–15 steps) and 222
   are `0` (no recorded predecessor: fresh race-line packs, STSA crawl rungs,
   old one-off test arms). Chains and session-transcript sources are in
   `ships/EVOLUTIONS.md`.

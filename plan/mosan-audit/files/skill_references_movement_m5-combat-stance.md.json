@@ -1,0 +1,155 @@
+{
+  "file_path": "skill/references/movement/m5-combat-stance.md",
+  "file_node": {
+    "id": "n_mxok6k1p_df5cf9",
+    "kind": "resource-file-graph",
+    "text": "skill/references/movement/m5-combat-stance.md as graph nodes (2 nodes, coverage 100%).",
+    "meta": {
+      "path": "skill/references/movement/m5-combat-stance.md",
+      "sha256": "26e0398499d639353bd8a4c2a9bbb641085347768a44ba60e9dbaea1eae72c9f",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 100,
+      "coveredChars": 11745,
+      "nodes": [
+        {
+          "id": "n_mxok6k1d_8bb431",
+          "key": "m5-how-a-combat-stance-sets-the-range-a-hull-fight",
+          "title": "M5 - how a combat stance sets the range a hull fights at",
+          "kind": "resource-section",
+          "textSha256": "d43adba93d98d9c0ca39fb1a6ea617542408e3f7bd5fb919230402efee81a99c"
+        },
+        {
+          "id": "n_mxok6k1m_4e0795",
+          "key": "empirical-stance-a-b-2026-12-08",
+          "title": "Empirical stance A/B (2026-12-08)",
+          "kind": "resource-section",
+          "textSha256": "1527dfb23a5bbba02324f7e0dd77db00f1025b065bead82d7590759c4960e556"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k1d_8bb431"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6k1m_4e0795"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k1d_8bb431"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6k1m_4e0795"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/movement/m5-combat-stance.md"
+      }
+    ]
+  },
+  "section_count": 2,
+  "sections": [
+    {
+      "id": "n_mxok6k1d_8bb431",
+      "kind": "resource-section",
+      "title": "M5 - how a combat stance sets the range a hull fights at",
+      "text": "# M5 - how a combat stance sets the range a hull fights at\n\nmechanism: M5\nstatus: read\ntopic: combat-stance-movement (how `CombatState` becomes `DesiredCombatRange` and drives the combat AI)\n\n**Engine.** A stance does not move a ship by itself. It (a) sets `Ship.DesiredCombatRange` via\n`CalcDesiredDesiredCombatRange` (`Ship_Game/Ships/Ship.cs:1141-1154`) when weapon ranges are\nrecalculated, and (b) selects a `CombatMovement` tactic (`Ship_Game/AI/ShipAI/CombatAI.cs:40-80`)\nwhose `OverrideCombatValues` may **replace** that range for the actual maneuver. The two numbers\nare not the same for every stance - that is the trap this file exists to catch.\n\n```csharp\n// Ship.cs:1141-1154\nfloat CalcDesiredDesiredCombatRange(float[] ranges, CombatState state)\n{\n    if (ranges.Length == 0) return UnarmedRange;   // 10000\n    switch (state)\n    {\n        case CombatState.GuardMode:    return WeaponsMaxRange * 0.9f;\n        case CombatState.Evade:        return UnarmedRange;\n        case CombatState.HoldPosition: return WeaponsMaxRange;\n        case CombatState.ShortRange:   return WeaponsMinRange * 0.9f;\n        case CombatState.Artillery:    return WeaponsMaxRange * 0.9f;\n        case CombatState.AssaultShip:\n        case CombatState.AttackRuns:\n        default:                       return WeaponsAvgRange * 0.9f;\n    }\n}\n```\n\nOnly **offensive** weapons count: `ActiveWeapons` (`Ship.cs:1043`) drops anything `TruePD`, so PD\nnever lengthens a stance. `WeaponsMin/Max/AvgRange` come from `UpdateWeaponRanges`\n(`Ship.cs:1095-1138`); carriers inject the 7500 hangar floor into min and max (see SKILL.md §7b).\n\n**Trigger.** `UpdateWeaponRanges` runs when the ship's status changes (`ShipStatusChanged`,\nset by `SetCombatStance`), so a stance change re-derives the range. The tactic's\n`OverrideCombatValues` then runs every combat frame and may overwrite the tactic-local\n`DesiredCombatRange` (a separate field on `CombatMovement`, seeded from `ai.Owner.DesiredCombatRange`\nin the constructor at `CombatMovement.cs:95-98`).\n\n**Design.** The ranges that actually drive engagement are several, and they are not interchangeable:\n\n| range | source | who uses it |\n|---|---|---|\n| `WeaponsMinRange` | min offensive weapon range (or max(7500, min) for carriers) | `ShortRange` stance aim (min x0.9); carrier launch gate |\n| `WeaponsMaxRange` | max offensive weapon range (or max(7500, max) for carriers) | `Artillery`/`GuardMode` aim (max x0.9); `AttackRun.OverrideCombatValues` (max x0.8); firing-range extension in `CheckRangeToTarget` |\n| `WeaponsAvgRange` | average offensive weapon range | `AttackRuns`/`AssaultShip`/default aim (avg x0.9) - the field value |\n| `Ship.DesiredCombatRange` | the field above, chosen by stance | carrier launch radius (`CarrierBays.cs:784`); `CheckRangeToTarget` attack-run range; fleet/UI display |\n| `CombatMovement.DesiredCombatRange` | tactic-local, seeded from the field, then overridden per stance | the number the maneuver code actually compares `DistanceToTarget` against |\n| `SpacerDistance` | `Owner.Radius + Target.Radius` | collision/engagement floor; clamps and disengage thresholds |\n| `DistanceToTarget` | live distance | compared to all of the above every frame |\n\n**The AttackRuns trap (the \"multiple ranges\" effect).** For an `AttackRuns` hull:\n\n- `Ship.DesiredCombatRange` = `WeaponsAvgRange * 0.9` (the field, avg-based).\n- But `AttackRun.OverrideCombatValues` (`ShipAI.AttackRun.cs:34-38`) overwrites the tactic-local\n  value with `WeaponsMaxRange * 0.8`:\n  ```csharp\n  DesiredCombatRange = Owner.WeaponsMaxRange * 0.8f;\n  if (SpacerDistance > DesiredCombatRange)\n      SpacerDistance = DesiredCombatRange;\n  ```\n- So the **maneuver** aims at max x0.8 while the **field** (carrier launch gate, `CheckRangeToTarget`\n  firing extension, UI) still says avg x0.9. A hull with one long-range offensive gun (e.g. an\n  `AF_Repeater` 4600 beside two plasma 1000) therefore has an `AttackRuns` field aim of\n  (4600+1000+1000)/3 x0.9 = 2200 while the run actually closes to 4600 x0.8 = 3680. The long gun\n  pulls the run outward and drags the hull into the enemy's envelope - matrix cell M12 is exactly\n  this (\"a 4,500-range offensive gun in the battery stalls AttackRuns short of its own plasma\").\n\nOn top of that, `AttackRun.ExecuteAttack` uses further derived thresholds off the tactic-local\n`DesiredCombatRange`:\n- terminal stop: `DistanceToTarget < 500f` (hardcoded) -> stop thrusting, face target.\n- engage/disengage: `engageDistance = DesiredCombatRange * 0.25 + SpacerDistance`;\n  `ShouldDisengage` returns true when `distanceToTarget <= spacerDistance`, or when\n  `distanceToTarget / DesiredCombatRange < 0.25`, or when the weapon cooldown implies the ship would\n  cover more ground than the remaining distance before it can fire again\n  (`distanceBeforeFire = InterceptSpeed * cooldownTime > distanceToTarget`).\n- strafe speed: `GetStrafeSpeed` returns `(distance - DesiredCombatRange * 0.6)` clamped to\n  `[targetSpeed + 5% Vmax, Vmax]` when chasing; `STLSpeedLimit * 0.75` when the target is moving;\n  `(distance - Vmax*0.4)` clamped to `[Vmax*0.15, Vmax*0.9]` when the target is slow.\n- disengage distance: `disengageLimit = DesiredCombatRange * 0.25 + SpacerDistance`.\n\nSo an AttackRuns ship is governed by **at least five distinct ranges** (avg field, max*0.8 tactic,\nspacer, 500 terminal, and the cooldown-derived `distanceBeforeFire`), and the long-gun trap comes\nfrom the field/tactic mismatch, not from any single number.\n\n**Per-stance movement summary (read from the tactic files):**\n\n| stance | tactic | DesiredCombatRange used in maneuver | movement character |\n|---|---|---|---|\n| `Artillery` | `Artillery` | field max x0.9 | face target, hold/retrograde to keep `maxDistance = DCR - radius`, min `max(DCR-500, DCR*0.9)`; braking starts when `distToStandoff <= brakingDistance` (1.2x decel distance) so it does not overshoot; `AllowDisengage=false` (fixed facing, reverse thrust) |\n| `GuardMode` | `Artillery` (alias) | field max x0.9 | same as Artillery |\n| `ShortRange` | `Artillery` (alias) | field min x0.9 | same as Artillery but at the short envelope |\n| `AssaultShip` | `Artillery` (alias) | field avg x0.9 | same as Artillery |\n| `HoldPosition` | `HoldPosition` | field max | stop thrust, rotate to predicted aim; never moves |\n| `Evade` | `Evade` | unarmed (10000) | thrust away from the average enemy direction by 7500 |\n| `BroadsideLeft/Right` | `BroadSides` (via `OrbitPlan`) | field (avg x0.9 for these, since not in the switch) | approach until `DCR + radius`, then hold broadside facing; mighty targets push to `DCR*0.75` |\n| `OrbitLeft/Right` | `OrbitTarget` (via `OrbitPlan`) | field (avg x0.9) | approach until `DCR + radius`, then orbit at `DCR` with a `DCR*0.25` lateral offset, thrust capped at 300 |\n| `AttackRuns` | `AttackRun` | tactic max x0.8 (overrides field avg x0.9) | strafe toward a side quadrant of the target, disengage (turn-and-burn) when too close or when cooldown outruns distance, re-engage; terminal stop under 500 |\n\n**Design levers (what a hull spends cells on to change this):**\n\n- **Weapon mix.** Offensive weapons only. Adding a long-range offensive gun raises `WeaponsMaxRange`\n  (and `WeaponsAvgRange`), which raises both the AttackRuns field aim and its run aim (max x0.8).\n  Dropping long guns (or switching them to PD, which is excluded) lowers the aim and lets the hull\n  close. This is the lever behind M12.\n- **Stance.** `ShortRange` is the only stance that aims at `WeaponsMinRange` instead of max/avg -\n  use it when the hull must close and carries mixed ranges.\n- **Hull radius.** Enters `SpacerDistance` and the Artillery min/max offsets; a bigger hull\n  keeps a bigger engagement floor.\n- **Speed.** `InterceptSpeed` (from `CalcInterceptSpeed`) feeds `distanceBeforeFire` in the\n  AttackRuns disengage test; a faster hull disengages later.\n- **Carrier stance.** `ShortRange`/`AttackRuns` put the wing launch radius on the 7500 floor\n  instead of sensor range (`CarrierBays.cs:784-790`); other stances launch at sensor range.\n\n**Evidence.** Read from the checkout on 2026-12-08. Code refs:\n`Ship_Game/Ships/Ship.cs:1043` (`ActiveWeapons`), `:1095-1138` (`UpdateWeaponRanges`),\n`:1141-1154` (`CalcDesiredDesiredCombatRange`), `:1180+` (`CheckRangeToTarget`);\n`Ship_Game/AI/ShipAI/CombatAI.cs:40-80` (tactic selection);\n`Ship_Game/AI/CombatTactics/ShipAI.AttackRun.cs:30-120` (OverrideCombatValues, ExecuteAttack,\nShouldDisengage, GetStrafeSpeed, PrepareToDisengage);\n`Ship_Game/AI/CombatTactics/Artillery.cs` (max/min/braking logic);\n`Ship_Game/AI/ShipMovement/CombatManeuvers/CombatMovement.cs:95-196` (constructor seeding,\nInitialize, SpacerDistance);\n`Ship_Game/Ships/CarrierBays.cs:784-790` (launch radius by stance).\n\n**Open.** (1) The field/tactic range mismatch for AttackRuns is not surfaced anywhere except this\nfile and SKILL.md §5 - a design tool that reported only `Ship.DesiredCombatRange` would mislead.\n(2) Whether the OverrideCombatValues `SpacerDistance = DesiredCombatRange` clamp (when spacer exceeds\nthe run aim) ever triggers on small hulls, and what it does to the disengage thresholds there.\n(3) Clean stance-only A/B (same guns, stance only) at N>=5 to decide whether AttackRuns' lower\n1v1 performance is stance or loadout - current evidence is confounded (B4a swapped guns).",
+      "meta": {
+        "path": "skill/references/movement/m5-combat-stance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "m5-how-a-combat-stance-sets-the-range-a-hull-fight",
+        "title": "M5 - how a combat stance sets the range a hull fights at",
+        "concept": "concept:file:skill__references__movement__m5-combat-stance.md",
+        "span": [
+          0,
+          9322
+        ],
+        "textSha256": "d43adba93d98d9c0ca39fb1a6ea617542408e3f7bd5fb919230402efee81a99c",
+        "fileSha256": "26e0398499d639353bd8a4c2a9bbb641085347768a44ba60e9dbaea1eae72c9f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m5-combat-stance.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__movement__m5-combat-stance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__movement__m5-combat-stance.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m5-combat-stance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k1p_df5cf9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m5-combat-stance.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6k1m_4e0795",
+      "kind": "resource-section",
+      "title": "Empirical stance A/B (2026-12-08)",
+      "text": "## Empirical stance A/B (2026-12-08)\n\nClean isolators: identical hull + weapons, only `DefaultCombatState` differs. Flown in the local\nStarDrive harness (arena specs `arena-stance-ab.txt`, `arena-stance-brawler.txt`,\n`arena-stance-full.txt`). L = taken/dealt per fight, median over n; lower is better.\n\n| hull | weapons | Artillery L | AttackRuns L | verdict |\n|---|---|---|---|---|\n| LightCruiser | PhotonTurret3x3 + PolaronTurret4x4 + VulcanCannon (B4p) | ~0.01-0.18 (won 4/5) | ~40-98 (lost 5/5) | AttackRuns catastrophic |\n| Heavy Gunboat | ArmoredTurret x? (SC brawler) | lost 4/6 (AttackRuns won as defender 4/6) | won 2/3 as attacker | AttackRuns wins |\n| LightCruiser (FULL) | kinetic plate (max tech) | lost both seats | won both seats (~0.17, ~0.33) | AttackRuns wins |\n| LightCruiser (FULL) | energy plate (max tech) | ~0.98 (timeout) | ~0.98 / ~1.11 | toss-up |\n\n**Reading.** AttackRuns is not universally better or worse; its performance tracks the weapon's\nrange/cooldown against the tactic's `max x0.8` aim and the `distanceBeforeFire` disengage test:\n\n- **Short-range / high-fire-rate weapons (brawler ArmoredTurret, kinetic) land inside the\n  `max x0.8` run aim, so the run closes, fires, and re-engages.** AttackRuns wins or ties.\n- **Long-range / long-cooldown weapons (PhotonTurret 4500+, Polaron) push the run aim\n  outward while the disengage test (`InterceptSpeed * cooldown > distance`) triggers early,\n  so the hull orbits at range and never commits.** Artillery, which holds at `max x0.9` with\n  no disengage, wins.\n- **Energy is marginal** because its turrets carry long cooldowns and high power draw, which\n  feeds the disengage test even though the range is moderate.\n\nThis is the field/tactic mismatch from the trap section made measurable: the same hull+guns\nflip from \"AttackRuns wins\" to \"AttackRuns loses\" based only on whether the weapon's range\nand cooldown fit inside `WeaponsMaxRange * 0.8`. The fix is not a better AttackRuns hull; it\nis matching the weapon mix to the stance (short-range, fast-cycling guns for AttackRuns; long\nrange for Artillery) - or picking `ShortRange`/`Artillery` when the guns are long.\n\n**Status update.** Open item (3) (clean stance-only A/B, confounded by gun swap) is now\nresolved for four (hull, weapon-family) cells; N is small (3-5 per cell) and the energy cell\nis a toss-up pending more seeds. Carrier and PD interactions with AttackRuns are untested.",
+      "meta": {
+        "path": "skill/references/movement/m5-combat-stance.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "empirical-stance-a-b-2026-12-08",
+        "title": "Empirical stance A/B (2026-12-08)",
+        "concept": "concept:file:skill__references__movement__m5-combat-stance.md",
+        "span": [
+          9324,
+          11747
+        ],
+        "textSha256": "1527dfb23a5bbba02324f7e0dd77db00f1025b065bead82d7590759c4960e556",
+        "fileSha256": "26e0398499d639353bd8a4c2a9bbb641085347768a44ba60e9dbaea1eae72c9f",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__movement__m5-combat-stance.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__movement__m5-combat-stance.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/movement/m5-combat-stance.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6k1p_df5cf9"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__movement__m5-combat-stance.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__movement__m5-combat-stance.md"
+        }
+      ]
+    }
+  ]
+}

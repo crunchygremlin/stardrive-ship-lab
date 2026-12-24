@@ -1,0 +1,911 @@
+{
+  "file_path": "skill/references/mods/stsa/tech-strategies.md",
+  "file_node": {
+    "id": "n_mxok6iys_3d754f",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/tech-strategies.md as graph nodes (14 nodes, coverage 99.7%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/tech-strategies.md",
+      "sha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.7,
+      "coveredChars": 8431,
+      "nodes": [
+        {
+          "id": "n_mxok6iy1_850a0a",
+          "key": "star-trek-shattered-alliance-tech-strategies",
+          "title": "Star Trek: Shattered Alliance - tech strategies",
+          "kind": "resource-section",
+          "textSha256": "c8c544878012161ac124fa337465c69300033b4c25ca6664d8239d6ac513ae9d"
+        },
+        {
+          "id": "n_mxok6iy9_caec45",
+          "key": "st1-the-hulls-are-cheap-the-module-signature-is-th",
+          "title": "ST1 - the hulls are cheap; the module signature is the cost",
+          "kind": "resource-section",
+          "textSha256": "aa278d78803396014db8961279172695660c3037dbc0714829c52852af67cee8"
+        },
+        {
+          "id": "n_mxok6iyb_30f2ba",
+          "key": "st2-era-is-the-deepest-node-in-the-bill-not-the-hu",
+          "title": "ST2 - era is the deepest node in the bill, not the hull's price",
+          "kind": "resource-section",
+          "textSha256": "9ee1dd95798266a725aee71a42c1e5b2d42526a1e3eb77ea723fe4be9f4bf69f"
+        },
+        {
+          "id": "n_mxok6iyc_4237cb",
+          "key": "st3-e4-is-a-signature-weapon-tier-and-it-is-empty",
+          "title": "ST3 - E4 is a signature-weapon tier, and it is empty",
+          "kind": "resource-section",
+          "textSha256": "69f816fd1e689615c2b040d8cf975ba2daceb27bbcdb69a04fb29c6e5b7c49bc"
+        },
+        {
+          "id": "n_mxok6iye_1b9bbc",
+          "key": "st4-branch-by-module-cluster-never-by-race",
+          "title": "ST4 - branch by module cluster, never by race",
+          "kind": "resource-section",
+          "textSha256": "19ebb967e3a4b555b53016a514b9ac6a592a0dc7622cc2d75ef9b7b2327577ec"
+        },
+        {
+          "id": "n_mxok6iyf_0d6c98",
+          "key": "st5-a-rung-is-a-hull-that-grows-the-race-s-maximum",
+          "title": "ST5 - a rung is a hull that grows the race's maximum; same-reach hulls are branches",
+          "kind": "resource-section",
+          "textSha256": "a26fe78f3c548816622cd3b3088448442599d16a28f92df79d8a210873021de3"
+        },
+        {
+          "id": "n_mxok6iyg_b26d6c",
+          "key": "st6-35-guns-then-a-defence-floor-the-failures-are-",
+          "title": "ST6 - 35% guns, then a defence floor; the failures are fit failures",
+          "kind": "resource-section",
+          "textSha256": "1213bcbbe32b03cf63e310de97075b95171dc8e3731191480b7400ce77d9a402"
+        },
+        {
+          "id": "n_mxok6iyi_66b7eb",
+          "key": "st7-rank-guns-by-dps-per-cell-times-range-weight-n",
+          "title": "ST7 - rank guns by dps per cell times range weight, not by the brief's dps",
+          "kind": "resource-section",
+          "textSha256": "1b1bcbab5afa3f5560c9a621c3eabb70731a472430c27a2d8686259d37439774"
+        },
+        {
+          "id": "n_mxok6iyj_34f09f",
+          "key": "st8-the-race-dial-prices-the-same-node-differently",
+          "title": "ST8 - the race dial prices the same node differently",
+          "kind": "resource-section",
+          "textSha256": "3401d5322cd8eb9f25c30bfb2959dd2431ec19c8a4d7977483217297ca599e3c"
+        },
+        {
+          "id": "n_mxok6iyl_4208ed",
+          "key": "st9-research-groups-are-the-ladder-only-the-margin",
+          "title": "ST9 - research groups are the ladder; only the marginal is paid",
+          "kind": "resource-section",
+          "textSha256": "9964d8337f2964b7932eed0b401f298d2cc6c70bbfe27d13f81101a79d005922"
+        },
+        {
+          "id": "n_mxok6iym_b581b3",
+          "key": "st10-range-buys-survival-not-damage-and-the-window",
+          "title": "ST10 - range buys survival, not damage, and the window caps it",
+          "kind": "resource-section",
+          "textSha256": "d4f5b57451e854b9607c2d7b949c65ab1603d8a709340b8aed230aa38ce5e6d5"
+        },
+        {
+          "id": "n_mxok6iyo_987657",
+          "key": "st11-what-is-not-on-the-tree-cannot-be-bought",
+          "title": "ST11 - what is not on the tree cannot be bought",
+          "kind": "resource-section",
+          "textSha256": "475fe7cccbdf44e0828ed43451e79c3a0396ae77633767951f22df86cd8873f8"
+        },
+        {
+          "id": "n_mxok6iyp_e986f4",
+          "key": "how-the-lines-use-these",
+          "title": "How the lines use these",
+          "kind": "resource-section",
+          "textSha256": "5e696995e5aba88cc56d03e2aae7f315fce42ad9c0a35858f78d44fd80622507"
+        },
+        {
+          "id": "n_mxok6iyr_8e5bb2",
+          "key": "what-the-logs-do-not-have",
+          "title": "What the logs do not have",
+          "kind": "resource-section",
+          "textSha256": "3a21db8bed1455bab9d18f96206ddbdd0c9724b03636043615d8b3fb2b60d572"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iy1_850a0a"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iy9_caec45"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyb_30f2ba"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyc_4237cb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iye_1b9bbc"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyf_0d6c98"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyg_b26d6c"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyi_66b7eb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyj_34f09f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyl_4208ed"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iym_b581b3"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyo_987657"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyp_e986f4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6iyr_8e5bb2"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iy1_850a0a"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iy9_caec45"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyb_30f2ba"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyc_4237cb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iye_1b9bbc"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyf_0d6c98"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyg_b26d6c"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyi_66b7eb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyj_34f09f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyl_4208ed"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iym_b581b3"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyo_987657"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyp_e986f4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6iyr_8e5bb2"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+      }
+    ]
+  },
+  "section_count": 14,
+  "sections": [
+    {
+      "id": "n_mxok6iy1_850a0a",
+      "kind": "resource-section",
+      "title": "Star Trek: Shattered Alliance - tech strategies",
+      "text": "# Star Trek: Shattered Alliance - tech strategies\n\nmod: Star Trek: Shattered Alliance\nkind: tech-strategies\nid: -\nscope: whole mod\n\nData only; the method is `../../../SKILL.md`. Sources (in `records/`, migrated 2026-12-10 from `~/Code/STSA-Ship`): `records/tech-crawl.md`\n(17 races, 99 designs, 594 flights), `records/crawl-ledger.md` (82 transitions),\n`records/race-lines.md` (18 races, 52 designs, 256 flights), `records/cluster-board.md`\n(2,099 designs, era census), `scripts/stsa/line-groups.py` (research groups), `ladder.md` (race dials).\n\nSTSA spends research differently from vanilla in one decisive way: **the hulls are almost free and\nthe modules are the tree**. A plan written from hull rungs is a plan for a different game.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "star-trek-shattered-alliance-tech-strategies",
+        "title": "Star Trek: Shattered Alliance - tech strategies",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          0,
+          735
+        ],
+        "textSha256": "c8c544878012161ac124fa337465c69300033b4c25ca6664d8239d6ac513ae9d",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iy9_caec45",
+      "kind": "resource-section",
+      "title": "ST1 - the hulls are cheap; the module signature is the cost",
+      "text": "## ST1 - the hulls are cheap; the module signature is the cost\n\n> Dated: crawl numbers below are 0014. 0017 rebalances 513 modules (Cost/HP) and reorganises the\n> tree (368 runtime techs, 13 clusters, 8 eras); re-fly before quoting as current.\n\n- Every researchable hull unlocks inside E1: **304 of 318** unlocked hulls are E1 by unlock tech\n  (cluster-board). What a design pays for is its modules' closures, not its chassis.\n- So \"the next hull\" is a small purchase and \"the next weapon tier\" is the large one. A line plan\n  that quotes hull rungs without the module bills is quoting the cheap column.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st1-the-hulls-are-cheap-the-module-signature-is-th",
+        "title": "ST1 - the hulls are cheap; the module signature is the cost",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          737,
+          1340
+        ],
+        "textSha256": "aa278d78803396014db8961279172695660c3037dbc0714829c52852af67cee8",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyb_30f2ba",
+      "kind": "resource-section",
+      "title": "ST2 - era is the deepest node in the bill, not the hull's price",
+      "text": "## ST2 - era is the deepest node in the bill, not the hull's price\n\n- A design's era is the band of the most expensive node on its bill: **E4 = a 16,000-19,999 node**,\n  not a 16,000-point hull (cluster-board, `era-scan.py` reach costs).\n- Consequence: two designs on the same hull can be two eras apart, and a refit that adds the\n  signature weapon is the era step. Price every rung by its deepest node.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st2-era-is-the-deepest-node-in-the-bill-not-the-hu",
+        "title": "ST2 - era is the deepest node in the bill, not the hull's price",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          1342,
+          1746
+        ],
+        "textSha256": "9ee1dd95798266a725aee71a42c1e5b2d42526a1e3eb77ea723fe4be9f4bf69f",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyc_4237cb",
+      "kind": "resource-section",
+      "title": "ST3 - E4 is a signature-weapon tier, and it is empty",
+      "text": "## ST3 - E4 is a signature-weapon tier, and it is empty\n\n- E4 holds **18 buildable designs mod-wide**; Klingon, Cardassia, Dominion and vulcan have none.\n- The tier exists as weapons, at a narrow set of reaches: 12,340 / 14,400 / 15,200 / 16,350 /\n  **18,200** / 20,900 / 21,700 / 22,600+. The 18,200 tier is the race signature torpedoes\n  (`Fed_Photonstorm`, `Klingon_cloaked_torpedo`, `cardassian_prototype_torpedo`,\n  `dom_torpedo_BARAGE`, `vul_torpedo_BARAGE`, `gravametric_torpedo_mk3`, `singlarity_torpedo`).\n- **Most of that tier is mounted by zero designs.** `Klingon_cloaked_torpedo` (2x6, 1,000 ordnance)\n  is the worked example: the step the Klingon line is missing is already in the tree.\n- The E4 research plan is therefore \"buy the race's 18,200 torpedo\", not \"buy a bigger hull\".",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st3-e4-is-a-signature-weapon-tier-and-it-is-empty",
+        "title": "ST3 - E4 is a signature-weapon tier, and it is empty",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          1748,
+          2542
+        ],
+        "textSha256": "69f816fd1e689615c2b040d8cf975ba2daceb27bbcdb69a04fb29c6e5b7c49bc",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iye_1b9bbc",
+      "kind": "resource-section",
+      "title": "ST4 - branch by module cluster, never by race",
+      "text": "## ST4 - branch by module cluster, never by race\n\n- The scan clusters on the module UIDs a race's designs mount (Jaccard >= 0.5): **13 clusters** in\n  0017 (was 11 in 0014).\n  C1 (0017) serves three races (Cordrazine, Human, Vulfen), so\n  one design in C1 covers three races' gap. 0014's C1 eight-race membership (Draylok, Kulrathi,\n  Opteris, Pollops, Ralyeh since removed) is superseded.\n- C2 (Corsairs, Draugar) stops at E3 and 25 of its 29 designs are broken, C7 (Orion) 9 of 17: those\n  are **content-policy** problems (which modules a pirate faction may mount), not design problems.\n  Do not spend a build on a cluster whose catalogue is the defect.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st4-branch-by-module-cluster-never-by-race",
+        "title": "ST4 - branch by module cluster, never by race",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          2544,
+          3199
+        ],
+        "textSha256": "19ebb967e3a4b555b53016a514b9ac6a592a0dc7622cc2d75ef9b7b2327577ec",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyf_0d6c98",
+      "kind": "resource-section",
+      "title": "ST5 - a rung is a hull that grows the race's maximum; same-reach hulls are branches",
+      "text": "## ST5 - a rung is a hull that grows the race's maximum; same-reach hulls are branches\n\n- The crawl's rule: a rung is a hull that raises the race's maximum affordable combat hull. Smaller\n  hulls at the same reach are **branches**, not rungs, and are not flown. 114 planned steps became\n  **99 designs** once identical top fits were dropped.\n- Corsairs and Orion reach one hull only (`Corsair/HeavyFrigate`, 480), so they have two rungs each\n  and stop; that is a content limit, not a research plan.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st5-a-rung-is-a-hull-that-grows-the-race-s-maximum",
+        "title": "ST5 - a rung is a hull that grows the race's maximum; same-reach hulls are branches",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          3201,
+          3700
+        ],
+        "textSha256": "a26fe78f3c548816622cd3b3088448442599d16a28f92df79d8a210873021de3",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyg_b26d6c",
+      "kind": "resource-section",
+      "title": "ST6 - 35% guns, then a defence floor; the failures are fit failures",
+      "text": "## ST6 - 35% guns, then a defence floor; the failures are fit failures\n\n- The crawl build gives guns **35% of the hull's cells** (up to 120 mounts) and spends the rest on\n  plate/shield, one command, one engine and plants. Stance is `Artillery` when the gun reaches\n  9,000, otherwise `ShortRange`.\n- **14 of 82 transitions failed with `taken/hp` up**, all at the small-to-mid jumps (380-1,380),\n  because the new hull's extra cells went to guns rather than plates, PD or shields. The fix is a\n  defence floor before extra mounts - a fit rule, not a tree rule.\n- The 7 top-rung failures are the opposite: `dealt` falls because the bench dies before the window\n  ends (hp 98-100), so it is a saturation artifact and time-to-kill is the missing measure.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st6-35-guns-then-a-defence-floor-the-failures-are-",
+        "title": "ST6 - 35% guns, then a defence floor; the failures are fit failures",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          3702,
+          4453
+        ],
+        "textSha256": "1213bcbbe32b03cf63e310de97075b95171dc8e3731191480b7400ce77d9a402",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyi_66b7eb",
+      "kind": "resource-section",
+      "title": "ST7 - rank guns by dps per cell times range weight, not by the brief's dps",
+      "text": "## ST7 - rank guns by dps per cell times range weight, not by the brief's dps\n\n- The crawl ranks by the compiler's **module dps per cell x min(range, 9000)/9000**, skips guns under\n  90 degrees of arc, and falls through to the next candidate when a gun will not fit.\n- The brief's `dps` is per **salvo** for some families - plasma prices at 700 a cell and lands 140 -\n  so the brief cannot rank a gun. This is the STSA version of vanilla T2: buy the band, measure the\n  dps in the compiler's units.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st7-rank-guns-by-dps-per-cell-times-range-weight-n",
+        "title": "ST7 - rank guns by dps per cell times range weight, not by the brief's dps",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          4455,
+          4953
+        ],
+        "textSha256": "1b1bcbab5afa3f5560c9a621c3eabb70731a472430c27a2d8686259d37439774",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyj_34f09f",
+      "kind": "resource-section",
+      "title": "ST8 - the race dial prices the same node differently",
+      "text": "## ST8 - the race dial prices the same node differently\n\n- Cost/hp traits: StarFleet **+25% build / +45% module hp**, Cardassia **-25% / -25%**, FreeBorg\n  **-30% / +20%**, Klingon/Dominion **-20% / +20%**, Vulfen **-20% / -20%**, the rest 0/0.\n- Plate is per people (0017): StarFleet `Fed_` 3,045 hp, vulcan `Vul_` 3,000, generic 2,000,\n  Species8472 `S8472_` 3,000 (new), Cardassia\n  `Car_` **756**. The same `ArmorTheory` 210 is a wall on a Vulcan hull and a placeholder on a\n  Cardassian one.\n- A research plan is per race at the point of value, even when the node is shared.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st8-the-race-dial-prices-the-same-node-differently",
+        "title": "ST8 - the race dial prices the same node differently",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          4955,
+          5534
+        ],
+        "textSha256": "3401d5322cd8eb9f25c30bfb2959dd2431ec19c8a4d7977483217297ca599e3c",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyl_4208ed",
+      "kind": "resource-section",
+      "title": "ST9 - research groups are the ladder; only the marginal is paid",
+      "text": "## ST9 - research groups are the ladder; only the marginal is paid\n\n- `scripts/stsa/line-groups.py` prices each design by its **module-only** closure, hull separate, and prints\n  the marginals: `new mod` / `new hull` are the nodes no earlier group bought, plus a `dead` column\n  for nodes no later design mounts. Labels are permanent (`G0`, `G10b`, ...).\n- Cutting rule: a step is cuttable only where no later design mounts the node. Otherwise the buy\n  moves forward and raises the next group's marginal - the one thing a line report must not do.\n- Off-path allowance per rung: about that rung's own bill; essential roles (bomber, carrier, troop,\n  station) scheduled late, because a role-opening rung is the largest detour a line can take.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st9-research-groups-are-the-ladder-only-the-margin",
+        "title": "ST9 - research groups are the ladder; only the marginal is paid",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          5536,
+          6277
+        ],
+        "textSha256": "9964d8337f2964b7932eed0b401f298d2cc6c70bbfe27d13f81101a79d005922",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iym_b581b3",
+      "kind": "resource-section",
+      "title": "ST10 - range buys survival, not damage, and the window caps it",
+      "text": "## ST10 - range buys survival, not damage, and the window caps it\n\n- `LLM-Taurik Lance mk2`: 25 x `MissileLauncher1x3` (13,000, 52.5 dps each = **1,312 dps**), rung\n  510, build 804, 100 % fill. It ends at 69.7 % vs the Ancient Frigate where the cannon mk1 ends\n  40.1 % - and its exchange is **0.21x**. 1,312 dps against 443,743 hp is **338 s** of fire and the\n  cap is 90 s (race-lines).\n- So a long, low-dps gun is a survival purchase: it wins the health bar and loses the exchange. Buy\n  it for a hull that cannot close, not for a damage rung, and measure kill time, not dealt.",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st10-range-buys-survival-not-damage-and-the-window",
+        "title": "ST10 - range buys survival, not damage, and the window caps it",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          6279,
+          6860
+        ],
+        "textSha256": "d4f5b57451e854b9607c2d7b949c65ab1603d8a709340b8aed230aa38ce5e6d5",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyo_987657",
+      "kind": "resource-section",
+      "title": "ST11 - what is not on the tree cannot be bought",
+      "text": "## ST11 - what is not on the tree cannot be bought\n\n- **Civil roles stop at E1**: bomber 10 of 12, scout 27 (all E1), supply 19, construction 9, colony\n  21, troop 17. A civil line above E1 is new content, not a refit.\n- **Remnant is event content**: all 22 designs mount `Ancient*`/`Remnant*` modules from\n  `Technology/Secret/`, which never appear on the research tree. Do not plan or \"fix\" a Remnant\n  line; it is the bench (crawl: `Support Drone`, `Medium Ancient Bomber`, `Ancient Frigate`).",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "st11-what-is-not-on-the-tree-cannot-be-bought",
+        "title": "ST11 - what is not on the tree cannot be bought",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          6862,
+          7358
+        ],
+        "textSha256": "475fe7cccbdf44e0828ed43451e79c3a0396ae77633767951f22df86cd8873f8",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyp_e986f4",
+      "kind": "resource-section",
+      "title": "How the lines use these",
+      "text": "## How the lines use these\n\n| line | tech strategies it relies on |\n|---|---|\n| a race's combat ladder | ST1, ST2, ST4, ST5, ST6, ST7 |\n| filling E4 | ST3 (signature torpedo), ST2, ST8 |\n| refits inside a rung | ST6 (defence floor), ST7 (gun rank), ST10 (range vs window) |\n| reporting the research bill | ST9 (groups, marginals, dead ends) |\n| civil content | ST11 (new content above E1) |",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "how-the-lines-use-these",
+        "title": "How the lines use these",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          7360,
+          7750
+        ],
+        "textSha256": "5e696995e5aba88cc56d03e2aae7f315fce42ad9c0a35858f78d44fd80622507",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6iyr_8e5bb2",
+      "kind": "resource-section",
+      "title": "What the logs do not have",
+      "text": "## What the logs do not have\n\n- **No time-to-kill.** The arena records the 60 s window, not the death, which is why the top rungs'\n  `dealt` cannot be scored. Every ST6 and ST10 claim about finishing is bounded by this.\n- **No controlled research ladder** like vanilla's `techline.py`: the crawl holds the hull rung and\n  lets the modules move, so a rung's gain is the hull and the tier together, not the tier alone.\n- **Race-dial effects are quoted, not ablated.** The trait table is content; no flight isolates a\n  trait from the fit.\n- **E4 has never been flown** - 18 designs exist and none is in the crawl (the crawl went to each\n  race's max module reach, which in practice skipped the 18,200 tier).",
+      "meta": {
+        "path": "skill/references/mods/stsa/tech-strategies.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "what-the-logs-do-not-have",
+        "title": "What the logs do not have",
+        "concept": "concept:file:skill__references__mods__stsa__tech-strategies.md",
+        "span": [
+          7752,
+          8457
+        ],
+        "textSha256": "3a21db8bed1455bab9d18f96206ddbdd0c9724b03636043615d8b3fb2b60d572",
+        "fileSha256": "44a7d9437a05e154df3b70d4a23eb3e8b21d1c1b3a3ce8ec20514654588021be",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/tech-strategies.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6iys_3d754f"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__tech-strategies.md"
+        }
+      ]
+    }
+  ]
+}

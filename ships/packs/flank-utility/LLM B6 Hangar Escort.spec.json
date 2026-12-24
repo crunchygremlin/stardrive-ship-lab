@@ -1,0 +1,60 @@
+{
+ "name": "LLM B6 Hangar Escort",
+ "hull": "Terran/LightCruiser",
+ "role": "cruiser",
+ "style": "Terran",
+ "combatState": "GuardMode",
+ "strict": false,
+ "seed": 5,
+ "slack": 0.0,
+ "modules": [
+  [
+   "Cockpit",
+   1
+  ],
+  [
+   "Sensor1x2",
+   1
+  ],
+  [
+   "Main Engineering",
+   1
+  ],
+  [
+   "CombatEngine_2x2",
+   3
+  ],
+  [
+   "Maneuvering_Thruster_1x1",
+   4
+  ],
+  [
+   "HVTurret_3x3",
+   2
+  ],
+  [
+   "VulcanCannon",
+   2
+  ],
+  [
+   "FighterBay",
+   1
+  ],
+  [
+   "OrdnanceLocker",
+   2
+  ],
+  [
+   "Crystal Armor Small",
+   200
+  ],
+  [
+   "Internal Bulkhead",
+   120
+  ],
+  [
+   "WarpEngine_3x3",
+   1
+  ]
+ ]
+}

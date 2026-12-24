@@ -1,0 +1,155 @@
+{
+  "file_path": "skill/references/mods/stsa/records/crawl-ledger-freeborg.md",
+  "file_node": {
+    "id": "n_mxok6g9r_effb37",
+    "kind": "resource-file-graph",
+    "text": "skill/references/mods/stsa/records/crawl-ledger-freeborg.md as graph nodes (2 nodes, coverage 99.6%).",
+    "meta": {
+      "path": "skill/references/mods/stsa/records/crawl-ledger-freeborg.md",
+      "sha256": "ae4cab96f53b8ffb1492e07467cdc368debed1e098f188fdd281640ebf47d219",
+      "source": "llm-plan",
+      "plan": "gen_plan.json",
+      "coveragePct": 99.6,
+      "coveredChars": 1067,
+      "nodes": [
+        {
+          "id": "n_mxok6g9g_43ce7d",
+          "key": "stsa-tech-crawl-damage-ledger",
+          "title": "STSA tech crawl - damage ledger",
+          "kind": "result",
+          "textSha256": "d9f15cdabe00a3188699a21a0c41f377145b527758d2e8ecfb2c866527a8438c"
+        },
+        {
+          "id": "n_mxok6g9o_d44418",
+          "key": "freeborg",
+          "title": "FreeBorg",
+          "kind": "resource-section",
+          "textSha256": "15226701968c9dc605ec78247fb7571b2fbe9da819e8abfc5fd9e2aac1d4ed59"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok6g9g_43ce7d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok6g9o_d44418"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok6g9g_43ce7d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok6g9o_d44418"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/mods/stsa/records/crawl-ledger-freeborg.md"
+      }
+    ]
+  },
+  "section_count": 2,
+  "sections": [
+    {
+      "id": "n_mxok6g9g_43ce7d",
+      "kind": "result",
+      "title": "STSA tech crawl - damage ledger",
+      "text": "# STSA tech crawl - damage ledger\n\nFixed 60 s window, three Remnant opponents, both seats (6 flights per design).\n`taken/hp` is the share of the hull lost in the window; a step passes when `dealt`\ndoes not fall and `taken/hp` does not rise against the previous rung of the race.",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-freeborg.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "stsa-tech-crawl-damage-ledger",
+        "title": "STSA tech crawl - damage ledger",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md",
+        "span": [
+          0,
+          278
+        ],
+        "textSha256": "d9f15cdabe00a3188699a21a0c41f377145b527758d2e8ecfb2c866527a8438c",
+        "fileSha256": "ae4cab96f53b8ffb1492e07467cdc368debed1e098f188fdd281640ebf47d219",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md"
+          },
+          {
+            "rel": "defines",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "defines",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md"
+        },
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6g9r_effb37"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok6g9o_d44418",
+      "kind": "resource-section",
+      "title": "FreeBorg",
+      "text": "## FreeBorg\n\n| rung | design | flights | dealt | taken | taken/hp | exchange | hp % | verdict |\n|---:|---|---:|---:|---:|---:|---:|---:|---|\n| 100 | LLM-Node Scout r100 | 6 | 2878 | 226810 | 0.22 | 0.01 | 84 | base |\n| 480 | LLM-Node Coffin r480 | 6 | 535082 | 455594 | 0.53 | 1.17 | 85 | hp share up |\n| 1380 | LLM-Node Cylinder r1380 | 6 | 864233 | 563972 | 0.06 | 1.53 | 98 | ok |\n| 4880 | LLM-Node Sphere r4880 | 6 | 1166967 | 526379 | 0.02 | 2.22 | 98 | ok |\n| 11380 | LLM-Node Pyramid r11380 | 6 | 1874112 | 0 | 0.00 | 0.00 | 100 | ok |\n| 14881 | LLM-Node TacticalPyramid r14881 | 6 | 2030604 | 0 | 0.00 | 0.00 | 100 | ok |\n| 23881 | LLM-Node Cube r23881 | 6 | 1745735 | 0 | 0.00 | 0.00 | 100 | dealt down |\n| 28350 | LLM-Node Cube r28350 | 6 | 1861595 | 0 | 0.00 | 0.00 | 100 | ok |",
+      "meta": {
+        "path": "skill/references/mods/stsa/records/crawl-ledger-freeborg.md",
+        "source": "llm-plan",
+        "plan": "gen_plan.json",
+        "key": "freeborg",
+        "title": "FreeBorg",
+        "concept": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md",
+        "span": [
+          280,
+          1069
+        ],
+        "textSha256": "15226701968c9dc605ec78247fb7571b2fbe9da819e8abfc5fd9e2aac1d4ed59",
+        "fileSha256": "ae4cab96f53b8ffb1492e07467cdc368debed1e098f188fdd281640ebf47d219",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/mods/stsa/records/crawl-ledger-freeborg.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok6g9r_effb37"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:file:skill__references__mods__stsa__records__crawl-ledger-freeborg.md"
+        }
+      ]
+    }
+  ]
+}

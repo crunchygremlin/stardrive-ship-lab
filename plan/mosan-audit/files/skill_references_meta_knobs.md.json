@@ -1,0 +1,1549 @@
+{
+  "file_path": "skill/references/meta/knobs.md",
+  "file_node": {
+    "id": "n_mxok4af3_505aba",
+    "kind": "resource-file-graph",
+    "text": "skill/references/meta/knobs.md as graph nodes (24 nodes, coverage 99.4%).",
+    "meta": {
+      "path": "skill/references/meta/knobs.md",
+      "sha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+      "source": "llm-plan",
+      "plan": "knobs_plan.json",
+      "coveragePct": 99.4,
+      "coveredChars": 4316,
+      "nodes": [
+        {
+          "id": "n_mxok4adx_368dc1",
+          "key": "intro",
+          "title": "Knobs intro and table header",
+          "kind": "dial-intro",
+          "textSha256": "8180ecf2b5b61243809a16e73d9b6e5b840edd23e2fa4ec44ab70b0914229780"
+        },
+        {
+          "id": "n_mxok4ae0_7b57de",
+          "key": "knob-1",
+          "title": "Knob 1: hull",
+          "kind": "knob",
+          "textSha256": "ec8e2753daeb329663bba9b6f92edd8324d39d7350fbeb40bdae8332f472b618"
+        },
+        {
+          "id": "n_mxok4ae2_98a9bd",
+          "key": "knob-2",
+          "title": "Knob 2: gun rung",
+          "kind": "knob",
+          "textSha256": "1319ae0630e8bffa796d922e01c493100cfa29418c2dcc31e0f03690ee16b8c1"
+        },
+        {
+          "id": "n_mxok4ae3_adf687",
+          "key": "knob-3",
+          "title": "Knob 3: burst store",
+          "kind": "knob",
+          "textSha256": "9e5eb681f27b05f828e781f34ab1906e82d5bbbf8d5e9537a50f869c0da7e076"
+        },
+        {
+          "id": "n_mxok4ae5_e3eb2b",
+          "key": "knob-4",
+          "title": "Knob 4: continuous flow",
+          "kind": "knob",
+          "textSha256": "9b8a4b6fd71c3a4afe45abb3f2198b2625a4a47e3022dcc34f9834bff746e0cf"
+        },
+        {
+          "id": "n_mxok4ae6_fcc2ad",
+          "key": "knob-5",
+          "title": "Knob 5: defence split",
+          "kind": "knob",
+          "textSha256": "76c426a05991ef9f3946c03b2d06ee274ace949604bc6559d09d9570085ecb38"
+        },
+        {
+          "id": "n_mxok4ae8_9f50da",
+          "key": "knob-6",
+          "title": "Knob 6: facing",
+          "kind": "knob",
+          "textSha256": "6b913e4f1929246b4fb7f5fa9b4d194ae11f9380ec92cd6643e6ce562084c4e6"
+        },
+        {
+          "id": "n_mxok4ae9_cf9860",
+          "key": "knob-7",
+          "title": "Knob 7: engines",
+          "kind": "knob",
+          "textSha256": "4940e30f74cfaabdb2167c91eaf930fc677da5c4b325cc74ac7ab06890151f0d"
+        },
+        {
+          "id": "n_mxok4aea_7e2aa1",
+          "key": "knob-8",
+          "title": "Knob 8: conduit topology",
+          "kind": "knob",
+          "textSha256": "14c913464a88dcc0413d315478ce6718bcf95f67ef46a3fd555b097b39b91333"
+        },
+        {
+          "id": "n_mxok4aec_dfd9a4",
+          "key": "knob-9",
+          "title": "Knob 9: stance",
+          "kind": "knob",
+          "textSha256": "0a3890a16656b425366da898e6f7dddcd775d815b1e45cb36c7f1c00649a3be0"
+        },
+        {
+          "id": "n_mxok4aed_471858",
+          "key": "knob-10",
+          "title": "Knob 10: ordnance depth",
+          "kind": "knob",
+          "textSha256": "b2a78795cb39e0bca7d50ee6d1376c68c80fbc136cc238f3d67c031b93fedf2d"
+        },
+        {
+          "id": "n_mxok4aee_486020",
+          "key": "knob-11",
+          "title": "Knob 11: shield stripping",
+          "kind": "knob",
+          "textSha256": "e46144a76437f1ab0559ec7a2ff59b655b6a14966b77dccfd8b3d0e7643ad2df"
+        },
+        {
+          "id": "n_mxok4aeg_cc0f4e",
+          "key": "knob-12",
+          "title": "Knob 12: enemy power",
+          "kind": "knob",
+          "textSha256": "daab0d1a997b6b5d46f7db1c24df73ee386bdaecf47c3f4983cfef8ac0d7cd79"
+        },
+        {
+          "id": "n_mxok4aeh_2d7d59",
+          "key": "knob-13",
+          "title": "Knob 13: enemy systems",
+          "kind": "knob",
+          "textSha256": "c78f75ffffa14374d066ea7819cdd9ba09145292821f8f406fd80863f14fa319"
+        },
+        {
+          "id": "n_mxok4aej_15b9ff",
+          "key": "knob-14",
+          "title": "Knob 14: enemy position",
+          "kind": "knob",
+          "textSha256": "22bb1d7a15ee5ef6a519000ca141be404810cd8f30988c279b47d1265f451f9c"
+        },
+        {
+          "id": "n_mxok4ael_f3fd7f",
+          "key": "knob-15",
+          "title": "Knob 15: interception",
+          "kind": "knob",
+          "textSha256": "aa0051c65855a612c453ff4c62a49ef2911459c83188f0c72e63c8ef5749cbcd"
+        },
+        {
+          "id": "n_mxok4aem_e35969",
+          "key": "knob-16",
+          "title": "Knob 16: wing (hangar ship)",
+          "kind": "knob",
+          "textSha256": "1e136d8c8eda495786eabc47e1656d1fbb66e755e7f0718d9f978b76bbe52e51"
+        },
+        {
+          "id": "n_mxok4aeo_6298bb",
+          "key": "knob-17",
+          "title": "Knob 17: carrier sensor range",
+          "kind": "knob",
+          "textSha256": "991cfe15176e41d66d95adeb2aaa1171c391537ab929eec748a287f64f91394a"
+        },
+        {
+          "id": "n_mxok4aet_7ef2c4",
+          "key": "knob-18",
+          "title": "Knob 18: station stance",
+          "kind": "knob",
+          "textSha256": "6eab1d9e7ca996298d29e3f5b8ecaa8228fc5362fd78af38673d5b93b2949c8e"
+        },
+        {
+          "id": "n_mxok4aew_4d11da",
+          "key": "knob-19",
+          "title": "Knob 19: troop bay + barracks",
+          "kind": "knob",
+          "textSha256": "8d635fb0a9e9d0e08f57811ce9c69e666564d99e4a218ba2b09a9e987bb8de60"
+        },
+        {
+          "id": "n_mxok4aey_8a0954",
+          "key": "knob-20",
+          "title": "Knob 20: cargo share",
+          "kind": "knob",
+          "textSha256": "34f44cee4fc0235289d75f1a0efa1c8d3a047d766d3c8b827ce20dce92e937a7"
+        },
+        {
+          "id": "n_mxok4aez_9d9802",
+          "key": "knob-21",
+          "title": "Knob 21: orbital slot",
+          "kind": "knob",
+          "textSha256": "1ee145274c56a98a6ef29b445c9683d2ca60856c4db44b7a0298b848c80328c1"
+        },
+        {
+          "id": "n_mxok4af0_ba090d",
+          "key": "knob-22",
+          "title": "Knob 22: module placement (damage map)",
+          "kind": "knob",
+          "textSha256": "908e769d76c03796a5ba7458caccf089a20f1665f58b37102fb56a191188cc7b"
+        },
+        {
+          "id": "n_mxok4af2_b43f24",
+          "key": "rules",
+          "title": "Knobs rules: one knob one instrument; store before flow before guns",
+          "kind": "dial-intro",
+          "textSha256": "f038c7a10c68d7cd88edf27ca8eec043d14f23dec17b4d2eee505fc41f4f4595"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "contains",
+          "dst": "n_mxok4adx_368dc1"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4ae0_7b57de"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4ae2_98a9bd"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4ae3_adf687"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4ae5_e3eb2b"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4ae6_fcc2ad"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4ae8_9f50da"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4ae9_cf9860"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aea_7e2aa1"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aec_dfd9a4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aed_471858"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aee_486020"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aeg_cc0f4e"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aeh_2d7d59"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aej_15b9ff"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4ael_f3fd7f"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aem_e35969"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aeo_6298bb"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aet_7ef2c4"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aew_4d11da"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aey_8a0954"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4aez_9d9802"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4af0_ba090d"
+        },
+        {
+          "rel": "contains",
+          "dst": "n_mxok4af2_b43f24"
+        }
+      ]
+    },
+    "edges": [
+      {
+        "rel": "contains",
+        "dst": "n_mxok4adx_368dc1"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4ae0_7b57de"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4ae2_98a9bd"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4ae3_adf687"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4ae5_e3eb2b"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4ae6_fcc2ad"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4ae8_9f50da"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4ae9_cf9860"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aea_7e2aa1"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aec_dfd9a4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aed_471858"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aee_486020"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aeg_cc0f4e"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aeh_2d7d59"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aej_15b9ff"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4ael_f3fd7f"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aem_e35969"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aeo_6298bb"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aet_7ef2c4"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aew_4d11da"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aey_8a0954"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4aez_9d9802"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4af0_ba090d"
+      },
+      {
+        "rel": "contains",
+        "dst": "n_mxok4af2_b43f24"
+      },
+      {
+        "rel": "file",
+        "dst": "file:skill/references/meta/knobs.md"
+      }
+    ]
+  },
+  "section_count": 24,
+  "sections": [
+    {
+      "id": "n_mxok4adx_368dc1",
+      "kind": "dial-intro",
+      "title": "Knobs intro and table header",
+      "text": "# Knobs - every dial you can set, and the instrument that reads it back\n\nkind: metadata\ntopic: knobs\nscope: general (vanilla mechanisms; a mod adds its own dials in its resource directory)\nsource: extracted verbatim from `../../SKILL.md` on 2026-12-10 (slim-pass); `SKILL.md` is the router and keeps a stub here. Edit this file, not a copy in SKILL.md.\n\nDamage dealt and damage taken are **not knobs**. They are the scoreboard, and they sit downstream of\nevery dial below. A result that names a scoreboard number and no dial has no cause in it and cannot be\nreproduced; a probe that moves two dials at once is measured against nothing.\n\n| # | knob | what you set, in the file | the instrument that reads it back | row |\n|---|---|---|---|---|",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "intro",
+        "title": "Knobs intro and table header",
+        "concept": "concept:meta:knobs",
+        "span": [
+          0,
+          741
+        ],
+        "textSha256": "8180ecf2b5b61243809a16e73d9b6e5b840edd23e2fa4ec44ab70b0914229780",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:meta:knobs"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          },
+          {
+            "rel": "see_also",
+            "dst": "file:skill/SKILL.md"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:meta:knobs"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        },
+        {
+          "rel": "see_also",
+          "dst": "file:skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4ae0_7b57de",
+      "kind": "knob",
+      "title": "Knob 1: hull",
+      "text": "| 1 | hull | `Hull=` - cells, role, mass headroom | `slots`, `mass`, completion %, REACH gap | §10 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-1",
+        "title": "Knob 1: hull",
+        "concept": "concept:knob:hull",
+        "span": [
+          742,
+          842
+        ],
+        "textSha256": "ec8e2753daeb329663bba9b6f92edd8324d39d7350fbeb40bdae8332f472b618",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:hull"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:hull"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4ae2_98a9bd",
+      "kind": "knob",
+      "title": "Knob 2: gun rung",
+      "text": "| 2 | gun rung | weapon module x count | `gunRange`, samples `desiredRange`, hits csv `weapon` | §3.1, M5 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-2",
+        "title": "Knob 2: gun rung",
+        "concept": "concept:knob:gun-rung",
+        "span": [
+          843,
+          950
+        ],
+        "textSha256": "1319ae0630e8bffa796d922e01c493100cfa29418c2dcc31e0f03690ee16b8c1",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:gun-rung"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:gun-rung"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4ae3_adf687",
+      "kind": "knob",
+      "title": "Knob 3: burst store",
+      "text": "| 3 | burst store | reactors (~100 store each) + `CombatEngine_2x1` (2,000) | `powerStore` vs `energyPerShot`; `OneTimeFireEfficiency`, `LowBurstPowerTime` | §3.2, M23 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-3",
+        "title": "Knob 3: burst store",
+        "concept": "concept:knob:burst-store",
+        "span": [
+          951,
+          1120
+        ],
+        "textSha256": "9e5eb681f27b05f828e781f34ab1906e82d5bbbf8d5e9537a50f869c0da7e076",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:burst-store"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:burst-store"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4ae5_e3eb2b",
+      "kind": "knob",
+      "title": "Knob 4: continuous flow",
+      "text": "| 4 | continuous flow | `Fusion Reactor` count (310/s each) | `recharge` vs `consumed`; `LowWeaponPowerTime` | §3.2, M19 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-4",
+        "title": "Knob 4: continuous flow",
+        "concept": "concept:knob:continuous-flow",
+        "span": [
+          1121,
+          1243
+        ],
+        "textSha256": "9b8a4b6fd71c3a4afe45abb3f2198b2625a4a47e3022dcc34f9834bff746e0cf",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:continuous-flow"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:continuous-flow"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4ae6_fcc2ad",
+      "kind": "knob",
+      "title": "Knob 5: defence split",
+      "text": "| 5 | defence split | shield cells vs armour cells | json `ShieldAbsorbed` / `ArmorAbsorbed` / `SystemAbsorbed` per weapon | §4.2, M6, M18 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-5",
+        "title": "Knob 5: defence split",
+        "concept": "concept:knob:defence-split",
+        "span": [
+          1244,
+          1384
+        ],
+        "textSha256": "76c426a05991ef9f3946c03b2d06ee274ace949604bc6559d09d9570085ecb38",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:defence-split"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:defence-split"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4ae8_9f50da",
+      "kind": "knob",
+      "title": "Knob 6: facing",
+      "text": "| 6 | facing | where the wall and the guns sit in x | hits csv `defense` per row | §4.3, M7 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-6",
+        "title": "Knob 6: facing",
+        "concept": "concept:knob:facing",
+        "span": [
+          1385,
+          1478
+        ],
+        "textSha256": "6b913e4f1929246b4fb7f5fa9b4d194ae11f9380ec92cd6643e6ce562084c4e6",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:facing"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:facing"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4ae9_cf9860",
+      "kind": "knob",
+      "title": "Knob 7: engines",
+      "text": "| 7 | engines | engine module x count | `MaxSTLSpeed`, REACH close time, samples `a_speed` | §4.4, M17 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-7",
+        "title": "Knob 7: engines",
+        "concept": "concept:knob:engines",
+        "span": [
+          1479,
+          1583
+        ],
+        "textSha256": "4940e30f74cfaabdb2167c91eaf930fc677da5c4b325cc74ac7ab06890151f0d",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:engines"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:engines"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aea_7e2aa1",
+      "kind": "knob",
+      "title": "Knob 8: conduit topology",
+      "text": "| 8 | conduit topology | which cells are `PowerConduit` | `weaponTime` - a consumer with no producer never fires | §7 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-8",
+        "title": "Knob 8: conduit topology",
+        "concept": "concept:knob:conduit-topology",
+        "span": [
+          1584,
+          1703
+        ],
+        "textSha256": "14c913464a88dcc0413d315478ce6718bcf95f67ef46a3fd555b097b39b91333",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:conduit-topology"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:conduit-topology"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aec_dfd9a4",
+      "kind": "knob",
+      "title": "Knob 9: stance",
+      "text": "| 9 | stance | `DefaultCombatState` | samples `desiredRange`, closest approach | §4.1, §5 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-9",
+        "title": "Knob 9: stance",
+        "concept": "concept:knob:stance",
+        "span": [
+          1704,
+          1795
+        ],
+        "textSha256": "0a3890a16656b425366da898e6f7dddcd775d815b1e45cb36c7f1c00649a3be0",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:stance"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:stance"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aed_471858",
+      "kind": "knob",
+      "title": "Knob 10: ordnance depth",
+      "text": "| 10 | ordnance depth | lockers vs launchers | `ordMax`, `ammoTime`, hit rows after the magazine empties | §3.2, M20 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-10",
+        "title": "Knob 10: ordnance depth",
+        "concept": "concept:knob:ordnance-depth",
+        "span": [
+          1796,
+          1914
+        ],
+        "textSha256": "b2a78795cb39e0bca7d50ee6d1376c68c80fbc136cc238f3d67c031b93fedf2d",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:ordnance-depth"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:ordnance-depth"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aee_486020",
+      "kind": "knob",
+      "title": "Knob 11: shield stripping",
+      "text": "| 11 | shield stripping | `SiphonBeamTurret2x2` x count | victim `shieldPowerAfter` falling ~12/tick while `raw` stays 0 | M22 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-11",
+        "title": "Knob 11: shield stripping",
+        "concept": "concept:knob:shield-stripping",
+        "span": [
+          1915,
+          2043
+        ],
+        "textSha256": "e46144a76437f1ab0559ec7a2ff59b655b6a14966b77dccfd8b3d0e7643ad2df",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:shield-stripping"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:shield-stripping"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aeg_cc0f4e",
+      "kind": "knob",
+      "title": "Knob 12: enemy power",
+      "text": "| 12 | enemy power | `IonBeamTurret2x2` (`PowerDamage`) | victim power store, then its `LowWeaponPowerTime` | M24 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-12",
+        "title": "Knob 12: enemy power",
+        "concept": "concept:knob:enemy-power",
+        "span": [
+          2044,
+          2159
+        ],
+        "textSha256": "daab0d1a997b6b5d46f7db1c24df73ee386bdaecf47c3f4983cfef8ac0d7cd79",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:enemy-power"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:enemy-power"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aeh_2d7d59",
+      "kind": "knob",
+      "title": "Knob 13: enemy systems",
+      "text": "| 13 | enemy systems | `EMPTurret2x2` (`EMPDamage` > `EmpTolerance`) | module shutdown; armour only, never through shields (`ShipModule.cs:963`) | M25 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-13",
+        "title": "Knob 13: enemy systems",
+        "concept": "concept:knob:enemy-systems",
+        "span": [
+          2160,
+          2312
+        ],
+        "textSha256": "c78f75ffffa14374d066ea7819cdd9ba09145292821f8f406fd80863f14fa319",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:enemy-systems"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:enemy-systems"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aej_15b9ff",
+      "kind": "knob",
+      "title": "Knob 14: enemy position",
+      "text": "| 14 | enemy position | tractor / repulsion beams | samples `distance` over time | M26 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-14",
+        "title": "Knob 14: enemy position",
+        "concept": "concept:knob:enemy-position",
+        "span": [
+          2313,
+          2401
+        ],
+        "textSha256": "22bb1d7a15ee5ef6a519000ca141be404810cd8f30988c279b47d1265f451f9c",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:enemy-position"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:enemy-position"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4ael_f3fd7f",
+      "kind": "knob",
+      "title": "Knob 15: interception",
+      "text": "| 15 | interception | PD modules | missile rows that stop landing - currently invisible, M9 | M9 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-15",
+        "title": "Knob 15: interception",
+        "concept": "concept:knob:interception",
+        "span": [
+          2402,
+          2500
+        ],
+        "textSha256": "aa0051c65855a612c453ff4c62a49ef2911459c83188f0c72e63c8ef5749cbcd",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:interception"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:interception"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aem_e35969",
+      "kind": "knob",
+      "title": "Knob 16: wing (hangar ship)",
+      "text": "| 16 | wing (hangar ship) | hangar slot `hangarShipUID`; `STARDRIVE_COMBAT_WING` or the 4th spec field | json `Carriers[].Hangars[].Launched[]` damage/hits | §7b |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-16",
+        "title": "Knob 16: wing (hangar ship)",
+        "concept": "concept:knob:wing-hangar-ship",
+        "span": [
+          2501,
+          2664
+        ],
+        "textSha256": "1e136d8c8eda495786eabc47e1656d1fbb66e755e7f0718d9f978b76bbe52e51",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:wing-hangar-ship"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:wing-hangar-ship"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aeo_6298bb",
+      "kind": "knob",
+      "title": "Knob 17: carrier sensor range",
+      "text": "| 17 | carrier sensor range | `Sensor1x2` / `Sensor2x2` count | json `AttackerSensor`; launch radius = sensor radius | §7b |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-17",
+        "title": "Knob 17: carrier sensor range",
+        "concept": "concept:knob:carrier-sensor-range",
+        "span": [
+          2665,
+          2789
+        ],
+        "textSha256": "991cfe15176e41d66d95adeb2aaa1171c391537ab929eec748a287f64f91394a",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:carrier-sensor-range"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:carrier-sensor-range"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aet_7ef2c4",
+      "kind": "knob",
+      "title": "Knob 18: station stance",
+      "text": "| 18 | station stance | `DefaultCombatState` in the `.design` (station hull has 0 thrust) | json `DefaultCombatState`/`CombatState`; samples `combatState`, `desiredRange` | §7c |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-18",
+        "title": "Knob 18: station stance",
+        "concept": "concept:knob:station-stance",
+        "span": [
+          2790,
+          2968
+        ],
+        "textSha256": "6eab1d9e7ca996298d29e3f5b8ecaa8228fc5362fd78af38673d5b93b2949c8e",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:station-stance"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:station-stance"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aew_4d11da",
+      "kind": "knob",
+      "title": "Knob 19: troop bay + barracks",
+      "text": "| 19 | troop bay + barracks | `TroopAssaultBay` count; barracks `TroopsSupplied` | snapshot `TroopBays`/`TroopCount`/`MechanicalBoardingDefense`; json `TroopLandings`, `Boardings` | §7c |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-19",
+        "title": "Knob 19: troop bay + barracks",
+        "concept": "concept:knob:troop-bay-barracks",
+        "span": [
+          2969,
+          3156
+        ],
+        "textSha256": "8d635fb0a9e9d0e08f57811ce9c69e666564d99e4a218ba2b09a9e987bb8de60",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:troop-bay-barracks"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:troop-bay-barracks"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aey_8a0954",
+      "kind": "knob",
+      "title": "Knob 20: cargo share",
+      "text": "| 20 | cargo share | hold modules x cells against the hull's surface | derived `Role` and `CargoSpaceMax` in the spawn snapshot | §7d |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-20",
+        "title": "Knob 20: cargo share",
+        "concept": "concept:knob:cargo-share",
+        "span": [
+          3157,
+          3292
+        ],
+        "textSha256": "34f44cee4fc0235289d75f1a0efa1c8d3a047d766d3c8b827ce20dce92e937a7",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:cargo-share"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:cargo-share"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4aez_9d9802",
+      "kind": "knob",
+      "title": "Knob 21: orbital slot",
+      "text": "| 21 | orbital slot | station vs platform role; `IsShipyard` hull | colony screen orbital count (27 / 3), `GetMaintenanceCost` | §7d |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-21",
+        "title": "Knob 21: orbital slot",
+        "concept": "concept:knob:orbital-slot",
+        "span": [
+          3293,
+          3427
+        ],
+        "textSha256": "1ee145274c56a98a6ef29b445c9683d2ca60856c4db44b7a0298b848c80328c1",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:orbital-slot"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:orbital-slot"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4af0_ba090d",
+      "kind": "knob",
+      "title": "Knob 22: module placement (damage map)",
+      "text": "| 22 | module placement (damage map) | which cells carry armour vs store/reactor/gun, within slot `Restrictions` | `MODULEDIED` pooled by cell (fleet) or hits-csv by `moduleX/moduleY` (arena); re-probe deaths/hull% | m4, M39, M40 |",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "knob-22",
+        "title": "Knob 22: module placement (damage map)",
+        "concept": "concept:knob:module-placement-damage-map",
+        "span": [
+          3428,
+          3659
+        ],
+        "textSha256": "908e769d76c03796a5ba7458caccf089a20f1665f58b37102fb56a191188cc7b",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:knob:module-placement-damage-map"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:knob:module-placement-damage-map"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    },
+    {
+      "id": "n_mxok4af2_b43f24",
+      "kind": "dial-intro",
+      "title": "Knobs rules: one knob one instrument; store before flow before guns",
+      "text": "\nTwo rules the table encodes:\n\n* **One knob, one instrument.** If you cannot name the column that reads a dial back, you cannot claim\n  the dial - you can only describe the fight.\n* **Store before flow, flow before guns** (M23). A hull whose store is smaller than one shot has zero\n  dps whatever the reactor arithmetic says, and the yard says so before you spend a flight on it.\n\nKnobs 1-10 are cell-for-cell trades: every one is bought by giving up cells of something else, so a\nknob is only ever worth its opportunity cost. Knobs 11-15 are the drain family - they spend cells on\ndenying the enemy rather than damaging him, and 11 is the only one with a measured answer so far.",
+      "meta": {
+        "path": "skill/references/meta/knobs.md",
+        "source": "llm-plan",
+        "plan": "knobs_plan.json",
+        "key": "rules",
+        "title": "Knobs rules: one knob one instrument; store before flow before guns",
+        "concept": "concept:meta:knobs",
+        "span": [
+          3660,
+          4339
+        ],
+        "textSha256": "f038c7a10c68d7cd88edf27ca8eec043d14f23dec17b4d2eee505fc41f4f4595",
+        "fileSha256": "c7779101b7f6d9d89f12ec5f8eddbe2276c532c6c77fb6d2aca220d67f5e4e77",
+        "edges": [
+          {
+            "rel": "is_a",
+            "dst": "concept:meta:knobs"
+          },
+          {
+            "rel": "part_of",
+            "dst": "concept:meta:knobs"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "rel": "file",
+          "dst": "file:skill/references/meta/knobs.md"
+        },
+        {
+          "rel": "in_file",
+          "dst": "n_mxok4af3_505aba"
+        },
+        {
+          "rel": "is_a",
+          "dst": "concept:meta:knobs"
+        },
+        {
+          "rel": "part_of",
+          "dst": "concept:meta:knobs"
+        }
+      ]
+    }
+  ]
+}

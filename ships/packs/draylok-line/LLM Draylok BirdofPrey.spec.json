@@ -7,27 +7,27 @@
  "strict": false,
  "modules": [
   [
-   "Cockpit",
-   1
+   "WarpEngine_4x4",
+   2
+  ],
+  [
+   "CombatEngine_2x2",
+   2
   ],
   [
    "Fusion Reactor",
    3
   ],
   [
-   "FrigateEngine",
-   3
-  ],
-  [
-   "Engine",
-   2
+   "Cockpit",
+   1
   ],
   [
    "Sensor1x2",
    1
   ],
   [
-   "ArmoredTurret",
+   "HVTurret_2x2",
    6
   ],
   [
@@ -39,20 +39,24 @@
    6
   ],
   [
-   "OrdnanceLockerSmall",
-   16
-  ],
-  [
    "OrdnanceSupplyBay",
    1
   ],
   [
+   "OrdnanceLockerSmall",
+   16
+  ],
+  [
    "CompositeAlloys Small",
-   291
+   400
   ],
   [
    "Internal Bulkhead",
-   58
+   200
+  ],
+  [
+   "Structure",
+   60
   ]
  ]
 }
