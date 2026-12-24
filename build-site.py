@@ -41,6 +41,7 @@ PAGES = [
     ("state.html", "State"),
     ("skill.html", "Skill"),
     ("ships.html", "Ships"),
+    ("vanilla.html", "Vanilla"),
     ("viewer.html", "Viewer"),
     ("data.html", "Data"),
     ("instrumentation.html", "Instrumentation"),
@@ -939,6 +940,151 @@ def viewer_page(here, src):
                        % (n, pack_ready, champions, banners), wide=True)
 
 
+# --------------------------------------------------------------------------- vanilla
+
+VANILLA_GATE1_TAGS = {"gate:Gate 1", "gate:gate 1", "gate:gate1", "gate:1", "gate1"}
+
+
+def _shiplab_state(here):
+    """The shiplab plan state row (goal, plan, milestones, step, next)."""
+    db = _mosan_db(here)
+    if not db.is_file():
+        return {}
+    con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+    try:
+        row = con.execute("SELECT body, updated FROM states WHERE slug=?", (MOSAN_PROJECT,)).fetchone()
+    finally:
+        con.close()
+    if not row:
+        return {}
+    try:
+        state = json.loads(row[0] or "{}")
+    except Exception:
+        return {}
+    state["_updated"] = row[1]
+    return state
+
+
+def _gate_of(tags):
+    """1 for a Gate 1 check log, 2 for a Gate 2 or class flight log, 0 otherwise."""
+    if tags & VANILLA_GATE1_TAGS:
+        return 1
+    for t in tags:
+        if t.startswith("gate:") and t not in ("gate:failed", "gate:kept") and ("2" in t or "3" in t):
+            return 2
+    return 0
+
+
+def vanilla_status(here):
+    """Per race: designs in content/vanilla, and Gate 1 / Gate 2 check-log coverage from Mosan."""
+    designs = sorted((here / "content" / "vanilla").glob("*/*/designs/ships/*.design"))
+    g1, g2 = {}, {}
+    db = _mosan_db(here)
+    if db.is_file():
+        con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+        try:
+            rows = con.execute(
+                "SELECT n.id, n.text, GROUP_CONCAT(t.tag) FROM nodes n "
+                "JOIN tags t ON t.project=n.project AND t.node_id=n.id "
+                "WHERE n.project=? AND n.kind='log' GROUP BY n.id", (MOSAN_PROJECT,)).fetchall()
+        finally:
+            con.close()
+        for node_id, text, tags in rows:
+            m = re.search(r"check for (.+)$", (text or "").strip())
+            if not m:
+                continue
+            name = m.group(1).strip()
+            gate = _gate_of(set((tags or "").split(",")))
+            if gate == 1:
+                g1[name] = node_id
+            elif gate == 2:
+                g2[name] = node_id
+    races = {}
+    for p in designs:
+        race = p.relative_to(here / "content" / "vanilla").parts[0]
+        r = races.setdefault(race, {"designs": [], "gate1": [], "gate2": [], "open": []})
+        name = p.stem
+        r["designs"].append(name)
+        if name in g1:
+            r["gate1"].append(name)
+        if name in g2:
+            r["gate2"].append(name)
+        if name not in g1 or name not in g2:
+            r["open"].append(name)
+    return races
+
+
+def vanilla_page(here):
+    state = _shiplab_state(here)
+    races = vanilla_status(here)
+    total = sum(len(r["designs"]) for r in races.values())
+    done = sum(1 for r in races.values() for n in r["designs"] if n in r["gate1"] and n in r["gate2"])
+
+    # plan
+    goal = esc(state.get("goal") or "")
+    plan = esc(state.get("plan") or "")
+    milestones = state.get("milestones") or []
+    mrows = ""
+    for m in milestones:
+        st = (m.get("status") or "open")
+        cls = ' class="good"' if st == "done" else (' class="warn"' if st == "active" else '')
+        mrows += ('<tr><td><code>%s</code></td><td>%s</td><td%s>%s</td><td class="sub">%s</td></tr>'
+                  % (esc(m.get("id") or ""), esc(m.get("title") or ""), cls, esc(st),
+                     esc(m.get("done_when") or "")))
+    current = next((m for m in milestones if m.get("status") == "active"), None) \
+        or next((m for m in milestones if m.get("status") == "open"), None)
+    cur = ("%s &mdash; %s" % (esc(current.get("id") or ""), esc(current.get("title") or ""))
+           if current else "no current milestone")
+    step = esc(state.get("step") or "")
+    nxt = esc(state.get("next") or "")
+    updated = esc(state.get("_updated") or "")
+
+    # status table
+    srows = ""
+    for race in sorted(races, key=lambda k: (-len(races[k]["designs"]), k)):
+        r = races[race]
+        n, a, b = len(r["designs"]), len(r["gate1"]), len(r["gate2"])
+        op = r["open"]
+        if op:
+            shown = ", ".join(op[:4]) + (" (+%d more)" % (len(op) - 4) if len(op) > 4 else "")
+            open_cell = '<span class="sub">%s</span>' % esc(shown)
+        else:
+            open_cell = '<span class="good">all logged</span>'
+        srows += ('<tr><td><b>%s</b></td><td class="num">%d</td><td class="num">%d</td><td class="num">%d</td>'
+                  '<td>%s</td></tr>' % (esc(race), n, a, b, open_cell))
+
+    body = f"""
+<h2>The plan</h2>
+<p>{goal}</p>
+<p class="note">{plan}</p>
+<table><thead><tr><th>id</th><th>milestone</th><th>status</th><th>done when</th></tr></thead>
+<tbody>{mrows}</tbody></table>
+<p><b>Current milestone:</b> {cur}</p>
+<p><b>Step:</b> {step}</p>
+<p><b>Next:</b> {nxt}</p>
+<p class="note">State read from the ship-lab Mosan database, updated {updated}.</p>
+
+<h2>Vanilla ship status</h2>
+<p>Gate 1 is the yard check: the ship loads, completes, has no Major or Critical issue, and its guns
+reach. Gate 2 is one arena flight against <code>b2c5</code>: the ship spawns, fires and hits in range.
+A design counts as done when the ship-lab Mosan DB holds a Gate 1 check log and a Gate 2 (or class)
+flight record that names it.</p>
+<p class="facts"><span>designs: <b>{total}</b></span><span>Gate 1 logged: <b>{sum(len(r['gate1']) for r in races.values())}</b></span>
+<span>Gate 2 logged: <b>{sum(len(r['gate2']) for r in races.values())}</b></span><span>both logged: <b>{done}</b></span></p>
+<table><thead><tr><th>race</th><th>designs</th><th>Gate 1 log</th><th>Gate 2 log</th><th>still open</th></tr></thead>
+<tbody>{srows}</tbody></table>
+<p class="note">All designs live under <code>content/vanilla/&lt;race&gt;/&lt;role&gt;/designs/ships/</code>; the
+layout and stats for each are on the <a href="ships.html">ships page</a> and the
+<a href="viewer.html">viewer</a>.</p>
+"""
+    return shell("Vanilla plan and status", "vanilla.html", body, wide=True,
+                 lede="The ship-build plan, its milestones, and how far the vanilla race lines are through "
+                      "Gate 1 and Gate 2.",
+                 facts="<span>designs: <b>%d</b></span><span>both gates logged: <b>%d</b></span>"
+                       "<span>current: <b>%s</b></span>"
+                       % (total, done, esc(current.get("id") or "") if current else "none"))
+
+
 # --------------------------------------------------------------------------- state
 
 def state_page(src, out):
@@ -1035,6 +1181,8 @@ def index_page(ships_count, rows_count, open_count, crawl_races=18, crawl_ships=
  signature and its cell layout.</span></a>
  <a class="card" href="viewer.html"><b>Ship viewer</b><span>Every design drawn cell by cell: race
  banner, module colours, intention and shipyard stats.</span></a>
+ <a class="card" href="vanilla.html"><b>Vanilla plan</b><span>The ship-build plan and milestones,
+ and how far each vanilla race line is through Gate 1 and Gate 2.</span></a>
  <a class="card" href="data.html"><b>Data</b><span>What 5,425 flights weigh, and what fits on
  GitHub.</span></a>
  <a class="card" href="instrumentation.html"><b>Instrumentation</b><span>The three damage hooks and
@@ -1357,6 +1505,7 @@ def main(argv=None):
     (out / "state.html").write_text(state_page(src, out), encoding="utf-8")
     (out / "skill.html").write_text(skill_page(src, out), encoding="utf-8")
     (out / "ships.html").write_text(ships_page(src, out), encoding="utf-8")
+    (out / "vanilla.html").write_text(vanilla_page(here), encoding="utf-8")
     _copy_tree(here / "assets", out / "assets")
     (out / "viewer.html").write_text(viewer_page(here, src), encoding="utf-8")
     (out / "data.html").write_text(data_page(out), encoding="utf-8")

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vanilla plan and status &mdash; StarDrive ship lab</title><style>
+:root{--bg:#14171c;--panel:#1b1f26;--ink:#e6e8ea;--dim:#8b949e;--line:#2b313a;
+--gold:#ffd479;--link:#8ecbff;--ok:#8ad06a;--bad:#ff7a5c;--warn:#e0b34a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Georgia,serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+code{font:12.5px ui-monospace,monospace;color:#c9d1d9;background:#20252d;padding:0 3px;border-radius:3px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px;
+overflow:auto;font:12px/1.5 ui-monospace,monospace;color:#c9d1d9}
+pre code{background:none;padding:0}
+.bar{position:sticky;top:0;z-index:9;background:rgba(20,23,28,.94);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1240px;margin:0 auto;padding:10px 28px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;font:12px ui-monospace,monospace;padding:5px 12px;border:1px solid #3a424e;
+border-radius:999px;background:var(--panel);color:var(--ink)}
+.btn:hover{border-color:var(--link);text-decoration:none}
+.btn.on{border-color:#6b5a2b;background:#2a261b;color:var(--gold)}
+.head{max-width:1240px;margin:0 auto;padding:34px 28px 6px}
+h1{font-size:27px;margin:0 0 8px;line-height:1.25}
+p.lede{color:var(--dim);max-width:82ch;margin:0 0 12px}
+p{margin:0 0 10px}
+.shell{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;max-width:1240px;
+margin:0 auto;padding:8px 28px 70px;align-items:start}
+.shell.wide{grid-template-columns:minmax(0,1fr)}
+@media(max-width:920px){.shell{grid-template-columns:1fr;gap:26px}}
+main{min-width:0}
+h2{font-size:12.5px;margin:30px 0 10px;color:#c9d1d9;text-transform:uppercase;letter-spacing:1.2px;
+font-family:ui-monospace,monospace}
+h3{font-size:15px;margin:26px 0 8px}
+h4{font-size:13px;margin:20px 0 6px;color:#c9d1d9}
+ul,ol{margin:0 0 10px;padding-left:22px}li{margin:0 0 6px}
+table{border-collapse:collapse;width:100%;font:12.5px ui-monospace,monospace;margin:4px 0 12px}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:normal}
+td.n,.num{text-align:right;white-space:nowrap;color:var(--gold);font-variant-numeric:tabular-nums}
+.note,.sub,.kicker{color:var(--dim);font-size:13px}
+.facts{display:flex;gap:20px;flex-wrap:wrap;font:12px ui-monospace,monospace;color:#c9d1d9;
+background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:9px 13px;margin:14px 0 0}
+.facts b{color:var(--gold);font-weight:normal}
+aside{position:sticky;top:56px;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+padding:4px 16px 14px;max-height:calc(100vh - 80px);overflow:auto;font-size:13px}
+@media(max-width:920px){aside{position:static;max-height:none}}
+aside h2{margin:14px 0 6px}
+aside a{display:block;padding:3px 0;border-bottom:1px solid #232a33;color:#c9d1d9}
+aside a:last-child{border-bottom:0}
+aside a.l3{padding-left:12px;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:10px 0 4px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;display:block}
+.card b{font-size:22px;display:block;margin-bottom:2px;color:var(--gold);font-weight:normal}
+.card span{color:var(--dim);font-size:12.5px;display:block;line-height:1.45}
+.card:hover{border-color:var(--link);text-decoration:none}
+.pbar{background:#232c3a;border-radius:4px;height:6px;margin-top:6px;overflow:hidden}
+.pbar i{display:block;height:100%;background:#4ea1ff}
+tr.mute td{opacity:.62}
+.good{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.sig{font:12px/1.5 ui-monospace,monospace;color:#b9c7d6}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font:12.5px ui-monospace,monospace;color:#c9d1d9}
+summary b{color:var(--ink);font-weight:normal}
+.legend{font:11.5px/1.6 ui-monospace,monospace;color:var(--dim)}
+.meta{font:12px ui-monospace,monospace;color:var(--dim);border-top:1px solid var(--line);
+margin-top:34px;padding-top:10px}
+blockquote{margin:0 0 12px;padding:2px 0 2px 14px;border-left:2px solid var(--line);color:var(--dim)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* ship viewer */
+.vlayout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start;margin-top:12px}
+.vlib{position:sticky;top:56px;max-height:calc(100vh - 76px);display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.vlib-top{padding:10px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.vlib-top input[type=search]{width:100%;background:#12151a;color:var(--ink);border:1px solid #3a424e;border-radius:6px;padding:6px 8px;font:12.5px ui-monospace,monospace}
+.vtoggles{display:flex;flex-wrap:wrap;gap:4px 12px;font:12px ui-monospace,monospace;color:#c9d1d9}
+.vtoggles label{display:inline-flex;align-items:center;gap:4px;cursor:pointer}
+.vcount{font:11.5px ui-monospace,monospace;color:var(--dim)}
+.vlib-tree{overflow:auto;padding:6px 8px 14px;font:12.5px ui-monospace,monospace}
+.vgroup{border-bottom:0;padding:0}
+.vgroup>summary{list-style:none;cursor:pointer;padding:3px 4px;border-radius:5px;color:#c9d1d9;display:flex;justify-content:space-between;gap:8px}
+.vgroup>summary::-webkit-details-marker{display:none}
+.vgroup>summary:hover{background:#232a34}
+.vgroup>summary .cnt{color:var(--dim);font-size:11px}
+.vgroup>summary .ar{display:inline-block;width:10px;color:var(--dim)}
+.vgroup>summary .ar::before{content:'▸'}
+.vgroup[open]>summary .ar::before{content:'▾'}
+.vkids{padding-left:10px}
+.vship{display:flex;gap:5px;align-items:center;width:100%;text-align:left;background:none;border:0;color:#c9d1d9;font:inherit;padding:3px 6px;border-radius:5px;cursor:pointer}
+.vship:hover{background:#232a34;color:var(--ink)}
+.vship.on{background:#2a261b;color:var(--gold)}
+.vship .nm{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.vbadge{font-size:10px;border:1px solid #3a424e;border-radius:999px;padding:0 5px;color:var(--dim);flex:0 0 auto;line-height:1.5}
+.vbadge.champ{color:var(--gold);border-color:#6b5a2b}
+.vbadge.pack{color:var(--ok);border-color:#365c2d}
+.vbadge.evo{color:#8fd3e6;border-color:#2f5d6b}
+.vempty{color:var(--dim);padding:12px 4px}
+@media(max-width:920px){.vlayout{grid-template-columns:1fr}.vlib{position:static;max-height:56vh}}
+.vcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.vhead{display:flex;gap:12px;align-items:stretch;border-bottom:1px solid var(--line);padding:10px 12px;flex-wrap:wrap}
+.vbanner{flex:0 0 132px;min-height:48px;border-radius:6px;overflow:hidden;background:#0e1116;border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.vbanner img{display:block;width:100%;height:auto}
+.emblem{width:100%;height:100%;min-height:48px;display:flex;align-items:center;justify-content:center;font:600 20px ui-monospace,monospace;letter-spacing:2px;color:#fff;background:linear-gradient(135deg,hsl(var(--h) 42% 32%),hsl(var(--h) 48% 18%))}
+.vtitle{flex:1 1 260px;min-width:0}
+.vtitle h2{margin:0 0 4px;font:16px/1.3 Georgia,serif;letter-spacing:0;text-transform:none;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font:11px ui-monospace,monospace;border:1px solid #3a424e;border-radius:999px;padding:1px 8px;color:#c9d1d9;background:#171b21}
+.chip.fleet{border-color:#6b5a2b;color:var(--gold)}
+.chip.role{border-color:#2f5d6b;color:#8fd3e6}
+.chip.cluster{border-color:#5b4a7a;color:#c9b3f0}
+.chip.pack{border-color:#365c2d;color:var(--ok)}
+.chip.champ{border-color:#6b5a2b;color:var(--gold)}
+.vmeta{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:5px 12px;margin:8px 0 0;font:11px ui-monospace,monospace}
+.vmeta div{display:flex;flex-direction:column;min-width:0}
+.vmeta span{color:var(--dim);text-transform:uppercase;letter-spacing:.5px;font-size:9.5px}
+.vmeta b{color:#d7dee6;font-weight:normal;overflow-wrap:anywhere}
+.vmeta b.yes{color:var(--ok)}
+.vmeta b.no{color:var(--dim)}
+.intent{margin:6px 0 0;font-style:italic;color:#c9d1d9;font-size:13px}
+.vbody{display:flex;gap:14px;padding:12px;align-items:flex-start;flex-wrap:wrap}
+.vgrid{flex:1 1 320px;min-width:0;max-width:600px;background:#0f1216;border:1px solid var(--line);border-radius:6px;padding:8px}
+.vgrid svg{display:block;width:100%;height:auto;shape-rendering:crispEdges}
+.vside{flex:1 1 190px;min-width:0;font:11.5px/1.55 ui-monospace,monospace;color:#c9d1d9}
+.vside h4{margin:0 0 4px;font:11px ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--dim)}
+.vside h4 .sub{text-transform:none;letter-spacing:0;font-size:10px}
+.vside .legend{display:flex;flex-wrap:wrap;gap:3px 10px;margin:0 0 8px}
+.vside .legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.modlist{list-style:none;margin:0;padding:0;columns:2;column-gap:12px}
+.modlist li{margin:0 0 1px;break-inside:avoid;overflow-wrap:anywhere}
+.modlist b{color:var(--gold);font-weight:normal}
+.modlist .sub{font-size:10.5px}
+.vfoot{border-top:1px solid var(--line);padding:9px 12px 10px;background:#171b21}
+.vstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 14px;font:11px ui-monospace,monospace}
+.vstats div{display:flex;flex-direction:column}
+.vstats span{color:var(--dim);text-transform:uppercase;letter-spacing:.6px;font-size:10px}
+.vstats b{color:#d7dee6;font-weight:normal}
+.vpath{margin-top:8px;font:11px ui-monospace,monospace;overflow-wrap:anywhere}
+.vnote{color:var(--warn);font:11px ui-monospace,monospace;margin-top:6px}
+</style></head><body><nav class="bar"><div class="in"><a class="btn" href="index.html">Index</a><a class="btn" href="state.html">State</a><a class="btn" href="skill.html">Skill</a><a class="btn" href="ships.html">Ships</a><a class="btn on" href="vanilla.html">Vanilla</a><a class="btn" href="viewer.html">Viewer</a><a class="btn" href="data.html">Data</a><a class="btn" href="instrumentation.html">Instrumentation</a><a class="btn" href="carriers.html">Carriers</a><a class="btn" href="crawl.html">Crawl</a><a class="btn" href="fleet.html">Fleet</a><a class="btn" href="https://github.com/crunchygremlin/stardrive-ship-lab">Repository &nearr;</a></div></nav><div class="head"><h1>Vanilla plan and status</h1><p class="lede">The ship-build plan, its milestones, and how far the vanilla race lines are through Gate 1 and Gate 2.</p><div class="facts"><span>designs: <b>203</b></span><span>both gates logged: <b>14</b></span><span>current: <b>m1</b></span></div></div><div class="shell wide"><main>
+<h2>The plan</h2>
+<p>Ship build plan: finish and prove every race line, create one ship pack for each race, then run a full empire probe game and check the ship results.</p>
+<p class="note">Ship build plan: finish and prove each race line (playtested, research path filled, fleet picker works, fleet tasks work), create one ship pack for each race, then run a full empire probe game and check the ship results. Minor factions (Remnant, Corsairs, Draugar) do not research: set and event ships found by exact stock design name (node n_my12rh0n_7f387a). Detail: Mosan file node n_my12rh11_8bac7c (13 section nodes; graph, not a file).</p>
+<table><thead><tr><th>id</th><th>milestone</th><th>status</th><th>done when</th></tr></thead>
+<tbody><tr><td><code>m1</code></td><td>Playtest every race line</td><td class="warn">active</td><td class="sub">Every final design of each in-scope race has a Gate 1 check log and a Gate 2/class flight record; bench/short races have a written classification.</td></tr><tr><td><code>m2</code></td><td>Fill every race research path</td><td>open</td><td class="sub">Per race, every hull rung from the race ladder has a design; locked-bill order is the research order; one hull step per design; techline.py or tech-line.py shows no rung gap; every design added in m2 has a Gate 1 check log and a Gate 2/class flight record.</td></tr><tr><td><code>m3</code></td><td>Prove the fleet picker</td><td>open</td><td class="sub">A picker/requisition check or test game shows each race's designs are researched in bill order, derive their declared role and are picked for it.</td></tr><tr><td><code>m4</code></td><td>Prove fleet tasks</td><td>open</td><td class="sub">Per race, sortcheck puts every billet hull in its named flank in &gt;= 6 of 7 seeds and a fleet task flight fires, holds and completes; report written.</td></tr><tr><td><code>m5</code></td><td>Create a ship pack for each race</td><td>open</td><td class="sub">Every in-scope race has ships/packs/&lt;race&gt;-line/ README and specs, designs at ShipPackReady=True, updated ships/README.md and make-mod.py output; content copies equal the game Prototypes copies.</td></tr><tr><td><code>m6</code></td><td>Run the full empire probe game</td><td>open</td><td class="sub">Calibration and full AiGameProbe run finished on the pack mod; summary/samples/progress/errors/warnings TSVs and ai_probe records saved.</td></tr><tr><td><code>m7</code></td><td>Check ship results in the full game</td><td>open</td><td class="sub">A written per-race report names designs researched, built, used and lost, picker order, errors/warnings and the fix list.</td></tr></tbody></table>
+<p><b>Current milestone:</b> m1 &mdash; Playtest every race line</p>
+<p><b>Step:</b> m1: Draylok line — Wisp, Crescent, Scythe, BirdofPrey, Warbird refitted and closed (Gate 1 + Gate 2 pass); Sentinel refit in progress</p>
+<p><b>Next:</b> m1: refit LLM Draylok Sentinel (BackUpCommand, UnpoweredModules, SlowWarp, LowPdValue, LowTroops) for Gate 1 then Gate 2 vs b2c5; then the other vanilla race lines (vanilla first, STSA after).</p>
+<p class="note">State read from the ship-lab Mosan database, updated 2026-12-24T04:44:01.593Z.</p>
+
+<h2>Vanilla ship status</h2>
+<p>Gate 1 is the yard check: the ship loads, completes, has no Major or Critical issue, and its guns
+reach. Gate 2 is one arena flight against <code>b2c5</code>: the ship spawns, fires and hits in range.
+A design counts as done when the ship-lab Mosan DB holds a Gate 1 check log and a Gate 2 (or class)
+flight record that names it.</p>
+<p class="facts"><span>designs: <b>203</b></span><span>Gate 1 logged: <b>27</b></span>
+<span>Gate 2 logged: <b>14</b></span><span>both logged: <b>14</b></span></p>
+<table><thead><tr><th>race</th><th>designs</th><th>Gate 1 log</th><th>Gate 2 log</th><th>still open</th></tr></thead>
+<tbody><tr><td><b>human</b></td><td class="num">116</td><td class="num">3</td><td class="num">3</td><td><span class="sub">FB B6 Escort, FB Polaron Fighter, LLM Beam Band, LLM E1 Beam Cruiser (+109 more)</span></td></tr><tr><td><b>vulfen</b></td><td class="num">30</td><td class="num">13</td><td class="num">0</td><td><span class="sub">LLM Vulfen TypeXIII, LLM Vulfen Beam mk1, LLM Vulfen Corvette Beam mk1, LLM Vulfen Cruiser Beam mk1 (+26 more)</span></td></tr><tr><td><b>opteris</b></td><td class="num">15</td><td class="num">6</td><td class="num">6</td><td><span class="sub">LLM Opteris Hiver, FB Worker Polaron, LLM Opteris Queen, LLM Opteris Worker (+5 more)</span></td></tr><tr><td><b>cordrazine</b></td><td class="num">7</td><td class="num">0</td><td class="num">0</td><td><span class="sub">LLM Cordrazine Dodaving, LLM Cordrazine Mordaving, LLM Cordrazine Litving, LLM Cordrazine Storving (+3 more)</span></td></tr><tr><td><b>kulrathi</b></td><td class="num">7</td><td class="num">0</td><td class="num">0</td><td><span class="sub">LLM Kulrathi Ravager, LLM Kulrathi Yamamoto, LLM Kulrathi Razor, LLM Kulrathi Mauler (+3 more)</span></td></tr><tr><td><b>draylok</b></td><td class="num">6</td><td class="num">5</td><td class="num">5</td><td><span class="sub">LLM Draylok Sentinel</span></td></tr><tr><td><b>pollops</b></td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td><span class="sub">LLM Pollops CorpseFlower, LLM Pollops Entangler, LLM Pollops Thicket, LLM Pollops Chrysalis (+2 more)</span></td></tr><tr><td><b>ralyeh</b></td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td><span class="sub">LLM Ralyeh Sceptre, LLM Ralyeh Godcaller, LLM Ralyeh Missionary, LLM Ralyeh Acolyte (+2 more)</span></td></tr><tr><td><b>remnant</b></td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td><span class="sub">LLM Remnant XenoHeavyCruiser, LLM Remnant Behemoth, LLM Remnant XenoGunship, LLM Remnant XenoCruiser (+2 more)</span></td></tr><tr><td><b>corsairs</b></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td><span class="sub">LLM Corsair CorsairFlagShip, LLM Corsair HeavyFrigate</span></td></tr><tr><td><b>draugar</b></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td><span class="sub">LLM Draugar DraugFighter, LLM Draugar DraugFighterAdvanced</span></td></tr></tbody></table>
+<p class="note">All designs live under <code>content/vanilla/&lt;race&gt;/&lt;role&gt;/designs/ships/</code>; the
+layout and stats for each are on the <a href="ships.html">ships page</a> and the
+<a href="viewer.html">viewer</a>.</p>
+</main></div></body></html>
